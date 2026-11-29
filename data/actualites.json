@@ -1160,5 +1160,32 @@
     "caption_fr": "La barre de fin 2027 est une prévision, qui peut changer. Elle ne modifie aucune règle d'admission."
    }
   ]
+ },
+ {
+  "id": "frais-ircc-retablissement-statut-1er-decembre-2026",
+  "date": "2026-11-29",
+  "tag_fr": "Frais IRCC",
+  "title_fr": "Rétablissement de statut : certains frais d'IRCC augmentent le 1er décembre 2026",
+  "summary_fr": "Décision officielle, en vigueur à compter du 1er décembre 2026. Selon IRCC, le rétablissement du statut de visiteur, de travailleur ou d'étudiant passe de 246,25 $ à 250,50 $ (405,50 $ avec le permis de travail, 400,50 $ avec le permis d'études). L'autorisation de revenir au Canada passe de 492,50 $ à 501 $, et d'autres frais liés à l'interdiction de territoire augmentent aussi.",
+  "impact_fr": "Si vous êtes au Canada et avez perdu votre statut, ou si vous devez régler un problème d'admissibilité, vérifiez le montant exact au moment de payer. Le paiement des frais ne garantit pas l'acceptation de la demande.",
+  "sources": [
+   {
+    "name": "IRCC, modifications des frais (en anglais)",
+    "url": "https://www.ircc.canada.ca/english/information/fees/fee-changes.asp"
+   },
+   {
+    "name": "IRCC, liste des frais (en anglais)",
+    "url": "https://ircc.canada.ca/english/information/fees/fees.asp"
+   }
+  ],
+  "visuels": [
+   {
+    "src": "/assets/actu/frais-ircc-retablissement-statut-1er-decembre-2026.png",
+    "width": 1600,
+    "height": 800,
+    "alt_fr": "Tableau comparant les frais d'IRCC avant et à compter du 1er décembre 2026 : rétablissement de statut et autorisation de revenir au Canada.",
+    "caption_fr": "Montants en dollars canadiens publiés par IRCC. Vérifiez le montant sur le site officiel avant de payer."
+   }
+  ]
  }
 ]
