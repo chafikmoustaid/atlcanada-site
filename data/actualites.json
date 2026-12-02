@@ -1187,5 +1187,28 @@
     "caption_fr": "Montants en dollars canadiens publiés par IRCC. Vérifiez le montant sur le site officiel avant de payer."
    }
   ]
- }
+ },
+  {
+    "id": "permis-etudes-plafond-2027-1er-decembre-2026",
+    "date": "2026-12-02",
+    "tag_fr": "Permis d'études",
+    "title_fr": "Permis d'études 2027 : plafond de demandes maintenu à 309 670, cible de 403 000 permis",
+    "summary_fr": "Annonce officielle d'IRCC du 1er décembre 2026. Le plafond de demandes pour les étudiants soumis à la lettre d'attestation provinciale ou territoriale (PAL/TAL) reste à 309 670 pour 2027, avec des allocations par province identiques à celles de 2026 (Québec : 93 069 ; Ontario : 104 780). IRCC vise jusqu'à 403 000 permis d'études délivrés en 2027 (150 000 pour les nouveaux arrivants et 253 000 pour les prolongations), contre 408 000 en 2026. Cette cible est distincte du plafond de demandes. Sont exemptés de la lettre PAL/TAL : les étudiants à la maîtrise ou au doctorat dans un établissement public désigné, les élèves de la maternelle à la 12e année, certains groupes prioritaires et les prolongations au même établissement et au même niveau d'études.",
+    "impact_fr": "Un plafond ou une cible ne dit rien sur l'issue d'une demande précise. Pour une demande faite depuis le Maroc, il faut vérifier les exigences de l'établissement choisi et celles du Québec (dont le CAQ) avant de déposer.",
+    "sources": [
+      {
+        "name": "IRCC, avis du 1er décembre 2026 (canada.ca, en anglais)",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/permis-etudes-plafond-2027-1er-decembre-2026.png",
+        "width": 1600,
+        "height": 800,
+        "alt_fr": "Graphique : cible de 403 000 permis d'études en 2027 (150 000 nouveaux arrivants, 253 000 prolongations) et plafond de 309 670 demandes PAL/TAL réparti par province, dont 93 069 pour le Québec.",
+        "caption_fr": "Chiffres de l'avis officiel d'IRCC du 1er décembre 2026. Aucune approbation n'est garantie."
+      }
+    ]
+  }
 ]
