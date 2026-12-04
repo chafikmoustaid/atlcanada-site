@@ -1210,5 +1210,55 @@
         "caption_fr": "Chiffres de l'avis officiel d'IRCC du 1er décembre 2026. Aucune approbation n'est garantie."
       }
     ]
+  },
+  {
+    "id": "nouveau-brunswick-travailleurs-francophones-residence-12-mois-1er-decembre-2026",
+    "date": "2026-12-04",
+    "tag_fr": "Provinces",
+    "title_fr": "Nouveau-Brunswick : 12 mois de résidence exigés pour le volet Travailleurs francophones",
+    "summary_fr": "Décision officielle en vigueur depuis le 1er décembre 2026. Dans l'initiative stratégique du Programme des candidats du Nouveau-Brunswick, la résidence minimale dans la province est maintenant de 12 mois pour le volet Travailleurs francophones et pour le volet Francophones travaillant à distance, et de 6 mois pour le volet Priorités francophones (diplômés seulement). Selon la presse spécialisée, l'exigence était auparavant de 6 mois pour les Travailleurs francophones. Les personnes qui ont déjà reçu une invitation ne sont pas touchées ; une déclaration d'intérêt déposée sans la durée requise doit être retirée, puis soumise de nouveau une fois admissible.",
+    "impact_fr": "Ces volets visent des francophones qui vivent déjà au Nouveau-Brunswick : on ne peut pas y postuler directement depuis le Maroc. Si votre projet passe par cette province, il faut d'abord y obtenir un statut (permis de travail ou d'études) et y résider assez longtemps. Aucune invitation n'est garantie.",
+    "sources": [
+      {
+        "name": "Gouvernement du Nouveau-Brunswick, avis importants (gnb.ca, en anglais)",
+        "url": "https://www.gnb.ca/en/topic/family-home-community/immigration/important-notices.html"
+      },
+      {
+        "name": "CIC News, 2 décembre 2026 (en anglais)",
+        "url": "https://www.cicnews.com/2026/12/new-brunswick-immigration-doubles-residency-requirement-for-francophone-workers-pathway-1283109.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/nouveau-brunswick-travailleurs-francophones-residence-12-mois-1er-decembre-2026.png",
+        "width": 1600,
+        "height": 800,
+        "alt_fr": "Graphique : résidence minimale au Nouveau-Brunswick depuis le 1er décembre 2026, 12 mois pour les Travailleurs francophones, 12 mois pour les Francophones travaillant à distance, 6 mois pour les Priorités francophones (diplômés).",
+        "caption_fr": "Durées tirées de l'avis officiel du Nouveau-Brunswick. L'ancienne durée de 6 mois vient de la presse. Aucune invitation n'est garantie."
+      }
+    ]
+  },
+  {
+    "id": "ontario-priorites-main-oeuvre-2972-invitations-1er-decembre-2026",
+    "date": "2026-12-04",
+    "tag_fr": "Provinces",
+    "title_fr": "Ontario : 2 972 invitations le 1er décembre dans le volet Priorités de main-d'œuvre",
+    "summary_fr": "Selon la presse spécialisée, le Programme ontarien des candidats à l'immigration (OINP) a envoyé 2 972 invitations le 1er décembre 2026, en cinq tirages du volet Priorités de main-d'œuvre : 1 798 en général (TEER 0 à 3, score minimal 97), 1 019 en santé (TEER 0 à 3, score 89), 96 pour les francophones (TEER 0 à 3, score 92), 50 en santé (TEER 4 et 5, score 83) et 9 pour les francophones (TEER 4 et 5, score 75). Ces tirages visaient des personnes déjà au Canada avec un permis de travail ou d'études valide. Ces chiffres n'apparaissent pas encore sur le site officiel de l'Ontario.",
+    "impact_fr": "Ces tirages concernent des candidats qui sont déjà au Canada : ils ne s'adressent pas aux personnes qui vivent au Maroc. Ce sont des tirages passés, qui ne disent rien des prochains ; aucune invitation n'est garantie.",
+    "sources": [
+      {
+        "name": "Immigration News Canada, 3 décembre 2026 (en anglais)",
+        "url": "https://immigrationnewscanada.ca/new-ontario-oinp-draws-december-2026/"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/ontario-priorites-main-oeuvre-2972-invitations-1er-decembre-2026.png",
+        "width": 1600,
+        "height": 800,
+        "alt_fr": "Graphique : 2 972 invitations de l'Ontario le 1er décembre 2026, 1 798 général, 1 019 santé TEER 0 à 3, 96 francophones TEER 0 à 3, 50 santé TEER 4 et 5, 9 francophones TEER 4 et 5, avec les scores minimaux.",
+        "caption_fr": "Chiffres de presse, non encore confirmés sur le site officiel de l'Ontario. Aucune invitation n'est garantie."
+      }
+    ]
   }
 ]
