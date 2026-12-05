@@ -1260,5 +1260,28 @@
         "caption_fr": "Chiffres de presse, non encore confirmés sur le site officiel de l'Ontario. Aucune invitation n'est garantie."
       }
     ]
+  },
+  {
+    "id": "pstq-traitement-demandes-mars-avril-2026-25-novembre-2026",
+    "date": "2026-12-05",
+    "tag_fr": "Québec",
+    "title_fr": "PSTQ : Québec indique examiner les demandes reçues en mars et avril 2026",
+    "summary_fr": "Selon la page officielle du PSTQ (information du 25 novembre 2026), le ministère de l'Immigration du Québec examine les demandes de sélection permanente reçues en mars et avril 2026. Le délai se calcule à partir de la réception de la demande, pas de l'invitation, et peut s'allonger si la demande est incomplète. La page n'affiche aucun délai chiffré. Depuis le 13 mai 2026, le Ministère priorise les demandes de travailleurs étrangers temporaires dont le permis de travail est échu ou arrive à échéance.",
+    "impact_fr": "Ces informations décrivent le traitement des demandes déjà déposées et ne prédisent pas l'issue d'un dossier. Avant d'envoyer une demande, vérifiez que les pièces, preuves et traductions sont complètes.",
+    "sources": [
+      {
+        "name": "Gouvernement du Québec, PSTQ : présenter une demande",
+        "url": "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-selection-travailleurs-qualifies/presenter-demande"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/pstq-traitement-demandes-mars-avril-2026-25-novembre-2026.png",
+        "width": 1600,
+        "height": 800,
+        "alt_fr": "Frise chronologique : demandes de mars et avril 2026 en cours d'examen, priorité du 13 mai 2026 aux travailleurs temporaires dont le permis arrive à échéance, information mise à jour le 25 novembre 2026.",
+        "caption_fr": "Frise établie à partir de la page officielle du PSTQ. Aucun délai chiffré n'y est affiché et aucune approbation n'est garantie."
+      }
+    ]
   }
 ]
