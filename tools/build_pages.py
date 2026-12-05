@@ -93,7 +93,7 @@ PAGES.append(dict(
     title="Permis d'études au Canada : demande, prolongation, changement d'école | ATL Canada",
     desc="Permis d'études au Canada, de l'étranger (dont le Maroc) ou depuis le Canada : lettre d'attestation, preuves de fonds, prolongation, changement d'établissement. Un consultant réglementé vous accompagne.",
     crumb="Permis d'études", neutral=True, updated='5 novembre 2026', updated_iso='2026-11-05',
-    eyebrow="Études · Casablanca · Montréal",
+    eyebrow="Études · Montréal",
     h1="Permis d'études au Canada : demande, prolongation, changement",
     lede="Que vous partiez de l'étranger (notamment du Maroc) ou que vous étudiiez déjà au Canada : voici les étapes, les pièces à préparer, ce qu'il faut savoir pour prolonger ou changer d'école, et les points où un dossier se joue.",
     body=f'''{TRUST}
@@ -144,7 +144,7 @@ PAGES.append(dict(
     title="Entrée express francophone : le français, un atout | ATL Canada",
     desc="Le français peut rapporter jusqu'à 50 points dans Entrée express. Niveau exigé, tests, tirages : un consultant réglementé vous explique. Prenez rendez-vous.",
     crumb="Entrée express francophone", neutral=True,
-    eyebrow="Résidence permanente · Casablanca · Montréal",
+    eyebrow="Résidence permanente · Montréal",
     h1="Entrée express : le français, un atout pour les candidats",
     lede="Un bon niveau de français peut rapporter jusqu'à 50 points supplémentaires dans Entrée express et donne accès à des tirages réservés aux francophones. Voici comment cela fonctionne et ce qu'il faut préparer.",
     body=f'''{TRUST}
@@ -189,7 +189,7 @@ PAGES.append(dict(
     title="Documents marocains pour immigrer au Canada | ATL Canada",
     desc="Certificat de police marocain (fiche anthropométrique), biométrie VFS, documents à ne pas confondre : ce qu'IRCC accepte. Un consultant réglementé vous guide.",
     crumb="Documents marocains",
-    eyebrow="Dossier · Casablanca · Montréal",
+    eyebrow="Dossier · Montréal",
     h1="Documents marocains pour votre demande d'immigration au Canada",
     lede="Le certificat de police marocain est l'une des pièces qui font le plus souvent hésiter les candidats. Voici ce qu'IRCC demande aux citoyens marocains, d'après ses pages officielles.",
     body=f'''{TRUST}
@@ -229,7 +229,7 @@ PAGES.append(dict(
     title="Visa de visiteur, super visa et prolongation de séjour au Canada | ATL Canada",
     desc="Visa de visiteur ou super visa pour vos parents et grands-parents : conditions, revenu minimal de l'hôte, assurance, examen médical. Un consultant réglementé vous accompagne.",
     crumb="Visa de visiteur et super visa", neutral=True,
-    eyebrow="Visiteurs · Casablanca · Montréal",
+    eyebrow="Visiteurs · Montréal",
     h1="Visa de visiteur, super visa et prolongation de séjour",
     lede="Rendre visite à un proche, voyager ou venir voir vos enfants et petits-enfants : le visa de visiteur couvre la plupart des séjours, et le super visa est conçu pour les parents et grands-parents. Voici les conditions officielles et les pièces à préparer.",
     body=f'''{TRUST}
@@ -299,7 +299,7 @@ PAGES.append(dict(
     title="Parrainage familial au Canada : conjoint, enfants, parents | ATL Canada",
     desc="Réunir votre famille au Canada : qui peut être parrainé, preuves de la relation, déclaration des membres de la famille. Un consultant réglementé prépare votre dossier.",
     crumb="Parrainage familial", neutral=True,
-    eyebrow="Famille · Casablanca · Montréal",
+    eyebrow="Famille · Montréal",
     h1="Parrainage familial : réunir votre famille au Canada",
     lede="Conjoint, enfants à charge, parents ou grands-parents : le parrainage permet à votre famille de venir vivre au Canada. Voici qui peut être parrainé et les points où un dossier se joue.",
     body=f'''{TRUST}
@@ -343,7 +343,7 @@ PAGES.append(dict(
     title="Permis de travail au Canada : demande, prolongation, changement d'employeur | ATL Canada",
     desc="Permis de travail au Canada, de l'étranger ou depuis le Canada : permis lié à un employeur ou ouvert, EIMT, prolongation, statut maintenu, permis postdiplôme. Un consultant réglementé vous accompagne.",
     crumb="Permis de travail", neutral=True,
-    eyebrow="Travail · Casablanca · Montréal",
+    eyebrow="Travail · Montréal",
     h1="Permis de travail au Canada : demande, prolongation, changement",
     lede="Que vous soyez à l'étranger ou déjà au Canada, de toute nationalité : travailler au Canada demande presque toujours un permis. Voici les deux grands types de permis, le rôle de l'employeur, et ce qu'il faut savoir pour prolonger ou modifier votre permis.",
     body=f'''{TRUST}
@@ -400,7 +400,7 @@ PAGES.append(dict(
     title="Immigrer au Québec depuis le Maroc : sélection du Québec, PSTQ, CSQ | ATL Canada",
     desc="Immigrer au Québec : la sélection par le Québec (CSQ), le Programme de sélection des travailleurs qualifiés, l'état du PEQ. Un consultant réglementé vous explique la marche à suivre.",
     crumb="Immigrer au Québec",
-    eyebrow="Québec · Casablanca · Montréal",
+    eyebrow="Québec · Montréal",
     h1="Immigrer au Québec depuis le Maroc",
     lede="Le Québec choisit lui-même une partie de ses immigrants économiques. Voici comment fonctionne ce parcours en deux temps et où en sont les programmes principaux.",
     body=f'''{TRUST}
@@ -442,7 +442,7 @@ PAGES.append(dict(
     title="Résidence permanente au Canada depuis le Maroc : les voies possibles | ATL Canada",
     desc="Quelles voies mènent à la résidence permanente : Entrée express, candidats des provinces, Québec, parrainage familial, Atlantique. Un consultant réglementé vous aide à choisir.",
     crumb="Résidence permanente",
-    eyebrow="Résidence permanente · Casablanca · Montréal",
+    eyebrow="Résidence permanente · Montréal",
     h1="Résidence permanente au Canada : quelle voie choisir ?",
     lede="Il n'existe pas une seule porte d'entrée vers la résidence permanente, mais plusieurs voies, avec chacune ses règles. Voici les principales et comment choisir la plus réaliste pour votre profil.",
     body=f'''{TRUST}
@@ -482,7 +482,7 @@ PAGES.append(dict(
     title="Entrée express Canada depuis le Maroc : programmes, points et changements 2026 | ATL Canada",
     desc="Entrée express : les trois programmes, les conditions, le classement par points (SRG) et les changements officiels du 3 novembre 2026. Un consultant réglementé vous accompagne.",
     crumb="Entrée express",
-    eyebrow="Entrée express · Casablanca · Montréal",
+    eyebrow="Entrée express · Montréal",
     h1="Entrée express : programmes, points et changements 2026",
     lede="Entrée express gère les demandes de résidence permanente de trois programmes fédéraux. Voici les conditions de base, comment fonctionne le classement et ce qui change depuis le 3 novembre 2026.",
     body=f'''{TRUST}
@@ -534,7 +534,7 @@ PAGES.append(dict(
     title="Candidats des provinces au Canada depuis le Maroc : comment ça marche | ATL Canada",
     desc="Le Programme des candidats des provinces : deux processus (Entrée express ou non), rôle de chaque province, étapes. Un consultant réglementé vous explique.",
     crumb="Candidats des provinces",
-    eyebrow="Provinces · Casablanca · Montréal",
+    eyebrow="Provinces · Montréal",
     h1="Programme des candidats des provinces",
     lede="Chaque province ou territoire peut nommer des personnes qui ont les compétences dont elle a besoin et qui veulent s'y établir. Voici comment fonctionne cette voie vers la résidence permanente.",
     body=f'''{TRUST}
@@ -573,7 +573,7 @@ PAGES.append(dict(
     title="Citoyenneté canadienne : conditions pour les résidents permanents | ATL Canada",
     desc="Devenir citoyen canadien : 1 095 jours de présence, impôts, langue. Les conditions officielles pour les adultes résidents permanents.",
     crumb="Citoyenneté canadienne",
-    eyebrow="Citoyenneté · Casablanca · Montréal",
+    eyebrow="Citoyenneté · Montréal",
     h1="Citoyenneté canadienne : les conditions pour les adultes",
     lede="Après la résidence permanente, la citoyenneté est l'étape suivante pour beaucoup de familles. Voici les conditions officielles à vérifier avant de présenter une demande.",
     body=f'''{TRUST}
@@ -606,7 +606,7 @@ PAGES.append(dict(
     title="Immigration des gens d'affaires au Canada et au Québec : où en sont les programmes | ATL Canada",
     desc="Visa pour démarrage d'entreprise, travailleurs autonomes, programmes d'affaires du Québec : l'état officiel des programmes et les autres voies possibles. Un consultant réglementé vous aide à choisir.",
     crumb="Gens d'affaires",
-    eyebrow="Gens d'affaires · Casablanca · Montréal",
+    eyebrow="Gens d'affaires · Montréal",
     h1="Immigration des gens d'affaires : où en sont les programmes ?",
     lede="Les programmes d'immigration pour entrepreneurs et investisseurs changent beaucoup. Voici l'état indiqué par les gouvernements du Canada et du Québec, et les autres voies à envisager.",
     body=f'''{TRUST}
@@ -711,7 +711,7 @@ PAGES.append(dict(
     title="Prendre rendez-vous avec un consultant en immigration | ATL Canada",
     desc="Demandez une consultation avec un consultant réglementé en immigration canadienne : appel, WhatsApp, Teams ou en bureau à Montréal et à Casablanca. Nous confirmons l'heure avec vous.",
     crumb="Prendre rendez-vous",
-    eyebrow="Consultation · Montréal · Casablanca",
+    eyebrow="Consultation · Montréal",
     h1="Prendre rendez-vous",
     lede="Choisissez le jour, la plage horaire et le mode de consultation qui vous conviennent. Nous vous contactons pour confirmer l'heure exacte.",
     body=f'''{TRUST}
@@ -741,7 +741,7 @@ PAGES.append(dict(
     title="Comment se déroule un dossier d'immigration avec ATL Canada | ATL Canada",
     desc="Les étapes d'un accompagnement : consultation, choix de la voie, entente écrite, préparation des documents, dépôt et suivi. Ce que fait un consultant réglementé, et ce qu'il ne peut pas promettre.",
     crumb="Déroulement d'un dossier",
-    eyebrow="Accompagnement · Montréal · Casablanca",
+    eyebrow="Accompagnement · Montréal",
     h1="Comment se déroule un dossier avec ATL Canada",
     lede="De la première consultation au suivi de la demande : les étapes, ce que nous faisons pour vous, et ce qu'aucun consultant sérieux ne peut promettre.",
     body=f'''{TRUST}
@@ -762,7 +762,7 @@ PAGES.append(dict(
         ("Combien coûte un accompagnement ?", "Les honoraires dépendent du type de dossier et sont indiqués dans l'entente de services écrite, avant tout paiement. Consultez nos <a href=\"/honoraires/\">honoraires</a> et les <a href=\"/frais-officiels-immigration-canada/\">frais officiels</a>, ou demandez-nous une consultation."),
         ("Pouvez-vous accélérer mon dossier ?", "Non. Les délais dépendent des autorités. Un dossier complet et cohérent dès le dépôt est la meilleure préparation."),
         ("Que se passe-t-il si ma demande est refusée ?", "Nous analysons la lettre de décision avec vous et regardons les options possibles. Un refus ne se règle pas automatiquement par un nouveau dépôt."),
-        ("Puis-je être accompagné depuis le Maroc ?", "Oui. Nous avons un bureau à Casablanca et nous travaillons aussi à distance, par téléphone, WhatsApp ou visioconférence."),
+        ("Puis-je être accompagné depuis l'étranger ?", "Oui. Nous accompagnons des candidats partout dans le monde, à distance, par téléphone, WhatsApp ou visioconférence. Nous avons aussi des bureaux à Montréal et à Casablanca."),
     ],
     sources=[],
     related=[('/rendez-vous/', 'Prendre rendez-vous'), ('/evaluer-mon-dossier/', 'Évaluer mon dossier'), ('/documents-a-preparer-immigration-canada/', 'Documents à préparer'), ('/demande-refusee-immigration-canada/', 'Demande refusée'), ('/ce-qui-change-immigration-canada/', 'Ce qui change')],
@@ -775,7 +775,7 @@ PAGES.append(dict(
     title="Honoraires de consultation en immigration canadienne | ATL Canada",
     desc="Nos honoraires de départ pour les permis d'études et de travail, l'Entrée express, le parrainage, la citoyenneté et plus. Devis final après la consultation, entente écrite avant tout paiement.",
     crumb="Honoraires",
-    eyebrow="Transparence · Montréal · Casablanca",
+    eyebrow="Transparence · Montréal",
     h1="Nos honoraires",
     lede="Des prix de départ clairs, un devis final après la consultation selon la complexité de votre dossier, et une entente écrite avant que vous ne payiez quoi que ce soit.",
     body=f'''{TRUST}

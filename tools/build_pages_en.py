@@ -75,9 +75,9 @@ OFF_T = ''.join('<h3>%s</h3>%s' % (h, tbl(usd(rows), ("Application", "Fee (CAD)"
 PAGES = []
 def P(**k): PAGES.append(k)
 
-P(path='en/', fr='/', ar='ar/', title="Immigration consultant in Montréal and Casablanca | ATL Canada",
-  desc="ATL Canada is led by a regulated Canadian immigration consultant (RCIC R712906), with offices in Montréal and Casablanca. Clear fees, a written agreement before any payment and no promised results.",
-  crumb=None, eyebrow="Montréal · Casablanca", h1="Immigration to Canada with a regulated consultant",
+P(path='en/', fr='/', ar='ar/', title="Immigration consultant in Canada, based in Montréal | ATL Canada",
+  desc="ATL Canada is led by a regulated Canadian immigration consultant (RCIC R712906), based in Montréal and serving candidates worldwide. Clear fees, a written agreement before any payment and no promised results.",
+  crumb=None, eyebrow="Montréal · Canada", h1="Immigration to Canada with a regulated consultant",
   lede="Study permits, work permits, permanent residence, family sponsorship, visits and citizenship. Clear fees, a written agreement before any payment, and honest advice about what is realistic for your profile.",
   body=f'''{TRUST}
 <section class="sp alt"><div class="wrap"><h2>Clear fees, announced in advance</h2>
@@ -96,7 +96,7 @@ P(path='en/', fr='/', ar='ar/', title="Immigration consultant in Montréal and C
 
 P(path='en/fees/', fr='honoraires/', ar='ar/fees/', title="Immigration consulting fees in Canada | ATL Canada",
   desc="Our starting fees for study and work permits, Express Entry, sponsorship, citizenship and more. Final quote after the consultation, written agreement before any payment.",
-  crumb="Fees", eyebrow="Transparency · Montréal · Casablanca", h1="Our fees",
+  crumb="Fees", eyebrow="Transparency · Montréal", h1="Our fees",
   lede="Clear starting prices, a final quote after the consultation based on the complexity of your case, and a written agreement before you pay anything.",
   body=f'''{TRUST}
 <section class="sp"><div class="wrap"><h2>Fees starting from</h2>{HON_T}
@@ -142,7 +142,7 @@ P(path='en/budget-calculator/', fr='budget-immigration-canada/', ar='ar/budget-c
 
 P(path='en/book-consultation/', fr='rendez-vous/', ar='ar/book-consultation/', title="Book a consultation with an immigration consultant | ATL Canada",
   desc="Request a consultation with a regulated Canadian immigration consultant: phone, WhatsApp, Teams or in person in Montréal and Casablanca. We confirm the time with you.",
-  crumb="Book a consultation", eyebrow="Consultation · Montréal · Casablanca", h1="Book a consultation",
+  crumb="Book a consultation", eyebrow="Consultation · Montréal", h1="Book a consultation",
   lede="Choose the day, time slot and format that suit you. We contact you to confirm the exact time.",
   body=f'''{TRUST}
 <section class="sp"><div class="wrap">
@@ -162,7 +162,7 @@ P(path='en/book-consultation/', fr='rendez-vous/', ar='ar/book-consultation/', t
 
 P(path='en/case-process/', fr='deroulement-dossier-immigration/', ar='ar/case-process/', title="How an immigration case works with ATL Canada | ATL Canada",
   desc="The steps of our support: consultation, choosing the route, written agreement, document preparation, filing and follow-up. What a regulated consultant does, and what no consultant can promise.",
-  crumb="How a case works", eyebrow="Support · Montréal · Casablanca", h1="How a case works with ATL Canada",
+  crumb="How a case works", eyebrow="Support · Montréal", h1="How a case works with ATL Canada",
   lede="From the first consultation to the follow-up of your application: the steps, what we do for you, and what no serious consultant can promise.",
   body=f'''{TRUST}
 <section class="sp alt"><div class="wrap"><h2>The steps</h2>
@@ -181,7 +181,7 @@ P(path='en/case-process/', fr='deroulement-dossier-immigration/', ar='ar/case-pr
   faq=[("How much does support cost?", "Fees depend on the type of case and are written in the service agreement before any payment. See our <a href=\"/en/fees/\">fees</a> and the <a href=\"/en/official-fees/\">official fees</a>, or ask us for a consultation."),
        ("Can you speed up my case?", "No. Timelines depend on the authorities. A complete and consistent file from the day it is filed is the best preparation."),
        ("What happens if my application is refused?", "We analyze the decision letter with you and look at the possible options. A refusal is not automatically solved by filing again."),
-       ("Can I be supported from Morocco?", "Yes. We have an office in Casablanca and we also work remotely, by phone, WhatsApp or video call.")])
+       ("Can I be supported from abroad?", "Yes. We support candidates all over the world, remotely, by phone, WhatsApp or video call. We also have offices in Montréal and Casablanca.")])
 
 P(path='en/about/', fr='a-propos/', ar='ar/about/', title="About ATL Canada: a regulated immigration consultant | ATL Canada",
   desc="ATL Canada is led by a regulated Canadian immigration consultant (RCIC R712906), with offices in Montréal and Casablanca. Who we are, what we do and what we do not promise.",
@@ -203,7 +203,7 @@ LAWNOTE = '<p class="note">The decision belongs solely to IRCC: we cannot guaran
 
 P(path='en/study-permit/', fr='permis-etudes-canada-maroc/', ar='ar/study-permit-morocco/', title="Study permit in Canada: application, extension, change of school | ATL Canada",
   desc="Study permit for Canada, from abroad (including Morocco) or from inside Canada: attestation letter, proof of funds, extension, change of institution. A regulated consultant supports you.",
-  crumb="Study permit", eyebrow="Study · Montréal · Casablanca", h1="Study permit in Canada: application, extension, change",
+  crumb="Study permit", eyebrow="Study · Montréal", h1="Study permit in Canada: application, extension, change",
   lede="Whether you are applying from abroad or already studying in Canada: the steps, the documents to prepare, what to know to extend your permit or change schools, and the points where a case is won or lost.",
   body=f'''{TRUST}
 <section class="sp alt"><div class="wrap"><h2>The steps, from admission to departure</h2>
@@ -245,7 +245,7 @@ P(path='en/study-permit/', fr='permis-etudes-canada-maroc/', ar='ar/study-permit
 
 P(path='en/work-permit/', fr='permis-de-travail-canada/', ar='ar/work-permit/', title="Work permit in Canada: application, extension, change of employer | ATL Canada",
   desc="Work permit for Canada, from abroad or from inside Canada: employer-specific or open permit, LMIA, extension, maintained status, post-graduation work permit. A regulated consultant supports you.",
-  crumb="Work permit", eyebrow="Work · Montréal · Casablanca", h1="Work permit in Canada: application, extension, change",
+  crumb="Work permit", eyebrow="Work · Montréal", h1="Work permit in Canada: application, extension, change",
   lede="Whether you are abroad or already in Canada, of any nationality: working in Canada almost always requires a permit. Here are the two main types of permit, the employer's role, and what to know to extend or change your permit.",
   body=f'''{TRUST}
 <section class="sp alt"><div class="wrap"><h2>Two main types of permit</h2>
@@ -291,7 +291,7 @@ P(path='en/work-permit/', fr='permis-de-travail-canada/', ar='ar/work-permit/', 
 
 P(path='en/express-entry/', fr='entree-express-canada/', ar='ar/express-entry/', title="Express Entry Canada: programs, points and 2026 changes | ATL Canada",
   desc="Express Entry: the three programs, the requirements, the points ranking (CRS) and the official changes of November 3, 2026. A regulated consultant supports you.",
-  crumb="Express Entry", eyebrow="Express Entry · Montréal · Casablanca", h1="Express Entry: programs, points and 2026 changes",
+  crumb="Express Entry", eyebrow="Express Entry · Montréal", h1="Express Entry: programs, points and 2026 changes",
   lede="Express Entry manages permanent residence applications for three federal programs. Here are the basic requirements, how the ranking works and what has changed since November 3, 2026.",
   body=f'''{TRUST}
 <section class="sp alt"><div class="wrap"><h2>How it works</h2>
@@ -333,7 +333,7 @@ P(path='en/express-entry/', fr='entree-express-canada/', ar='ar/express-entry/',
 
 P(path='en/family-sponsorship/', fr='parrainage-familial-canada/', ar='ar/family-sponsorship/', title="Family sponsorship in Canada: spouse, children, parents | ATL Canada",
   desc="Reunite your family in Canada: who can be sponsored, proof of the relationship, declaring family members. A regulated consultant prepares your file.",
-  crumb="Family sponsorship", eyebrow="Family · Montréal · Casablanca", h1="Family sponsorship: reuniting your family in Canada",
+  crumb="Family sponsorship", eyebrow="Family · Montréal", h1="Family sponsorship: reuniting your family in Canada",
   lede="Spouse, dependent children, parents or grandparents: sponsorship lets your family come to live in Canada. Here is who can be sponsored and the points where a case is won or lost.",
   body=f'''{TRUST}
 <section class="sp alt"><div class="wrap"><h2>Who can be sponsored?</h2>
@@ -367,7 +367,7 @@ P(path='en/family-sponsorship/', fr='parrainage-familial-canada/', ar='ar/family
 
 P(path='en/visitor-visa/', fr='visa-visiteur-super-visa-canada/', ar='ar/visitor-visa-super-visa/', title="Visitor visa, super visa and extending your stay in Canada | ATL Canada",
   desc="Visitor visa or super visa for your parents and grandparents: requirements, host's minimum income, insurance, medical exam. A regulated consultant supports you.",
-  crumb="Visitor visa and super visa", eyebrow="Visitors · Montréal · Casablanca", h1="Visitor visa, super visa and extending your stay",
+  crumb="Visitor visa and super visa", eyebrow="Visitors · Montréal", h1="Visitor visa, super visa and extending your stay",
   lede="Visiting a relative, travelling or coming to see your children and grandchildren: the visitor visa covers most stays, and the super visa is designed for parents and grandparents. Here are the official requirements and the documents to prepare.",
   body=f'''{TRUST}
 <section class="sp alt"><div class="wrap"><h2>Visitor visa or super visa: which to choose?</h2>
@@ -426,7 +426,7 @@ P(path='en/visitor-visa/', fr='visa-visiteur-super-visa-canada/', ar='ar/visitor
 
 P(path='en/citizenship/', fr='citoyennete-canadienne/', ar='ar/canadian-citizenship/', title="Canadian citizenship: requirements for permanent residents | ATL Canada",
   desc="Becoming a Canadian citizen: 1,095 days of presence, taxes, language. The official requirements for adult permanent residents.",
-  crumb="Canadian citizenship", eyebrow="Citizenship · Montréal · Casablanca", h1="Canadian citizenship: requirements for adults",
+  crumb="Canadian citizenship", eyebrow="Citizenship · Montréal", h1="Canadian citizenship: requirements for adults",
   lede="After permanent residence, citizenship is the next step for many families. Here are the official requirements to check before applying.",
   body=f'''{TRUST}
 <section class="sp alt"><div class="wrap"><h2>Requirements for an adult (18 and over)</h2>
@@ -449,7 +449,7 @@ P(path='en/citizenship/', fr='citoyennete-canadienne/', ar='ar/canadian-citizens
 
 P(path='en/permanent-residence/', fr='residence-permanente-canada/', ar='ar/permanent-residence/', title="Permanent residence in Canada: the possible routes | ATL Canada",
   desc="Which routes lead to permanent residence: Express Entry, provincial nominees, Quebec, family sponsorship, Atlantic. A regulated consultant helps you choose.",
-  crumb="Permanent residence", eyebrow="Permanent residence · Montréal · Casablanca", h1="Permanent residence in Canada: which route to choose?",
+  crumb="Permanent residence", eyebrow="Permanent residence · Montréal", h1="Permanent residence in Canada: which route to choose?",
   lede="There is not one single door to permanent residence, but several routes, each with its own rules. Here are the main ones and how to choose the most realistic for your profile.",
   body=f'''{TRUST}
 <section class="sp alt"><div class="wrap"><h2>The main routes</h2>
@@ -480,7 +480,7 @@ P(path='en/permanent-residence/', fr='residence-permanente-canada/', ar='ar/perm
 
 P(path='en/provincial-nominee/', fr='candidats-provinces-canada/', ar='ar/provincial-nominee/', title="Provincial Nominee Program in Canada: how it works | ATL Canada",
   desc="The Provincial Nominee Program: two processes (Express Entry or not), each province's role, steps. A regulated consultant explains.",
-  crumb="Provincial nominee", eyebrow="Provinces · Montréal · Casablanca", h1="Provincial Nominee Program",
+  crumb="Provincial nominee", eyebrow="Provinces · Montréal", h1="Provincial Nominee Program",
   lede="Each province or territory can nominate people who have the skills it needs and want to settle there. Here is how this route to permanent residence works.",
   body=f'''{TRUST}
 <section class="sp alt"><div class="wrap"><h2>What to know</h2>
@@ -510,7 +510,7 @@ P(path='en/provincial-nominee/', fr='candidats-provinces-canada/', ar='ar/provin
 
 P(path='en/immigrate-to-quebec/', fr='immigration-quebec-canada/', ar='ar/immigrate-to-quebec/', title="Immigrating to Quebec: Quebec selection, PSTQ, CSQ | ATL Canada",
   desc="Immigrating to Quebec: selection by Quebec (CSQ), the Skilled Worker Selection Program (PSTQ), the state of the PEQ. A regulated consultant explains the steps.",
-  crumb="Immigrate to Quebec", eyebrow="Quebec · Montréal · Casablanca", h1="Immigrating to Quebec",
+  crumb="Immigrate to Quebec", eyebrow="Quebec · Montréal", h1="Immigrating to Quebec",
   lede="Quebec itself chooses part of its economic immigrants. Here is how this two-stage path works and where the main programs stand.",
   body=f'''{TRUST}
 <section class="sp alt"><div class="wrap"><h2>A two-stage path</h2>
@@ -539,7 +539,7 @@ P(path='en/immigrate-to-quebec/', fr='immigration-quebec-canada/', ar='ar/immigr
 
 P(path='en/business-immigration/', fr='gens-affaires-immigration-canada/', ar='ar/business-immigration/', title="Business immigration to Canada and Quebec: where the programs stand | ATL Canada",
   desc="Start-up visa, self-employed persons, Quebec business programs: the official state of the programs and other possible routes. A regulated consultant helps you choose.",
-  crumb="Business immigration", eyebrow="Business · Montréal · Casablanca", h1="Business immigration: where do the programs stand?",
+  crumb="Business immigration", eyebrow="Business · Montréal", h1="Business immigration: where do the programs stand?",
   lede="Immigration programs for entrepreneurs and investors change a lot. Here is the state indicated by the Canadian and Quebec governments, and the other routes to consider.",
   body=f'''{TRUST}
 <section class="sp alt"><div class="wrap"><h2>At the federal level</h2>
@@ -570,7 +570,7 @@ P(path='en/business-immigration/', fr='gens-affaires-immigration-canada/', ar='a
 
 P(path='en/express-entry-french/', fr='entree-express-francophone-maroc/', ar='ar/express-entry-french/', title="Express Entry for French speakers: French is an asset | ATL Canada",
   desc="French can earn up to 50 points in Express Entry. Required level, tests, draws: a regulated consultant explains. Book a consultation.",
-  crumb="Express Entry for French speakers", eyebrow="Permanent residence · Montréal · Casablanca", h1="Express Entry: French is an asset for candidates",
+  crumb="Express Entry for French speakers", eyebrow="Permanent residence · Montréal", h1="Express Entry: French is an asset for candidates",
   lede="A good level of French can earn up to 50 additional points in Express Entry and gives access to draws reserved for French speakers. Here is how it works and what to prepare.",
   body=f'''{TRUST}
 <section class="sp alt"><div class="wrap"><h2>How French counts in your score</h2>
@@ -602,7 +602,7 @@ P(path='en/express-entry-french/', fr='entree-express-francophone-maroc/', ar='a
 
 P(path='en/moroccan-documents/', fr='documents-maroc-immigration-canada/', ar='ar/moroccan-documents/', title="Moroccan documents for immigrating to Canada | ATL Canada",
   desc="Moroccan police certificate (fiche anthropom\u00e9trique), VFS biometrics, documents not to be confused: what IRCC accepts. A regulated consultant guides you.",
-  crumb="Moroccan documents", eyebrow="File · Montréal · Casablanca", h1="Moroccan documents for your Canadian immigration application",
+  crumb="Moroccan documents", eyebrow="File · Montréal", h1="Moroccan documents for your Canadian immigration application",
   lede="The Moroccan police certificate is one of the documents that most often make candidates hesitate. Here is what IRCC asks of Moroccan citizens, according to its official pages.",
   body=f'''{TRUST}
 <section class="sp alt"><div class="wrap"><h2>The Moroccan police certificate</h2>
