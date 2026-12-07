@@ -1283,5 +1283,32 @@
         "caption_fr": "Frise établie à partir de la page officielle du PSTQ. Aucun délai chiffré n'y est affiché et aucune approbation n'est garantie."
       }
     ]
+  },
+  {
+    "id": "express-entree-tirage-pnp-7-decembre-2026",
+    "date": "2026-12-07",
+    "tag_fr": "Entrée express",
+    "title_fr": "Entrée express : 717 invitations pour les candidats des provinces le 7 décembre",
+    "summary_fr": "Le 7 décembre 2026, IRCC a invité 717 candidats ayant une nomination provinciale à présenter une demande de résidence permanente, avec un score CRS minimum de 688. Il s'agit d'un résultat officiel, en vigueur. Le tirage précédent pour cette catégorie, le 23 novembre, avait envoyé 1 999 invitations avec un score minimum de 673.",
+    "impact_fr": "Seuls les candidats déjà nommés par une province sont concernés par ce tirage. Le score minimum change d'un tirage à l'autre et ne garantit pas le résultat des suivants. Si vous avez un profil Entrée express, faites évaluer votre situation avant de vous fier à ces chiffres.",
+    "sources": [
+      {
+        "name": "IRCC – Rondes d'invitations Entrée express",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html"
+      },
+      {
+        "name": "CIC News – 717 candidats des provinces invités",
+        "url": "https://www.cicnews.com/2026/12/ircc-invites-717-provincial-nominees-to-apply-for-canadian-permanent-residence-1282938.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/express-entree-tirage-pnp-7-decembre-2026.png",
+        "width": 1600,
+        "height": 800,
+        "alt_fr": "Tableau comparant les deux derniers tirages Entrée express pour les candidats des provinces : 1 999 invitations à 673 points le 23 novembre 2026 et 717 invitations à 688 points le 7 décembre 2026.",
+        "caption_fr": "Résultats officiels d'IRCC pour les tirages réservés aux candidats des provinces. Le score minimum varie d'un tirage à l'autre et ne garantit aucun résultat."
+      }
+    ]
   }
 ]
