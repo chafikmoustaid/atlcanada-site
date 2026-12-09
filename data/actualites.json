@@ -1310,5 +1310,32 @@
         "caption_fr": "Résultats officiels d'IRCC pour les tirages réservés aux candidats des provinces. Le score minimum varie d'un tirage à l'autre et ne garantit aucun résultat."
       }
     ]
-  }
+  },
+ {
+   "id": "delais-traitement-ircc-7-decembre-2026",
+   "date": "2026-12-09",
+   "tag_fr": "Délais de traitement",
+   "title_fr": "Délais IRCC au 7 décembre 2026 : Expérience canadienne 6 mois, PSTQ 11 mois, conjoint hors Québec 18 mois",
+   "summary_fr": "Selon la mise à jour des délais d'IRCC au 7 décembre 2026, rapportée par CIC News : Expérience canadienne 6 mois, Travailleurs qualifiés (fédéral) 9 mois, candidats des provinces via Entrée express 7 mois, PSTQ 11 mois et candidats des provinces hors Entrée express 13 mois (12 mois au 17 novembre). Pour le parrainage d'un conjoint situé hors du Canada, le délai affiché est de 18 mois hors Québec (19 mois avant) et de 34 mois au Québec. Ces chiffres de presse sont des estimations, à recouper avec l'outil officiel de canada.ca.",
+   "impact_fr": "Ces délais sont des moyennes publiées par IRCC : ils ne prédisent pas la durée de votre dossier et ne constituent aucune garantie. Avant de fixer des dates (départ, école, travail), consultez l'outil officiel et faites vérifier votre situation par un professionnel.",
+   "sources": [
+     {
+       "name": "IRCC (canada.ca) : vérifier les délais de traitement",
+       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html"
+     },
+     {
+       "name": "CIC News : mise à jour des délais de résidence permanente et de citoyenneté (8 déc. 2026)",
+       "url": "https://www.cicnews.com/2026/12/canada-updates-permanent-residence-and-citizenship-processing-times-1283343.html"
+     }
+   ],
+   "visuels": [
+     {
+       "src": "/assets/actu/delais-traitement-ircc-7-decembre-2026.png",
+       "width": 1600,
+       "height": 800,
+       "alt_fr": "Diagramme en barres des délais de traitement IRCC au 7 décembre 2026, en mois : Expérience canadienne 6, Travailleurs qualifiés fédéral 9, candidats des provinces via Entrée express 7, PSTQ 11, candidats des provinces hors Entrée express 13, conjoint hors Canada hors Québec 18, au Québec 34.",
+       "caption_fr": "Chiffres rapportés par CIC News d'après IRCC, à recouper avec l'outil officiel de canada.ca. Estimations, aucun délai garanti."
+     }
+   ]
+ }
 ]
