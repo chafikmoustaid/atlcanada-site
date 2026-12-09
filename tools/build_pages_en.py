@@ -399,7 +399,6 @@ P(path='en/visitor-visa/', fr='visa-visiteur-super-visa-canada/', ar='ar/visitor
 {rich(['Item', 'What IRCC says'], [
  ['Processing fee', "$100 CAD per person, or $500 CAD for a family of 5 or more."],
  ['Biometrics', "$85 CAD per person, or up to $170 CAD for an eligible family. Wait for the instruction letter, then book your appointment quickly."],
- ['Filing', "Online, through the IRCC portal. Paper applications are allowed only in specific cases."],
  ['Validity', "A visa can be issued for a maximum of 10 years, or until the passport or biometrics expire if that happens first. The officer may set another date."],
 ])}
 </div></section>

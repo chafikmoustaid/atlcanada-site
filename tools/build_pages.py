@@ -262,7 +262,6 @@ PAGES.append(dict(
 {rich(['Élément', "Ce qu'indique IRCC"], [
  ['Frais de traitement', "100 $ CA par personne, ou 500 $ CA pour une famille de 5 personnes ou plus."],
  ['Biométrie', "85 $ CA par personne, ou jusqu'à 170 $ CA pour une famille admissible. Attendez la lettre d'instructions, puis réservez rapidement votre rendez-vous."],
- ['Dépôt', "En ligne, par le portail d'IRCC. La demande sur papier n'est permise que dans des cas précis."],
  ['Validité', "Un visa peut être délivré pour une durée maximale de 10 ans, ou jusqu'à l'expiration du passeport ou des données biométriques si elle survient avant. L'agent peut fixer une autre date."],
 ])}
 </div></section>
