@@ -1337,5 +1337,32 @@
        "caption_fr": "Chiffres rapportés par CIC News d'après IRCC, à recouper avec l'outil officiel de canada.ca. Estimations, aucun délai garanti."
      }
    ]
+ },
+ {
+  "id": "express-entree-tirage-cec-9-decembre-2026",
+  "date": "2026-12-09",
+  "tag_fr": "Entrée express",
+  "title_fr": "Entrée express : 6 000 invitations pour l'Expérience canadienne le 9 décembre, CRS minimum 550",
+  "summary_fr": "Décision en vigueur : le 9 décembre 2026, IRCC a invité 6 000 candidats de la catégorie Expérience canadienne, avec un score CRS minimum de 550. En cas d'égalité à 550, la priorité va aux profils créés avant le 30 novembre 2026 à 07:58:29 (UTC). Ces chiffres viennent de la presse spécialisée ; ils n'ont pas encore été confirmés sur la page officielle d'IRCC.",
+  "impact_fr": "Cette catégorie s'adresse aux personnes qui ont déjà une expérience de travail au Canada ; elle ne concerne donc pas directement un candidat qui vit au Maroc. Elle montre que les invitations se poursuivent après le tirage des provinces du 7 décembre. Une invitation n'est jamais une garantie de résidence permanente.",
+  "sources": [
+   {
+    "name": "CIC News : 6 000 invitations pour l'Expérience canadienne",
+    "url": "https://www.cicnews.com/2026/12/ircc-invites-6000-canadian-experience-class-candidates-to-apply-for-permanent-residence-1283291.html"
+   },
+   {
+    "name": "Immigration News Canada : tirage du 9 décembre",
+    "url": "https://immigrationnewscanada.ca/express-entry-draw-december-9-2026/"
+   }
+  ],
+  "visuels": [
+   {
+    "src": "/assets/actu/express-entree-tirage-cec-9-decembre-2026.png",
+    "width": 1600,
+    "height": 800,
+    "alt_fr": "Tableau des chiffres du tirage Entrée express du 9 décembre 2026 : catégorie Expérience canadienne, 6 000 invitations, CRS minimum 550",
+    "caption_fr": "Chiffres rapportés par la presse spécialisée, à confirmer sur la page officielle d'IRCC."
+   }
+  ]
  }
 ]
