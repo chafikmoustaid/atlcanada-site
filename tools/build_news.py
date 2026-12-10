@@ -12,6 +12,7 @@ OG = SITE + '/assets/og-image.png'
 _raw = json.load(open(R + 'data/actualites.json', encoding='utf-8'))
 items = [it for _, it in sorted(enumerate(_raw), key=lambda t: (t[1]['date'], t[0]), reverse=True)]
 MOIS_FR = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.']
+MOIS_EN = ['Jan.', 'Feb.', 'Mar.', 'Apr.', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.']
 MOIS_AR = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر']
 e = html.escape
 # Traductions arabes (fichier séparé : id -> tag, title, summary, impact, links). Seules les entrées traduites figurent sur /ar/actualites/.
@@ -26,12 +27,25 @@ for _it in items:
         _m = dict(_it); _m.update(tag_ar=_t['tag'], title_ar=_t['title'], summary_ar=_t['summary'], impact_ar=_t['impact'], links_ar=_t.get('links', []))
         _m.pop('visuels', None)
         items_ar.append(_m)
+try:
+    _en = json.load(open(R + 'data/actualites_en.json', encoding='utf-8'))
+except FileNotFoundError:
+    _en = {}
+items_en = []
+for _it in items:
+    _t = _en.get(_it['id'])
+    if _t:
+        _m = dict(_it); _m.update(tag_en=_t['tag'], title_en=_t['title'], summary_en=_t['summary'], impact_en=_t['impact'])
+        _m.pop('visuels', None)
+        items_en.append(_m)
 OFFICIAL = ('canada.ca', 'gc.ca', 'alberta.ca', 'gov.bc.ca', 'welcomebc.ca', 'quebec.ca', 'college-ic.ca', 'atlcanada.com')
 
 def fdate(iso, lang):
     d = date.fromisoformat(iso)
     if lang == 'ar':
         return f"{d.day} {MOIS_AR[d.month-1]} {d.year}"
+    if lang == 'en':
+        return f"{MOIS_EN[d.month-1]} {d.day}, {d.year}"
     return f"{'1er' if d.day == 1 else d.day} {MOIS_FR[d.month-1]} {d.year}"
 
 # ---------- images allégées (WebP) et thèmes de filtre ----------
@@ -52,6 +66,7 @@ def img_src(src):
 
 THEMES = {'ar': [('all','الكل'),('express','الدخول السريع'),('rp','الإقامة الدائمة'),('prov','المقاطعات وكيبيك'),('work','العمل والدراسة'),('autre','أخرى')], 'fr': [('all', 'Tout'), ('express', 'Entrée express'), ('rp', 'Résidence permanente'),
                  ('prov', 'Provinces et Québec'), ('work', 'Travail et études'), ('autre', 'Autres')]}
+THEMES['en'] = [('all', 'All'), ('express', 'Express Entry'), ('rp', 'Permanent residence'), ('prov', 'Provinces and Quebec'), ('work', 'Work and study'), ('autre', 'Other')]
 TAG_THEME = {'Entrée express': 'express', 'Résidence permanente': 'rp', "Niveaux d'immigration": 'rp', 'Parrainage': 'rp',
              'Provinces': 'prov', 'Québec': 'prov', 'Travail': 'work', 'Permis de travail': 'work'}
 def theme_of(it):
@@ -62,8 +77,8 @@ def theme_of(it):
     return 'autre'
 
 def card(it, lang):
-    base = '/ar/actualites/' if lang == 'ar' else '/actualites/'
-    more = 'اقرأ المزيد ←' if lang == 'ar' else 'Lire la suite →'
+    base = {'ar': '/ar/actualites/', 'en': '/en/news/'}.get(lang, '/actualites/')
+    more = {'ar': 'اقرأ المزيد ←', 'en': 'Read more →'}.get(lang, 'Lire la suite →')
     th = ''
     if it.get('visuels'):
         v0 = it['visuels'][0]
@@ -107,6 +122,15 @@ T = {
    foot='Consultant réglementé en immigration canadienne (CRIC), permis R705645 du CCIC.'),
 }
 
+T['en'] = dict(path='en/news/', lang='en-CA', loc='en_CA', dir='ltr',
+   title="Canadian immigration news explained simply | ATL Canada",
+   desc="Canadian immigration news explained simply: Express Entry draws, permanent residence, study and work permits, fees and processing times. Official sources.",
+   h1="Canadian immigration news", lede="The news that matters for applicants, explained simply, with their official sources.",
+   impact="What this means for you: ", src="Sources", home='Home', crumb='News', cta='Book a consultation', fresh='Updated regularly',
+   note="This information is general and is not legal advice. It rests on the cited sources and may change: always check the rules in force on canada.ca. For a personal assessment, book a consultation. No result is guaranteed.",
+   nav=[('/en/', 'Home'), ('/en/fees/', 'Fees'), ('/en/express-entry-calculator/', 'Calculator')], alt='<a href="/actualites/" lang="fr" hreflang="fr-CA">Français</a> <a href="/ar/actualites/" lang="ar" hreflang="ar">العربية</a>',
+   foot='Regulated Canadian immigration consultant (RCIC), CICC licence R705645.')
+
 T['ar'] = dict(path='ar/actualites/', lang='ar-MA', loc='ar_MA', dir='rtl',
    title="أخبار الهجرة إلى كندا | ATL Canada",
    desc="مستجدات الهجرة إلى كندا مشروحة ببساطة: الدخول السريع، الإقامة الدائمة، برامج المقاطعات، تصاريح الدراسة والعمل. مع المصادر الرسمية.",
@@ -141,19 +165,30 @@ def filters(lang, L=None):
     th = THEMES.get(lang, THEMES['fr'])
     counts = {k: sum(1 for i in L if k == 'all' or theme_of(i) == k) for k, _ in th}
     chips = ''.join(f'<button type="button" class="news-chip" data-theme="{k}" aria-pressed="{"true" if k == "all" else "false"}">{e(lbl)} <span>{counts[k]}</span></button>' for k, lbl in th if counts[k])
-    return f'<div class="news-filters" role="group" aria-label="{'تصفية حسب الموضوع' if lang == 'ar' else 'Filtrer par thème'}" data-more="Afficher plus d\'actualités" hidden>{chips}</div>'
+    return f'<div class="news-filters" role="group" aria-label="{'تصفية حسب الموضوع' if lang == 'ar' else 'Filter by topic' if lang == 'en' else 'Filtrer par thème'}" data-more="{'Show more news' if lang == 'en' else "Afficher plus d\'actualités"}" hidden>{chips}</div>'
+
+EN_LINK = {'/dossiers-en-attente-ircc/': '/en/pending-applications/', '/residence-permanente-canada/': '/en/permanent-residence/', '/visa-visiteur-super-visa-canada/': '/en/visitor-visa/',
+           '/immigration-quebec-canada/': '/en/immigrate-to-quebec/', '/candidats-provinces-canada/': '/en/provincial-nominee/', '/entree-express-canada/': '/en/express-entry/',
+           '/calculateur-entree-express/': '/en/express-entry-calculator/', '/permis-de-travail-canada/': '/en/work-permit/', '/parrainage-familial-canada/': '/en/family-sponsorship/',
+           '/permis-etudes-canada-maroc/': '/en/study-permit/', '/citoyennete-canadienne/': '/en/citizenship/'}
+EN_LBL = {'/dossiers-en-attente-ircc/': 'Interactive chart of pending applications', '/residence-permanente-canada/': 'Permanent residence', '/visa-visiteur-super-visa-canada/': 'Visitor visa',
+          '/immigration-quebec-canada/': 'Immigrate to Quebec', '/candidats-provinces-canada/': 'Provincial nominees', '/entree-express-canada/': 'Express Entry',
+          '/calculateur-entree-express/': 'Points calculator', '/permis-de-travail-canada/': 'Work permit', '/parrainage-familial-canada/': 'Family sponsorship',
+          '/permis-etudes-canada-maroc/': 'Study permit', '/citoyennete-canadienne/': 'Canadian citizenship'}
 
 def article(it, p, lang):
     _s = it['sources']
-    if lang == 'ar':
+    if lang in ('ar', 'en'):
         _s = [x for x in _s if any(d in x['url'] for d in OFFICIAL)]
     srcs = ' · '.join(f'<a href="{e(s["url"])}" rel="noopener" target="_blank">{e(s["name"])}</a>' for s in _s)
     go = ''
     if lang == 'ar' and it.get('links_ar'):
         go = '<p class="news-go">للمزيد : ' + ' · '.join(f'<a href="{u}">{e(l)}</a>' for u, l in it['links_ar']) + '</p>'
+    if lang == 'en' and liens_for(it):
+        go = '<p class="news-go">Go further: ' + ' · '.join(f'<a href="{EN_LINK.get(u, u)}">{e(EN_LBL.get(u, l))}</a>' for u, l in liens_for(it)) + '</p>'
     if lang == 'fr' and liens_for(it):
         go = '<p class="news-go">Pour aller plus loin : ' + ' · '.join(f'<a href="{u}">{e(l)}</a>' for u, l in liens_for(it)) + '</p>'
-    figs = '' if lang == 'ar' else ''.join((f'<h3>{e(v["heading_"+lang])}</h3><p>{e(v["text_"+lang])}</p>' if v.get('heading_'+lang) else '') + f'<figure class="news-figure"><img src="{e(img_src(v["src"]))}" decoding="async" alt="{e(v["alt_"+lang])}" width="{v["width"]}" height="{v["height"]}" loading="lazy">'
+    figs = '' if lang in ('ar', 'en') else ''.join((f'<h3>{e(v["heading_"+lang])}</h3><p>{e(v["text_"+lang])}</p>' if v.get('heading_'+lang) else '') + f'<figure class="news-figure"><img src="{e(img_src(v["src"]))}" decoding="async" alt="{e(v["alt_"+lang])}" width="{v["width"]}" height="{v["height"]}" loading="lazy">'
                    f'<figcaption>{e(v["caption_"+lang])}</figcaption></figure>' for v in it.get('visuels', []))
     return (f'<article class="news-item" id="{it["id"]}" data-theme="{theme_of(it)}"><p class="news-meta"><span class="news-tag">{e(it["tag_"+lang])}</span>'
             f'<time datetime="{it["date"]}">{fdate(it["date"], lang)}</time></p>'
@@ -163,13 +198,13 @@ def article(it, p, lang):
             f'<p class="news-sources">{p["src"]} : {srcs}</p></article>')
 
 for lang, p in T.items():
-    L = items_ar if lang == 'ar' else items
+    L = {'ar': items_ar, 'en': items_en}.get(lang, items)
     url = f'{SITE}/{p["path"]}'
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "@id": url + '#webpage', "url": url, "name": p['title'], "description": p['desc'], "inLanguage": p['lang'],
          "isPartOf": {"@id": SITE + '/#website'}, "publisher": {"@id": SITE + '/#organization'}},
         {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": p['home'], "item": SITE + ('/ar/' if lang == 'ar' else '/')},
+            {"@type": "ListItem", "position": 1, "name": p['home'], "item": SITE + {'ar': '/ar/', 'en': '/en/'}.get(lang, '/')},
             {"@type": "ListItem", "position": 2, "name": p['crumb'], "item": url}]},
         {"@type": "ItemList", "itemListElement": [
             {"@type": "ListItem", "position": n + 1, "item": {"@type": "NewsArticle", "headline": it['title_'+lang], "datePublished": it['date'],
@@ -188,6 +223,7 @@ for lang, p in T.items():
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="fr-CA" href="{SITE}/actualites/">
 <link rel="alternate" hreflang="ar" href="{SITE}/ar/actualites/">
+<link rel="alternate" hreflang="en" href="{SITE}/en/news/">
 <link rel="alternate" hreflang="x-default" href="{SITE}/actualites/">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="theme-color" content="#16233D">
@@ -213,14 +249,14 @@ for lang, p in T.items():
 </div>
 <header class="site">
   <div class="nav-row">
-    <a class="brand" href="{'/ar/' if lang == 'ar' else '/'}"><img src="/assets/logo-b-dark.svg" alt="ATL Canada, Immigration Consulting" width="286" height="68"></a>
+    <a class="brand" href="{ {'ar': '/ar/', 'en': '/en/'}.get(lang, '/') }"><img src="/assets/logo-b-dark.svg" alt="ATL Canada, Immigration Consulting" width="286" height="68"></a>
     <nav class="primary" aria-label="Navigation">{nav}</nav>
-    <div class="nav-actions"><span class="lang">{p['alt'].replace('<a ', '<a style="color:#fff;margin:0 14px" ')}</span><a class="btn btn-solid" href="/#contact">{p['cta']}</a></div>
+    <div class="nav-actions"><span class="lang">{p['alt'].replace('<a ', '<a style="color:#fff;margin:0 14px" ')}</span><a class="btn btn-solid" href="{'/en/book-consultation/' if lang == 'en' else '/#contact'}">{p['cta']}</a></div>
   </div>
 </header>
 <main>
 <section class="pg-hero"><div class="wrap">
-  <p class="crumb"><a href="{'/ar/' if lang == 'ar' else '/'}">{p['home']}</a> › {p['crumb']}</p>
+  <p class="crumb"><a href="{ {'ar': '/ar/', 'en': '/en/'}.get(lang, '/') }">{p['home']}</a> › {p['crumb']}</p>
   <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>{p.get("fresh", "Mis à jour régulièrement")}</p>
   <h1>{p['h1']}</h1>
   <p class="lede">{p['lede']}</p>
@@ -243,7 +279,7 @@ for lang, p in T.items():
 # ---------------- sitemap + llms.txt ----------------
 last = items[0]['date']
 urls = [('/', '1.0', last), ('/maroc/', '0.9', '2026-10-09'), ('/ar/', '0.9', '2026-10-09'),
-        ('/actualites/', '0.8', last),
+        ('/actualites/', '0.8', last), ('/en/news/', '0.8', last), ('/en/express-entry-calculator/', '0.8', '2026-12-09'), ('/en/pending-applications/', '0.7', '2026-12-09'),
         ('/permis-etudes-canada-maroc/', '0.8', '2026-10-26'), ('/entree-express-francophone-maroc/', '0.8', '2026-10-26'),
         ('/documents-maroc-immigration-canada/', '0.8', '2026-10-26'),
         ('/visa-visiteur-super-visa-canada/', '0.8', '2026-11-05'),
@@ -335,4 +371,5 @@ print('ok', len(items), 'actualités')
 
 # post-traitement automatique (design, contacts, confidentialité) : évite qu'une régénération n'écrase les ajouts
 import subprocess
+subprocess.run(['python3', R + 'tools/build_home_en.py'], check=False)
 subprocess.run(['sh', R + 'tools/postprocess.sh'], check=False)

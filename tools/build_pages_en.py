@@ -17,12 +17,13 @@ WA = urllib.parse.quote("Hello ATL Canada, I would like some information about m
 topbar = ref[ref.index('<body>'):ref.index('<main>')]
 social = re.search(r'<span class="tb-social nav-social">.*?</span>', topbar, re.S).group(0)
 topbar = re.sub(r'<nav class="primary" aria-label="Navigation">.*?</nav>',
-    lambda m: '<nav class="primary" aria-label="Navigation"><a href="/en/">Home</a><a class="nav-fees" href="/en/fees/">Fees</a><a href="/en/official-fees/">Official fees</a><a href="/en/budget-calculator/">Budget</a><a href="/en/about/">About</a>' + social + '</nav>', topbar, count=1, flags=re.S)
+    lambda m: '<nav class="primary" aria-label="Navigation"><a href="/en/#services">Services</a><a href="#faq">Questions</a><a href="#bureaux">Offices</a><a class="nav-news" href="/en/news/"><span class="live-dot" aria-hidden="true"></span>News</a><a class="nav-calc" href="/en/express-entry-calculator/">Calculator</a><a class="nav-eval" href="/en/evaluate-my-case/">Assess</a><a class="nav-fees" href="/en/fees/">Fees</a>' + social + '</nav>', topbar, count=1, flags=re.S)
+topbar = topbar.replace('<a class="brand" href="/">', '<a class="brand" href="/en/">', 1)
 topbar = re.sub(r'<div class="nav-actions">.*?</div>\n  </div>',
     '<div class="nav-actions"><span class="lang" style="color:#fff"><a style="color:#fff;margin:0 10px" href="/" lang="fr" hreflang="fr"><span class="l-full">Français</span><span class="l-short">FR</span></a><a style="color:#fff;margin:0 10px" href="/ar/" lang="ar" hreflang="ar"><span class="l-full">العربية</span><span class="l-short">AR</span></a></span><a class="btn btn-solid" href="/en/book-consultation/">Book a consultation</a></div>\n  </div>', topbar, count=1, flags=re.S)
 footer = ref[ref.index('</main>'):]
 footer = re.sub(r'<footer>.*?</footer>',
-    '<footer><div class="wrap"><p style="margin:0 0 12px;font-size:.9rem"><a href="/en/">Home</a> · <a href="/en/fees/">Fees</a> · <a href="/en/official-fees/">Official fees</a> · <a href="/en/study-permit/">Study permit</a> · <a href="/en/work-permit/">Work permit</a> · <a href="/en/express-entry/">Express Entry</a> · <a href="/en/permanent-residence/">Permanent residence</a> · <a href="/en/provincial-nominee/">Provincial nominees</a> · <a href="/en/immigrate-to-quebec/">Quebec</a> · <a href="/en/family-sponsorship/">Family sponsorship</a> · <a href="/en/visitor-visa/">Visitor visa</a> · <a href="/en/citizenship/">Citizenship</a> · <a href="/en/business-immigration/">Business</a> · <a href="/en/express-entry-french/">Express Entry (French)</a> · <a href="/en/moroccan-documents/">Moroccan documents</a> · <a href="/en/budget-calculator/">Budget calculator</a> · <a href="/en/book-consultation/">Book a consultation</a> · <a href="/en/case-process/">How a case works</a> · <a href="/en/about/">About</a> · <a href="/">Français</a> · <a href="/ar/" lang="ar">العربية</a></p><div class="footer-bottom"><a href="/confidentialite/" style="color:inherit">Privacy (French)</a> <span>© 2026 ATL Canada</span><span>Regulated Canadian immigration consultant (RCIC), licence <a class="ccic-link" href="https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629" target="_blank" rel="noopener">R705645</a> with the CICC.</span></div></div></footer>',
+    '<footer><div class="wrap"><p style="margin:0 0 12px;font-size:.9rem"><a href="/en/">Home</a> · <a href="/en/news/">News</a> · <a href="/en/express-entry-calculator/">Express Entry calculator</a> · <a href="/en/evaluate-my-case/">Assess my case</a> · <a href="/en/fees/">Fees</a> · <a href="/en/official-fees/">Official fees</a> · <a href="/en/study-permit/">Study permit</a> · <a href="/en/work-permit/">Work permit</a> · <a href="/en/express-entry/">Express Entry</a> · <a href="/en/permanent-residence/">Permanent residence</a> · <a href="/en/provincial-nominee/">Provincial nominees</a> · <a href="/en/immigrate-to-quebec/">Quebec</a> · <a href="/en/family-sponsorship/">Family sponsorship</a> · <a href="/en/visitor-visa/">Visitor visa</a> · <a href="/en/citizenship/">Citizenship</a> · <a href="/en/business-immigration/">Business</a> · <a href="/en/express-entry-french/">Express Entry (French)</a> · <a href="/en/moroccan-documents/">Moroccan documents</a> · <a href="/en/budget-calculator/">Budget calculator</a> · <a href="/en/pending-applications/">Applications pending at IRCC</a> · <a href="/en/book-consultation/">Book a consultation</a> · <a href="/en/case-process/">How a case works</a> · <a href="/en/about/">About</a> · <a href="/">Français</a> · <a href="/ar/" lang="ar">العربية</a></p><div class="footer-bottom"><a href="/confidentialite/" style="color:inherit">Privacy (French)</a> <span>© 2026 ATL Canada</span><span>Regulated Canadian immigration consultant (RCIC), licence <a class="ccic-link" href="https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629" target="_blank" rel="noopener">R705645</a> with the CICC.</span></div></div></footer>',
     footer, count=1, flags=re.S)
 footer = footer.replace('aria-label="Appeler" title="Appeler"', 'aria-label="Call" title="Call"')
 footer = re.sub(r'wa\.me/15142956635\?text=[^"]*', 'wa.me/15142956635?text=' + WA, footer)
@@ -719,6 +720,95 @@ P(path='en/evaluate-my-case/', fr='evaluer-mon-dossier/', ar='ar/evaluate-my-cas
        ("Is the service reserved for candidates from Morocco?", "No. We also support people of other nationalities and people already in Canada, for example to extend a work permit."),
        ("Can you tell me my chances of being accepted?", "Nobody can guarantee a decision. At the consultation, we tell you honestly which routes are realistic for your profile.")])
 
+
+CSS_GX = "\n.gx{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;box-shadow:0 8px 24px rgba(22,35,61,.07)}\n.gx-top{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:flex-end;justify-content:space-between;margin:0 0 18px}\n.gx-total b{display:block;font-family:'Lora',serif;font-size:clamp(2.4rem,6vw,3.6rem);color:#E1232B;line-height:1;font-variant-numeric:tabular-nums}\n.gx-total span{color:var(--ink-soft);font-size:.95rem}\n.gx-tabs{display:flex;flex-wrap:wrap;gap:8px}\n.gx-tabs button,.gx-mode button{font:inherit;font-weight:600;font-size:.92rem;padding:9px 16px;border:1px solid var(--ink);background:#fff;color:var(--ink);border-radius:999px;cursor:pointer}\n.gx-tabs button[aria-pressed=true],.gx-mode button[aria-pressed=true]{background:var(--ink);color:#fff}\n.gx-tabs button:focus-visible,.gx-mode button:focus-visible,.gx-row:focus-visible{outline:3px solid #E1232B;outline-offset:2px}\n.gx-mode{display:flex;gap:8px;margin:0 0 14px}\n.gx-chart{display:flex;flex-direction:column;gap:10px}\n.gx-row{display:grid;grid-template-columns:minmax(120px,210px) 1fr;gap:14px;align-items:center;cursor:pointer;border-radius:8px;padding:4px 6px;background:none;border:0;font:inherit;text-align:start;color:inherit;width:100%}\n.gx-row:hover,.gx-row.sel{background:var(--paper-dim)}\n.gx-lab,.gx-track,.gx-bar{display:block}.gx-lab{font-weight:600;color:var(--ink);line-height:1.25;font-size:.98rem}\n.gx-lab small{display:block;font-weight:400;color:var(--ink-soft);font-size:.8rem}\n.gx-track{position:relative;height:34px;background:var(--paper-dim);border-radius:6px;overflow:hidden}\n.gx-bar{height:100%;border-radius:6px;transition:width .6s cubic-bezier(.2,.7,.2,1);min-width:3px}\n.gx-val{position:absolute;inset-block:0;inset-inline-start:10px;display:flex;align-items:center;font-weight:700;font-size:.95rem;font-variant-numeric:tabular-nums;color:#fff;text-shadow:0 0 3px rgba(0,0,0,.45);pointer-events:none}\n.gx-val.out{color:var(--ink);text-shadow:none}\n.gx-legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin:16px 0 0;font-size:.9rem;color:var(--ink-soft)}\n.gx-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:7px;vertical-align:-1px}\n.gx-detail{margin:18px 0 0;padding:16px 20px;background:var(--paper-dim);border-inline-start:5px solid #E1232B;border-radius:4px;min-height:84px}\n.gx-detail b{font-family:'Lora',serif;font-size:1.15rem;color:var(--ink)}.gx-detail p{margin:6px 0 0;color:var(--ink-soft)}\n.gx-stack{display:flex;height:22px;border-radius:6px;overflow:hidden;margin:6px 0 8px}.gx-stack div{transition:flex-basis .6s}\n.gx-sm{font-size:.88rem;color:var(--ink-soft);margin:0 0 4px}\n@media (max-width:620px){.gx{padding:16px}.gx-row{grid-template-columns:1fr;gap:6px}}\n@media (prefers-reduced-motion:reduce){.gx-bar,.gx-stack div{transition:none}}\n"
+JS_GX = '<script>\n(function(){\nvar D=[\n{id:\'visiteur\',l:\'Visitor visas\',g:\'temp\',v:298060,d:\'Visitor visa applications not yet finalized.\'},\n{id:\'travail\',l:\'Work permits\',g:\'temp\',v:24970,d:\'Work permit applications not yet finalized.\'},\n{id:\'etudes\',l:\'Study permits\',g:\'temp\',v:24910,d:\'Study permit applications not yet finalized.\'},\n{id:\'eco\',l:\'PR: economic immigration\',g:\'pr\',v:250010,d:\'Permanent residence, economic stream (Express Entry, provincial programs, etc.).\'},\n{id:\'fam\',l:\'PR: family\',g:\'pr\',v:168855,d:\'Permanent residence, family stream (sponsorship).\'},\n{id:\'prot\',l:\'PR: protection\',g:\'pr\',v:288540,d:\'Permanent residence, protection stream (refugees and protected persons).\'},\n{id:\'citg\',l:\'Citizenship: grants\',g:\'cit\',v:322650,d:\'Citizenship (grant) applications not yet finalized.\'},\n{id:\'citp\',l:\'Citizenship: proof\',g:\'cit\',v:130685,d:\'Proof of citizenship applications not yet finalized.\'}];\nvar COL={temp:\'#16233D\',pr:\'#E1232B\',cit:\'#6B7A99\'},GN={temp:\'Temporary stays\',pr:\'Permanent residence\',cit:\'Citizenship\'};\nvar SUB={all:\'applications not yet finalized, all categories\',temp:\'temporary stay applications not yet finalized\',pr:\'permanent residence applications not yet finalized\',cit:\'citizenship applications not yet finalized\'};\nvar TOT=1508675,ST={all:1508675,temp:347935,pr:707405,cit:453335};\nvar f=\'all\',m=\'n\',sel=null,shown=0,raf;\nvar $=function(i){return document.getElementById(i)};\nvar fmt=function(n){return String(Math.round(n)).replace(/\\B(?=(\\d{3})+(?!\\d))/g,\',\')};\nvar pct=function(x){return (x*100).toFixed(1)+\'%\'};\nfunction rows(){return D.filter(function(x){return f===\'all\'||x.g===f}).sort(function(a,b){return b.v-a.v})}\nfunction count(to){cancelAnimationFrame(raf);var n=$(\'gx-n\');\n if(matchMedia(\'(prefers-reduced-motion:reduce)\').matches){shown=to;n.textContent=fmt(to);return}\n var from=shown,t0=performance.now();(function s(t){var k=Math.min(1,(t-t0)/500);shown=from+(to-from)*(1-Math.pow(1-k,3));n.textContent=fmt(shown);if(k<1)raf=requestAnimationFrame(s)})(t0)}\nfunction render(){\n var R=rows(),sum=ST[f],max=R[0].v,den=(m===\'n\')?max:sum;\n count(sum);$(\'gx-sub\').textContent=SUB[f];\n $(\'gx-stack\').innerHTML=R.map(function(x){return \'<div style="flex:\'+x.v+\' 1 0;background:\'+COL[x.g]+\'" title="\'+x.l+\'"></div>\'}).join(\'\');\n var h=\'\';R.forEach(function(x){var w=Math.max(0.8,x.v/den*100),txt=(m===\'n\')?fmt(x.v):pct(x.v/sum),out=w<18;\n  h+=\'<button type="button" class="gx-row\'+(sel===x.id?\' sel\':\'\')+\'" data-id="\'+x.id+\'" aria-label="\'+x.l+\': \'+fmt(x.v)+\' applications, \'+pct(x.v/sum)+\' of the selection"><span class="gx-lab">\'+x.l+\'<small>\'+GN[x.g]+\'</small></span><span class="gx-track"><span class="gx-bar" style="width:\'+w+\'%;background:\'+COL[x.g]+\'"></span><span class="gx-val\'+(out?\' out\':\'\')+\'" style="\'+(out?\'inset-inline-start:calc(\'+w+\'% + 8px)\':\'\')+\'">\'+txt+\'</span></span></button>\'});\n $(\'gx-chart\').innerHTML=h;\n if(sel&&!R.some(function(x){return x.id===sel}))sel=null;detail(R,sum)}\nfunction detail(R,sum){var x=D.filter(function(y){return y.id===sel})[0],el=$(\'gx-detail\');\n if(!x){el.innerHTML=\'<b>Tap a bar</b><p>The category details appear here.</p>\';return}\n el.innerHTML=\'<b>\'+x.l+\': \'+fmt(x.v)+\' applications</b><p>\'+x.d+\' That is \'+pct(x.v/sum)+\' of the selection and \'+pct(x.v/TOT)+\' of the total.</p>\'}\ndocument.querySelectorAll(\'.gx-tabs button\').forEach(function(b){b.addEventListener(\'click\',function(){f=b.dataset.f;document.querySelectorAll(\'.gx-tabs button\').forEach(function(c){c.setAttribute(\'aria-pressed\',c===b)});render()})});\ndocument.querySelectorAll(\'.gx-mode button\').forEach(function(b){b.addEventListener(\'click\',function(){m=b.dataset.m;document.querySelectorAll(\'.gx-mode button\').forEach(function(c){c.setAttribute(\'aria-pressed\',c===b)});render()})});\n$(\'gx-chart\').addEventListener(\'click\',function(e){var r=e.target.closest(\'.gx-row\');if(!r)return;sel=(sel===r.dataset.id)?null:r.dataset.id;render();var n=document.querySelector(\'.gx-row.sel\');if(n)n.focus({preventScroll:true})});\n$(\'gx-tbody\').innerHTML=D.map(function(x){return \'<tr><td>\'+x.l+\'</td><td>\'+GN[x.g]+\'</td><td>\'+fmt(x.v)+\'</td></tr>\'}).join(\'\')+\'<tr><th>Total (IRCC)</th><th></th><th>\'+fmt(TOT)+\'</th></tr>\';\nshown=0;render();\n})();\n</script>'
+
+P(path='en/express-entry-calculator/', fr='calculateur-entree-express/', ar='ar/express-entry-calculator/',
+  title="Express Entry points calculator (CRS): estimate your score | ATL Canada",
+  desc="Estimate your Express Entry score with the IRCC grid in force since November 3, 2026: age, education, languages, experience, job offer. Have the result validated by a consultant.",
+  crumb="Express Entry calculator", eyebrow="Free tool · Express Entry", h1="Express Entry points calculator",
+  lede="Estimate your Comprehensive Ranking System (CRS) score with the IRCC grid in force since November 3, 2026. The calculation runs in your browser: your answers are neither sent nor saved.",
+  body=f'''{TRUST}
+<section class="sp"><div class="wrap">
+<link rel="stylesheet" href="/assets/crs.css">
+<div id="crs-app" data-lang="en"></div>
+<noscript><p class="note">The calculator needs JavaScript. You can also use IRCC's official tool or write to us.</p></noscript>
+<script src="/assets/crs.js" defer></script>
+</div></section>
+<section class="sp alt"><div class="wrap"><h2>How to read your score</h2><div class="prose">
+<p>The score ranks you among the candidates in the Express Entry pool. At each draw, IRCC invites the best-ranked candidates, and the minimum score changes from one draw to the next: a good score is therefore never a guarantee of an invitation.</p>
+<p>Since November 3, 2026, Canadian experience and job offer points follow new rules: the job offer must be in a high-wage occupation, and an LMIA no longer earns points. You can read more on our <a href="/en/express-entry/" style="text-decoration:underline">Express Entry</a> page.</p>
+<p>At the consultation, we check every answer (language levels, equivalence of your diplomas, eligible experience), we spot the easy points to gain and we choose the best route with you, which is not always Express Entry.</p>
+<p class="note">The decision belongs solely to IRCC: we cannot guarantee a result or promise a timeline.</p></div></div></section>''',
+  faq=[("Is this calculator official?", "No. It applies the grid published by IRCC to give an indicative estimate. Only the official grid and your actual profile count."),
+       ("Are my answers saved?", "No. The calculation runs in your browser and no information is sent to ATL Canada."),
+       ("Which language level should I enter?", "The CLB (English) or NCLC (French) level obtained on an IRCC-approved test, in each of the four skills. If you do not have a test yet, enter the level you are aiming for, knowing that the real result may differ."),
+       ("Does a high score guarantee an invitation?", "No. IRCC invites the best-ranked candidates at each draw, and the minimum score varies. Nobody can guarantee an invitation."),
+       ("What if my score is too low?", "Other routes exist: provincial nominee programs, immigration to Quebec, work permits, studies. A consultation lets us choose the most realistic one for your profile.")])
+
+P(path='en/pending-applications/', fr='dossiers-en-attente-ircc/', ar=None,
+  title="Applications pending at IRCC: the interactive chart (data as of September 30, 2026) | ATL Canada",
+  desc="About 1.5 million applications not yet finalized at IRCC on September 30, 2026: visitor visas, permits, permanent residence, citizenship. Interactive chart and official sources.",
+  crumb="Applications pending at IRCC", eyebrow="Official data · IRCC", h1="Applications pending at IRCC: the chart",
+  lede="About 1.5 million applications were not yet finalized on September 30, 2026 (IRCC page updated November 17, 2026). Choose a group and tap a bar to see the details.",
+  body=f'''<style>{CSS_GX}</style>
+<section class="sp"><div class="wrap">
+<div class="gx" id="gx">
+ <div class="gx-top">
+  <div class="gx-total"><b id="gx-n" aria-live="polite">1,508,675</b><span id="gx-sub">applications not yet finalized, all categories</span></div>
+  <div class="gx-tabs" role="group" aria-label="Category">
+   <button type="button" data-f="all" aria-pressed="true">All</button>
+   <button type="button" data-f="temp" aria-pressed="false">Temporary stays</button>
+   <button type="button" data-f="pr" aria-pressed="false">Permanent residence</button>
+   <button type="button" data-f="cit" aria-pressed="false">Citizenship</button>
+  </div>
+ </div>
+ <div class="gx-mode" role="group" aria-label="Display">
+  <button type="button" data-m="n" aria-pressed="true">Number of applications</button>
+  <button type="button" data-m="p" aria-pressed="false">Share of the total</button>
+ </div>
+ <p class="gx-sm">Breakdown of the total</p>
+ <div class="gx-stack" id="gx-stack" aria-hidden="true"></div>
+ <div class="gx-chart" id="gx-chart"></div>
+ <div class="gx-legend"><span><i style="background:#16233D"></i>Temporary stays</span><span><i style="background:#E1232B"></i>Permanent residence</span><span><i style="background:#6B7A99"></i>Citizenship</span></div>
+ <div class="gx-detail" id="gx-detail" aria-live="polite"><b>Tap a bar</b><p>The category details appear here.</p></div>
+</div>
+<noscript><p class="note">The chart needs JavaScript. The data table below contains the same figures.</p></noscript>
+<p class="note" style="margin-top:14px">IRCC figures rounded to the nearest 5, subject to change. The totals shown (1,508,675 overall; 347,935, 707,405 and 453,335 per group) are those on IRCC's page; since each line is rounded separately, the sum of a group's bars may differ by 5.</p>
+</div></section>
+<section class="sp alt"><div class="wrap"><h2>How to read these numbers</h2><div class="info-grid">
+<div class="info"><h3>"Not finalized" is not "late"</h3><p>These totals count every application still in progress, including those within normal processing times. They do not tell you how long a given application takes.</p></div>
+<div class="info"><h3>A snapshot, not a trend</h3><p>This chart shows a single date, September 30, 2026. We do not show a trend until we have the official series.</p></div>
+<div class="info"><h3>Check processing times on canada.ca</h3><p>To find the processing time for a type of application, use IRCC's official processing times tool. It varies by program and by situation.</p></div>
+<div class="info"><h3>What you can control</h3><p>A complete, consistent file from the day you apply, legible documents translated where needed, and an authorized representative. No result is guaranteed.</p></div>
+</div></div></section>
+<section class="sp"><div class="wrap"><h2>Data</h2><div class="tbl-wrap"><table class="tbl"><caption class="note" style="text-align:start;caption-side:bottom;padding-top:8px">Applications not yet finalized on September 30, 2026 (IRCC, rounded to the nearest 5).</caption><thead><tr><th>Category</th><th>Group</th><th>Applications</th></tr></thead><tbody id="gx-tbody"></tbody></table></div></div></section>
+<section class="sp alt"><div class="wrap"><div class="trustbox"><h2>A question about your case?</h2><p>ATL Canada is a regulated immigration consultant (CICC, licence R705645). We can assess your situation and point you to the route that suits you, with no promise of a result.</p><p>Phone and WhatsApp: <a href="tel:+15142956635"><bdi dir="ltr">+1 514 295 6635</bdi></a></p></div></div></section>
+<section class="sp"><div class="wrap"><h2>Source</h2><ul class="sources"><li><a href="https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/stronger-immigration-system.html" rel="noopener">IRCC: Key numbers on Canadian immigration, applications not yet finalized</a> (canada.ca), updated November 17, 2026</li></ul>
+<div class="related"><a class="btn btn-outline" style="color:var(--ink);border-color:var(--ink)" href="/en/news/">All news</a><a class="btn btn-outline" style="color:var(--ink);border-color:var(--ink)" href="/en/permanent-residence/">Permanent residence</a></div></div></section>
+{JS_GX}''',
+  faq=[("What does \"not yet finalized\" mean?", "It means the application has been received but IRCC has not yet made a final decision. It includes applications still within normal processing times."),
+       ("Does this tell me how long my application will take?", "No. The total does not give a processing time. For an estimate, use IRCC's official processing times tool."),
+       ("Can ATL Canada tell me when my application will be decided?", "No. The decision and its timing belong solely to IRCC. We can check that your file is complete and answer IRCC's requests quickly.")])
+
+FEEBOX = {  # path : (label, honoraires, frais gouv, biométrie)
+ 'en/study-permit/': ('Study permit', '900', '150', True),
+ 'en/work-permit/': ('Extension or post-graduation permit', '650', '155', True),
+ 'en/visitor-visa/': ('Visitor visa', '450', '100', True),
+ 'en/express-entry/': ('Profile and permanent residence application', '2,150', '1,590', True),
+ 'en/express-entry-french/': ('Profile and permanent residence application', '2,150', '1,590', True),
+ 'en/provincial-nominee/': ('Provincial nominees', '3,000', '1,590', True),
+ 'en/permanent-residence/': ('Permanent residence application', '2,150', '1,590', True),
+ 'en/family-sponsorship/': ('Sponsorship of a spouse or partner', '2,200', '1,260', True),
+ 'en/citizenship/': ('Canadian citizenship', '500', '653', False),
+}
+def fee_box(lab, hon, gov, bio):
+    return ('<section class="sp"><div class="wrap"><div class="fee-box"><h2>How much does it cost?</h2><div class="fee-grid">'
+      f'<a class="fee-card" href="/en/fees/"><span class="fee-k">Our fees</span><span class="fee-v"><small>from</small> ${hon}</span><span class="fee-s">{lab} · final quote after the consultation</span></a>'
+      f'<a class="fee-card" href="/en/official-fees/"><span class="fee-k">Government fees</span><span class="fee-v">${gov}</span><span class="fee-s">paid directly to IRCC{" · biometrics $85 extra" if bio else ""}</span></a>'
+      '</div><p class="fee-note">The two are separate: government fees are not included in our fees. <a href="/en/fees/">See our fees</a> · <a href="/en/official-fees/">See the official fees</a></p></div></div></section>\n')
+
 def head_for(p):
     url = SITE + '/' + p['path']
     h = head_ref
@@ -733,7 +823,7 @@ def head_for(p):
     h = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + url + m.group(2), h)
     h = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n?', '', h)
     fr = SITE + '/' + p['fr'].lstrip('/')
-    alt = f'<link rel="alternate" hreflang="fr" href="{fr}">\n<link rel="alternate" hreflang="ar" href="{SITE}/{p["ar"]}">\n<link rel="alternate" hreflang="en" href="{url}">\n<link rel="alternate" hreflang="x-default" href="{fr}">\n'
+    alt = f'<link rel="alternate" hreflang="fr" href="{fr}">\n' + (f'<link rel="alternate" hreflang="ar" href="{SITE}/{p["ar"]}">\n' if p.get('ar') else '') + f'<link rel="alternate" hreflang="en" href="{url}">\n<link rel="alternate" hreflang="x-default" href="{fr}">\n'
     h = re.sub(r'(<link rel="canonical" href="[^"]*">\n?)', lambda m: m.group(1) + alt, h, count=1)
     m = re.search(r'<script type="application/ld\+json">(.*?)</script>', h, re.S)
     g = json.loads(m.group(1))
@@ -760,7 +850,7 @@ for p in PAGES:
 </div></section>
 {p['body'].replace(TRUST, '', 1)}
 {TRUST}
-<section class="sp alt" id="faq"><div class="wrap"><h2>Frequently asked questions</h2><div class="faq-list">{faq_html(p['faq'])}</div></div></section>
+{fee_box(*FEEBOX[p['path']]) if p['path'] in FEEBOX else ''}<section class="sp alt" id="faq"><div class="wrap"><h2>Frequently asked questions</h2><div class="faq-list">{faq_html(p['faq'])}</div></div></section>
 <section class="sp"><div class="wrap"><p class="note">Last updated: November 24, 2026.</p></div></section>
 {offices}
 {footer}'''

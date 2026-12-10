@@ -21,6 +21,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.atlcanada.com/en/news/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.atlcanada.com/en/express-entry-calculator/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.atlcanada.com/en/pending-applications/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.atlcanada.com/permis-etudes-canada-maroc/</loc>
     <lastmod>2026-10-26</lastmod>
     <priority>0.8</priority>

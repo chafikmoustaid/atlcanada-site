@@ -3,7 +3,8 @@
 (function () {
   var root = document.getElementById('crs-app');
   if (!root) return;
-  var AR = (root.getAttribute('data-lang') || 'fr') === 'ar';
+  var LANG = root.getAttribute('data-lang') || 'fr';
+  var AR = LANG === 'ar', EN = LANG === 'en';
 
   var T = AR ? {
     sec1: 'المعلومات الشخصية', age: 'عمرك (بالسنوات)',
@@ -27,6 +28,28 @@
     studyOpts: ['لا', 'برنامج 1 إلى 2 سنة', 'برنامج 3 سنوات فأكثر'],
     foreignOpts: ['لا شيء', '1 إلى 2 سنة', '3 سنوات فأكثر'],
     capNote: 'الحد الأقصى الرسمي: 570 نقطة للعوامل الأساسية (530 مع الزوج/الزوجة) و40 للزوج/الزوجة و100 لقابلية النقل و600 للنقاط الإضافية.'
+  } : EN ? {
+    sec1: 'Personal information', age: 'Your age (years)',
+    spouse: 'Will your spouse or partner immigrate with you?', yes: 'Yes', no: 'No',
+    secEdu: 'Education', edu: 'Your highest level of education', canStudy: 'Post-secondary studies in Canada',
+    secLang: 'Languages', first: 'Your first official language', second: 'Your second official language',
+    fr: 'French', en: 'English', level: 'CLB/NCLC level (4 skills)', detail: 'Enter each skill separately',
+    lis: 'Listening', spk: 'Speaking', rea: 'Reading', wri: 'Writing', none: 'No test', lt4: 'Less than 4', p10: '10 or more',
+    secWork: 'Work experience', canWork: 'Skilled Canadian work experience (years)', hw: 'Canadian experience in a high-wage occupation (12 months or more)',
+    foreign: 'Foreign work experience (years)', offer: 'Valid job offer in a high-wage occupation', cert: 'Canadian certificate of qualification (trades)',
+    secExtra: 'Additional points', pnp: 'Nomination by a province or territory', sibling: 'Brother or sister in Canada (citizen or permanent resident, 18 or older)',
+    secSp: 'Spouse or partner', spEdu: "Spouse's education", spLang: "Spouse's language level (CLB)", spCan: "Spouse's Canadian experience (years)",
+    total: 'Your estimated score', of: 'out of 1,270', core: 'Core factors', spouseL: 'Spouse or partner', trans: 'Skill transferability', add: 'Additional points',
+    note: "Indicative estimate based on the IRCC grid in force since November 3, 2026. It does not guarantee any invitation. Draws and rules change: have your situation validated by a consultant.",
+    cta: 'Send my score on WhatsApp', ctaHref: 'https://wa.me/15142956635',
+    waMsg: function (t, l, n) { return 'Hello ATL Canada, I calculated my Express Entry score: ' + t + ' points (main language: ' + l + ', lowest level ' + n + '). I would like to have my profile reviewed.'; }, wal: ['French', 'English'],
+    waHint: 'Nothing is sent until you click: WhatsApp opens with your score already written.',
+    tiers: ['None', 'Wage ≥ 1.3 × the median', 'Wage ≥ 1.5 × the median', 'Wage ≥ 2 × the median'],
+    cert0: 'No', y: function (n) { return n === 5 ? '5 or more' : String(n); },
+    eduOpts: ['Less than secondary school', 'Secondary school diploma', 'One-year program', 'Two-year program', "Bachelor's degree or a program of 3 years or more", 'Two or more credentials (one of them 3 years or more)', "Master's or professional degree", 'Doctorate'],
+    studyOpts: ['No', '1- or 2-year program', 'Program of 3 years or more'],
+    foreignOpts: ['None', '1 to 2 years', '3 years or more'],
+    capNote: 'Official maximums: 570 points for core factors (530 with a spouse), 40 for the spouse, 100 for transferability and 600 for additional points.'
   } : {
     sec1: 'Informations personnelles', age: 'Votre âge (années)',
     spouse: 'Votre conjoint(e) ou partenaire immigrera-t-il/elle avec vous ?', yes: 'Oui', no: 'Non',
@@ -108,7 +131,7 @@
         '<div class="f"><span class="lbl" id="l2lbl"></span></div>' +
         '<div class="gap">' + langBlock('c2', true) + '</div>' +
       '</div></div>' +
-      '<p class="help" style="margin-top:12px">' + (AR ? 'يحتسب الدخول السريع نقاطًا إضافية للفرنسية (NCLC 7 فأكثر في الكفاءات الأربع).' : "Le français rapporte des points additionnels à partir du NCLC 7 dans les 4 compétences.") + '</p>' +
+      '<p class="help" style="margin-top:12px">' + (AR ? 'يحتسب الدخول السريع نقاطًا إضافية للفرنسية (NCLC 7 فأكثر في الكفاءات الأربع).' : EN ? 'French earns additional points from NCLC 7 in all 4 skills.' : "Le français rapporte des points additionnels à partir du NCLC 7 dans les 4 compétences.") + '</p>' +
     '</fieldset>' +
     '<fieldset><legend>' + T.secWork + '</legend><div class="row">' +
       field('can', T.canWork, sel('can', [0, 1, 2, 3, 4, 5].map(function (n) { return '<option value="' + n + '">' + T.y(n) + '</option>'; }).join(''))) +
@@ -116,7 +139,7 @@
       field('for', T.foreign, sel('for', opts(T.foreignOpts))) +
       field('offer', T.offer, sel('offer', opts(T.tiers))) +
       field('cert', T.cert, yn('cert')) +
-    '</div><p class="help" style="margin-top:10px">' + (AR ? 'تُحتسب إما نقاط الخبرة الكندية أو نقاط عرض العمل، أيهما أعلى، وليس كلاهما.' : "On retient les points d'expérience canadienne ou ceux de l'offre d'emploi, selon le plus élevé, jamais les deux.") + '</p></fieldset>' +
+    '</div><p class="help" style="margin-top:10px">' + (AR ? 'تُحتسب إما نقاط الخبرة الكندية أو نقاط عرض العمل، أيهما أعلى، وليس كلاهما.' : EN ? 'Either the Canadian experience points or the job offer points count, whichever is higher, never both.' : "On retient les points d'expérience canadienne ou ceux de l'offre d'emploi, selon le plus élevé, jamais les deux.") + '</p></fieldset>' +
     '<fieldset><legend>' + T.secExtra + '</legend><div class="row">' +
       field('pnp', T.pnp, yn('pnp')) +
       field('sib', T.sibling, yn('sib')) +

@@ -8,7 +8,7 @@
   var items = [].slice.call(list.querySelectorAll('.news-item'));
   var chips = [].slice.call(bar.querySelectorAll('.news-chip'));
   var PAGE = 8, theme = 'all', shown = PAGE;
-  var ar = document.documentElement.lang.indexOf('ar') === 0;
+  var ar = document.documentElement.lang.indexOf('ar') === 0, en = document.documentElement.lang.indexOf('en') === 0;
 
   function render() {
     var n = 0, rest = 0;
@@ -19,7 +19,7 @@
     });
     chips.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-theme') === theme ? 'true' : 'false'); });
     btn.parentNode.hidden = rest === 0;
-    btn.textContent = (ar ? 'عرض المزيد (' : 'Afficher plus (') + rest + ')';
+    btn.textContent = (ar ? 'عرض المزيد (' : en ? 'Show more (' : 'Afficher plus (') + rest + ')';
   }
   function reveal(id) {
     var el = id && document.getElementById(id);

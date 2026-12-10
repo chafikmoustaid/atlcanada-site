@@ -69,6 +69,10 @@
 - [English: what is changing](https://www.atlcanada.com/en/whats-changing/)
 - [English: assess my case](https://www.atlcanada.com/en/evaluate-my-case/)
 
+- [English: news](https://www.atlcanada.com/en/news/): Canadian immigration news explained simply
+- [English: Express Entry points calculator](https://www.atlcanada.com/en/express-entry-calculator/): estimate your CRS score
+- [English: applications pending at IRCC](https://www.atlcanada.com/en/pending-applications/): interactive chart
+
 ## Liens
 - Facebook : https://www.facebook.com/atlcanada
 - Instagram : https://www.instagram.com/atl_immigration_canada/

@@ -23,12 +23,30 @@ BAND_AR = ('<section class="calc-promo" aria-label="حاسبة نقاط الدخ
            f'<a class="cp-btn" href="{AR_URL}">احسب درجتي <span aria-hidden="true">←</span></a></div>'
            f'<div class="cp-art">{GAUGE}</div></div></section>')
 
+BAND_EN = ('<section class="calc-promo" aria-label="Express Entry points calculator"><div class="wrap cp-in">'
+           '<div class="cp-copy"><p class="cp-eyebrow">Free tool · 2 minutes</p>'
+           '<h2>What is your Express Entry score?</h2>'
+           '<p>Estimate it with the IRCC grid in force since November 3, 2026. Your answers stay in your browser.</p>'
+           '<a class="cp-btn2" href="/en/evaluate-my-case/">Assess my case in 5 questions</a> '
+           '<a class="cp-btn" href="/en/express-entry-calculator/">Calculate my score <span aria-hidden="true">→</span></a></div>'
+           f'<div class="cp-art">{GAUGE}</div></div></section>')
+EN_PAGES = ('en/express-entry/index.html', 'en/express-entry-french/index.html', 'en/permanent-residence/index.html', 'en/provincial-nominee/index.html')
 changed = 0
 for f in glob.glob(R + '**/*.html', recursive=True):
     rel = os.path.relpath(f, R).replace('\\', '/')
-    if rel.startswith(('calculateur-entree-express/', 'ar/express-entry-calculator/')):
+    if rel.startswith(('calculateur-entree-express/', 'ar/express-entry-calculator/', 'en/express-entry-calculator/')):
         continue
     t = s = open(f, encoding='utf-8').read()
+    if rel.startswith('en/'):
+        if 'class="calc-promo"' not in t and (rel == 'en/index.html' or rel in EN_PAGES):
+            if rel == 'en/index.html':
+                t = t.replace('<section class="services"', BAND_EN + '\n<section class="services"', 1)
+            else:
+                m = re.search(r'(<section class="pg-hero">.*?</section>)', t, re.S)
+                if m: t = t[:m.end()] + '\n' + BAND_EN + t[m.end():]
+        if t != s:
+            open(f, 'w', encoding='utf-8').write(t); changed += 1
+        continue
     ar = 'dir="rtl"' in t[:400] or rel.startswith('ar/')
     url, band, label = (AR_URL, BAND_AR, 'الحاسبة') if ar else (FR_URL, BAND_FR, 'Calculateur')
 
