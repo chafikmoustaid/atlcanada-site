@@ -1,4 +1,10 @@
 {
+ "cnp-2026-nouvelle-classification-professions-4-decembre-2026": {
+  "tag": "Occupation codes (NOC)",
+  "title": "NOC 2026: the new occupation classification is out, but not yet applied",
+  "summary": "On December 4, 2026, Employment and Social Development Canada published NOC 2026. It is not applied yet: NOC 2021 is still in use, and the department does not expect to move its programs to the new version before fall 2027. Some jobs will change code and TEER category, for example user interface designers, some gardeners and landscapers, and early childhood educator assistants. The date of the switch for immigration applications has not been announced.",
+  "impact": "For a file prepared today, NOC 2021 remains the reference. If your occupation changes code, you will need to check your eligibility again when the time comes, because Express Entry requires skilled work experience in TEER 0 to 3. No result is guaranteed."
+ },
  "express-entree-tirage-cec-9-decembre-2026": {
   "tag": "Express Entry",
   "title": "Express Entry: 6,000 invitations for the Canadian Experience Class on December 9, minimum CRS 550",
