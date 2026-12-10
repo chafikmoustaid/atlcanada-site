@@ -1360,5 +1360,32 @@
         "caption_fr": "Chiffres rapportés par la presse spécialisée, à confirmer sur la page officielle d'IRCC."
       }
     ]
+  },
+  {
+    "id": "cnp-2026-nouvelle-classification-professions-4-decembre-2026",
+    "date": "2026-12-10",
+    "tag_fr": "Professions (CNP)",
+    "title_fr": "CNP 2026 : la nouvelle classification des professions est publiée, mais pas encore appliquée",
+    "summary_fr": "Le 4 décembre 2026, Emploi et Développement social Canada a publié la CNP 2026. Elle n'est pas encore appliquée : la CNP 2021 reste utilisée, et le passage dans les programmes du ministère n'est pas attendu avant l'automne 2027. Certains emplois changeront de code et de catégorie FEER, par exemple les concepteurs d'interfaces utilisateur, certains jardiniers et paysagistes ou les aides-éducateurs à la petite enfance. La date de passage pour les demandes d'immigration n'est pas encore annoncée.",
+    "impact_fr": "Pour un dossier préparé aujourd'hui, la CNP 2021 reste la référence. Si votre métier change de code, il faudra revérifier votre admissibilité le moment venu, car Entrée express exige une expérience qualifiée de catégorie FEER 0 à 3. Aucun résultat n'est garanti.",
+    "sources": [
+      {
+        "name": "Emploi et Développement social Canada : Classification nationale des professions",
+        "url": "https://noc.esdc.gc.ca/?GoCTemplateCulture=fr-CA"
+      },
+      {
+        "name": "EDSC : tables de concordance CNP 2021 et 2026 (en anglais)",
+        "url": "https://noc.esdc.gc.ca/Versions/NOCConcordanceTables"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/cnp-2026-nouvelle-classification-professions-4-decembre-2026.png",
+        "width": 1600,
+        "height": 800,
+        "alt_fr": "Chronologie : CNP 2026 publiée le 4 décembre 2026, CNP 2021 toujours utilisée, passage pas avant l'automne 2027 ; trois exemples de changements de code et de catégorie FEER",
+        "caption_fr": "La CNP 2021 reste la référence tant que la nouvelle version n'est pas appliquée."
+      }
+    ]
   }
 ]
