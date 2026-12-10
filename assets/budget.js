@@ -8,7 +8,7 @@ var S=[
  {id:'cons',h:50,g:0,t:'single',fr:'Consultation initiale (30 min)',en:'Initial consultation (30 min)',ar:'استشارة أولية (30 دقيقة)'},
  {id:'study',h:900,g:150,b:1,t:'single',fr:"Permis d'études",en:'Study permit',ar:'تصريح الدراسة'},
  {id:'work',h:650,g:155,b:1,t:'single',fr:'Permis de travail : prolongation ou postdiplôme',en:'Work permit: extension or post-graduation',ar:'تصريح العمل: التمديد أو ما بعد التخرج'},
- {id:'workx',h:1100,g:155,b:1,t:'single',fr:"Permis de travail exempté d'EIMT",en:'LMIA-exempt work permit',ar:'تصريح عمل معفى من LMIA'},
+ {id:'workx',h:2500,g:155,b:1,t:'single',fr:"Permis de travail exempté d'EIMT",en:'LMIA-exempt work permit',ar:'تصريح عمل معفى من LMIA'},
  {id:'visit',h:450,g:100,b:1,t:'single',fr:'Visa de visiteur',en:'Visitor visa',ar:'تأشيرة الزيارة'},
  {id:'super',h:800,g:100,b:1,t:'single',fr:'Super visa (par demandeur)',en:'Super visa (per applicant)',ar:'السوبر فيزا (لكل مقدِّم طلب)'},
  {id:"ee",h:2150,g:1590,b:1,t:'pr',fr:'Entrée express (profil + résidence permanente)',en:'Express Entry (profile + permanent residence)',ar:'الدخول السريع (الملف + الإقامة الدائمة)'},

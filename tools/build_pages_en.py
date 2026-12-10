@@ -61,7 +61,7 @@ def rich(headers, rows):
     return '<div class="info-grid">' + ''.join(card(r) for r in rows) + '</div>'
 
 HON = [("Initial consultation (30 min), deducted from the price if you hire us", "50"), ("Study permit", "900"), ("Work permit: extension or post-graduation work permit", "650"),
- ("LMIA-exempt work permit", "1,100"), ("Visitor visa", "450"), ("Super visa (per applicant)", "800"), ("Express Entry: profile and permanent residence application", "2,150"),
+ ("LMIA-exempt work permit", "2,500"), ("Visitor visa", "450"), ("Super visa (per applicant)", "800"), ("Express Entry: profile and permanent residence application", "2,150"),
  ("Provincial nominee, outside Express Entry", "3,000"), ("Sponsorship of a spouse or partner", "2,200"), ("Sponsorship of parents or grandparents", "2,500"),
  ("Canadian citizenship", "500"), ("Permanent resident card renewal", "600"), ("Extra family member in a permanent residence application", "400")]
 OFF = [("Visitors", [("Visitor visa, per person", "100"), ("Visitor visa, family maximum (5 people or more)", "500"), ("Extending your stay as a visitor", "100"), ("Temporary resident permit", "246.25"), ("Electronic travel authorization (eTA)", "7")]),
