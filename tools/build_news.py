@@ -104,7 +104,7 @@ T = {
    impact="Ce que cela signifie pour vous", src="Sources", home='Accueil', crumb='Actualités', cta='Prendre rendez-vous',
    note="Ces informations sont générales et ne constituent pas un avis juridique. Elles reposent sur les sources citées et peuvent changer : vérifiez toujours les règles en vigueur sur canada.ca. Pour une évaluation de votre situation, prenez rendez-vous.",
    nav=[('/', 'Accueil'), ('/maroc/', 'Depuis le Maroc')],alt='<a href="/ar/actualites/" lang="ar" hreflang="ar">العربية</a>',
-   foot='Consultant réglementé en immigration canadienne (CRIC), permis R712906 du CCIC.'),
+   foot='Consultant réglementé en immigration canadienne (CRIC), permis R705645 du CCIC.'),
 }
 
 T['ar'] = dict(path='ar/actualites/', lang='ar-MA', loc='ar_MA', dir='rtl',
@@ -114,7 +114,7 @@ T['ar'] = dict(path='ar/actualites/', lang='ar-MA', loc='ar_MA', dir='rtl',
    impact="ماذا يعني ذلك لك: ", src="المصادر", home='الرئيسية', crumb='الأخبار', cta='احجز موعدًا', fresh='تُحدَّث بانتظام',
    note="هذه معلومات عامة وليست استشارة قانونية. تستند إلى المصادر المذكورة وقد تتغير: تحقق دائمًا من القواعد السارية في canada.ca. ولتقييم ملفك الشخصي، اتصل بنا. النسخة الفرنسية هي المرجع الأكمل.",
    nav=[('/ar/', 'الرئيسية')], alt='<a href="/actualites/" lang="fr" hreflang="fr-CA">Français</a>',
-   foot='مستشار هجرة كندية مرخَّص (CRIC)، رخصة CCIC رقم R712906.')
+   foot='مستشار هجرة كندية مرخَّص (CRIC)، رخصة CCIC رقم R705645.')
 
 # liens vers la page de service concernée (ajoutés sous chaque actualité)
 LIENS = [

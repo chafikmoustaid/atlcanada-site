@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Relie le permis R712906 au profil public du Collège des consultants (CICC/CCIC).
+"""Relie le permis R705645 au profil public du Collège des consultants (CICC/CCIC).
 Idempotent : ne touche que le texte visible (jamais les balises, scripts ni le JSON-LD)."""
 import glob, os, re
 
@@ -11,8 +11,8 @@ TOKEN = re.compile(r'(<script\b.*?</script>|<style\b.*?</style>|<[^>]+>)', re.S)
 
 def process(html):
     html = html.replace(
-        '<span class="ccic-badge">Membre du CCIC · Permis <span class="ccic-num">R712906</span></span>',
-        f'<a class="ccic-badge" href="{URL}" target="_blank" rel="noopener" title="Vérifier le permis dans le registre public du CCIC">Membre du CCIC · Permis <span class="ccic-num">R712906</span></a>')
+        '<span class="ccic-badge">Membre du CCIC · Permis <span class="ccic-num">R705645</span></span>',
+        f'<a class="ccic-badge" href="{URL}" target="_blank" rel="noopener" title="Vérifier le permis dans le registre public du CCIC">Membre du CCIC · Permis <span class="ccic-num">R705645</span></a>')
     out, depth = [], 0
     for tok in TOKEN.split(html):
         if tok.startswith('<'):
@@ -25,8 +25,8 @@ def process(html):
         if any(p in tok for p in PHRASES):
             for p in PHRASES:
                 tok = tok.replace(p, f'{A}{p}</a>')
-        elif 'R712906' in tok:
-            tok = tok.replace('R712906', f'{A}R712906</a>')
+        elif 'R705645' in tok:
+            tok = tok.replace('R705645', f'{A}R705645</a>')
         out.append(tok)
     html = ''.join(out)
     # JSON-LD : profil public du Collège parmi les références de l'organisation

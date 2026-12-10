@@ -83,7 +83,7 @@ def strip(s):
     return re.sub(r'<[^>]+>', '', html.unescape(s))
 
 TRUST = ('<section class="sp"><div class="wrap"><div class="trustbox"><h2>Un consultant réglementé, pas un intermédiaire</h2>'
-         "<p>ATL Canada est dirigé par un consultant réglementé en immigration canadienne (CRIC), membre du Collège des consultants en immigration et en citoyenneté (CCIC), permis R712906. Le permis se vérifie dans le registre public du CCIC.</p></div></div></section>")
+         "<p>ATL Canada est dirigé par un consultant réglementé en immigration canadienne (CRIC), membre du Collège des consultants en immigration et en citoyenneté (CCIC), permis R705645. Le permis se vérifie dans le registre public du CCIC.</p></div></div></section>")
 
 PAGES = []
 
@@ -854,7 +854,7 @@ PAGES.append(dict(
     path='a-propos/', updated='24 novembre 2026', updated_iso='2026-11-24',
     neutral=True,
     title="À propos d'ATL Canada : consultant réglementé en immigration | ATL Canada",
-    desc="ATL Canada est dirigé par un consultant réglementé en immigration canadienne (CCIC R712906), avec des bureaux à Montréal et à Casablanca. Qui nous sommes, ce que nous faisons et ce que nous ne promettons pas.",
+    desc="ATL Canada est dirigé par un consultant réglementé en immigration canadienne (CCIC R705645), avec des bureaux à Montréal et à Casablanca. Qui nous sommes, ce que nous faisons et ce que nous ne promettons pas.",
     crumb="À propos",
     eyebrow="Montréal · Casablanca",
     h1="À propos d'ATL Canada",
@@ -862,14 +862,14 @@ PAGES.append(dict(
     body=f'''{TRUST}
 <section class="sp"><div class="wrap"><h2>Qui nous sommes</h2><div class="prose">
 <p>ATL Canada accompagne les personnes qui veulent étudier, travailler, s'établir ou faire venir leur famille au Canada, et celles qui sont déjà au Canada et doivent prolonger ou changer leur statut.</p>
-<p>Le cabinet est dirigé par un consultant réglementé en immigration canadienne, membre du Collège des consultants en immigration et en citoyenneté (CCIC), sous le numéro de permis R712906. Vous pouvez vérifier ce permis au <a href="https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629" target="_blank" rel="noopener">registre public du Collège</a>.</p></div></div></section>
+<p>Le cabinet est dirigé par un consultant réglementé en immigration canadienne, membre du Collège des consultants en immigration et en citoyenneté (CCIC), sous le numéro de permis R705645. Vous pouvez vérifier ce permis au <a href="https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629" target="_blank" rel="noopener">registre public du Collège</a>.</p></div></div></section>
 <section class="sp alt"><div class="wrap"><h2>Ce que nous faisons</h2>
 <div class="prose"><ul><li>Une consultation pour comprendre votre situation et vous dire quelles voies sont réalistes.</li><li>La préparation, la vérification et le dépôt de votre demande, puis le suivi.</li><li>Un prix annoncé à l'avance, écrit dans une entente de services signée avant tout paiement.</li><li>Un accompagnement en français et en arabe.</li></ul></div></div></section>
 <section class="sp"><div class="wrap"><h2>Ce que nous ne faisons pas</h2><div class="prose">
 <p>Nous ne garantissons ni un résultat ni un délai : la décision appartient uniquement à IRCC et aux autorités du Québec. Nous ne promettons pas d'offre d'emploi et nous n'achetons pas de documents. Si une voie n'est pas réaliste pour vous, nous vous le disons honnêtement.</p>
 <p><a class="btn btn-solid" href="/rendez-vous/">Prendre rendez-vous</a> <a class="btn" href="/honoraires/">Nos honoraires</a> <a class="btn" href="/deroulement-dossier-immigration/">Déroulement d'un dossier</a></p></div></div></section>''',
     faq=[
-        ("ATL Canada est-il un cabinet réglementé ?", "Oui. Il est dirigé par un consultant réglementé en immigration canadienne (CCIC R712906), dont le permis est vérifiable au registre public du Collège."),
+        ("ATL Canada est-il un cabinet réglementé ?", "Oui. Il est dirigé par un consultant réglementé en immigration canadienne (CCIC R705645), dont le permis est vérifiable au registre public du Collège."),
         ("Où sont vos bureaux ?", "À Montréal (8405 Viau, Québec H1R 2T6) et à Casablanca (325 Emile Zola). Les consultations se font aussi par téléphone, WhatsApp ou Teams."),
         ("Servez-vous seulement les candidats du Maroc ?", "Non. Nous accompagnons aussi des personnes d'autres nationalités et des personnes déjà au Canada."),
     ],

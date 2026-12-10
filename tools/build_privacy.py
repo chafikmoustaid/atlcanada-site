@@ -28,7 +28,7 @@ body = '''<main>
 </div></section>
 <section class="news-page"><div class="wrap legal">
 <h2>Qui sommes-nous</h2>
-<p>ATL Canada est un cabinet de consultation en immigration canadienne, dont le consultant réglementé est titulaire du permis R712906 du Collège des consultants en immigration et en citoyenneté (CCIC), avec des bureaux à Montréal et à Casablanca. Pour toute question sur vos renseignements personnels, écrivez à <a href="mailto:contact@atlcanada.com">contact@atlcanada.com</a> ou appelez le <a href="tel:+15142956635">+1 514 295 6635</a>.</p>
+<p>ATL Canada est un cabinet de consultation en immigration canadienne, dont le consultant réglementé est titulaire du permis R705645 du Collège des consultants en immigration et en citoyenneté (CCIC), avec des bureaux à Montréal et à Casablanca. Pour toute question sur vos renseignements personnels, écrivez à <a href="mailto:contact@atlcanada.com">contact@atlcanada.com</a> ou appelez le <a href="tel:+15142956635">+1 514 295 6635</a>.</p>
 <h2>Ce que nous recueillons</h2>
 <ul>
 <li><strong>Formulaire de contact</strong> : votre prénom, votre nom, votre courriel et le message que vous écrivez. Nous vous demandons de ne pas y joindre de documents d'identité ni de détails sensibles : nous vous les demanderons au besoin par un canal approprié.</li>
