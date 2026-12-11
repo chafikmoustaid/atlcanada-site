@@ -1387,5 +1387,32 @@
         "caption_fr": "La CNP 2021 reste la référence tant que la nouvelle version n'est pas appliquée."
       }
     ]
+  },
+  {
+    "id": "quebec-peq-pas-de-deuxieme-periode-10-decembre-2026",
+    "date": "2026-12-10",
+    "tag_fr": "Québec",
+    "title_fr": "PEQ : pas de deuxième période de réception, annonce Québec",
+    "summary_fr": "Décision annoncée le 10 décembre 2026 : il n'y aura pas de deuxième période de réception des demandes au Programme de l'expérience québécoise (PEQ), après celle du 2 juillet au 31 octobre. Le traitement des demandes reçues doit être échelonné sur plusieurs années, avec une priorité aux besoins des régions. Selon La Presse Canadienne, environ 31 000 demandes ont été enregistrées, contre 8 000 à 12 000 attendues. Intentions, pas encore adoptées : 35 000 admissions permanentes par an et moitié moins de résidents non permanents d'ici 2030. Le Plan d'immigration 2027 sera déposé le 2 février 2027.",
+    "impact_fr": "Si vous comptiez sur une nouvelle ouverture du PEQ, ne bâtissez pas votre projet là-dessus. Comparez les autres voies possibles, au Québec (comme le PSTQ) et au fédéral (comme Entrée express), selon votre profil. Aucune sélection ni aucun résultat n'est garanti.",
+    "sources": [
+      {
+        "name": "Gouvernement du Québec : communiqué du 10 décembre 2026",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/depot-du-plan-dimmigration-du-quebec-2027-reduire-les-volumes-pour-alleger-la-pression-sur-les-services-publics-73464"
+      },
+      {
+        "name": "Noovo Info (La Presse Canadienne), 10 décembre 2026",
+        "url": "https://www.noovo.info/nouvelles/politique/article/immigration-pas-de-phase-2-au-peq-annonce-la-ministre-gentilcore/"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/quebec-peq-pas-de-deuxieme-periode-10-decembre-2026.png",
+        "width": 1600,
+        "height": 800,
+        "alt_fr": "Chronologie du PEQ : réception des demandes du 2 juillet au 31 octobre 2026, annonce le 10 décembre qu'il n'y aura pas de deuxième période, dépôt du Plan d'immigration 2027 prévu le 2 février 2027.",
+        "caption_fr": "Dates selon le gouvernement du Québec. Le chiffre d'environ 31 000 demandes est rapporté par la presse. Les cibles d'immigration sont des intentions, pas encore adoptées."
+      }
+    ]
   }
 ]
