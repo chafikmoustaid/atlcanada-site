@@ -1387,5 +1387,32 @@
         "caption_fr": "La CNP 2021 reste la référence tant que la nouvelle version n'est pas appliquée."
       }
     ]
+  },
+  {
+    "id": "peq-pas-de-deuxieme-periode-10-decembre-2026",
+    "date": "2026-12-11",
+    "tag_fr": "Québec",
+    "title_fr": "PEQ : pas de deuxième période de réception",
+    "summary_fr": "Québec l'a confirmé le 10 décembre 2026 : le Programme de l'expérience québécoise, fermé depuis le 31 octobre, ne rouvrira pas pour une deuxième période. Les demandes reçues seront traitées sur plusieurs années, en commençant par celles qui répondent aux besoins des régions ; les précisions suivront. Le Plan d'immigration 2027 sera déposé le 2 février.",
+    "impact_fr": "Si vous avez déjà déposé, gardez votre dossier à jour. Sinon, regardez du côté d'Arrima et du PSTQ au Québec, ou des programmes fédéraux et provinciaux si vous comptez vivre ailleurs au Canada. Aucune invitation n'est garantie.",
+    "sources": [
+      {
+        "name": "Gouvernement du Québec : Plan d'immigration 2027 et PEQ (10 décembre 2026)",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/depot-du-plan-dimmigration-du-quebec-2027-reduire-les-volumes-pour-alleger-la-pression-sur-les-services-publics-73464"
+      },
+      {
+        "name": "Québec.ca : Programme de l'expérience québécoise",
+        "url": "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-experience-quebecoise"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/peq-pas-de-deuxieme-periode-10-decembre-2026.png",
+        "width": 1600,
+        "height": 800,
+        "alt_fr": "Chronologie du PEQ du 2 juillet 2026 au 2 février 2027 et comparaison entre demande déjà déposée et absence de demande",
+        "caption_fr": "Ce que l'annonce change, selon que votre demande est déjà déposée ou non."
+      }
+    ]
   }
 ]
