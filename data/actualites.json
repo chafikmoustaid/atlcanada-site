@@ -1418,5 +1418,32 @@
         "caption_fr": "Dates selon le gouvernement du Québec. Le chiffre d'environ 31 000 demandes est rapporté par la presse. Les cibles d'immigration sont des intentions, pas encore adoptées."
       }
     ]
+  },
+  {
+    "id": "eimt-fin-jumelage-emploi-9-decembre-2026",
+    "date": "2026-12-09",
+    "tag_fr": "Permis de travail",
+    "title_fr": "EIMT : le service Jumelage-emploi du Guichet-Emplois a pris fin le 9 décembre",
+    "summary_fr": "Décision en vigueur depuis le 9 décembre 2026 : le service Jumelage-emploi n'est plus offert sur le Guichet-Emplois et n'est plus pris en compte dans l'évaluation des demandes d'étude d'impact sur le marché du travail (EIMT). Les autres obligations demeurent. Pour les volets à salaire élevé et à bas salaire, l'employeur doit en règle générale afficher le poste au Guichet-Emplois et utiliser au moins 2 autres méthodes de recrutement, pendant au moins 4 semaines consécutives (salaire élevé) ou 8 semaines consécutives (bas salaire) au cours des 3 mois précédant la demande. Les candidatures reçues par « Candidature directe » doivent toujours être examinées.",
+    "impact_fr": "Ce changement touche d'abord les employeurs : il retire une étape, mais ne supprime pas l'EIMT ni l'obligation de recruter. Il ne garantit ni offre d'emploi, ni EIMT, ni permis de travail. Si on vous propose un emploi au Canada, vérifiez qu'il est réel avant de vous engager ou de payer quoi que ce soit.",
+    "sources": [
+      {
+        "name": "Canada.ca (EDSC) : exigences du volet à salaire élevé, page modifiée le 9 décembre 2026",
+        "url": "https://www.canada.ca/fr/emploi-developpement-social/services/travailleurs-etrangers/salaire-moyen/haut/exigences.html"
+      },
+      {
+        "name": "Canada.ca (ESDC, en anglais) : exigences du volet à bas salaire, page modifiée le 9 décembre 2026",
+        "url": "https://www.canada.ca/en/employment-social-development/services/foreign-workers/median-wage/low/requirements.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/eimt-fin-jumelage-emploi-9-decembre-2026.png",
+        "width": 1600,
+        "height": 800,
+        "alt_fr": "Tableau comparatif des exigences de recrutement pour une EIMT après la fin du Jumelage-emploi : volets à salaire élevé et à bas salaire.",
+        "caption_fr": "Exigences générales selon Canada.ca au 9 décembre 2026. Des exceptions et des exigences propres à certains volets ou à une province peuvent s'appliquer."
+      }
+    ]
   }
 ]
