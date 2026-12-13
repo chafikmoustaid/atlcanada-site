@@ -88,7 +88,7 @@ R_ = [
  ('aria-label="Ouvrir le menu"', 'aria-label="Open the menu"'),
  ('alt="Logo du CCIC"', 'alt="CICC logo"'),
  ('<a class="brand" href="#top">', '<a class="brand" href="#top">'),
- ('Votre vie au Canada commence par un dossier bien préparé.', 'Your life in Canada starts with a well-prepared application.'),
+ ('Votre vie au Canada commence par un dossier bien préparé.', 'Your life in Canada starts with a <span style="white-space:nowrap">well-prepared</span> application.'),
  ("ATL Canada accompagne les étudiants, travailleurs, familles et visiteurs à chaque étape de leur projet d'immigration, de l'évaluation initiale jusqu'à l'installation.", 'ATL Canada supports students, workers, families and visitors at every step of their immigration project, from the first assessment to settling in.'),
  ('Nous prenons en charge', 'We take care of'),
  ('>Étudiants étrangers<', '>International students<'), ('> Étudiants étrangers<', '>International students<'), ('> Travailleurs temporaires<', '>Temporary workers<'), ('> Résidence permanente<', '>Permanent residence<'), ('> Parrainage familial<', '>Family sponsorship<'), ('> Visiteurs<', '>Visitors<'), ("> Gens d'affaires et investisseurs<", '>Business people and investors<'), ('>Travailleurs temporaires<', '>Temporary workers<'), ('>Résidence permanente<', '>Permanent residence<'),

@@ -123,7 +123,7 @@
   .hero-bar{display:block;width:64px;height:4px;background:#E1232B;margin:0 0 26px;}
   .hero h1{
     font-size:clamp(2.3rem,4.2vw,3.4rem);font-weight:500;line-height:1.12;
-    margin:0 0 24px;max-width:17ch;color:#fff;letter-spacing:-.005em;
+    margin:0 0 24px;max-width:17ch;text-wrap:balance;color:#fff;letter-spacing:-.005em;
   }
   .hero p.lede{
     font-size:1.18rem;color:#D3DBEA;max-width:50ch;margin:0 0 36px;line-height:1.6;
