@@ -76,7 +76,7 @@ NEWS = ('<!-- NEWS:START -->\n  <section class="news-section" id="actualites">\n
         '        <h2>Canadian immigration news</h2>\n        <p>The news that matters for applicants, explained simply, with their official sources.</p>\n      </div>\n'
         '      <div class="news-grid">\n        ' + '\n        '.join(card(i) for i in items_en[:3]) + '\n      </div>\n'
         '      <p class="news-all reveal"><a href="/en/news/">All news →</a></p>\n    </div>\n  </section>\n  <!-- NEWS:END -->\n')
-draws = [i for i in items_en if i['tag_en'] == 'Express Entry'][:3]
+draws = [i for i in items_en if i['tag_en'] == 'Express Entry' and 'tirage' in i['id']][:3]
 once = ''.join(f'<a class="ls-item" href="/en/news/#{i["id"]}">{e(i["title_en"])}<span class="ls-date">{fd(i["date"])}</span></a>' for i in draws)
 STRIP = ('<!-- LIVE:START -->\n  <section class="live-strip" aria-label="Latest Express Entry draws"><div class="ls-inner"><span class="ls-tag"><span class="live-dot" aria-hidden="true"></span>Latest draw</span>'
          f'<div class="ls-track"><div class="ls-move">{once}<span class="ls-dup" aria-hidden="true">{once.replace("<a ", "<a tabindex=\"-1\" ")}</span></div></div></div></section>\n  <!-- LIVE:END -->\n')

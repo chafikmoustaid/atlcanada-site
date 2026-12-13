@@ -1445,5 +1445,28 @@
         "caption_fr": "Exigences générales selon Canada.ca au 9 décembre 2026. Des exceptions et des exigences propres à certains volets ou à une province peuvent s'appliquer."
       }
     ]
+  },
+  {
+    "id": "entree-express-cec-candidats-non-invites-13-decembre-2026",
+    "date": "2026-12-13",
+    "tag_fr": "Entrée express",
+    "title_fr": "Entrée express : IRCC examine le cas de candidats de l'Expérience canadienne qui n'ont pas été invités",
+    "summary_fr": "IRCC a ajouté un avis sur sa page des rondes d'invitations : certains candidats de la catégorie de l'expérience canadienne n'ont pas été invités lors d'une ronde récente. Le ministère examine la situation et précise que les candidats n'ont aucune mesure à prendre pour le moment. La dernière ronde de cette catégorie a eu lieu le 9 décembre, avec 6 000 invitations et un score minimum de 550.",
+    "impact_fr": "si vous avez 550 points ou plus dans cette catégorie et que vous n'avez rien reçu, gardez votre profil tel quel. Le supprimer pour en créer un nouveau changerait sa date de dépôt, qui sert à départager les candidats à égalité : le 9 décembre, à 550 points, seuls les profils déposés avant le 30 novembre à 7 h 58 (UTC) ont été invités. Surveillez les messages de votre compte IRCC. Chaque dossier est unique et aucune invitation n'est garantie.",
+    "sources": [
+      {
+        "name": "IRCC : Rondes d'invitations d'Entrée express",
+        "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express/rondes-invitations.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/entree-express-cec-candidats-non-invites-13-decembre-2026.png",
+        "width": 1800,
+        "height": 1012,
+        "alt_fr": "Graphique du bassin Entrée express au 6 décembre 2026 par score CRS : 235 802 profils, dont 46 437 entre 501 et 600 points, la tranche du seuil de 550 du 9 décembre.",
+        "caption_fr": "Au 6 décembre, le bassin compte 235 802 profils, dont 46 437 entre 501 et 600 points, la tranche du seuil du 9 décembre."
+      }
+    ]
   }
 ]

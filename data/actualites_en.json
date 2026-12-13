@@ -1,4 +1,16 @@
 {
+ "entree-express-cec-candidats-non-invites-13-decembre-2026": {
+  "tag": "Express Entry",
+  "title": "Express Entry: IRCC is reviewing the case of Canadian Experience Class candidates who were not invited",
+  "summary": "IRCC has added a notice to its rounds of invitations page: some candidates in the Canadian Experience Class were not invited in a recent round. The department is reviewing the situation and says candidates do not need to take any action for now. The latest round in this category took place on December 9, with 6,000 invitations and a minimum score of 550.",
+  "impact": "If you have 550 points or more in this category and received nothing, keep your profile as it is. Deleting it to create a new one would change its submission date, which is used to break ties: on December 9, at 550 points, only profiles submitted before November 30 at 7:58 a.m. (UTC) were invited. Watch the messages in your IRCC account. Every file is unique and no invitation is guaranteed.",
+  "vis": [
+   {
+    "alt": "Chart of the Express Entry pool on December 6, 2026 by CRS score: 235,802 profiles, including 46,437 between 501 and 600 points, the range of the December 9 cut-off of 550.",
+    "caption": "On December 6, the pool held 235,802 profiles, including 46,437 between 501 and 600 points, the range where the December 9 cut-off fell."
+   }
+  ]
+ },
  "cnp-2026-nouvelle-classification-professions-4-decembre-2026": {
   "tag": "Occupation codes (NOC)",
   "title": "NOC 2026: the new occupation classification is out, but not yet applied",
