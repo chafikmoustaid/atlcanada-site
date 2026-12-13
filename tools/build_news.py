@@ -20,12 +20,27 @@ try:
     _ar = json.load(open(R + 'data/actualites_ar.json', encoding='utf-8'))
 except FileNotFoundError:
     _ar = {}
+def _vis(it, lang, vis):
+    out = []
+    for v, t in zip(it.get('visuels', []), vis or []):
+        d = dict(v)
+        d['alt_' + lang] = t['alt']; d['caption_' + lang] = t['caption']
+        if t.get('heading'):
+            d['heading_' + lang] = t['heading']; d['text_' + lang] = t['text']
+        out.append(d)
+    return out
+AR_LINK = {'/dossiers-en-attente-ircc/': '/ar/actualites/', '/residence-permanente-canada/': '/ar/permanent-residence/', '/visa-visiteur-super-visa-canada/': '/ar/visitor-visa-super-visa/',
+           '/immigration-quebec-canada/': '/ar/immigrate-to-quebec/', '/candidats-provinces-canada/': '/ar/provincial-nominee/', '/entree-express-canada/': '/ar/express-entry/',
+           '/calculateur-entree-express/': '/ar/express-entry-calculator/', '/permis-de-travail-canada/': '/ar/work-permit/', '/parrainage-familial-canada/': '/ar/family-sponsorship/',
+           '/permis-etudes-canada-maroc/': '/ar/study-permit-morocco/', '/citoyennete-canadienne/': '/ar/canadian-citizenship/'}
+AR_LBL = {'/residence-permanente-canada/': 'الإقامة الدائمة', '/visa-visiteur-super-visa-canada/': 'تأشيرة الزيارة', '/immigration-quebec-canada/': 'الهجرة إلى كيبيك', '/candidats-provinces-canada/': 'برامج المقاطعات',
+          '/entree-express-canada/': 'الدخول السريع', '/calculateur-entree-express/': 'حاسبة النقاط', '/permis-de-travail-canada/': 'تصريح العمل', '/parrainage-familial-canada/': 'الكفالة العائلية',
+          '/permis-etudes-canada-maroc/': 'تصريح الدراسة', '/citoyennete-canadienne/': 'المواطنة الكندية'}
 items_ar = []
 for _it in items:
     _t = _ar.get(_it['id'])
     if _t:
-        _m = dict(_it); _m.update(tag_ar=_t['tag'], title_ar=_t['title'], summary_ar=_t['summary'], impact_ar=_t['impact'], links_ar=_t.get('links', []))
-        _m.pop('visuels', None)
+        _m = dict(_it); _m.update(tag_ar=_t['tag'], title_ar=_t['title'], summary_ar=_t['summary'], impact_ar=_t['impact'], links_ar=_t.get('links') or [], visuels=_vis(_it, 'ar', _t.get('vis')))
         items_ar.append(_m)
 try:
     _en = json.load(open(R + 'data/actualites_en.json', encoding='utf-8'))
@@ -35,8 +50,7 @@ items_en = []
 for _it in items:
     _t = _en.get(_it['id'])
     if _t:
-        _m = dict(_it); _m.update(tag_en=_t['tag'], title_en=_t['title'], summary_en=_t['summary'], impact_en=_t['impact'])
-        _m.pop('visuels', None)
+        _m = dict(_it); _m.update(tag_en=_t['tag'], title_en=_t['title'], summary_en=_t['summary'], impact_en=_t['impact'], visuels=_vis(_it, 'en', _t.get('vis')))
         items_en.append(_m)
 OFFICIAL = ('canada.ca', 'gc.ca', 'alberta.ca', 'gov.bc.ca', 'welcomebc.ca', 'quebec.ca', 'college-ic.ca', 'atlcanada.com')
 
@@ -176,26 +190,40 @@ EN_LBL = {'/dossiers-en-attente-ircc/': 'Interactive chart of pending applicatio
           '/calculateur-entree-express/': 'Points calculator', '/permis-de-travail-canada/': 'Work permit', '/parrainage-familial-canada/': 'Family sponsorship',
           '/permis-etudes-canada-maroc/': 'Study permit', '/citoyennete-canadienne/': 'Canadian citizenship'}
 
+SRC_NAME = {'en': {'canada.ca': 'IRCC and Government of Canada (canada.ca)', 'gc.ca': 'Government of Canada (gc.ca)', 'alberta.ca': 'Government of Alberta (alberta.ca)', 'gov.bc.ca': 'Government of British Columbia (gov.bc.ca)',
+                    'welcomebc.ca': 'WelcomeBC (welcomebc.ca)', 'quebec.ca': 'Government of Quebec (quebec.ca)', 'college-ic.ca': 'College of Immigration and Citizenship Consultants (college-ic.ca)', 'atlcanada.com': 'ATL Canada'},
+            'ar': {'canada.ca': 'IRCC وحكومة كندا (canada.ca)', 'gc.ca': 'حكومة كندا (gc.ca)', 'alberta.ca': 'حكومة ألبرتا (alberta.ca)', 'gov.bc.ca': 'حكومة كولومبيا البريطانية (gov.bc.ca)',
+                   'welcomebc.ca': 'WelcomeBC (welcomebc.ca)', 'quebec.ca': 'حكومة كيبيك (quebec.ca)', 'college-ic.ca': 'كلية مستشاري الهجرة والمواطنة (college-ic.ca)', 'atlcanada.com': 'ATL Canada'}}
+
 def article(it, p, lang):
     _s = it['sources']
     if lang in ('ar', 'en'):
         _s = [x for x in _s if any(d in x['url'] for d in OFFICIAL)]
-    srcs = ' · '.join(f'<a href="{e(s["url"])}" rel="noopener" target="_blank">{e(s["name"])}</a>' for s in _s)
+    if lang in ('ar', 'en'):
+        _seen, _t2 = set(), []
+        for x in _s:
+            dom = next((d for d in OFFICIAL if d in x['url']), None)
+            if dom in _seen: continue
+            _seen.add(dom); _t2.append((x['url'], SRC_NAME[lang].get(dom, dom)))
+        srcs = ' · '.join(f'<a href="{e(u)}" rel="noopener" target="_blank">{e(n)}</a>' for u, n in _t2)
+    else:
+        srcs = ' · '.join(f'<a href="{e(s["url"])}" rel="noopener" target="_blank">{e(s["name"])}</a>' for s in _s)
     go = ''
-    if lang == 'ar' and it.get('links_ar'):
-        go = '<p class="news-go">للمزيد : ' + ' · '.join(f'<a href="{u}">{e(l)}</a>' for u, l in it['links_ar']) + '</p>'
+    _la = (it.get('links_ar') or [(AR_LINK[u], AR_LBL[u]) for u, _l in liens_for(it) if u in AR_LBL]) if lang == 'ar' else []
+    if _la:
+        go = '<p class="news-go">للمزيد : ' + ' · '.join(f'<a href="{u}">{e(l)}</a>' for u, l in _la) + '</p>'
     if lang == 'en' and liens_for(it):
         go = '<p class="news-go">Go further: ' + ' · '.join(f'<a href="{EN_LINK.get(u, u)}">{e(EN_LBL.get(u, l))}</a>' for u, l in liens_for(it)) + '</p>'
     if lang == 'fr' and liens_for(it):
         go = '<p class="news-go">Pour aller plus loin : ' + ' · '.join(f'<a href="{u}">{e(l)}</a>' for u, l in liens_for(it)) + '</p>'
-    figs = '' if lang in ('ar', 'en') else ''.join((f'<h3>{e(v["heading_"+lang])}</h3><p>{e(v["text_"+lang])}</p>' if v.get('heading_'+lang) else '') + f'<figure class="news-figure"><img src="{e(img_src(v["src"]))}" decoding="async" alt="{e(v["alt_"+lang])}" width="{v["width"]}" height="{v["height"]}" loading="lazy">'
+    figs = ''.join((f'<h3>{e(v["heading_"+lang])}</h3><p>{e(v["text_"+lang])}</p>' if v.get('heading_'+lang) else '') + f'<figure class="news-figure"><img src="{e(img_src(v["src"]))}" decoding="async" alt="{e(v["alt_"+lang])}" width="{v["width"]}" height="{v["height"]}" loading="lazy">'
                    f'<figcaption>{e(v["caption_"+lang])}</figcaption></figure>' for v in it.get('visuels', []))
     return (f'<article class="news-item" id="{it["id"]}" data-theme="{theme_of(it)}"><p class="news-meta"><span class="news-tag">{e(it["tag_"+lang])}</span>'
             f'<time datetime="{it["date"]}">{fdate(it["date"], lang)}</time></p>'
             f'<h2>{e(it["title_"+lang])}</h2><p>{e(it["summary_"+lang])}</p>{figs}'
             f'<div class="news-impact"><strong>{p["impact"]}</strong>{e(it["impact_"+lang])}</div>'
             f'{go}'
-            f'<p class="news-sources">{p["src"]} : {srcs}</p></article>')
+            f'<p class="news-sources">{p["src"]}{'' if lang in ('en', 'ar') else ' '}: {srcs}</p></article>')
 
 for lang, p in T.items():
     L = {'ar': items_ar, 'en': items_en}.get(lang, items)

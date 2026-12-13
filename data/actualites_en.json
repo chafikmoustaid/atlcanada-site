@@ -3,102 +3,648 @@
   "tag": "Occupation codes (NOC)",
   "title": "NOC 2026: the new occupation classification is out, but not yet applied",
   "summary": "On December 4, 2026, Employment and Social Development Canada published NOC 2026. It is not applied yet: NOC 2021 is still in use, and the department does not expect to move its programs to the new version before fall 2027. Some jobs will change code and TEER category, for example user interface designers, some gardeners and landscapers, and early childhood educator assistants. The date of the switch for immigration applications has not been announced.",
-  "impact": "For a file prepared today, NOC 2021 remains the reference. If your occupation changes code, you will need to check your eligibility again when the time comes, because Express Entry requires skilled work experience in TEER 0 to 3. No result is guaranteed."
+  "impact": "For a file prepared today, NOC 2021 remains the reference. If your occupation changes code, you will need to check your eligibility again when the time comes, because Express Entry requires skilled work experience in TEER 0 to 3. No result is guaranteed.",
+  "vis": [
+   {
+    "alt": "Timeline: NOC 2026 published on December 4, 2026, NOC 2021 still in use, switch not before fall 2027; three examples of code and TEER category changes.",
+    "caption": "NOC 2021 remains the reference until the new version is applied."
+   }
+  ]
  },
  "express-entree-tirage-cec-9-decembre-2026": {
   "tag": "Express Entry",
   "title": "Express Entry: 6,000 invitations for the Canadian Experience Class on December 9, minimum CRS 550",
   "summary": "On December 9, 2026, IRCC invited 6,000 candidates in the Canadian Experience Class, with a minimum CRS score of 550. In case of a tie at 550, priority goes to profiles created before November 30, 2026 at 07:58:29 UTC.",
-  "impact": "This category is for people who already have work experience in Canada, so it does not directly concern a candidate living abroad. It shows that invitations continue after the provincial draw of December 7. An invitation is never a guarantee of permanent residence."
+  "impact": "This category is for people who already have work experience in Canada, so it does not directly concern a candidate living abroad. It shows that invitations continue after the provincial draw of December 7. An invitation is never a guarantee of permanent residence.",
+  "vis": [
+   {
+    "alt": "Table of the December 9, 2026 Express Entry draw figures: Canadian Experience Class, 6,000 invitations, minimum CRS 550.",
+    "caption": "Figures of the December 9, 2026 draw. No invitation is guaranteed."
+   }
+  ]
  },
  "delais-traitement-ircc-7-decembre-2026": {
   "tag": "Processing times",
   "title": "IRCC processing times on December 7, 2026: Canadian Experience 6 months, PSTQ 11 months, spouse outside Quebec 18 months",
   "summary": "According to IRCC's update of December 7, 2026: Canadian Experience Class 6 months, Federal Skilled Workers 9 months, provincial nominees through Express Entry 7 months, PSTQ 11 months and provincial nominees outside Express Entry 13 months (12 months on November 17). For sponsoring a spouse living outside Canada, the displayed time is 18 months outside Quebec (19 months before) and 34 months in Quebec.",
-  "impact": "These times are averages published by IRCC: they do not predict how long your application will take and are not a guarantee. Before setting dates (departure, school, work), check IRCC's official tool and have your situation reviewed by a professional."
+  "impact": "These times are averages published by IRCC: they do not predict how long your application will take and are not a guarantee. Before setting dates (departure, school, work), check IRCC's official tool and have your situation reviewed by a professional.",
+  "vis": [
+   {
+    "alt": "Bar chart of IRCC processing times on December 7, 2026, in months: Canadian Experience 6, Federal Skilled Workers 9, provincial nominees through Express Entry 7, PSTQ 11, provincial nominees outside Express Entry 13, spouse outside Canada outside Quebec 18, in Quebec 34.",
+    "caption": "Based on IRCC's processing times; check the official tool on canada.ca. Estimates, no processing time is guaranteed."
+   }
+  ]
  },
  "express-entree-tirage-pnp-7-decembre-2026": {
   "tag": "Express Entry",
   "title": "Express Entry: 717 invitations for provincial nominees on December 7",
   "summary": "On December 7, 2026, IRCC invited 717 candidates with a provincial nomination to apply for permanent residence, with a minimum CRS score of 688. The previous draw for this category, on November 23, sent 1,999 invitations with a minimum score of 673.",
-  "impact": "Only candidates already nominated by a province are concerned by this draw. The minimum score changes from one draw to the next and does not guarantee the outcome of the following ones. If you have an Express Entry profile, have your situation reviewed before relying on these figures."
+  "impact": "Only candidates already nominated by a province are concerned by this draw. The minimum score changes from one draw to the next and does not guarantee the outcome of the following ones. If you have an Express Entry profile, have your situation reviewed before relying on these figures.",
+  "vis": [
+   {
+    "alt": "Table comparing the last two Express Entry draws for provincial nominees: 1,999 invitations at 673 points on November 23, 2026 and 717 invitations at 688 points on December 7, 2026.",
+    "caption": "IRCC's official results for draws reserved for provincial nominees. The minimum score varies from one draw to the next and guarantees no result."
+   }
+  ]
  },
  "pstq-traitement-demandes-mars-avril-2026-25-novembre-2026": {
   "tag": "Quebec",
   "title": "PSTQ: Quebec says it is reviewing applications received in March and April 2026",
   "summary": "According to the official PSTQ page (information of November 25, 2026), Quebec's immigration ministry is reviewing permanent selection applications received in March and April 2026. The time is counted from receipt of the application, not from the invitation, and can be longer if the application is incomplete. The page gives no figure. Since May 13, 2026, the Ministry prioritizes applications from temporary foreign workers whose work permit has expired or is about to.",
-  "impact": "This describes the handling of applications already filed and does not predict the outcome of a file. Before sending an application, check that documents, evidence and translations are complete."
+  "impact": "This describes the handling of applications already filed and does not predict the outcome of a file. Before sending an application, check that documents, evidence and translations are complete.",
+  "vis": [
+   {
+    "alt": "Timeline: March and April 2026 applications under review, May 13, 2026 priority for temporary workers whose permit is about to expire, information updated on November 25, 2026.",
+    "caption": "Timeline based on the official PSTQ page. No figure for processing time is displayed there and no approval is guaranteed."
+   }
+  ]
  },
  "ontario-priorites-main-oeuvre-2972-invitations-1er-decembre-2026": {
   "tag": "Provinces",
   "title": "Ontario: 2,972 invitations on December 1 in the Human Capital Priorities stream",
   "summary": "The Ontario Immigrant Nominee Program (OINP) sent 2,972 invitations on December 1, 2026, in five Human Capital Priorities-type draws: 1,798 general (TEER 0 to 3, minimum score 97), 1,019 health (TEER 0 to 3, score 89), 96 for French speakers (TEER 0 to 3, score 92), 50 health (TEER 4 and 5, score 83) and 9 for French speakers (TEER 4 and 5, score 75). These draws targeted people already in Canada with a valid work or study permit.",
-  "impact": "These draws concern candidates who are already in Canada: they are not aimed at people living abroad. They are past draws and say nothing about the next ones; no invitation is guaranteed."
+  "impact": "These draws concern candidates who are already in Canada: they are not aimed at people living abroad. They are past draws and say nothing about the next ones; no invitation is guaranteed.",
+  "vis": [
+   {
+    "alt": "Chart: 2,972 Ontario invitations on December 1, 2026, 1,798 general, 1,019 health TEER 0 to 3, 96 French-speaking TEER 0 to 3, 50 health TEER 4 and 5, 9 French-speaking TEER 4 and 5, with minimum scores.",
+    "caption": "Figures for the December 1, 2026 draws. No invitation is guaranteed."
+   }
+  ]
  },
  "nouveau-brunswick-travailleurs-francophones-residence-12-mois-1er-decembre-2026": {
   "tag": "Provinces",
   "title": "New Brunswick: 12 months of residence now required for the Francophone Workers stream",
   "summary": "Official decision in force since December 1, 2026. In the New Brunswick Provincial Nominee Program's strategic initiative, the minimum residence in the province is now 12 months for the Francophone Workers stream and the Francophone Remote Workers stream, and 6 months for the Francophone Priorities stream (graduates only). The requirement was previously 6 months for Francophone Workers. People who have already received an invitation are not affected; an expression of interest filed without the required duration must be withdrawn, then submitted again once eligible.",
-  "impact": "These streams are for French speakers who already live in New Brunswick: you cannot apply directly from abroad. If your plan goes through this province, you first need a status there (work or study permit) and to live there long enough. No invitation is guaranteed."
+  "impact": "These streams are for French speakers who already live in New Brunswick: you cannot apply directly from abroad. If your plan goes through this province, you first need a status there (work or study permit) and to live there long enough. No invitation is guaranteed.",
+  "vis": [
+   {
+    "alt": "Chart: minimum residence in New Brunswick since December 1, 2026, 12 months for Francophone Workers, 12 months for Francophone Remote Workers, 6 months for Francophone Priorities (graduates).",
+    "caption": "Durations taken from New Brunswick's official notice. No invitation is guaranteed."
+   }
+  ]
  },
  "permis-etudes-plafond-2027-1er-decembre-2026": {
   "tag": "Study permit",
   "title": "Study permits 2027: application cap kept at 309,670, target of 403,000 permits",
   "summary": "Official IRCC announcement of December 1, 2026. The application cap for students who need a provincial or territorial attestation letter (PAL/TAL) stays at 309,670 for 2027, with provincial allocations identical to 2026 (Quebec: 93,069; Ontario: 104,780). IRCC aims for up to 403,000 study permits issued in 2027 (150,000 for new arrivals and 253,000 for extensions), compared with 408,000 in 2026. This target is separate from the application cap. Exempt from the PAL/TAL: master's and doctoral students at a public designated institution, kindergarten to grade 12 students, certain priority groups and extensions at the same institution and level.",
-  "impact": "A cap or a target says nothing about the outcome of a specific application. Before applying from abroad, check the requirements of the chosen institution and of Quebec (including the CAQ)."
+  "impact": "A cap or a target says nothing about the outcome of a specific application. Before applying from abroad, check the requirements of the chosen institution and of Quebec (including the CAQ).",
+  "vis": [
+   {
+    "alt": "Chart: target of 403,000 study permits in 2027 (150,000 new arrivals, 253,000 extensions) and cap of 309,670 PAL/TAL applications split by province, including 93,069 for Quebec.",
+    "caption": "Figures from IRCC's official notice of December 1, 2026. No approval is guaranteed."
+   }
+  ]
  },
  "frais-ircc-retablissement-statut-1er-decembre-2026": {
   "tag": "IRCC fees",
   "title": "Restoration of status: some IRCC fees increase on December 1, 2026",
   "summary": "Official decision, in force from December 1, 2026. According to IRCC, restoring visitor, worker or student status goes from $246.25 to $250.50 ($405.50 with the work permit, $400.50 with the study permit). The authorization to return to Canada goes from $492.50 to $501, and other fees related to inadmissibility also increase.",
-  "impact": "If you are in Canada and have lost your status, or need to resolve an admissibility issue, check the exact amount when you pay. Paying the fee does not guarantee that the application will be accepted."
+  "impact": "If you are in Canada and have lost your status, or need to resolve an admissibility issue, check the exact amount when you pay. Paying the fee does not guarantee that the application will be accepted.",
+  "vis": [
+   {
+    "alt": "Table comparing IRCC fees before and from December 1, 2026: restoration of status and authorization to return to Canada.",
+    "caption": "Amounts in Canadian dollars published by IRCC. Check the amount on the official website before paying."
+   }
+  ]
  },
  "residents-temporaires-prevision-5-5-pour-cent-fin-2027-26-novembre-2026": {
   "tag": "Temporary residents",
   "title": "Temporary residents: a share of 5.5% or less expected at the end of 2027, above the 5% target",
   "summary": "A forecast, not a new rule: on November 26, 2026, before the House of Commons immigration committee, the Minister of Immigration said temporary residents should represent 5.5% or less of the population at the end of 2027. The target of 5% or less remains. Non-permanent residents were 6.7% of the population on July 1, 2026, after a peak of 7.4% on October 1, 2024.",
-  "impact": "No admission rule changes with this statement. The government says it continues to aim for a lower temporary population. Arrivals below targets do not mean a file will be accepted more easily: each application is assessed individually."
+  "impact": "No admission rule changes with this statement. The government says it continues to aim for a lower temporary population. Arrivals below targets do not mean a file will be accepted more easily: each application is assessed individually.",
+  "vis": [
+   {
+    "alt": "Bar chart of the share of temporary residents in the population: 7.4% on October 1, 2024, 6.7% on July 1, 2026, 5.5% or less forecast for end of 2027, target of 5% or less.",
+    "caption": "The end-2027 bar is a forecast, which may change. It changes no admission rule."
+   }
+  ]
  },
  "express-entree-tirage-stim-26-novembre-2026": {
   "tag": "Express Entry",
   "title": "Express Entry: 600 invitations for STEM occupations on November 26",
   "summary": "IRCC invited 600 candidates in the science, technology, engineering and mathematics (STEM) category on November 26, 2026, with a minimum CRS score of 547. It is the first draw in this category since April 2024. It covers eleven occupations, including engineers, engineering technicians, cybersecurity specialists and insurance agents.",
-  "impact": "You need at least 12 months of experience in one of these occupations in the last three years, in Canada or abroad, and to be eligible for Express Entry. No invitation is guaranteed."
+  "impact": "You need at least 12 months of experience in one of these occupations in the last three years, in Canada or abroad, and to be eligible for Express Entry. No invitation is guaranteed.",
+  "vis": [
+   {
+    "alt": "STEM draw of November 26, 2026: 600 invitations, minimum CRS score of 547, required experience of 12 months in the last 3 years, and table of the eleven eligible occupations with their NOC code.",
+    "caption": "Draw figures and occupations eligible for the STEM category. No invitation is guaranteed."
+   }
+  ]
  },
  "parlement-motion-rejetee-plan-niveaux-2027-25-novembre-2026": {
   "tag": "Federal politics",
   "title": "Parliament: the motion against the 2027 immigration plan is defeated",
   "summary": "On November 25, 2026, the House of Commons defeated, 175 votes to 154, the Conservative motion asking to reject the 2027-2029 immigration plan. The plan therefore stays unchanged: a target of 380,000 permanent residents a year and a temporary measure to help up to 200,000 people already in Canada. The Minister of Immigration said the announced numbers are a maximum and not targets to be reached.",
-  "impact": "This vote changes no rule for an application prepared from abroad. The temporary measure is aimed at people already in Canada. A target is not a guarantee: each application is assessed individually."
+  "impact": "This vote changes no rule for an application prepared from abroad. The temporary measure is aimed at people already in Canada. A target is not a guarantee: each application is assessed individually.",
+  "vis": [
+   {
+    "alt": "Timeline: November 5, 2026, publication of the 2027–2029 plan; November 24, debate on the Conservative motion; November 25, motion defeated 175 votes to 154, the plan stays unchanged.",
+    "caption": "From the plan to the vote. The defeated motion changes no rule; levels are targets, not a guarantee for a file."
+   }
+  ]
  },
  "express-entree-tirage-francais-25-novembre-2026": {
   "tag": "Express Entry",
   "title": "Express Entry: 6,000 invitations for French-speaking candidates on November 25",
   "summary": "IRCC invited 6,000 French-speaking candidates on November 25, 2026, in the French-language proficiency category. The minimum CRS score fell to 401, from 407 at the October 27 draw (5,000 invitations): the threshold drops for the second time in a row, with a thousand more invitations.",
-  "impact": "If you speak French well, this category deserves a close look. One draw does not predict the next and no invitation is guaranteed: a personal assessment shows whether your profile fits."
+  "impact": "If you speak French well, this category deserves a close look. One draw does not predict the next and no invitation is guaranteed: a personal assessment shows whether your profile fits.",
+  "vis": [
+   {
+    "alt": "Bar chart: minimum CRS score of the last three French-language proficiency draws, 435 on October 16 (5,000 invitations), 407 on October 27 (5,000 invitations) and 401 on November 25 (6,000 invitations).",
+    "caption": "Minimum CRS scores of the last three French-language proficiency draws. No invitation is guaranteed."
+   }
+  ]
  },
  "parlement-motion-conservatrice-plan-niveaux-2027-24-novembre-2026": {
   "tag": "Federal politics",
   "title": "Parliament: a Conservative motion asks to reject the 2027 immigration plan",
   "summary": "The Conservative Party tabled a motion asking the House of Commons to reject the government's plan to increase permanent immigration in 2027. The debate took place on November 24; the motion is not binding. It is an opposition motion, not a decision: the official target remains 380,000 permanent residents in 2027.",
-  "impact": "Nothing changes today for an application filed from abroad. It shows that immigration levels remain a political subject, and rules can evolve. No result is guaranteed; a personal assessment shows which route fits your situation."
+  "impact": "Nothing changes today for an application filed from abroad. It shows that immigration levels remain a political subject, and rules can evolve. No result is guaranteed; a personal assessment shows which route fits your situation.",
+  "vis": [
+   {
+    "alt": "Comparison table: official target of 380,000 permanent residents in 2027, one-time measure of up to 200,000 people already in Canada, analyst estimate of up to 662,000.",
+    "caption": "IRCC's official targets and an analyst estimate; the estimate is not a forecast of arrivals."
+   }
+  ]
  },
  "entree-express-tirage-pnp-reprise-23-novembre-2026": {
   "tag": "Express Entry",
   "title": "Express Entry: draws resume on November 23 with 1,999 invitations (provincial nominees)",
   "summary": "On November 23, 2026, IRCC resumed Express Entry draws with a round for provincial nominees: 1,999 invitations, minimum CRS score of 673. It is the first draw since the CRS changes took effect on November 3. The new rules: a labour market integration factor gives up to 150 points for Canadian work experience OR an eligible job offer (not both), job offer points apply only to high-wage occupations, and an LMIA is no longer required. Scores of profiles already in the pool were recalculated automatically.",
-  "impact": "A past draw does not predict the next one, and this one targeted candidates already nominated by a province. If you have an Express Entry profile, check your score in your IRCC account. No invitation or result is guaranteed: a personal assessment shows which route fits your situation."
+  "impact": "A past draw does not predict the next one, and this one targeted candidates already nominated by a province. If you have an Express Entry profile, check your score in your IRCC account. No invitation or result is guaranteed: a personal assessment shows which route fits your situation.",
+  "vis": [
+   {
+    "alt": "Timeline: IRCC announces the CRS reform on October 16, 2026, entry into force on November 3 with score recalculation and a pause in invitations, then draws resume on November 23 with 1,999 invitations to provincial nominees and a minimum CRS score of 673.",
+    "caption": "From pause to resumption: timeline of the new CRS rules and the November 23, 2026 draw. No invitation is guaranteed."
+   }
+  ]
  },
  "quebec-peq-pas-de-deuxieme-periode-10-decembre-2026": {
   "tag": "Quebec",
   "title": "PEQ: no second intake period, Quebec announces",
   "summary": "Decision announced on December 10, 2026: there will be no second intake period for applications to the Quebec Experience Program (PEQ), after the one held from July 2 to October 31. Processing of the applications received is to be spread over several years, with priority given to regional needs. According to The Canadian Press, about 31,000 applications were registered, against 8,000 to 12,000 expected. Intentions, not yet adopted: 35,000 permanent admissions per year and half as many non-permanent residents by 2030. The 2027 Immigration Plan will be tabled on February 2, 2027.",
-  "impact": "If you were counting on the PEQ reopening for applications, do not build your plans on it. Compare the other possible routes, in Quebec (such as the Skilled Worker Selection Program, PSTQ) and federally (such as Express Entry), based on your profile. No selection or result is guaranteed."
+  "impact": "If you were counting on the PEQ reopening for applications, do not build your plans on it. Compare the other possible routes, in Quebec (such as the Skilled Worker Selection Program, PSTQ) and federally (such as Express Entry), based on your profile. No selection or result is guaranteed.",
+  "vis": [
+   {
+    "alt": "PEQ timeline: application reception from July 2 to October 31, 2026, announcement on December 10 that there will be no second period, tabling of the 2027 Immigration Plan planned for February 2, 2027.",
+    "caption": "Dates according to the Quebec government. Immigration targets are intentions, not yet adopted."
+   }
+  ]
  },
  "eimt-fin-jumelage-emploi-9-decembre-2026": {
   "tag": "Work permit",
   "title": "LMIA: Job Bank's Job Match service ended on December 9",
   "summary": "In force since December 9, 2026: the Job Match service is no longer offered on Job Bank and is no longer considered when Labour Market Impact Assessment (LMIA) applications are assessed. The other obligations remain. For the high-wage and low-wage streams, the employer must generally advertise the position on Job Bank and use at least 2 other recruitment methods, for at least 4 consecutive weeks (high-wage) or 8 consecutive weeks (low-wage) within the 3 months before applying. Applications received through Direct Apply must still be considered.",
-  "impact": "This change mainly affects employers: it removes one step, but it does not remove the LMIA or the duty to recruit. It does not guarantee a job offer, an LMIA or a work permit. If you are offered a job in Canada, check that it is real before you commit or pay anything."
+  "impact": "This change mainly affects employers: it removes one step, but it does not remove the LMIA or the duty to recruit. It does not guarantee a job offer, an LMIA or a work permit. If you are offered a job in Canada, check that it is real before you commit or pay anything.",
+  "vis": [
+   {
+    "alt": "Comparison table of recruitment requirements for an LMIA after the end of Job Matching: high-wage and low-wage streams.",
+    "caption": "General requirements according to Canada.ca as of December 9, 2026. Exceptions and requirements specific to certain streams or a province may apply."
+   }
+  ]
+ },
+ "express-entree-metiers-1er-octobre-2026": {
+  "tag": "Express Entry",
+  "title": "Express Entry: 3,500 invitations for skilled trades on October 1",
+  "summary": "The first draw of October 2026 invited 3,500 candidates in the skilled trades category, with a minimum CRS score of 476.",
+  "impact": "Category-based draws target specific profiles (trades, health care, science and technology, French, and so on). Checking which category you qualify for is part of assessing a file."
+ },
+ "residence-permanente-admissions-janvier-juillet-2026": {
+  "tag": "Statistics",
+  "title": "Permanent residence: fewer admissions in 2026, including for Moroccans",
+  "summary": "Canada granted 222,625 permanent residences from January to July 2026, compared with 246,580 a year earlier (down 9.7%). For Moroccan citizens: 3,145, compared with 4,285 (down 26.6%).",
+  "impact": "These figures describe a past period and do not predict the outcome of an individual file. Above all, they show how important it is to choose the right route and file a solid application."
+ },
+ "cour-federale-fausse-declaration-solde-bancaire-octobre-2026": {
+  "tag": "Court decisions",
+  "title": "Federal Court: the officer must warn you before doubting a document's authenticity",
+  "summary": "In two decisions issued on October 1, 2026, the Federal Court set aside a misrepresentation finding (a five-year inadmissibility) and a permit refusal based on a \"padded\" bank balance, because the applicants had not been able to respond to the officer's concerns.",
+  "impact": "Keep a record of where every large deposit in your accounts comes from, and answer any procedural fairness letter point by point. A decision that is set aside does not guarantee approval: the officer can make a new decision."
+ },
+ "entree-express-categories-2026-francais": {
+  "tag": "Reminder",
+  "title": "Express Entry 2026: French remains a priority category",
+  "summary": "The 2026 categories include French-language proficiency, health care, education, science and technology and trades, along with new categories (physicians, researchers, senior managers, transport, military). The minimum work experience for renewed categories goes from six to twelve months.",
+  "impact": "For a French-speaking candidate, French can be an asset, but each category has its own conditions: check them on IRCC's official website before making any decision."
+ },
+ "eimt-bas-salaire-six-regions-ajoutees-octobre-2026": {
+  "tag": "Work",
+  "title": "Low-wage LMIA: six regions added to the list of refusals to process",
+  "summary": "Since October 9, 2026, Employment and Social Development Canada refuses to process low-wage LMIAs (jobs paying under 120% of the provincial median wage) in 30 metropolitan regions where unemployment is 6% or higher. Six regions are added: Halifax, Fredericton, Kingston, St. Catharines-Niagara, Regina and Lethbridge; Kamloops and Chilliwack come off the list. This is a decision in force, with rates applied until January 7, 2027. Some sectors remain exempt, such as primary agriculture, construction, food processing and health care.",
+  "impact": "If you are aiming for a low-wage job in one of these cities, an offer backed by a low-wage LMIA cannot be processed while the measure applies. Better-paid jobs, exempt sectors and other regions are not covered. Every situation is different: have your file reviewed before deciding. No result is guaranteed."
+ },
+ "express-entree-candidats-des-provinces-13-octobre-2026": {
+  "tag": "Express Entry",
+  "title": "Express Entry: 752 invitations for provincial nominees on October 13",
+  "summary": "The October 13, 2026 draw (no. 448) invited 752 Provincial Nominee Program (PNP) candidates, with a minimum CRS score of 772. It is the first Express Entry draw since the skilled trades draw of October 1.",
+  "impact": "This type of draw only concerns candidates who already hold a provincial nomination, which adds points to the CRS score. It says nothing about the other categories. Every profile is different and no result is guaranteed."
+ },
+ "plan-des-niveaux-2027-2029-attendu-novembre-2026": {
+  "tag": "Federal politics",
+  "title": "2027–2029 Immigration Levels Plan: expected by November 1",
+  "summary": "The Minister must table the annual report with planned permanent residence admissions by November 1 at the latest, or within the next 30 sitting days if the House is not sitting. So far, no date or figure for the future plan has been announced: this is a legal deadline, not a decision. The current rules remain in force.",
+  "impact": "The plan will set the framework for the coming years for permanent and temporary residence. Until it is tabled, nothing changes for files in progress. It is better to avoid any forecast of numbers, and every file must be assessed individually."
+ },
+ "consultants-reglementes-nouveau-reglement-registre-public": {
+  "tag": "Consultants",
+  "title": "Immigration consultants: a federal regulation strengthens oversight",
+  "summary": "Announced by IRCC on May 6, 2026, the regulation strengthens complaint handling, sanctions and transparency at the College of Immigration and Citizenship Consultants (CICC). It was announced to take effect on July 15, 2026; the stricter public register requirements apply from April 2027, and the terms of the compensation fund remain to be specified.",
+  "impact": "Before paying a representative, check that they appear in the College's public register. This check does not guarantee any result for your file, but it reduces the risk of fraud."
+ },
+ "entree-express-projet-fusion-categories-federales": {
+  "tag": "Express Entry",
+  "title": "Express Entry: IRCC is studying the merger of three federal programs (proposal)",
+  "summary": "This is a proposal, not a decision in force. IRCC is consulting the public on a reform that would merge the Federal Skilled Worker Program, the Canadian Experience Class and the Federal Skilled Trades Program into a single category, and revise CRS points (Canadian experience, French, Canadian education, family factors). No effective date has been announced.",
+  "impact": "The current programs and the CRS still apply. This proposal could change the criteria in the future, but its final rules are not known: it is better not to plan a file on assumptions and to have your current situation assessed."
+ },
+ "express-entree-experience-canadienne-15-octobre-2026": {
+  "tag": "Express Entry",
+  "title": "Express Entry: 2,500 invitations for the Canadian Experience Class on October 15",
+  "summary": "The October 15, 2026 draw (no. 449) invited 2,500 Canadian Experience Class (CEC) candidates, with a minimum CRS score of 519. In case of a tie at the minimum score, candidates who had submitted their profile before September 21, 2026 at 7:00 p.m. (UTC) were invited.",
+  "impact": "This draw only concerns candidates eligible for the CEC, meaning those with skilled work experience in Canada. It says nothing about the other categories or about future draws. Every profile is different and no result is guaranteed."
+ },
+ "delais-traitement-ircc-octobre-2026": {
+  "tag": "Processing times",
+  "title": "IRCC processing times, October 2026: permanent residence and spousal sponsorship stable",
+  "summary": "According to IRCC's update of October 9, 2026, the displayed processing times are stable: Canadian Experience Class 6 months, Federal Skilled Workers 7 months, provincial nominees through Express Entry 7 months. For sponsoring a spouse living outside Canada (outside Quebec), the displayed time is 18 months. These are estimates published by IRCC, not decisions or guarantees.",
+  "impact": "These times are averages and vary with each file: they do not predict how long yours will take. Before planning anything (departure dates, work or school plans), check IRCC's official tool and have your situation reviewed by a professional."
+ },
+ "entree-express-points-salaire-eleve-fin-eimt-3-novembre-2026": {
+  "tag": "Express Entry",
+  "title": "Express Entry: points for high-wage occupations and the end of the LMIA for eligible offers",
+  "summary": "Official IRCC announcement of October 16, 2026, with entry into force planned for November 3, 2026 (so not yet in effect). A job offer in a high-wage occupation would give 50, 70 or 100 CRS points (depending on whether the occupation's median wage is at least 1.3, 1.5 or 2 times the Canadian median wage). Canadian work experience of at least 12 months in such an occupation would give 20, 40 or 70 points; the two routes are not added together. An LMIA would no longer be required for the offer to earn these points, nor for the Federal Skilled Worker Program and the Federal Skilled Trades Program, but the officer still checks that the offer is genuine. Profiles will be recalculated automatically, which may pause draws for up to two weeks.",
+  "impact": "If you have an Express Entry profile or a job offer, your score could change, but it depends on your occupation (the official list is published by IRCC) and your situation. Job offers must be updated in the profile before November 3. A higher score does not guarantee an invitation. Beware of fake job offers being sold: an offer must be real, and you must never invent LMIA data in a form. Have your file reviewed before any decision."
+ },
+ "express-entree-tirage-francais-16-octobre-2026": {
+  "tag": "Express Entry",
+  "title": "Express Entry: 5,000 invitations for French speakers, CRS cut-off at 435",
+  "summary": "Decision in force (draw completed). On October 16, 2026, a French-language proficiency draw invited 5,000 candidates, with a minimum CRS score of 435. It is the highest cut-off of the 2026 French draws, after a gap of nearly two months since the previous draw (August 19, cut-off of 382). The category requires at least NCLC 7 in all four French skills.",
+  "impact": "French remains an asset, but cut-offs change from one draw to the next and an invitation is never guaranteed. A good level of French can also add points in the other draws. Having your profile assessed before you file gives you a better understanding of your situation."
+ },
+ "travailleurs-etudes-six-mois-sans-permis-etudes": {
+  "tag": "Work permit",
+  "title": "Temporary workers: studies of 6 months or less without a study permit",
+  "summary": "Measure in force: according to IRCC, since September 4, 2026, holders of a valid work permit can take a program of up to 6 months without a study permit. The authorization lasts up to 6 months or until the work permit expires, whichever comes first. It does not apply if the permit expires during the studies.",
+  "impact": "This measure concerns people who already hold a valid work permit in Canada, not candidates applying from Morocco. Experience gained during full-time studies does not count toward the Canadian Experience Class or Express Entry experience points. Every situation is different: a personalized assessment is recommended."
+ },
+ "alberta-referendum-immigration-19-octobre-2026": {
+  "tag": "Canadian politics",
+  "title": "Alberta: the October 19 referendum favours restrictions for non-permanent residents",
+  "summary": "According to unofficial results (about 83% of polling stations counted), Albertans voted yes on all four immigration questions: more provincial control (55.3%), provincial programs reserved for citizens, permanent residents and Alberta-approved statuses (56.7%), 12 months of residence for non-permanent residents before accessing social support (58.3%) and health and education fees for them (57.3%). On the separation question, \"stay in Canada\" wins with about 75.5%. The referendum is non-binding, and official results are expected on October 29.",
+  "impact": "Decision not in force: the referendum changes no rule on its own, and permanent immigration (Express Entry, sponsorship, study and work permits) remains a federal responsibility. If the Alberta government follows up, temporary students and workers living in Alberta could see their access to certain provincial services and their costs change. If Alberta is part of your plan, it is useful to keep this in mind and follow official announcements."
+ },
+ "quebec-peq-fermeture-31-octobre-2026-promesses-pq": {
+  "tag": "Quebec",
+  "title": "Quebec: the first stream of the PEQ accepts applications until October 31, 2026",
+  "summary": "Decision in force: according to Quebec, the PEQ is reopened for two years (July 2, 2026 to July 2, 2028), but permanent selection applications are received from July 2 to October 31, 2026. It covers Quebec graduates and temporary workers with at least two years of experience in Quebec (NOC 0 to 3), conditions met as of November 19, 2025. Promises only: the Parti québécois, elected on October 5, proposes lowering permanent immigration to about 35,000 a year and halving temporary residents. No detailed rule has been published and the future of the PEQ is not settled.",
+  "impact": "If you are already in Quebec and meet the PEQ conditions, check the October 31 deadline right away with an official source. For candidates still in Morocco, these measures do not apply directly; federal options such as Express Entry remain worth studying. Every situation is different."
+ },
+ "express-entree-profession-salaire-eleve-definition-2026": {
+  "tag": "Express Entry",
+  "title": "Express Entry: what \"high-wage occupation\" means before November 3, 2026",
+  "summary": "Decision announced by IRCC on October 16, 2026, taking effect on November 3, 2026. According to IRCC, a high-wage occupation is one whose median wage is at least 1.3 times that of the whole Canadian workforce; the criterion applies to the occupation, not to the candidate's own pay. Candidates with eligible Canadian work experience or a qualifying job offer in such an occupation will receive extra points, and a labour market impact assessment (LMIA) will no longer be required for those points. Scores of existing profiles will be recalculated, with draws suspended during that time.",
+  "impact": "If you have an Express Entry profile, the occupation you practise or are aiming for could influence your score. Extra points do not guarantee an invitation to apply. Check your profile before November 3 and consult IRCC's official list; a personalized assessment shows whether these rules concern you."
+ },
+ "parrainage-fin-politique-famille-non-declaree-2026": {
+  "tag": "Sponsorship",
+  "title": "Family sponsorship: end of the policy for undeclared family members",
+  "summary": "Measure in force: according to IRCC, its public policy for undeclared family members ended on September 10, 2026. For certain profiles (for example resettled refugees, protected persons or people already sponsored in the family class), it allowed sponsoring a spouse, partner or dependent child who had not been declared or examined when the sponsor immigrated. IRCC continues to apply it to applications received between May 31, 2019 and September 10, 2026; the official page does not specify how applications received after that date are handled.",
+  "impact": "When you apply for permanent residence, declare all your family members (spouse, partner, dependent children), even if they will not come to Canada, so that you can sponsor them later. Declared relatives must pass the medical exam and security checks. Every situation is different: a personalized assessment is recommended before you file."
+ },
+ "entree-express-baremes-officiels-points-salaire-eleve-ircc": {
+  "tag": "Express Entry",
+  "title": "Express Entry: IRCC publishes the official point scales for high-wage occupations",
+  "summary": "Official IRCC decision, in force on November 3, 2026 (not yet applied). According to IRCC's page, a qualifying job offer in a high-wage occupation is worth 50, 70 or 100 points, and at least 12 months of Canadian experience in such an occupation is worth 20, 40 or 70 points, depending on whether the occupation's median wage is at least 1.3, 1.5 or 2 times the Canadian median wage. The two routes are not added together: the more favourable one is kept, and the labour market integration factor is capped at 150 points (140 with a spouse). The offer must be full-time and continue for at least one year after obtaining permanent residence, and a revoked offer is no longer eligible. An LMIA will no longer be required for these points; scores will be recalculated and draws suspended during that period, up to two weeks according to IRCC.",
+  "impact": "If you have an Express Entry profile, check before November 3 whether your occupation or job offer could be covered, and update your profile if needed. Extra points do not guarantee an invitation, which depends on the cut-off score of each draw. A job offer must be real: a personalized assessment of your file is recommended.",
+  "vis": [
+   {
+    "alt": "Bar chart: qualifying job offer 50, 70 or 100 points; Canadian experience of 12 months or more 20, 40 or 70 points, depending on the occupation's median wage (1.3, 1.5 or 2 times the Canadian median wage).",
+    "caption": "Points scale published by IRCC, in force on November 3, 2026. Points do not guarantee an invitation."
+   },
+   {
+    "alt": "Timeline: announcement on October 16, profile update before November 3, entry into force on November 3, then score recalculation and draws suspended for up to two weeks.",
+    "caption": "Timeline based on IRCC's October 16, 2026 releases. The date draws resume has not been announced."
+   }
+  ]
+ },
+ "express-entree-tirage-pnp-26-octobre-2026": {
+  "tag": "Express Entry",
+  "title": "Express Entry: 792 invitations for provincial nominees on October 26",
+  "summary": "The October 26, 2026 draw invited 792 candidates with a provincial nomination (PNP), with a minimum CRS score of 761. IRCC also announced, for November 3, 2026 (not yet in force), extra points for a job offer or experience in a high-wage occupation, without an LMIA; draws will be suspended for up to two weeks while scores are recalculated.",
+  "impact": "This draw only concerned candidates with a provincial nomination. The other categories have their own draws and their own scores."
+ },
+ "veille-resume-semaine-25-octobre-2026": {
+  "tag": "Weekly summary",
+  "title": "Canadian immigration: the week's essentials, ahead of November 3",
+  "summary": "The big news of the week: the Express Entry reform, taking effect on November 3, 2026. Extra points will be awarded for a job offer or Canadian experience in a high-wage occupation, without an LMIA; scores will be recalculated and draws suspended for up to two weeks. October's draws show minimum scores from 435 (French) to 772 (provincial nominees). In Quebec, the PEQ accepts applications until October 31; the lower thresholds promised by the Parti québécois remain, for now, a promise.",
+  "impact": "If you have an Express Entry profile, check it and update it before November 3. Extra points do not guarantee an invitation, and a job offer must be genuine. For an assessment of your situation, book an appointment.",
+  "vis": [
+   {
+    "alt": "Summary in four blocks: Express Entry reform on November 3, levels plan expected in November, October draws, PEQ and Parti québécois promises, with the dates of October 31, November 1 and November 3.",
+    "caption": "Summary of the October 25, 2026 watch. Only the Express Entry reform is an official decision; the rest is upcoming, already done or promised."
+   },
+   {
+    "alt": "Bar chart of minimum CRS scores in the October 2026 draws: skilled trades 476, provincial nominees 772, Canadian Experience 519, French proficiency 435.",
+    "caption": "Minimum scores and invitations for the October 2026 draws."
+   }
+  ]
+ },
+ "express-entree-tirage-francais-27-octobre-2026": {
+  "tag": "Express Entry",
+  "title": "Express Entry: 5,000 invitations for French-speaking candidates on October 27",
+  "summary": "On October 27, 2026, IRCC invited 5,000 candidates in the French-language proficiency category, with a minimum CRS score of 407. That is clearly lower than the other recent draws: 518 for the Canadian Experience Class (September 29), 476 for skilled trades (October 1) and 761 for provincial nominees (October 26). This category requires level 7 (NCLC/CLB) in French in all four skills, in addition to the conditions specific to each draw.",
+  "impact": "If you have French test results (TEF Canada or TCF Canada) at level 7 or higher, or are thinking of taking the test, this draw shows that French can make a real difference in Express Entry. A minimum score does not guarantee an invitation: every draw has its own conditions, and your profile must be complete and up to date. To find out whether your profile can benefit, call us or write to us on WhatsApp at +1 514 295 6635, or book an appointment."
+ },
+ "express-entree-tirage-transport-28-octobre-2026": {
+  "tag": "Express Entry",
+  "title": "Express Entry: 150 invitations for the Transport category on October 28",
+  "summary": "On October 28, 2026, IRCC invited 150 candidates in the Transport category, with a minimum CRS score of 477. It is the second Transport draw of 2026: the August one invited 300 candidates with a minimum score of 470. Candidates had to have created their profile before June 4, 2026 and show at least 12 months of full-time experience in an eligible transport occupation in the last three years (pilots, aircraft mechanics, truck and automobile mechanics, among others). This draw follows those for provincial nominees (October 26, CRS 761) and French proficiency (October 27, CRS 407).",
+  "impact": "This draw only concerns one specific category: if your occupation is not part of it, it is not meant for you, and a lower minimum score elsewhere does not make it \"easier\" for you. If you work in transport, check your experience over the last three years and whether your profile is eligible. An invitation does not guarantee permanent residence: the complete application must be filed within 60 days. To find out whether your profile fits a category, call us or write to us on WhatsApp at +1 514 295 6635, or book an appointment.",
+  "vis": [
+   {
+    "alt": "Three figures: 150 invitations, minimum CRS score of 477, profile created before June 4, 2026; and comparison with the August Transport draw: CRS 470 and 300 invitations in August, CRS 477 and 150 invitations on October 28.",
+    "caption": "October 28, 2026 Transport draw compared with the August one."
+   },
+   {
+    "alt": "Bar chart of minimum CRS scores in the October 26 to 28, 2026 draws: provincial nominees 761, French proficiency 407, Transport 477.",
+    "caption": "Minimum scores and invitations for the week's three draws."
+   }
+  ]
+ },
+ "ircc-statistiques-arrivees-temporaires-janvier-aout-2026": {
+  "tag": "Statistics",
+  "title": "IRCC: new arrivals of students and workers fell 63% from January to August 2026",
+  "summary": "Decision in force: none; these are official statistics. According to IRCC's page (data as of August 31, 2026, updated October 20), 195,335 new students and workers arrived from January to August 2026, 63% fewer than in the same period of 2024. Students: 65,240 (down 71%), against a 2026 target of 155,000. Workers: 130,095 (down 57%), against a target of 230,000. Former temporary residents account for 58% of the period's new permanent residents (153,005), compared with 48% in 2025 and 44% in 2024.",
+  "impact": "These figures describe the past and do not predict the outcome of an individual file. They show that fewer people arrive as students or workers than in 2024, and that permanent residence increasingly goes through prior Canadian experience. A study, work or residence project deserves careful preparation; every situation is different."
+ },
+ "ircc-penalites-representants-non-autorises-28-octobre-2026": {
+  "tag": "Consultants",
+  "title": "IRCC: new penalties target fraudulent or unauthorized representatives",
+  "summary": "Decision announced by IRCC on October 28, 2026: penalties apply from that date, namely $5,000 for paid advice or representation without authorization and $15,000 for knowingly providing false information or helping others to do so, with higher amounts for repeat offences (cap of $1.5 million). An online register of sanctioned people is planned for 2027. According to the release, the final regulations are to appear in the Canada Gazette, Part II, on November 4, 2026.",
+  "impact": "Before paying for help with your file, check that the person is authorized to represent you (a consultant listed in the College's register, a lawyer or a notary). This check does not guarantee any result for your application, but it reduces the risk of fraud. Every situation is different."
+ },
+ "quebec-peq-dernier-jour-31-octobre-2026-ce-qu-il-faut-savoir": {
+  "tag": "Quebec",
+  "title": "PEQ: last day to apply, and what happens next",
+  "summary": "Update of December 10, 2026: Quebec announced that there will be no second application period for the PEQ. The text below dates from October 31. Reception of Quebec Experience Program (PEQ) applications ends on October 31, 2026 at 11:59 p.m., Montréal time. Reactivated for two years (July 2, 2026 to July 2, 2028), with no cap on applications, it targets two profiles: Quebec graduates (bachelor's, master's, doctorate, technical college diploma or a vocational diploma of at least 1,800 hours) and temporary workers with at least 2 years of experience in Quebec in a TEER 0 to 3 job, conditions met as of November 19, 2025. The French required is level 7 oral and level 5 written. Meeting the criteria does not guarantee selection, and review times may be longer than usual because of the volume: Quebec received 12,364 applications in July and August (7,938 graduates and 4,426 workers), above the range of 8,000 to 12,000 announced in June. As of October 31, other reception periods remained possible; that is no longer the case for a second period. The PSTQ continues in parallel (declaration of interest, then invitation). On the promises side, the Parti québécois proposes about 35,000 permanent admissions a year, with no detailed rule published.",
+  "impact": "The PEQ is for people who have already studied or worked in Quebec. If you are still in Morocco, it replaces neither admission to an institution, nor the CAQ, nor the study permit; your journey starts with those steps, and other routes, such as Express Entry, can also be compared. Reception ended on October 31 and Quebec announced that there will be no second period: if you did not file an application, look at the other possible routes. This text is general information, with no promise of a result. To take stock of your situation, call us or write to us on WhatsApp at +1 514 295 6635, or book an appointment.",
+  "vis": [
+   {
+    "alt": "Three figures: end of PEQ application reception on October 31, 2026 at 11:59 p.m., two-year reopening from July 2, 2026 to July 2, 2028, oral French level 7 and written level 5; and the two profiles targeted: Quebec graduates and temporary workers.",
+    "caption": "The essentials of the PEQ before closing, according to quebec.ca (page updated October 29, 2026)."
+   },
+   {
+    "alt": "Bar chart of PEQ applications received in July and August 2026: Quebec graduates 7,938, temporary workers 4,426, total 12,364, compared with the forecast of 8,000 to 12,000 applications by October 31.",
+    "caption": "PEQ applications received in July and August 2026."
+   },
+   {
+    "alt": "Three columns: what is in force after October 31, what Quebec has indicated (PEQ until July 2, 2028, other periods possible, PSTQ in parallel) and promises only (Parti québécois, about 35,000 admissions a year).",
+    "caption": "Chart of October 31, before the December 10 announcement: there will be no second reception period. To be checked on quebec.ca."
+   }
+  ]
+ },
+ "entree-express-nouveaux-points-en-vigueur-3-novembre-2026": {
+  "tag": "Express Entry",
+  "title": "Express Entry: the new points are in force as of today, November 3, 2026",
+  "summary": "The new Express Entry points rules apply from November 3, 2026. A valid job offer in a high-wage occupation is worth 50, 70 or 100 points, and at least 12 months (1,560 hours) of Canadian experience in such an occupation is worth 20, 40 or 70 points, depending on whether the occupation's median wage is at least 1.3, 1.5 or 2 times the median wage. The two routes are not added together: IRCC keeps the more favourable one. The labour market integration factor is capped at 150 points (140 with a spouse). An LMIA is no longer required for the offer to earn points or eligibility, and it gives no extra points or priority; the offer must remain valid and IRCC checks its authenticity. Existing profiles are recalculated automatically, which can take up to two weeks: draws are suspended during the recalculation, then resume.",
+  "impact": "If you have an Express Entry profile, check that your job offer and Canadian experience appear correctly, and wait for the recalculation to finish before comparing your new score. A higher score does not guarantee an invitation, and the result depends on your occupation (NOC code) and your situation. In Morocco? A job offer must be real: never pay to get an offer. This text is general information, with no promise of a result. To take stock of your profile, call us or write to us on WhatsApp at +1 514 295 6635, or book an appointment.",
+  "vis": [
+   {
+    "alt": "Bar chart of maximum points by route: job offer 100 points; Canadian experience with a spouse 140 (70 + 70); without a spouse 150 (80 + 70).",
+    "caption": "Maximum points by route, according to IRCC (canada.ca)."
+   },
+   {
+    "alt": "Two-column table: what changes (job offer points, end of the LMIA requirement, experience points, recalculation) and what stays (authenticity of the offer, no guarantee of an invitation, eligibility for federal programs, LMIA still requested in the form).",
+    "caption": "What changes and what stays as of November 3, 2026, according to IRCC (canada.ca)."
+   },
+   {
+    "alt": "Timeline: announcement on October 16, profile update before November 3, entry into force on November 3, recalculation for up to 2 weeks with draws suspended.",
+    "caption": "The timeline to remember, based on IRCC's October 16, 2026 releases."
+   }
+  ]
+ },
+ "asfc-fraude-visas-visiteurs-accusations-valleyfield-22-octobre-2026": {
+  "tag": "News in brief",
+  "title": "Alleged visitor visa fraud: the CBSA charges five people in Quebec",
+  "summary": "News in brief, ongoing case: on October 22, 2026, the Canada Border Services Agency (CBSA) announced charges against five people in Valleyfield (Quebec) under the Immigration and Refugee Protection Act. According to the release, 243 temporary resident visa applications were allegedly filed for 209 Bangladeshi nationals, and the investigation focused on 79 applications. These are allegations: the charges still have to be tested in court, and no one has been found guilty.",
+  "impact": "What this means for you: visitor visa applications backed by forged documents or false statements can lead to serious consequences, for the applicant as well as for the person helping them. Only entrust your file to an authorized representative and never sign an application whose content you do not know. This news does not target Morocco and does not predict the outcome of any file."
+ },
+ "bc-pnp-tirages-octobre-2026": {
+  "tag": "Provinces",
+  "title": "British Columbia: Provincial Nominee Program draws in October 2026",
+  "summary": "According to the official WelcomeBC page, British Columbia held several draws in October 2026 for the Skills Immigration category. On October 29, the Innovate: High Economic Impact stream invited 524 people under the wage criterion ($49/hour and $99,000/year, NOC 0 to 3) and 248 others by points, with a minimum score of 131. On October 8: Care Health (82 invitations, minimum score 76), Care Childcare (86, score 99), Build Construction Trades (115, score 94) and Care Veterinary (fewer than 5, score 86). On October 15: Temporary Rural/Remote Health Support Initiative (16 invitations, score 54). For entrepreneur immigration, the October 20 draw invited 10 people (base stream, score 118) and fewer than 5 (regional stream). These are past draws: they say nothing about the next ones. The scores cannot be compared with those of Express Entry or other provinces.",
+  "impact": "What this means for you: British Columbia invites specific profiles depending on the stream (health care, early childhood, construction, high wages, entrepreneurs). An invitation requires being registered and eligible, and no result is guaranteed. Before acting, check the criteria of each stream on the official WelcomeBC website, or have your profile assessed with us.",
+  "vis": [
+   {
+    "alt": "Bar chart: British Columbia invitations in October 2026 by stream: Innovate High Economic Impact 772, Build construction 115, Care early childhood 86, Care health 82, temporary rural health 16, entrepreneurs base stream 10.",
+    "caption": "Invitations by stream according to the official WelcomeBC page. These are past draws; the scores cannot be compared with those of Express Entry."
+   }
+  ]
+ },
+ "plan-niveaux-immigration-2027-2029": {
+  "tag": "Immigration levels",
+  "title": "2027–2029 Immigration Levels Plan: Canada keeps 380,000 permanent residents a year",
+  "summary": "Official plan published by IRCC on November 5, 2026 (government targets, not guarantees). Each year from 2027 to 2029, Canada aims for 380,000 new permanent residents, over 64% of them in economic immigration, and 370,000 new temporary arrivals in 2027, namely 220,000 workers and 150,000 international students. These are the same targets as last year. Outside Quebec, the target for admissions of French-speaking permanent residents is 9.5% in 2027, 10.5% in 2028 and 12% in 2029. New: a time-limited measure in 2027 would allow up to 200,000 people already in Canada to move to permanent residence, in two streams of up to 100,000 each. The workers stream goes through provincial and territorial nominations. The humanitarian stream targets, among others, long-pending files, the Hong Kong and Ukraine pathways, and spouses and children of Canadians and permanent residents. IRCC has not yet specified the detailed criteria or dates.",
+  "impact": "What this means for you: the targets remain stable, which gives a general direction. If you are already in Canada (worker, family, humanitarian file), this measure could open a route, but nothing is confirmed until the criteria are published. The plan sets no quota by country and does not guarantee the outcome of any file. A personalized assessment of your profile remains the best way to know which route suits you.",
+  "vis": [
+   {
+    "alt": "Bar chart of IRCC's 2027 targets: 380,000 permanent residents, 220,000 temporary workers and 150,000 international students.",
+    "caption": "New arrival targets for 2027 according to the levels plan published by IRCC on November 5, 2026. These are objectives, not guarantees."
+   },
+   {
+    "alt": "Column chart of the target for French-speaking admissions outside Quebec: 9.5% in 2027, 10.5% in 2028 and 12% in 2029.",
+    "caption": "Targeted share of French-speaking permanent resident admissions outside Quebec, according to IRCC. A target does not guarantee the outcome of a file."
+   },
+   {
+    "alt": "Two streams of the 2027 time-limited measure: workers, up to 100,000 and their families, and humanitarian, up to 100,000, for up to 200,000 people already in Canada.",
+    "caption": "Time-limited measure announced by IRCC: criteria and dates not yet specified. Do not assume your eligibility."
+   }
+  ]
+ },
+ "ptet-eimt-bas-salaire-deux-ans-6-novembre-2026": {
+  "tag": "Work permit",
+  "title": "Low-wage LMIA: applications can now cover up to two years of employment",
+  "summary": "According to an Employment and Social Development Canada (ESDC) release of November 6, 2026, low-wage stream LMIA applications filed from that date can cover up to two years of employment, compared with one year before (measure in force). Early childhood educators are added to the exceptions to the rule of not processing applications in regions where unemployment is 6% or higher, such as health care, construction and food processing. A regional overhaul of the stream, with the cap on low-wage workers possibly going from 10% to 15% of the workforce in some communities, is only proposed for March 1, 2027 and depends on provinces and territories signing on: it is not a decision in force. The release does not mention the high-wage stream.",
+  "impact": "What this means for you: these measures are aimed first at employers. Two years is a maximum an employer can request, and ESDC reviews each application. They guarantee neither a job offer, nor an LMIA, nor a work permit. If you are offered a job in Canada, check that it is real and never pay to get an offer or an LMIA. A personalized assessment of your situation remains the best way to know which route suits you.",
+  "vis": [
+   {
+    "alt": "Bar chart of the maximum duration of employment that can be requested in a low-wage LMIA: 1 year before November 6, 2026, up to 2 years since.",
+    "caption": "Maximum duration that can be requested, according to ESDC's November 6, 2026 release. It is not a duration granted automatically."
+   },
+   {
+    "alt": "Two-column table: in force since November 6, 2026 (two years, early childhood educators added to the exceptions) and only proposed for March 1, 2027 (targeted regional access, subject to provinces and territories signing on).",
+    "caption": "What already applies and what remains a proposal, according to ESDC (canada.ca)."
+   },
+   {
+    "alt": "Bar chart of caps on low-wage workers: 10% current rule, 20% priority sectors, 15% proposed for March 1, 2027 (dotted bar).",
+    "caption": "Caps according to ESDC. The 15% cap is only proposed and depends on provinces and territories signing on."
+   }
+  ]
+ },
+ "mesure-transition-200000-residence-permanente-2027": {
+  "tag": "Permanent residence",
+  "title": "2027 transition measure: up to 200,000 people already in Canada could obtain permanent residence",
+  "summary": "In its November 5, 2026 release, IRCC announces a temporary measure for up to 200,000 people already in Canada, with admissions to be processed in 2027. It includes two cohorts: up to 100,000 workers, with their families, implemented with the provinces and territories, and up to 100,000 people on humanitarian grounds (including spouses and children of citizens or permanent residents already in Canada). This is an announced measure: the criteria, opening dates and procedures are not yet published, and it is not a new portal open to everyone.",
+  "impact": "What this means for you: this measure targets people who already live in Canada; it does not open a new direct route from Morocco. Since the criteria are not published, no one can say today who will be eligible, and it guarantees no result. To know which route suits your situation, a personalized assessment remains the best step."
+ },
+ "programme-communautes-rurales-permanent-9-novembre-2026": {
+  "tag": "Permanent residence",
+  "title": "Rural immigration: the pilot becomes a permanent program",
+  "summary": "On November 9, 2026, IRCC announced that the Rural Community Immigration Pilot becomes a permanent economic immigration program (official announcement). It keeps the pilot's model: a partnership with local economic development organizations, designated employers in priority sectors and 14 participating communities in six provinces. According to IRCC, more than 1,950 employers were designated from January 2025 to August 2026. The pilot closes on January 1, 2027: community recommendations dated December 31, 2026 or earlier must lead to an application before it expires. The criteria for other communities and the detailed rules of the permanent program will be communicated later.",
+  "impact": "What this means for you: this route targets skilled workers and international graduates who get an offer from a designated employer in a participating community and a recommendation from it. The published conditions concern the current pilot (for example 1 year of related experience, a language test, a diploma and sufficient funds) and may change for the permanent program. Nothing is guaranteed. Never pay to get a job offer or a recommendation. A personalized assessment shows whether this route suits your profile.",
+  "vis": [
+   {
+    "alt": "Bar chart of the rural program's 14 communities by province: Ontario 5, Manitoba 3, British Columbia 3, Nova Scotia 1, Saskatchewan 1, Alberta 1.",
+    "caption": "Participating communities by province, according to IRCC (canada.ca)."
+   },
+   {
+    "alt": "Two-column table: offer from a designated employer and community recommendation; then candidate profile (1 year of experience, language test, diploma, funds).",
+    "caption": "Conditions of the pilot, whose model the permanent program follows."
+   },
+   {
+    "alt": "Three dates: announcement on November 9, 2026, pilot deadline on December 31, 2026, pilot closing on January 1, 2027.",
+    "caption": "Dates to remember, according to IRCC's official pages."
+   }
+  ]
+ },
+ "ircc-repartition-places-rp-supplementaires-2027-10-novembre-2026": {
+  "tag": "Permanent residence",
+  "title": "IRCC details up to 100,000 additional permanent residence spaces for 2027",
+  "summary": "Measure announced by IRCC on November 10, 2026 (official decision). These spaces come on top of the 380,000 target and aim at people already in Canada who have already filed a permanent residence application: pathways for Hong Kong residents (32,000), Ukraine family reunification (18,800), spouses, common-law partners and dependent children of citizens and permanent residents (45,000) and humanitarian grounds (12,600). These figures add up to more than the \"up to 100,000\" announced, and the source does not explain the gap.",
+  "impact": "This measure concerns files already filed in Canada and does not change the rules for a sponsorship application filed from Morocco. No action is required from the people concerned. No result is guaranteed; an individual assessment remains necessary."
+ },
+ "residence-permanente-2027-380000-ou-662000-calcul-13-novembre-2026": {
+  "tag": "Immigration levels",
+  "title": "380,000 or 662,000 permanent residents in 2027: official or a calculation?",
+  "summary": "The official target of the 2027–2029 plan is 380,000 permanent residents a year (tabled on November 5, 2026). The figure of 662,000 for 2027 is not an official target: it is a potential total calculated by analysts, adding 380,000, up to 200,000 people already in Canada covered by a one-time measure and about 82,000 admissions tied to commitments announced in 2025. It is a maximum scenario: the 200,000 measure is announced as \"up to\", and IRCC has not confirmed this total.",
+  "impact": "What this means for you: the one-time measure targets people already in Canada and does not change the rules for an application filed from Morocco. The figure of 662,000 should not be read as an admissions target. Nothing is guaranteed; a personalized assessment shows which route suits your profile.",
+  "vis": [
+   {
+    "alt": "Stacked bar: 380,000 (official target), up to 200,000 (one-time measure, people already in Canada) and about 82,000 (2025 commitments), for a potential total of 662,000.",
+    "caption": "Potential 2027 total: a calculation by analysts, not an official target."
+   },
+   {
+    "alt": "Two-column table: what IRCC has announced (380,000 a year, one-time measure) and what is an analysts' calculation (662,000).",
+    "caption": "What IRCC has announced, and what analysts add up."
+   },
+   {
+    "alt": "Three profiles: people already in Canada, application filed from Morocco, any candidate.",
+    "caption": "What the 2027 measure changes, and what it does not change."
+   }
+  ]
+ },
+ "express-entree-points-salaire-eleve-en-vigueur-14-novembre-2026": {
+  "tag": "Express Entry",
+  "title": "Express Entry: the new points for high-wage occupations are in force",
+  "summary": "Since November 3, 2026, Express Entry awards extra points for a qualifying job offer in a high-wage occupation (50, 70 or 100 points) or for 12 months or more of Canadian experience in such an occupation (20, 40 or 70 points), depending on the wage level. The two routes are not added together: the more favourable one is kept. A labour market impact assessment (LMIA) is no longer required to earn the points linked to the job offer.",
+  "impact": "What this means for you: these points require Canadian work experience or a qualifying job offer; they do not directly change the situation of a candidate in Morocco with neither. Points do not guarantee an invitation, which depends on the minimum score of each draw. Nothing is guaranteed; a personalized assessment lets you check your profile and the route that suits it.",
+  "vis": [
+   {
+    "alt": "Two columns: qualifying job offer (50, 70 or 100 points) and 12 months or more of Canadian experience (20, 40 or 70 points) in a high-wage occupation.",
+    "caption": "The new points, in force since November 3, 2026. The two routes are not added together."
+   },
+   {
+    "alt": "Two columns: who is concerned by the new points (Canadian experience or a qualifying job offer) and the candidate in Morocco with neither.",
+    "caption": "Seen from Morocco: what the new points change, and what they do not change."
+   }
+  ]
+ },
+ "manitoba-employeur-accuse-paiements-travailleurs-etrangers-13-novembre-2026": {
+  "tag": "News in brief",
+  "title": "Manitoba: an employer accused of demanding up to $30,000 from foreign workers in exchange for a job",
+  "summary": "According to the RCMP, on November 13, 2026, a 48-year-old man, general manager of a company in the Dauphin region (Manitoba), was arrested on November 5 after an investigation opened in October 2025. He allegedly demanded cash payments of $10,000 to $30,000 from foreign workers in exchange for a job, asking them to hide these payments, including from immigration authorities. He faces three counts of misrepresentation in immigration applications and three counts of unauthorized employment of a foreign national. These charges have not been proven in court: the accused is presumed innocent. He was released on conditions and the investigation continues.",
+  "impact": "What this means for you: in Canada, an employer has no right to make you pay to get or keep a job. According to the Government of Canada, the worker only pays for their work permit, the medical exam and biometrics if required. If you are asked for money in exchange for a job offer, from Morocco or in Canada, it is a red flag: do not pay and check before committing. This text is general information, with no promise of a result."
+ },
+ "express-entree-recalcul-fin-deux-semaines-17-novembre-2026": {
+  "tag": "Express Entry",
+  "title": "Express Entry: score recalculation nears the end of the announced two weeks, resumption of draws not announced",
+  "summary": "The new Express Entry points rules have been in force since November 3, 2026. Existing profiles are being recalculated, which can take up to two weeks, and invitation rounds will resume once the recalculation is finished. No draw has taken place since October 29, and IRCC has not yet announced a date for the next one.",
+  "impact": "What this means for you: the pause does not change how a file is prepared. It remains useful to keep your profile up to date, check your language test results and gather your documents. The resumption of draws does not guarantee any invitation, and a personalized assessment shows which route matches your situation."
+ },
+ "ircc-dossiers-non-finalises-30-septembre-2026": {
+  "tag": "Statistics",
+  "title": "IRCC: about 1.5 million files not yet finalized on September 30, 2026",
+  "summary": "According to IRCC's \"Key numbers on Canadian immigration\" page, updated on November 17, 2026, applications not yet finalized on September 30, 2026 break down as follows (figures rounded to the nearest 5): visitor visas 298,060, work permits 24,970, study permits 24,910, permanent residence 707,405 (economic 250,010, family 168,855, protection 288,540) and citizenship 453,335. The total of the page's categories is 1,508,675 (down 35,180 from August).",
+  "impact": "\"Pending\" does not mean \"late\". These totals do not give the processing time of your file, which varies with the program, the completeness of the file and each person's situation. Processing times can be checked on canada.ca. A complete, consistent file from the day you apply remains the best preparation, and no result is guaranteed.",
+  "vis": [
+   {
+    "alt": "Bar chart of applications not yet finalized at IRCC on September 30, 2026: citizenship (grants) 322,650, visitor visas 298,060, PR protection 288,540, PR economic 250,010, PR family 168,855, citizenship (proof) 130,685, work permits 24,970, study permits 24,910.",
+    "caption": "Applications not yet finalized on September 30, 2026 (IRCC, rounded to the nearest 5, total 1,508,675). A snapshot, not a trend: \"not finalized\" does not mean \"late\"."
+   }
+  ]
+ },
+ "entree-express-chercheurs-professeurs-avis-18-novembre-2026": {
+  "tag": "Express Entry",
+  "title": "Express Entry: IRCC updates the rules for university professors and researchers",
+  "summary": "In a notice published on November 18, 2026, IRCC says it will recognize the Canadian work experience and job offers of university professors and lecturers (NOC 41200) paid by Canadian entities through scholarships, grants or stipends. This experience will be able to count toward the Canadian Experience Class and the Federal Skilled Worker Program and earn points in the Comprehensive Ranking System. Experience in NOC 41201 (teaching and research assistants) is no longer eligible for the researchers category. This is an official IRCC notice, not a promise; the notice does not specify a separate effective date.",
+  "impact": "The measure concerns specific profiles, mainly researchers and professors who already have Canadian experience funded by a scholarship or grant. It guarantees no invitation. If this is your case, updating your Express Entry profile and having your eligibility checked is part of assessing the file.",
+  "vis": [
+   {
+    "alt": "Diagram: the experience of university professors and lecturers (NOC 41200) paid through scholarships or grants will be able to count toward the Canadian Experience Class, the Federal Skilled Worker Program and Comprehensive Ranking System points; NOC 41201 is no longer eligible for the researchers category.",
+    "caption": "What IRCC's November 18, 2026 notice changes. No invitation is guaranteed; the notice does not specify a separate effective date."
+   }
+  ]
+ },
+ "job-bank-salaires-mediane-mise-a-jour-18-novembre-2026": {
+  "tag": "Work",
+  "title": "Job Bank: annual wage update, January 1, 2027 deadline for employers",
+  "summary": "The annual Job Bank wage update for fall 2026 took place on November 18, 2026. These median wages serve as the reference for the prevailing wage in LMIA applications: the employer must offer the higher of the median and the wage paid to its employees in the same position, and review that wage every year. Quebec uses its own tables (MIFI). This is an update in force, not a promise.",
+  "impact": "What this means for you: if you are aiming for a work permit with a job offer that requires an LMIA, the proposed wage must respect the prevailing wage for the position and the region, and the employer may adjust it. This update creates no new route and guarantees no result; have your offer checked as part of the assessment of your file.",
+  "vis": [
+   {
+    "alt": "Diagram: the prevailing wage of an LMIA-linked offer is the higher of the Job Bank median for the position and region and the wage already paid to employees in the same position.",
+    "caption": "How the prevailing wage is calculated after the November 18, 2026 update. No guarantee of result."
+   }
+  ]
+ },
+ "programme-rural-permanent-communautes-employeurs-professions-21-novembre-2026": {
+  "tag": "Permanent residence",
+  "title": "Permanent rural program: communities, designated employers and occupations, what to know",
+  "summary": "IRCC announced on November 9, 2026 that the rural community immigration program becomes permanent, with an opening planned for January 1, 2027. Here, in diagrams, is how it works: the journey, the 14 communities, everyone's role, the experience required and the checks to make before aiming for a job.",
+  "impact": "What this means for you: this route depends first on a job offer from a designated employer in a priority occupation of the community, then on the community's recommendation. Occupation lists, spots and filing periods change from one community to another: check them on each community's website before acting. Nothing is guaranteed, the final decision belongs to IRCC, and never pay to get an offer or a recommendation. A personalized assessment shows whether this program suits your profile.",
+  "vis": [
+   {
+    "alt": "Six steps: employer designation, training, job offer, recommendation request, community verification, permanent residence application to IRCC.",
+    "caption": "Rural program journey, based on IRCC's official pages (canada.ca). No result is guaranteed.",
+    "heading": "The journey, step by step",
+    "text": "The community first designates the employer, who completes mandatory training. The employer makes the job offer and itself requests the recommendation from the community, which checks the position, the offer and the candidate. With the recommendation certificate, the candidate submits their permanent residence application to IRCC, which decides."
+   },
+   {
+    "alt": "The 14 communities grouped by province: British Columbia 3, Alberta 1, Saskatchewan 1, Manitoba 3, Ontario 5, Nova Scotia 1.",
+    "caption": "Participating communities, according to IRCC (canada.ca).",
+    "heading": "The 14 communities, province by province",
+    "text": "Ontario (5): North Bay, Sudbury, Timmins, Sault Ste. Marie, Thunder Bay. British Columbia (3): West Kootenay, North Okanagan Shuswap, Peace Liard. Manitoba (3): Steinbach, Altona/Rhineland, Brandon. Alberta: Claresholm. Saskatchewan: Moose Jaw. Nova Scotia: Pictou County. For a new community, IRCC requires a population under 200,000 and a remoteness score of at least 0.20."
+   },
+   {
+    "alt": "Four columns: IRCC, the community, the designated employer and the candidate, with each one's role, and a reminder never to pay for an offer or a recommendation.",
+    "caption": "Roles in the rural program, according to IRCC (canada.ca).",
+    "heading": "Who does what, and designated recruiters",
+    "text": "IRCC receives the permanent residence application. The community designates employers, sets priority sectors and recommends the candidate. The designated employer completes the training, posts its positions and requests the recommendation. IRCC's pages mention no designated recruiter: only employers designated by a community can make an offer, and each community publishes its list on its own website. Never pay for a job offer or a recommendation."
+   },
+   {
+    "alt": "On the left, three ways to reach 1,560 hours. On the right, the match between the offered position's TEER level and the accepted experience levels.",
+    "caption": "Work experience, based on IRCC's page (canada.ca).",
+    "heading": "The work experience required",
+    "text": "IRCC asks for 1 year (1,560 hours) of paid experience related to the offer, gained in the last 3 years: 30 hours a week for 12 months, 15 hours a week for 24 months, or several jobs added together. Volunteering, unpaid internships and self-employment do not count. The level of the offered position (TEER) determines the accepted experience levels."
+   },
+   {
+    "alt": "On the left, four checks before aiming for a job. On the right, the conditions of the experience exemption for certain graduates.",
+    "caption": "Occupations and exemption, according to IRCC (canada.ca): always check the community's list.",
+    "heading": "Occupations and the exemption for certain graduates",
+    "text": "There is no national list of occupations: each community sets its priority sectors and can review them during the year. Before aiming for a position, check the NOC code of the offer, the employer list published by the community, the spots still open and the date of the list. A graduate of a public post-secondary institution in the community may be exempt from the experience if they earned their diploma (2 years or more) in the last 18 months and lived in the community for 16 of the last 24 months."
+   }
+  ]
+ },
+ "provinces-tirages-novembre-2026": {
+  "tag": "Provinces",
+  "title": "Provincial nominees: recent draws, from Alberta to British Columbia",
+  "summary": "Alberta invited 547 people in four draws from November 2 to 13, 2026 (minimum scores of 51 to 72), and British Columbia invited 153 early childhood candidates, 128 in construction and 103 in health care on November 13, then 12 entrepreneurs on the 17th. Elsewhere: Newfoundland and Labrador (54 invitations on November 16, 98 on the 19th), New Brunswick (198 on the 13th), Prince Edward Island (116 on the 20th), Manitoba (526 on the 5th) and the Northwest Territories (50 on the 18th). These are past draws: they say nothing about the next ones, and scores cannot be compared between provinces.",
+  "impact": "What this means for you: each province invites specific profiles depending on the stream, and an invitation requires being registered and eligible. No result is guaranteed: check the criteria on the province's website, or have your profile assessed with us.",
+  "vis": [
+   {
+    "alt": "Table of November 2026 provincial draws: Alberta 547 invitations, British Columbia 153, 128, 103 and 12, then Newfoundland and Labrador, New Brunswick, Prince Edward Island, Manitoba and the Northwest Territories.",
+    "caption": "Provincial draws of November 2026. No invitation is guaranteed."
+   }
+  ]
  }
 }
