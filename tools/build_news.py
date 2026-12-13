@@ -20,10 +20,28 @@ try:
     _ar = json.load(open(R + 'data/actualites_ar.json', encoding='utf-8'))
 except FileNotFoundError:
     _ar = {}
+def _dims(v, lang=None):
+    """Choisit l'image de la langue (<nom>-en.png / <nom>-ar.png si elle existe) et lit ses vraies dimensions."""
+    d = dict(v)
+    src = d['src']
+    if lang in ('en', 'ar') and src.lower().endswith('.png'):
+        cand = src[:-4] + '-' + lang + '.png'
+        if os.path.exists(R + cand.lstrip('/')):
+            src = cand
+    d['src'] = src
+    try:
+        from PIL import Image
+        with Image.open(R + src.lstrip('/')) as im:
+            d['width'], d['height'] = im.size
+    except Exception:
+        pass
+    return d
+for _x in items:
+    _x['visuels'] = [_dims(v) for v in _x.get('visuels', [])]
 def _vis(it, lang, vis):
     out = []
     for v, t in zip(it.get('visuels', []), vis or []):
-        d = dict(v)
+        d = _dims(v, lang)
         d['alt_' + lang] = t['alt']; d['caption_' + lang] = t['caption']
         if t.get('heading'):
             d['heading_' + lang] = t['heading']; d['text_' + lang] = t['text']
@@ -52,7 +70,7 @@ for _it in items:
     if _t:
         _m = dict(_it); _m.update(tag_en=_t['tag'], title_en=_t['title'], summary_en=_t['summary'], impact_en=_t['impact'], visuels=_vis(_it, 'en', _t.get('vis')))
         items_en.append(_m)
-OFFICIAL = ('canada.ca', 'gc.ca', 'alberta.ca', 'gov.bc.ca', 'welcomebc.ca', 'quebec.ca', 'college-ic.ca', 'atlcanada.com')
+OFFICIAL = ('canada.ca', 'gc.ca', 'alberta.ca', 'gov.bc.ca', 'welcomebc.ca', 'quebec.ca', 'college-ic.ca', 'atlcanada.com', 'gnb.ca', 'ontario.ca', 'ourcommons.ca')
 
 def fdate(iso, lang):
     d = date.fromisoformat(iso)
@@ -191,14 +209,13 @@ EN_LBL = {'/dossiers-en-attente-ircc/': 'Interactive chart of pending applicatio
           '/permis-etudes-canada-maroc/': 'Study permit', '/citoyennete-canadienne/': 'Canadian citizenship'}
 
 SRC_NAME = {'en': {'canada.ca': 'IRCC and Government of Canada (canada.ca)', 'gc.ca': 'Government of Canada (gc.ca)', 'alberta.ca': 'Government of Alberta (alberta.ca)', 'gov.bc.ca': 'Government of British Columbia (gov.bc.ca)',
-                    'welcomebc.ca': 'WelcomeBC (welcomebc.ca)', 'quebec.ca': 'Government of Quebec (quebec.ca)', 'college-ic.ca': 'College of Immigration and Citizenship Consultants (college-ic.ca)', 'atlcanada.com': 'ATL Canada'},
+                    'welcomebc.ca': 'WelcomeBC (welcomebc.ca)', 'quebec.ca': 'Government of Quebec (quebec.ca)', 'college-ic.ca': 'College of Immigration and Citizenship Consultants (college-ic.ca)', 'atlcanada.com': 'ATL Canada', 'gnb.ca': 'Government of New Brunswick (gnb.ca)', 'ontario.ca': 'Government of Ontario (ontario.ca)', 'ourcommons.ca': 'House of Commons of Canada (ourcommons.ca)'},
             'ar': {'canada.ca': 'IRCC وحكومة كندا (canada.ca)', 'gc.ca': 'حكومة كندا (gc.ca)', 'alberta.ca': 'حكومة ألبرتا (alberta.ca)', 'gov.bc.ca': 'حكومة كولومبيا البريطانية (gov.bc.ca)',
-                   'welcomebc.ca': 'WelcomeBC (welcomebc.ca)', 'quebec.ca': 'حكومة كيبيك (quebec.ca)', 'college-ic.ca': 'كلية مستشاري الهجرة والمواطنة (college-ic.ca)', 'atlcanada.com': 'ATL Canada'}}
+                   'welcomebc.ca': 'WelcomeBC (welcomebc.ca)', 'quebec.ca': 'حكومة كيبيك (quebec.ca)', 'college-ic.ca': 'كلية مستشاري الهجرة والمواطنة (college-ic.ca)', 'atlcanada.com': 'ATL Canada', 'gnb.ca': 'حكومة نيو برونزويك (gnb.ca)', 'ontario.ca': 'حكومة أونتاريو (ontario.ca)', 'ourcommons.ca': 'مجلس العموم الكندي (ourcommons.ca)'}}
 
 def article(it, p, lang):
     _s = it['sources']
-    if lang in ('ar', 'en'):
-        _s = [x for x in _s if any(d in x['url'] for d in OFFICIAL)]
+    _s = [x for x in _s if any(d in x['url'] for d in OFFICIAL)]
     if lang in ('ar', 'en'):
         _seen, _t2 = set(), []
         for x in _s:
@@ -223,7 +240,7 @@ def article(it, p, lang):
             f'<h2>{e(it["title_"+lang])}</h2><p>{e(it["summary_"+lang])}</p>{figs}'
             f'<div class="news-impact"><strong>{p["impact"]}</strong>{e(it["impact_"+lang])}</div>'
             f'{go}'
-            f'<p class="news-sources">{p["src"]}{'' if lang in ('en', 'ar') else ' '}: {srcs}</p></article>')
+            + (f'<p class="news-sources">{p["src"]}{'' if lang in ('en', 'ar') else ' '}: {srcs}</p>' if _s else '') + '</article>')
 
 for lang, p in T.items():
     L = {'ar': items_ar, 'en': items_en}.get(lang, items)
@@ -238,7 +255,7 @@ for lang, p in T.items():
             {"@type": "ListItem", "position": n + 1, "item": {"@type": "NewsArticle", "headline": it['title_'+lang], "datePublished": it['date'],
               "inLanguage": p['lang'], "url": f'{url}#{it["id"]}', "description": it['summary_'+lang],
               "author": {"@id": SITE + '/#organization'}, "publisher": {"@id": SITE + '/#organization'},
-              "citation": [s['url'] for s in it['sources']], "image": (SITE + it["visuels"][0]["src"]) if it.get("visuels") else OG}} for n, it in enumerate(L)]}]}
+              "citation": [s['url'] for s in it['sources'] if any(o in s['url'] for o in OFFICIAL)], "image": (SITE + it["visuels"][0]["src"]) if it.get("visuels") else OG}} for n, it in enumerate(L)]}]}
     nav = ''.join(f'<a href="{h}">{t}</a>' for h, t in p['nav'])
     fonts = 'https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&family=Cairo:wght@400;600;700&display=swap'
     page = f'''<!doctype html>

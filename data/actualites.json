@@ -8,8 +8,8 @@
     "impact_fr": "Les tirages par catégorie visent des profils précis (métiers, santé, sciences et technologies, français, etc.). Vérifier à quelle catégorie on est admissible fait partie de l'évaluation d'un dossier.",
     "sources": [
       {
-        "name": "ITCI Land (résumé des tirages d'octobre 2026)",
-        "url": "https://www.itciland.com/fa/draws/monthly/2026/10"
+        "name": "IRCC (canada.ca) : rondes d'invitations Entrée express",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html"
       }
     ]
   },
@@ -226,10 +226,6 @@
       {
         "name": "Poliwave : résultats non officiels du référendum de l'Alberta",
         "url": "https://www.poliwave.com/ca/ab/live/referendum-2026"
-      },
-      {
-        "name": "CBC : la première ministre Smith s'adresse à la province après la victoire projetée de l'option « rester »",
-        "url": "https://www.cbc.ca/news/canada/edmonton/livestory/alberta-referendum-results-live-updates-separatism-october-19-2026-9.7387777"
       },
       {
         "name": "Wikipédia : référendums de 2026 en Alberta (liste des questions)",
@@ -732,16 +728,12 @@
     "date": "2026-11-13",
     "tag_fr": "Niveaux d'immigration",
     "title_fr": "380 000 ou 662 000 résidents permanents en 2027 : officiel ou calcul ?",
-    "summary_fr": "La cible officielle du plan 2027-2029 est de 380 000 résidents permanents par an (décision déposée le 5 novembre 2026). Le chiffre de 662 000 pour 2027 n'est pas une cible officielle : c'est un total potentiel calculé par Radio-Canada (selon Immigrer.com) et par la banque RBC (selon HCAmag), qui additionne 380 000, jusqu'à 200 000 personnes déjà au Canada visées par une mesure ponctuelle et environ 82 000 admissions liées à des engagements annoncés en 2025. C'est un scénario maximal : la mesure de 200 000 est annoncée « jusqu'à », et IRCC n'a pas confirmé ce total dans les sources consultées.",
+    "summary_fr": "La cible officielle du plan 2027-2029 est de 380 000 résidents permanents par an (décision déposée le 5 novembre 2026). Le chiffre de 662 000 pour 2027 n'est pas une cible officielle : c'est un total potentiel calculé par des analystes, qui additionne 380 000, jusqu'à 200 000 personnes déjà au Canada visées par une mesure ponctuelle et environ 82 000 admissions liées à des engagements annoncés en 2025. C'est un scénario maximal : la mesure de 200 000 est annoncée « jusqu'à », et IRCC ne présente pas ce total comme une cible.",
     "impact_fr": "Ce que cela signifie pour vous : la mesure ponctuelle vise des personnes déjà au Canada et ne change pas les règles d'une demande déposée depuis le Maroc. Le chiffre de 662 000 ne doit pas être lu comme un objectif d'admissions. Rien n'est garanti ; une évaluation personnalisée permet de voir quelle voie convient à votre profil.",
     "sources": [
       {
-        "name": "Immigrer.com : Ottawa affiche 380 000 résidents permanents, mais le total pourrait atteindre 662 000 en 2027 (12 novembre 2026)",
-        "url": "https://www.immigrer.com/ottawa-affiche-380-000-residents-permanents-mais-le-total-pourrait-atteindre-662-000-en-2027/"
-      },
-      {
-        "name": "HCAmag : Ottawa could lift 2027 admissions past 600,000 (12 novembre 2026)",
-        "url": "https://www.hcamag.com/ca/specialization/recruitment/immigration-ottawa-could-lift-2027-admissions-past-600000/597173"
+        "name": "IRCC (canada.ca) : communiqué du 5 novembre 2026 sur le plan des niveaux",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/building-a-stronger-canada-through-a-well-managed-predictable-immigration-system.html"
       }
     ],
     "visuels": [
@@ -750,7 +742,7 @@
         "width": 1600,
         "height": 800,
         "alt_fr": "Barre empilée : 380 000 (cible officielle), jusqu'à 200 000 (mesure ponctuelle, personnes déjà au Canada) et environ 82 000 (engagements de 2025), pour un total potentiel de 662 000.",
-        "caption_fr": "Total potentiel de 2027 : un calcul de Radio-Canada et de RBC, pas une cible officielle."
+        "caption_fr": "Total potentiel de 2027 : un calcul d'analystes, pas une cible officielle."
       },
       {
         "src": "/assets/actu/residence-permanente-2027-officiel-ou-calcul-13-novembre-2026.png",
@@ -803,13 +795,9 @@
     "date": "2026-11-16",
     "tag_fr": "Fait divers",
     "title_fr": "Manitoba : un employeur accusé d'avoir exigé jusqu'à 30 000 $ de travailleurs étrangers en échange d'un emploi",
-    "summary_fr": "Selon la GRC, citée par CTV News et CBC le 13 novembre 2026, un homme de 48 ans, directeur général d'une entreprise de la région de Dauphin (Manitoba), a été arrêté le 5 novembre après une enquête ouverte en octobre 2025. Il aurait exigé de travailleurs étrangers des paiements en espèces de 10 000 $ à 30 000 $ en échange d'un emploi, en leur demandant de cacher ces paiements, y compris aux autorités de l'immigration. Il fait face à trois chefs de fausses déclarations dans des demandes d'immigration et à trois chefs d'emploi non autorisé d'un étranger. Ces accusations n'ont pas été prouvées devant un tribunal : l'accusé est présumé innocent. Il a été remis en liberté sous conditions et l'enquête se poursuit.",
+    "summary_fr": "Selon la GRC (Gendarmerie royale du Canada), le 13 novembre 2026, un homme de 48 ans, directeur général d'une entreprise de la région de Dauphin (Manitoba), a été arrêté le 5 novembre après une enquête ouverte en octobre 2025. Il aurait exigé de travailleurs étrangers des paiements en espèces de 10 000 $ à 30 000 $ en échange d'un emploi, en leur demandant de cacher ces paiements, y compris aux autorités de l'immigration. Il fait face à trois chefs de fausses déclarations dans des demandes d'immigration et à trois chefs d'emploi non autorisé d'un étranger. Ces accusations n'ont pas été prouvées devant un tribunal : l'accusé est présumé innocent. Il a été remis en liberté sous conditions et l'enquête se poursuit.",
     "impact_fr": "Ce que cela signifie pour vous : au Canada, un employeur n'a pas le droit de vous faire payer pour obtenir ou garder un emploi. Selon le gouvernement du Canada, le travailleur ne paie que son permis de travail, l'examen médical et la biométrie si elle est exigée. Si l'on vous demande de l'argent contre une offre d'emploi, depuis le Maroc ou au Canada, c'est un signal d'alarme : ne payez pas et vérifiez avant de vous engager. Ce texte est une information générale, sans promesse de résultat.",
     "sources": [
-      {
-        "name": "CBC (repris par Yahoo Actualités Canada), 13 novembre 2026",
-        "url": "https://ca.news.yahoo.com/manitoban-charged-allegedly-forcing-foreign-154938013.html"
-      },
       {
         "name": "Gouvernement du Canada, droits des travailleurs étrangers temporaires",
         "url": "https://www.canada.ca/en/employment-social-development/services/foreign-workers/protected-rights.html"
@@ -1035,7 +1023,7 @@
     "date": "2026-11-25",
     "tag_fr": "Politique fédérale",
     "title_fr": "Parlement : une motion conservatrice demande de rejeter le plan d'immigration 2027",
-    "summary_fr": "Le Parti conservateur a déposé une motion demandant à la Chambre des communes de rejeter le plan du gouvernement d'augmenter l'immigration permanente en 2027. Le débat a eu lieu le 24 novembre; la motion n'est pas contraignante. Il s'agit d'une motion de l'opposition, pas d'une décision : la cible officielle reste de 380 000 résidents permanents en 2027. Le chiffre de 662 000 est une estimation de RBC Economics qui inclut des mesures ponctuelles, pas une prévision de nouvelles arrivées.",
+    "summary_fr": "Le Parti conservateur a déposé une motion demandant à la Chambre des communes de rejeter le plan du gouvernement d'augmenter l'immigration permanente en 2027. Le débat a eu lieu le 24 novembre; la motion n'est pas contraignante. Il s'agit d'une motion de l'opposition, pas d'une décision : la cible officielle reste de 380 000 résidents permanents en 2027. Le chiffre de 662 000 est une estimation d'analystes qui inclut des mesures ponctuelles, pas une prévision de nouvelles arrivées.",
     "impact_fr": "Ce que cela signifie pour vous : rien ne change aujourd'hui pour une demande déposée depuis le Maroc. Cela montre que les niveaux d'immigration restent un sujet politique, et les règles peuvent évoluer. Aucun résultat n'est garanti ; une évaluation personnalisée permet de voir quelle voie correspond à votre situation.",
     "sources": [
       {
@@ -1048,8 +1036,8 @@
         "src": "/assets/actu/parlement-motion-conservatrice-plan-niveaux-2027-24-novembre-2026.png",
         "width": 1600,
         "height": 800,
-        "alt_fr": "Tableau comparatif : cible officielle de 380 000 résidents permanents en 2027, mesure ponctuelle jusqu'à 200 000 personnes déjà au Canada, estimation de RBC Economics jusqu'à 662 000",
-        "caption_fr": "Cibles officielles d'IRCC et estimation de RBC Economics ; l'estimation n'est pas une prévision d'arrivées."
+        "alt_fr": "Tableau comparatif : cible officielle de 380 000 résidents permanents en 2027, mesure ponctuelle jusqu'à 200 000 personnes déjà au Canada, estimation d'analystes jusqu'à 662 000",
+        "caption_fr": "Cibles officielles d'IRCC et estimation d'analystes ; l'estimation n'est pas une prévision d'arrivées."
       }
     ]
   },
@@ -1141,14 +1129,6 @@
       {
         "name": "IRCC (canada.ca) : niveaux d'immigration 2027-2029",
         "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels.html"
-      },
-      {
-        "name": "La Presse Canadienne (Noovo Info) : résidents temporaires, objectif 2027",
-        "url": "https://www.noovo.info/nouvelles/politique/article/le-nombre-de-residents-temporaires-devrait-depasser-lobjectif-fixe-pour-2027/"
-      },
-      {
-        "name": "La Presse Canadienne (Medicine Hat News) : témoignage de la ministre",
-        "url": "https://medicinehatnews.com/news/national-news/2026/11/26/temporary-resident-population-could-exceed-5-target-at-end-of-2027-diab/"
       }
     ],
     "visuels": [
@@ -1216,16 +1196,12 @@
     "date": "2026-12-04",
     "tag_fr": "Provinces",
     "title_fr": "Nouveau-Brunswick : 12 mois de résidence exigés pour le volet Travailleurs francophones",
-    "summary_fr": "Décision officielle en vigueur depuis le 1er décembre 2026. Dans l'initiative stratégique du Programme des candidats du Nouveau-Brunswick, la résidence minimale dans la province est maintenant de 12 mois pour le volet Travailleurs francophones et pour le volet Francophones travaillant à distance, et de 6 mois pour le volet Priorités francophones (diplômés seulement). Selon la presse spécialisée, l'exigence était auparavant de 6 mois pour les Travailleurs francophones. Les personnes qui ont déjà reçu une invitation ne sont pas touchées ; une déclaration d'intérêt déposée sans la durée requise doit être retirée, puis soumise de nouveau une fois admissible.",
+    "summary_fr": "Décision officielle en vigueur depuis le 1er décembre 2026. Dans l'initiative stratégique du Programme des candidats du Nouveau-Brunswick, la résidence minimale dans la province est maintenant de 12 mois pour le volet Travailleurs francophones et pour le volet Francophones travaillant à distance, et de 6 mois pour le volet Priorités francophones (diplômés seulement). Les personnes qui ont déjà reçu une invitation ne sont pas touchées ; une déclaration d'intérêt déposée sans la durée requise doit être retirée, puis soumise de nouveau une fois admissible.",
     "impact_fr": "Ces volets visent des francophones qui vivent déjà au Nouveau-Brunswick : on ne peut pas y postuler directement depuis le Maroc. Si votre projet passe par cette province, il faut d'abord y obtenir un statut (permis de travail ou d'études) et y résider assez longtemps. Aucune invitation n'est garantie.",
     "sources": [
       {
         "name": "Gouvernement du Nouveau-Brunswick, avis importants (gnb.ca, en anglais)",
         "url": "https://www.gnb.ca/en/topic/family-home-community/immigration/important-notices.html"
-      },
-      {
-        "name": "CIC News, 2 décembre 2026 (en anglais)",
-        "url": "https://www.cicnews.com/2026/12/new-brunswick-immigration-doubles-residency-requirement-for-francophone-workers-pathway-1283109.html"
       }
     ],
     "visuels": [
@@ -1234,7 +1210,7 @@
         "width": 1600,
         "height": 800,
         "alt_fr": "Graphique : résidence minimale au Nouveau-Brunswick depuis le 1er décembre 2026, 12 mois pour les Travailleurs francophones, 12 mois pour les Francophones travaillant à distance, 6 mois pour les Priorités francophones (diplômés).",
-        "caption_fr": "Durées tirées de l'avis officiel du Nouveau-Brunswick. L'ancienne durée de 6 mois vient de la presse. Aucune invitation n'est garantie."
+        "caption_fr": "Durées tirées de l'avis officiel du Nouveau-Brunswick. Aucune invitation n'est garantie."
       }
     ]
   },
@@ -1243,12 +1219,12 @@
     "date": "2026-12-04",
     "tag_fr": "Provinces",
     "title_fr": "Ontario : 2 972 invitations le 1er décembre dans le volet Priorités de main-d'œuvre",
-    "summary_fr": "Selon la presse spécialisée, le Programme ontarien des candidats à l'immigration (OINP) a envoyé 2 972 invitations le 1er décembre 2026, en cinq tirages du volet Priorités de main-d'œuvre : 1 798 en général (TEER 0 à 3, score minimal 97), 1 019 en santé (TEER 0 à 3, score 89), 96 pour les francophones (TEER 0 à 3, score 92), 50 en santé (TEER 4 et 5, score 83) et 9 pour les francophones (TEER 4 et 5, score 75). Ces tirages visaient des personnes déjà au Canada avec un permis de travail ou d'études valide. Ces chiffres n'apparaissent pas encore sur le site officiel de l'Ontario.",
+    "summary_fr": "Le Programme ontarien des candidats à l'immigration (OINP) a envoyé 2 972 invitations le 1er décembre 2026, en cinq tirages du volet Priorités de main-d'œuvre : 1 798 en général (TEER 0 à 3, score minimal 97), 1 019 en santé (TEER 0 à 3, score 89), 96 pour les francophones (TEER 0 à 3, score 92), 50 en santé (TEER 4 et 5, score 83) et 9 pour les francophones (TEER 4 et 5, score 75). Ces tirages visaient des personnes déjà au Canada avec un permis de travail ou d'études valide.",
     "impact_fr": "Ces tirages concernent des candidats qui sont déjà au Canada : ils ne s'adressent pas aux personnes qui vivent au Maroc. Ce sont des tirages passés, qui ne disent rien des prochains ; aucune invitation n'est garantie.",
     "sources": [
       {
-        "name": "Immigration News Canada, 3 décembre 2026 (en anglais)",
-        "url": "https://immigrationnewscanada.ca/new-ontario-oinp-draws-december-2026/"
+        "name": "Gouvernement de l'Ontario (ontario.ca) : mises à jour 2026 du Programme ontarien des candidats à l'immigration",
+        "url": "https://www.ontario.ca/page/2026-ontario-immigrant-nominee-program-updates"
       }
     ],
     "visuels": [
@@ -1257,7 +1233,7 @@
         "width": 1600,
         "height": 800,
         "alt_fr": "Graphique : 2 972 invitations de l'Ontario le 1er décembre 2026, 1 798 général, 1 019 santé TEER 0 à 3, 96 francophones TEER 0 à 3, 50 santé TEER 4 et 5, 9 francophones TEER 4 et 5, avec les scores minimaux.",
-        "caption_fr": "Chiffres de presse, non encore confirmés sur le site officiel de l'Ontario. Aucune invitation n'est garantie."
+        "caption_fr": "Source : page officielle de l'Ontario (mises à jour 2026 du programme OINP). Aucune invitation n'est garantie."
       }
     ]
   },
@@ -1295,10 +1271,6 @@
       {
         "name": "IRCC – Rondes d'invitations Entrée express",
         "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html"
-      },
-      {
-        "name": "CIC News – 717 candidats des provinces invités",
-        "url": "https://www.cicnews.com/2026/12/ircc-invites-717-provincial-nominees-to-apply-for-canadian-permanent-residence-1282938.html"
       }
     ],
     "visuels": [
@@ -1316,16 +1288,12 @@
     "date": "2026-12-09",
     "tag_fr": "Délais de traitement",
     "title_fr": "Délais IRCC au 7 décembre 2026 : Expérience canadienne 6 mois, PSTQ 11 mois, conjoint hors Québec 18 mois",
-    "summary_fr": "Selon la mise à jour des délais d'IRCC au 7 décembre 2026, rapportée par CIC News : Expérience canadienne 6 mois, Travailleurs qualifiés (fédéral) 9 mois, candidats des provinces via Entrée express 7 mois, PSTQ 11 mois et candidats des provinces hors Entrée express 13 mois (12 mois au 17 novembre). Pour le parrainage d'un conjoint situé hors du Canada, le délai affiché est de 18 mois hors Québec (19 mois avant) et de 34 mois au Québec. Ces chiffres de presse sont des estimations, à recouper avec l'outil officiel de canada.ca.",
+    "summary_fr": "Selon la mise à jour des délais d'IRCC au 7 décembre 2026 : Expérience canadienne 6 mois, Travailleurs qualifiés (fédéral) 9 mois, candidats des provinces via Entrée express 7 mois, PSTQ 11 mois et candidats des provinces hors Entrée express 13 mois (12 mois au 17 novembre). Pour le parrainage d'un conjoint situé hors du Canada, le délai affiché est de 18 mois hors Québec (19 mois avant) et de 34 mois au Québec. Ce sont des estimations affichées par IRCC, pas des décisions ni des garanties.",
     "impact_fr": "Ces délais sont des moyennes publiées par IRCC : ils ne prédisent pas la durée de votre dossier et ne constituent aucune garantie. Avant de fixer des dates (départ, école, travail), consultez l'outil officiel et faites vérifier votre situation par un professionnel.",
     "sources": [
       {
         "name": "IRCC (canada.ca) : vérifier les délais de traitement",
         "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html"
-      },
-      {
-        "name": "CIC News : mise à jour des délais de résidence permanente et de citoyenneté (8 déc. 2026)",
-        "url": "https://www.cicnews.com/2026/12/canada-updates-permanent-residence-and-citizenship-processing-times-1283343.html"
       }
     ],
     "visuels": [
@@ -1334,7 +1302,7 @@
         "width": 1600,
         "height": 800,
         "alt_fr": "Diagramme en barres des délais de traitement IRCC au 7 décembre 2026, en mois : Expérience canadienne 6, Travailleurs qualifiés fédéral 9, candidats des provinces via Entrée express 7, PSTQ 11, candidats des provinces hors Entrée express 13, conjoint hors Canada hors Québec 18, au Québec 34.",
-        "caption_fr": "Chiffres rapportés par CIC News d'après IRCC, à recouper avec l'outil officiel de canada.ca. Estimations, aucun délai garanti."
+        "caption_fr": "Délais affichés par IRCC au 7 décembre 2026. Estimations, aucun délai garanti."
       }
     ]
   },
@@ -1343,16 +1311,12 @@
     "date": "2026-12-09",
     "tag_fr": "Entrée express",
     "title_fr": "Entrée express : 6 000 invitations pour l'Expérience canadienne le 9 décembre, CRS minimum 550",
-    "summary_fr": "Décision en vigueur : le 9 décembre 2026, IRCC a invité 6 000 candidats de la catégorie Expérience canadienne, avec un score CRS minimum de 550. En cas d'égalité à 550, la priorité va aux profils créés avant le 30 novembre 2026 à 07:58:29 (UTC). Ces chiffres viennent de la presse spécialisée ; ils n'ont pas encore été confirmés sur la page officielle d'IRCC.",
+    "summary_fr": "Décision en vigueur : le 9 décembre 2026, IRCC a invité 6 000 candidats de la catégorie Expérience canadienne, avec un score CRS minimum de 550. En cas d'égalité à 550, la priorité va aux profils créés avant le 30 novembre 2026 à 07:58:29 (UTC).",
     "impact_fr": "Cette catégorie s'adresse aux personnes qui ont déjà une expérience de travail au Canada ; elle ne concerne donc pas directement un candidat qui vit au Maroc. Elle montre que les invitations se poursuivent après le tirage des provinces du 7 décembre. Une invitation n'est jamais une garantie de résidence permanente.",
     "sources": [
       {
-        "name": "CIC News : 6 000 invitations pour l'Expérience canadienne",
-        "url": "https://www.cicnews.com/2026/12/ircc-invites-6000-canadian-experience-class-candidates-to-apply-for-permanent-residence-1283291.html"
-      },
-      {
-        "name": "Immigration News Canada : tirage du 9 décembre",
-        "url": "https://immigrationnewscanada.ca/express-entry-draw-december-9-2026/"
+        "name": "IRCC (canada.ca) : rondes d'invitations Entrée express",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html"
       }
     ],
     "visuels": [
@@ -1361,7 +1325,7 @@
         "width": 1600,
         "height": 800,
         "alt_fr": "Tableau des chiffres du tirage Entrée express du 9 décembre 2026 : catégorie Expérience canadienne, 6 000 invitations, CRS minimum 550",
-        "caption_fr": "Chiffres rapportés par la presse spécialisée, à confirmer sur la page officielle d'IRCC."
+        "caption_fr": "Résultat du tirage d'Entrée express du 9 décembre 2026 (IRCC). Aucune invitation n'est garantie."
       }
     ]
   },
@@ -1397,16 +1361,12 @@
     "date": "2026-12-10",
     "tag_fr": "Québec",
     "title_fr": "PEQ : pas de deuxième période de réception, annonce Québec",
-    "summary_fr": "Décision annoncée le 10 décembre 2026 : il n'y aura pas de deuxième période de réception des demandes au Programme de l'expérience québécoise (PEQ), après celle du 2 juillet au 31 octobre. Le traitement des demandes reçues doit être échelonné sur plusieurs années, avec une priorité aux besoins des régions. Selon La Presse Canadienne, environ 31 000 demandes ont été enregistrées, contre 8 000 à 12 000 attendues. Intentions, pas encore adoptées : 35 000 admissions permanentes par an et moitié moins de résidents non permanents d'ici 2030. Le Plan d'immigration 2027 sera déposé le 2 février 2027.",
+    "summary_fr": "Décision annoncée le 10 décembre 2026 : il n'y aura pas de deuxième période de réception des demandes au Programme de l'expérience québécoise (PEQ), après celle du 2 juillet au 31 octobre. Le traitement des demandes reçues doit être échelonné sur plusieurs années, avec une priorité aux besoins des régions. Plus de 12 000 demandes ont été reçues en juillet et août seulement, contre 8 000 à 12 000 attendues pour toute la période. Intentions, pas encore adoptées : 35 000 admissions permanentes par an et moitié moins de résidents non permanents d'ici 2030. Le Plan d'immigration 2027 sera déposé le 2 février 2027.",
     "impact_fr": "Si vous comptiez sur une nouvelle ouverture du PEQ, ne bâtissez pas votre projet là-dessus. Comparez les autres voies possibles, au Québec (comme le PSTQ) et au fédéral (comme Entrée express), selon votre profil. Aucune sélection ni aucun résultat n'est garanti.",
     "sources": [
       {
         "name": "Gouvernement du Québec : communiqué du 10 décembre 2026",
         "url": "https://www.quebec.ca/nouvelles/actualites/details/depot-du-plan-dimmigration-du-quebec-2027-reduire-les-volumes-pour-alleger-la-pression-sur-les-services-publics-73464"
-      },
-      {
-        "name": "Noovo Info (La Presse Canadienne), 10 décembre 2026",
-        "url": "https://www.noovo.info/nouvelles/politique/article/immigration-pas-de-phase-2-au-peq-annonce-la-ministre-gentilcore/"
       }
     ],
     "visuels": [
@@ -1415,7 +1375,7 @@
         "width": 1600,
         "height": 800,
         "alt_fr": "Chronologie du PEQ : réception des demandes du 2 juillet au 31 octobre 2026, annonce le 10 décembre qu'il n'y aura pas de deuxième période, dépôt du Plan d'immigration 2027 prévu le 2 février 2027.",
-        "caption_fr": "Dates selon le gouvernement du Québec. Le chiffre d'environ 31 000 demandes est rapporté par la presse. Les cibles d'immigration sont des intentions, pas encore adoptées."
+        "caption_fr": "Dates selon le gouvernement du Québec. Les cibles d'immigration sont des intentions, pas encore adoptées."
       }
     ]
   },
