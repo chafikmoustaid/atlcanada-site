@@ -6,13 +6,14 @@ R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..') + '/'
 NB = ' '
 SHORT = re.compile(r'(?<![؀-ۿݐ-ݿ])([؀-ۿ]{1,3}) (?=[؀-ۿ0-9A-Za-z(«"“]|$)')
 SHORT2 = re.compile(r'(?<![\w])(و[A-Za-z0-9][^\s<>]*|[\u0600-\u06FF]{1,3}[؟?!:،]) (?=[\u0600-\u06FF0-9A-Za-z(«"“]|$)')
+NUM = re.compile(r'(?<=\d)[ \u202f](?=\d{3}(?!\d))')
 SKIP = re.compile(r'(<script.*?</script>|<style.*?</style>|<svg.*?</svg>|<!--.*?-->)', re.S)
 TAG = re.compile(r'(<[^>]+>)')
 def fix(s):
     out = []
     for part in SKIP.split(s):
         if SKIP.fullmatch(part): out.append(part); continue
-        out.append(''.join(t if t.startswith('<') else SHORT2.sub(lambda m: m.group(1) + NB, SHORT.sub(lambda m: m.group(1) + NB, t)) for t in TAG.split(part)))
+        out.append(''.join(t if t.startswith('<') else NUM.sub(NB, SHORT2.sub(lambda m: m.group(1) + NB, SHORT.sub(lambda m: m.group(1) + NB, t))) for t in TAG.split(part)))
     return ''.join(out)
 n = 0
 for f in glob.glob(R + 'ar/**/*.html', recursive=True):
