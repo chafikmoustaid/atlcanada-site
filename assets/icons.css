@@ -252,13 +252,9 @@ nav.primary a.nav-eval{display:none}
 @keyframes lsmove-rtl{from{transform:translateX(0)}to{transform:translateX(50%)}}
 [dir=rtl] .live-strip .ls-move{animation-name:lsmove-rtl}
 
-/* En-tête arabe : logo et menu groupés à droite, langues et bouton à gauche, liens plus aérés */
-[dir=rtl] .nav-row{justify-content:flex-start;gap:28px}
-[dir=rtl] .nav-row .nav-actions{margin-inline-start:auto}
-[dir=rtl] nav.primary{gap:18px}
-[dir=rtl] nav.primary a{font-size:.95rem;padding-inline:2px}
-[dir=rtl] nav.primary a.nav-news,[dir=rtl] nav.primary a.nav-calc{padding:7px 14px}
-[dir=rtl] nav.primary .nav-social{margin-inline-start:6px}
+/* En-tête arabe : mêmes proportions que le français (taille du menu proche de celle du logo, même répartition) */
+[dir=rtl] nav.primary a{font-size:.9rem}
+[dir=rtl] nav.primary a.nav-news,[dir=rtl] nav.primary a.nav-calc{font-size:.88rem}
 
 /* Arabe : retours à la ligne équilibrés (titres) et sans mot orphelin (paragraphes) */
 [dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3,[dir=rtl] .lede,[dir=rtl] .section-head p,[dir=rtl] .quote-panel p,[dir=rtl] .hf-lede,[dir=rtl] .fee-s,[dir=rtl] summary{text-wrap:balance}
