@@ -670,5 +670,17 @@
         "caption": "Main conditions of the category. No invitation is guaranteed."
       }
     ]
+  },
+  "bc-pnp-tirages-decembre-2026": {
+    "tag": "Provinces",
+    "title": "British Columbia: December 3 and 10, 2026 draws of the provincial nominee program",
+    "summary": "According to the official WelcomeBC page (updated December 10), British Columbia held two \"Skills Immigration\" draws in December. On December 3: Care Childcare (165 invitations, minimum score 90), Build Construction Trades (147, score 90), Care Health (46, score 72) and Care Veterinary (fewer than 5, score 82). On December 10, Innovate: High Economic Impact, 395 invitations by points (minimum score 123) and 332 by wage (minimum $47/hour and $92,000/year, NOC 0 to 3). These are past draws: they say nothing about the next ones.",
+    "impact": "What this means for you: British Columbia invites specific profiles by stream (childcare, construction, health, high wages). An invitation requires being registered and eligible, and the scores cannot be compared with Express Entry scores. No invitation is guaranteed: check each stream's criteria on the official site, or have your profile assessed with us.",
+    "vis": [
+      {
+        "alt": "Bar chart: British Columbia invitations in December 2026 by stream: Innovate points 395, Innovate wage 332, Childcare 165, Construction 147, Health 46, Veterinary fewer than 5.",
+        "caption": "Invitations by stream according to the official WelcomeBC page. These are past draws; scores cannot be compared with Express Entry scores."
+      }
+    ]
   }
 }
