@@ -417,4 +417,5 @@ print('ok', len(items), 'actualités')
 # post-traitement automatique (design, contacts, confidentialité) : évite qu'une régénération n'écrase les ajouts
 import subprocess
 subprocess.run(['python3', R + 'tools/build_home_en.py'], check=False)
+subprocess.run(['python3', R + 'tools/build_home_ar.py'], check=False)
 subprocess.run(['sh', R + 'tools/postprocess.sh'], check=False)

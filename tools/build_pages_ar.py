@@ -9,7 +9,7 @@ SITE = 'https://www.atlcanada.com'
 e = html.escape
 UPDATED = '2026-10-26'
 
-ref = open(R + 'ar/index.html', encoding='utf-8').read()
+ref = open(R + 'tools/ar_ref.html', encoding='utf-8').read()
 head_ref = ref[:ref.index('</head>')]
 topbar = ref[ref.index('<body>'):ref.index('<main>')]
 footer = ref[ref.index('</main>'):]
