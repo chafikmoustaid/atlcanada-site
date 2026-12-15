@@ -1431,7 +1431,7 @@
   },
   {
     "id": "entree-express-recrues-militaires-qualifiees-14-decembre-2026",
-  "tirage": true,
+    "tirage": true,
     "date": "2026-12-14",
     "tag_fr": "Entrée express",
     "title_fr": "Entrée express : tirage du 14 décembre pour les recrues militaires qualifiées",
@@ -1450,6 +1450,30 @@
         "height": 716,
         "alt_fr": "Les quatre conditions de la catégorie des recrues militaires qualifiées : 10 ans de service, offre d'emploi d'au moins 3 ans, diplôme d'au moins 2 ans et profil Entrée express, avec les trois codes CNP visés.",
         "caption_fr": "Les conditions principales de la catégorie. Aucune invitation n'est garantie."
+      }
+    ]
+  },
+  {
+    "id": "bc-pnp-tirages-decembre-2026",
+    "tirage": true,
+    "date": "2026-12-15",
+    "tag_fr": "Provinces",
+    "title_fr": "Colombie-Britannique : tirages des 3 et 10 décembre 2026 du programme des candidats de la province",
+    "summary_fr": "Selon la page officielle WelcomeBC (mise à jour le 10 décembre), la Colombie-Britannique a tenu deux tirages « Skills Immigration » en décembre. Le 3 décembre : Care petite enfance (165 invitations, score minimal 90), Build métiers de la construction (147, score 90), Care santé (46, score 72) et Care soins vétérinaires (moins de 5, score 82). Le 10 décembre, volet Innovate : High Economic Impact, 395 invitations par points (score minimal 123) et 332 selon le critère de salaire (47 $/h et 92 000 $/an, CNP 0 à 3). Ce sont des tirages passés : ils ne disent rien des prochains.",
+    "impact_fr": "Ce que cela signifie pour vous : la Colombie-Britannique invite des profils précis selon le volet (petite enfance, construction, santé, salaires élevés). Une invitation exige d'être inscrit et admissible, et les scores ne se comparent pas à ceux d'Entrée express. Aucune invitation n'est garantie : vérifiez les critères de chaque volet sur le site officiel, ou faites évaluer votre profil avec nous.",
+    "sources": [
+      {
+        "name": "WelcomeBC : BC PNP, invitations to apply",
+        "url": "https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/invitations-to-apply"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/bc-pnp-tirages-decembre-2026.png",
+        "width": 1600,
+        "height": 1028,
+        "alt_fr": "Graphique à barres : invitations de la Colombie-Britannique en décembre 2026 par volet : Innovate points 395, Innovate salaire 332, petite enfance 165, construction 147, santé 46, vétérinaire moins de 5.",
+        "caption_fr": "Invitations par volet selon la page officielle WelcomeBC. Ce sont des tirages passés ; les scores ne se comparent pas avec ceux d'Entrée express."
       }
     ]
   }
