@@ -1428,5 +1428,28 @@
         "caption_fr": "Au 6 décembre, le bassin compte 235 802 profils, dont 46 437 entre 501 et 600 points, la tranche du seuil du 9 décembre."
       }
     ]
+  },
+  {
+    "id": "entree-express-recrues-militaires-qualifiees-14-decembre-2026",
+    "date": "2026-12-14",
+    "tag_fr": "Entrée express",
+    "title_fr": "Entrée express : la catégorie méconnue des recrues militaires qualifiées",
+    "summary_fr": "Depuis 2026, Entrée express compte une catégorie pour les militaires étrangers expérimentés, et une ronde de cette catégorie a eu lieu le 14 décembre. Il faut au moins 10 ans de service continu dans une armée étrangère reconnue, une offre d'emploi à temps plein d'au moins 3 ans des Forces armées canadiennes, un diplôme postsecondaire d'au moins 2 ans et l'admissibilité à l'un des programmes d'Entrée express.",
+    "impact_fr": "si vous servez dans une armée étrangère, l'offre d'emploi des Forces armées canadiennes est le point de départ : un profil Entrée express seul ne suffit pas pour cette catégorie. Vérifiez aussi votre diplôme et votre test de langue avant de vous lancer. Aucune invitation n'est garantie.",
+    "sources": [
+      {
+        "name": "IRCC : Sélection par catégorie d'Entrée express",
+        "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express/rondes-invitations/selection-axee-ensembles.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/entree-express-recrues-militaires-qualifiees-14-decembre-2026.png",
+        "width": 1600,
+        "height": 716,
+        "alt_fr": "Les quatre conditions de la catégorie des recrues militaires qualifiées : 10 ans de service, offre d'emploi d'au moins 3 ans, diplôme d'au moins 2 ans et profil Entrée express, avec les trois codes CNP visés.",
+        "caption_fr": "Les conditions principales de la catégorie. Aucune invitation n'est garantie."
+      }
+    ]
   }
 ]
