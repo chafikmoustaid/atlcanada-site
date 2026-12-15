@@ -247,3 +247,7 @@ nav.primary a.nav-eval{display:none}
 .trust-ccic .ccic-num{font-size:.92rem;padding:3px 9px}
 .trust-item{font-size:.88rem;line-height:1.35;gap:8px;width:100%}
 }
+
+/* Bandeau des tirages en arabe : défilement vers la droite, sans vide (sens RTL) */
+@keyframes lsmove-rtl{from{transform:translateX(0)}to{transform:translateX(50%)}}
+[dir=rtl] .live-strip .ls-move{animation-name:lsmove-rtl}
