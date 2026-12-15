@@ -386,7 +386,3 @@
     html{scroll-behavior:auto;}
     .reveal{opacity:1;transform:none;transition:none;}
   }
-
-/* En-tête arabe : logo et menu groupés à droite, langues et bouton à gauche (au lieu d'un menu flottant au centre) */
-[dir=rtl] .nav-row{justify-content:flex-start;gap:28px}
-[dir=rtl] .nav-row .nav-actions{margin-inline-start:auto}

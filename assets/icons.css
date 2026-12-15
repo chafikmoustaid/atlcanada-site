@@ -251,3 +251,11 @@ nav.primary a.nav-eval{display:none}
 /* Bandeau des tirages en arabe : défilement vers la droite, sans vide (sens RTL) */
 @keyframes lsmove-rtl{from{transform:translateX(0)}to{transform:translateX(50%)}}
 [dir=rtl] .live-strip .ls-move{animation-name:lsmove-rtl}
+
+/* En-tête arabe : logo et menu groupés à droite, langues et bouton à gauche, liens plus aérés */
+[dir=rtl] .nav-row{justify-content:flex-start;gap:28px}
+[dir=rtl] .nav-row .nav-actions{margin-inline-start:auto}
+[dir=rtl] nav.primary{gap:18px}
+[dir=rtl] nav.primary a{font-size:.95rem;padding-inline:2px}
+[dir=rtl] nav.primary a.nav-news,[dir=rtl] nav.primary a.nav-calc{padding:7px 14px}
+[dir=rtl] nav.primary .nav-social{margin-inline-start:6px}
