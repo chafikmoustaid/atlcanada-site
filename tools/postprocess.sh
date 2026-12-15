@@ -20,3 +20,4 @@ python3 tools/lang_flags.py
 python3 tools/ar_news_link.py
 python3 tools/privacy_links.py
 python3 tools/no_hours.py
+python3 tools/ar_typo.py

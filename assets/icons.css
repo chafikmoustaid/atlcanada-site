@@ -262,3 +262,4 @@ nav.primary a.nav-eval{display:none}
 [dir=rtl] .why-banner h2,[dir=rtl] .cp-copy h2{max-width:none}
 [dir=rtl] .why .section-head p{max-width:none}
 @media (min-width:1100px){[dir=rtl] .why .section-head p{text-wrap:nowrap}}
+[dir=rtl] p,[dir=rtl] li{text-wrap:balance}
