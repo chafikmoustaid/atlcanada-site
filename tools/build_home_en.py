@@ -195,7 +195,7 @@ FOOT = [('/en/study-permit/', 'Study permit'), ('/en/work-permit/', 'Work permit
         ('/en/business-immigration/', 'Business immigration'), ('/en/express-entry/', 'Express Entry'), ('/en/express-entry-french/', 'Express Entry (French)'), ('/en/provincial-nominee/', 'Provincial nominees'),
         ('/en/immigrate-to-quebec/', 'Immigrate to Quebec'), ('/en/citizenship/', 'Citizenship'), ('/en/moroccan-documents/', 'Moroccan documents'), ('/en/express-entry-calculator/', 'Express Entry points calculator'),
         ('/en/evaluate-my-case/', 'Assess my case'), ('/en/pending-applications/', 'Applications pending at IRCC'), ('/en/news/', 'News'), ('/en/book-consultation/', 'Book a consultation'), ('/en/case-process/', 'How a case works'),
-        ('/en/fees/', 'Fees'), ('/en/official-fees/', 'Official fees'), ('/en/budget-calculator/', 'Budget calculator'), ('/en/about/', 'About'), ('/confidentialite/', 'Privacy (French)'),
+        ('/en/fees/', 'Fees'), ('/en/official-fees/', 'Official fees'), ('/en/budget-calculator/', 'Budget calculator'), ('/en/about/', 'About'), ('/en/privacy/', 'Privacy'),
         ('/', 'Immigration au Canada (Français)'), ('/ar/', 'الهجرة إلى كندا (بالعربية)')]
 li = ''.join(f'<li><a href="{h}"' + (' lang="ar" hreflang="ar"' if h == '/ar/' else ' lang="fr" hreflang="fr"' if h == '/' else '') + f'>{t}</a></li>\n          ' for h, t in FOOT)
 body = re.sub(r'(<h4>Our services</h4>\s*<ul>\s*).*?(</ul>)', lambda m: m.group(1) + li + m.group(2), body, count=1, flags=re.S)

@@ -264,3 +264,5 @@ nav.primary a.nav-eval{display:none}
 [dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3,[dir=rtl] .lede,[dir=rtl] .section-head p,[dir=rtl] .quote-panel p,[dir=rtl] .hf-lede,[dir=rtl] .fee-s,[dir=rtl] summary{text-wrap:balance}
 [dir=rtl] p,[dir=rtl] li,[dir=rtl] .service-row p,[dir=rtl] .why-card p,[dir=rtl] .faq-item p,[dir=rtl] .news-card p{text-wrap:pretty}
 [dir=rtl] .why-banner h2,[dir=rtl] .cp-copy h2{max-width:none}
+[dir=rtl] .why .section-head p{max-width:none}
+@media (min-width:1100px){[dir=rtl] .why .section-head p{text-wrap:nowrap}}

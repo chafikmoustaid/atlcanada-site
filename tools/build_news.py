@@ -347,7 +347,7 @@ urls = [('/', '1.0', last), ('/maroc/', '0.9', '2026-10-09'), ('/ar/', '0.9', '2
         ('/ar/provincial-nominee/', '0.8', '2026-11-05'),
         ('/ar/canadian-citizenship/', '0.8', '2026-11-05'),
         ('/gens-affaires-immigration-canada/', '0.8', '2026-11-05'), ('/ar/business-immigration/', '0.8', '2026-11-05'),
-        ('/confidentialite/', '0.3', '2026-11-05'),
+        ('/confidentialite/', '0.3', '2026-11-05'), ('/en/privacy/', '0.3', '2026-12-14'), ('/ar/privacy/', '0.3', '2026-12-14'),
         ('/ar/study-permit-morocco/', '0.8', '2026-10-26'), ('/ar/express-entry-french/', '0.8', '2026-10-26'),
         ('/ar/moroccan-documents/', '0.8', '2026-10-26') ]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

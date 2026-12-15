@@ -8,7 +8,7 @@ var SE={
  top_o:['General review of my situation','Studying in Canada','Working in Canada','Permanent residence (Express Entry, provinces)','Immigrating to Quebec','Family sponsorship','Visit or super visa','Citizenship','Other'],
  mode:'Consultation format',mode_o:['Phone call','WhatsApp','Video call (Teams)','Montréal office','Casablanca office'],
  day:'Preferred day',slot:'Preferred time slot (Montréal time)',slot_h:'Choose the day first',
- msg:'Anything useful for us to know (optional)',cons:'I have read the <a href="/confidentialite/" target="_blank">privacy policy</a> (in French) and agree that my information is used to answer my request.',
+ msg:'Anything useful for us to know (optional)',cons:'I have read the <a href="/en/privacy/" target="_blank">privacy policy</a> and agree that my information is used to answer my request.',
  send:'Send my appointment request',sending:'Sending…',ok:'Thank you! We have your request and will contact you shortly to confirm the time.',
  ko:'Unable to send right now. Email us at contact@atlcanada.com or call +1 514 295 6635.',
  sun:'The office is closed on Sunday. Please choose another day.',auto:'Thank you for your request. We have received your appointment request with ATL Canada and will contact you soon to confirm the time. This is not yet a confirmed appointment. For urgent matters: +1 514 295 6635 (call or WhatsApp).',note:'This request is not a confirmed appointment: we will contact you to set the time.',subj:'New appointment request (English) from atlcanada.com'
@@ -19,7 +19,7 @@ var S=EN?SE:AR?{
  top_o:['تقييم عام لملفي','الدراسة في كندا','العمل في كندا','الإقامة الدائمة (الدخول السريع، المقاطعات)','الهجرة إلى كيبيك','كفالة فرد من العائلة','زيارة أو سوبر فيزا','الجنسية','موضوع آخر'],
  mode:'طريقة الاستشارة',mode_o:['مكالمة هاتفية','واتساب','فيديو (Teams)','في مكتب مونتريال','في مكتب الدار البيضاء'],
  day:'اليوم المفضل',slot:'الفترة المفضلة (بتوقيت مونتريال)',slot_h:'اختر اليوم أولًا',
- msg:'ما يهمنا أن نعرفه عن وضعك (اختياري)',cons:'قرأت <a href="/confidentialite/" target="_blank">سياسة الخصوصية</a> وأوافق على استخدام معلوماتي للرد على طلبي.',
+ msg:'ما يهمنا أن نعرفه عن وضعك (اختياري)',cons:'قرأت <a href="/ar/privacy/" target="_blank">سياسة الخصوصية</a> وأوافق على استخدام معلوماتي للرد على طلبي.',
  send:'أرسل طلب الموعد',sending:'جارٍ الإرسال…',ok:'شكرًا! وصلنا طلبك. سنتصل بك لتأكيد الموعد في أقرب وقت.',
  ko:'تعذّر الإرسال حاليًا. راسلنا على contact@atlcanada.com أو اتصل على +1 514 295 6635.',
  sun:'المكتب مغلق يوم الأحد. اختر يومًا آخر.',auto:'شكرًا لطلبكم. وصلنا طلب موعدكم مع ATL Canada، وسنتصل بكم قريبًا لتأكيد الوقت. هذا الطلب ليس موعدًا مؤكدًا بعد. للاستعجال: +1 514 295 6635 (اتصال أو واتساب).',note:'هذا الطلب ليس موعدًا مؤكدًا: نتصل بك لتأكيد الوقت.',subj:'طلب موعد جديد (النسخة العربية) من atlcanada.com'

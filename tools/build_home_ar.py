@@ -183,9 +183,9 @@ FOOT = [('/ar/study-permit-morocco/', 'تصريح الدراسة'), ('/ar/work-p
         ('/ar/fees/', 'الأتعاب'), ('/ar/official-fees/', 'الرسوم الرسمية'), ('/ar/budget-calculator/', 'حاسبة الميزانية'), ('/ar/about/', 'من نحن'), ('/ar/actualites/', 'الأخبار'),
         ('/ar/express-entry-french/', 'الدخول السريع للناطقين بالفرنسية'), ('/ar/provincial-nominee/', 'المرشحون الإقليميون'), ('/ar/immigrate-to-quebec/', 'كيبيك'),
         ('/ar/family-sponsorship/', 'الكفالة الأسرية'), ('/ar/visitor-visa-super-visa/', 'الزيارة والتأشيرة الفائقة'), ('/ar/canadian-citizenship/', 'الجنسية'),
-        ('/ar/business-immigration/', 'رجال الأعمال'), ('/ar/moroccan-documents/', 'الوثائق المغربية'), ('/confidentialite/', 'Confidentialité'),
+        ('/ar/business-immigration/', 'رجال الأعمال'), ('/ar/moroccan-documents/', 'الوثائق المغربية'), ('/ar/privacy/', 'الخصوصية'),
         ('/', 'Immigration au Canada (Français)'), ('/en/', 'Immigration to Canada (English)')]
-li = ''.join(f'<li><a href="{h}"' + (' lang="fr" hreflang="fr"' if h in ('/', '/confidentialite/') else ' lang="en" hreflang="en"' if h == '/en/' else '') + f'>{t}</a></li>\n          ' for h, t in FOOT)
+li = ''.join(f'<li><a href="{h}"' + (' lang="fr" hreflang="fr"' if h == '/' else ' lang="en" hreflang="en"' if h == '/en/' else '') + f'>{t}</a></li>\n          ' for h, t in FOOT)
 body = re.sub(r'(<h4>خدماتنا</h4>\s*<ul>\s*).*?(</ul>)', lambda m: m.group(1) + li + m.group(2), body, count=1, flags=re.S)
 body = body.replace('<span>© 2026 ATL Canada</span>', '<span dir="ltr">© 2026 ATL Canada</span>')
 body = body.replace('src="assets/', 'src="/assets/')
