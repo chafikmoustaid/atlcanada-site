@@ -1431,9 +1431,10 @@
   },
   {
     "id": "entree-express-recrues-militaires-qualifiees-14-decembre-2026",
+  "tirage": true,
     "date": "2026-12-14",
     "tag_fr": "Entrée express",
-    "title_fr": "Entrée express : la catégorie méconnue des recrues militaires qualifiées",
+    "title_fr": "Entrée express : tirage du 14 décembre pour les recrues militaires qualifiées",
     "summary_fr": "Depuis 2026, Entrée express compte une catégorie pour les militaires étrangers expérimentés, et une ronde de cette catégorie a eu lieu le 14 décembre. Il faut au moins 10 ans de service continu dans une armée étrangère reconnue, une offre d'emploi à temps plein d'au moins 3 ans des Forces armées canadiennes, un diplôme postsecondaire d'au moins 2 ans et l'admissibilité à l'un des programmes d'Entrée express.",
     "impact_fr": "si vous servez dans une armée étrangère, l'offre d'emploi des Forces armées canadiennes est le point de départ : un profil Entrée express seul ne suffit pas pour cette catégorie. Vérifiez aussi votre diplôme et votre test de langue avant de vous lancer. Aucune invitation n'est garantie.",
     "sources": [

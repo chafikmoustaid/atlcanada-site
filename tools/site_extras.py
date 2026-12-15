@@ -9,7 +9,7 @@ WA_FR = 'Bonjour ATL Canada, j\'aimerais avoir des informations sur mon projet d
 WA_AR = 'مرحبا ATL Canada، أرغب في الحصول على معلومات حول مشروع الهجرة إلى كندا.'
 from urllib.parse import quote
 items = sorted(json.load(open(R + 'data/actualites.json', encoding='utf-8')), key=lambda x: x['date'], reverse=True)
-draws = [i for i in items if i['tag_fr'] == 'Entrée express' and 'tirage' in i['id']][:3]
+draws = [i for i in items if i['tag_fr'] == 'Entrée express' and ('tirage' in i['id'] or i.get('tirage'))][:3]
 n = 0
 for f in files:
     t = o = open(f, encoding='utf-8').read()
@@ -47,7 +47,7 @@ for f in files:
                     f'<span class="ls-date">{int(d[2])} {mois} {d[0]}</span></a>')
         once = ''.join(item(it) for it in draws)
         strip = ('<!-- LIVE:START -->\n  <section class="live-strip" aria-label="Derniers tirages Entrée express"><div class="ls-inner">'
-                 '<span class="ls-tag"><span class="live-dot" aria-hidden="true"></span>Dernier tirage</span>'
+                 '<span class="ls-tag"><span class="live-dot" aria-hidden="true"></span>Derniers tirages</span>'
                  f'<div class="ls-track"><div class="ls-move">{once}<span class="ls-dup" aria-hidden="true">{once.replace("<a ", "<a tabindex=\"-1\" ")}</span></div></div>'
                  '</div></section>\n  <!-- LIVE:END -->\n')
         t = re.sub(r'\s*<!-- LIVE:START.*?<!-- LIVE:END -->\n', '\n', t, flags=re.S)
