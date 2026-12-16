@@ -1476,5 +1476,29 @@
         "caption_fr": "Invitations par volet selon la page officielle WelcomeBC. Ce sont des tirages passés ; les scores ne se comparent pas avec ceux d'Entrée express."
       }
     ]
+  },
+  {
+    "id": "express-entree-tirage-francais-16-decembre-2026",
+    "tirage": true,
+    "date": "2026-12-16",
+    "tag_fr": "Entrée express",
+    "title_fr": "Entrée express : 3 000 invitations pour les candidats francophones le 16 décembre",
+    "summary_fr": "IRCC a invité 3 000 candidats francophones le 16 décembre 2026, dans la catégorie « compétence en français ». Le score CRS minimal est monté à 424, contre 401 lors du tirage du 25 novembre (6 000 invitations). C'est le plus petit volume de cette catégorie depuis le début de l'année : tous les tirages français de 2026 ont distribué 4 000 invitations ou plus.",
+    "impact_fr": "Ce que cela signifie pour vous : le seuil est remonté parce que le nombre d'invitations a été plus petit. Les candidats francophones qui visent cette catégorie doivent viser un score solide : un tirage ne prédit pas le suivant. Une évaluation personnalisée permet de voir si votre profil y a sa place.",
+    "sources": [
+      {
+        "name": "IRCC (canada.ca) : Entrée express, rondes d'invitations",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/express-entree-tirage-francais-16-decembre-2026.png",
+        "width": 1600,
+        "height": 871,
+        "alt_fr": "Graphique à barres : score CRS minimal des trois derniers tirages de la catégorie compétence en français, 407 le 27 octobre (5 000 invitations), 401 le 25 novembre (6 000 invitations) et 424 le 16 décembre (3 000 invitations).",
+        "caption_fr": "Scores CRS minimaux des trois derniers tirages de la catégorie compétence en français. Aucune invitation n'est garantie."
+      }
+    ]
   }
 ]
