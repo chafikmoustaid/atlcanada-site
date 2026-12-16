@@ -1495,9 +1495,9 @@
       {
         "src": "/assets/actu/express-entree-tirage-francais-16-decembre-2026.png",
         "width": 1600,
-        "height": 871,
-        "alt_fr": "Graphique à barres : score CRS minimal des trois derniers tirages de la catégorie compétence en français, 407 le 27 octobre (5 000 invitations), 401 le 25 novembre (6 000 invitations) et 424 le 16 décembre (3 000 invitations).",
-        "caption_fr": "Scores CRS minimaux des trois derniers tirages de la catégorie compétence en français. Aucune invitation n'est garantie."
+        "height": 900,
+        "alt_fr": "Tableau officiel : tirage Entrée express du 16 décembre 2026, catégorie compétence en français. 3 000 invitations, seuil CRS minimal 424, soit 23 points de plus qu'au tirage du 25 novembre (401, 6 000 invitations). Le tirage du 27 octobre avait un seuil de 407 et 5 000 invitations.",
+        "caption_fr": "Seuil CRS minimal et invitations des trois derniers tirages de la catégorie compétence en français. Aucune invitation n'est garantie."
       }
     ]
   }
