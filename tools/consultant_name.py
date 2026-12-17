@@ -11,6 +11,7 @@ import glob, os, re
 R = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 REG = 'https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629'
 NOM = 'Chafik Moustaid'
+NOM_AR = 'شفيق مستعد'  # orthographe choisie par lui
 
 PAGES = {
     'a-propos/index.html': [
@@ -27,14 +28,16 @@ PAGES = {
     ],
     'ar/about/index.html': [
         ('يدير المكتب مستشار هجرة كندي مرخَّص، عضو',
-         f'يدير المكتب {NOM}، مستشار هجرة كندي مرخَّص (CRIC)، عضو'),
+         f'يدير المكتب {NOM_AR}، مستشار هجرة كندي مرخَّص (CRIC)، عضو'),
         ('نعم. يديره مستشار هجرة كندي مرخَّص (CCIC ',
-         f'نعم. يديره {NOM}، مستشار هجرة كندي مرخَّص (CCIC '),
+         f'نعم. يديره {NOM_AR}، مستشار هجرة كندي مرخَّص (CCIC '),
+        (f'يدير المكتب {NOM}،', f'يدير المكتب {NOM_AR}،'),
+        (f'نعم. يديره {NOM}،', f'نعم. يديره {NOM_AR}،'),
     ],
 }
 
 PERSON = ('"founder": {"@type": "Person", "@id": "https://www.atlcanada.com/#chafik-moustaid", '
-          f'"name": "{NOM}", "jobTitle": "Consultant réglementé en immigration canadienne (CRIC/RCIC)", '
+          f'"name": "{NOM}", "alternateName": "{NOM_AR}", "jobTitle": "Consultant réglementé en immigration canadienne (CRIC/RCIC)", '
           '"url": "https://www.atlcanada.com/a-propos/", '
           '"hasCredential": {"@type": "EducationalOccupationalCredential", '
           '"credentialCategory": "Licence de consultant réglementé en immigration (CRIC/RCIC)", '
@@ -61,8 +64,11 @@ for p in glob.glob(os.path.join(R, '**', 'index.html'), recursive=True):
     if os.sep + 'tools' + os.sep in p:
         continue
     h = open(p, encoding='utf-8').read()
-    if ANCRE in h and '#chafik-moustaid' not in h:
-        ecrire(p, h, h.replace(ANCRE, ANCRE + PERSON))
+    n = h
+    if ANCRE in n and '#chafik-moustaid' not in n:
+        n = n.replace(ANCRE, ANCRE + PERSON)
+    n = n.replace(f'"name": "{NOM}", "jobTitle"', f'"name": "{NOM}", "alternateName": "{NOM_AR}", "jobTitle"')
+    ecrire(p, h, n)
 
 p = os.path.join(R, 'llms.txt')
 h = open(p, encoding='utf-8').read()
