@@ -21,6 +21,7 @@ python3 tools/ar_news_link.py
 python3 tools/privacy_links.py
 python3 tools/no_hours.py
 python3 tools/seo_fix.py
+python3 tools/consultant_name.py
 python3 tools/ar_typo.py
 python3 tools/fr_en_typo.py
 python3 tools/swap_offices.py
