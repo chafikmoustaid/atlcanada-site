@@ -706,5 +706,17 @@
         "caption": "Once invited, you have 10 days to accept, then 20 days to submit your work permit application and documents."
       }
     ]
+  },
+  "etudes-preuve-de-fonds-2027-17-decembre-2026": {
+    "tag": "Study permit",
+    "title": "Study permit: how much money to show for one year of study in Canada",
+    "summary": "To get a study permit, you must show you can pay one year of living expenses, on top of tuition and a round-trip ticket. Outside Quebec, IRCC asks for $23,448 for a single student since September 1, 2026 (it was $22,895). In Quebec, the province's immigration ministry sets the amount for the CAQ: $24,617 for one person since January 1, 2026. The amount goes up for each family member who comes with you.",
+    "impact": "If you are aiming for the 2027 intake, prepare your proof of funds now. IRCC looks at your last 6 months of bank statements and where the money comes from. Morocco applies exchange controls, so you also need to show the funds can be transferred. A future job in Canada does not count. We can review your financial file before you apply.",
+    "vis": [
+      {
+        "alt": "Bar chart of the living expenses to show for one year, for 1 to 6 people: outside Quebec, $23,448 for one person and $55,736 for six; in Quebec, $24,617 for one person and $60,299 for six.",
+        "caption": "On top of these amounts: first-year tuition and a round-trip ticket."
+      }
+    ]
   }
 }

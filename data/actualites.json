@@ -1523,5 +1523,32 @@
         "caption_fr": "Une fois invité, vous avez 10 jours pour accepter, puis 20 jours pour déposer la demande de permis et vos documents."
       }
     ]
+  },
+  {
+    "id": "etudes-preuve-de-fonds-2027-17-decembre-2026",
+    "date": "2026-12-17",
+    "tag_fr": "Permis d'études",
+    "title_fr": "Permis d'études : combien d'argent prouver pour une année d'études au Canada",
+    "summary_fr": "Pour obtenir un permis d'études, il faut prouver que vous pouvez payer une année de frais de subsistance, en plus des droits de scolarité et du billet aller-retour. Hors Québec, IRCC demande 23 448 $ pour un étudiant seul depuis le 1er septembre 2026 (22 895 $ avant). Au Québec, c'est le ministère de l'Immigration qui fixe le montant pour le CAQ : 24 617 $ pour une personne seule depuis le 1er janvier 2026. Le montant augmente pour chaque membre de la famille qui vous accompagne.",
+    "impact_fr": "si vous visez la rentrée 2027, préparez votre preuve de fonds dès maintenant. IRCC regarde les relevés bancaires des 6 derniers mois et l'origine de l'argent. Le Maroc applique un contrôle des changes : il faut donc aussi montrer que les fonds peuvent être transférés. Un futur emploi au Canada ne compte pas. Nous pouvons vérifier votre dossier financier avant le dépôt.",
+    "sources": [
+      {
+        "name": "IRCC (canada.ca) : preuve de ressources financières pour le permis d'études",
+        "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/etudier-canada/permis-etudes/obtenir-documents/preuve-ressources-financieres.html"
+      },
+      {
+        "name": "Gouvernement du Québec (quebec.ca) : coût des études et de la vie",
+        "url": "https://www.quebec.ca/education/etudier-quebec/conditions-requises/cout-etudes"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/etudes-preuve-de-fonds-2027-17-decembre-2026.png",
+        "width": 1600,
+        "height": 1033,
+        "alt_fr": "Graphique en barres des frais de subsistance à prouver pour une année, de 1 à 6 personnes : hors Québec, 23 448 $ pour une personne seule et 55 736 $ pour six; au Québec, 24 617 $ pour une personne seule et 60 299 $ pour six.",
+        "caption_fr": "En plus de ces montants : les droits de scolarité de la première année et le billet aller-retour."
+      }
+    ]
   }
 ]
