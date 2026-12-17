@@ -197,7 +197,7 @@ P(path='en/about/', fr='a-propos/', ar='ar/about/', title="About ATL Canada: a r
 <p>We do not guarantee a result or a timeline: the decision belongs solely to IRCC and the Quebec authorities. We do not promise job offers and we do not buy documents. If a route is not realistic for you, we tell you honestly.</p>
 <p><a class="btn btn-solid" href="/en/book-consultation/">Book a consultation</a> <a class="btn" href="/en/fees/">Our fees</a> <a class="btn" href="/en/case-process/">How a case works</a></p></div></div></section>''',
   faq=[("Is ATL Canada a regulated firm?", "Yes. It is led by a regulated Canadian immigration consultant (RCIC R705645), whose licence can be checked in the College's public register."),
-       ("Where are your offices?", "In Montréal (8405 Viau, Québec H1R 2T6) and Casablanca (325 Emile Zola). Consultations are also held by phone, WhatsApp or Teams."),
+       ("Where are your offices?", "In Montréal (8405, boulevard Viau, Québec H1R 2T6) and Casablanca (325 Emile Zola). Consultations are also held by phone, WhatsApp or Teams."),
        ("Do you serve only candidates from Morocco?", "No. We also support people from other countries and people already in Canada.")])
 
 LAWNOTE = '<p class="note">The decision belongs solely to IRCC: we cannot guarantee a result or promise a timeline.</p>'

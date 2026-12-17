@@ -870,7 +870,7 @@ PAGES.append(dict(
 <p><a class="btn btn-solid" href="/rendez-vous/">Prendre rendez-vous</a> <a class="btn" href="/honoraires/">Nos honoraires</a> <a class="btn" href="/deroulement-dossier-immigration/">Déroulement d'un dossier</a></p></div></div></section>''',
     faq=[
         ("ATL Canada est-il un cabinet réglementé ?", "Oui. Il est dirigé par un consultant réglementé en immigration canadienne (CCIC R705645), dont le permis est vérifiable au registre public du Collège."),
-        ("Où sont vos bureaux ?", "À Montréal (8405 Viau, Québec H1R 2T6) et à Casablanca (325 Emile Zola). Les consultations se font aussi par téléphone, WhatsApp ou Teams."),
+        ("Où sont vos bureaux ?", "À Montréal (8405, boulevard Viau, Québec H1R 2T6) et à Casablanca (325 Emile Zola). Les consultations se font aussi par téléphone, WhatsApp ou Teams."),
         ("Servez-vous seulement les candidats du Maroc ?", "Non. Nous accompagnons aussi des personnes d'autres nationalités et des personnes déjà au Canada."),
     ],
     sources=[],

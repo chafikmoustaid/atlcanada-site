@@ -6,7 +6,7 @@
 - Services : résidence permanente (Entrée express, programmes des candidats des provinces, parrainage familial), permis de travail (dont la mobilité francophone), permis d'études, visa de visiteur et super visa, immigration des gens d'affaires et investisseurs, citoyenneté. Les programmes du Québec sont aussi couverts.
 - Public : candidats de toutes nationalités, à l'étranger (notamment au Maroc) ou déjà au Canada (prolongation de permis, changement de statut, résidence permanente).
 - Bureau Casablanca : 325 Emile Zola, Casablanca, Maroc.
-- Bureau Montréal : 8405 Viau, Montréal (QC) H1R 2T6, Canada. Téléphone : +1 514 295 6635.
+- Bureau Montréal : 8405, boulevard Viau, Montréal (QC) H1R 2T6, Canada. Téléphone : +1 514 295 6635.
 - Courriel : contact@atlcanada.com
 - Honoraires : prix de départ publiés sur la page Honoraires, une seule grille pour tous les clients ; devis final après la consultation.
 - Aucun résultat ou visa n'est garanti : les décisions relèvent d'IRCC et des autorités québécoises.
@@ -72,6 +72,30 @@
 - [English: news](https://www.atlcanada.com/en/news/): Canadian immigration news explained simply
 - [English: Express Entry points calculator](https://www.atlcanada.com/en/express-entry-calculator/): estimate your CRS score
 - [English: applications pending at IRCC](https://www.atlcanada.com/en/pending-applications/): interactive chart
+
+## Pages en arabe (العربية)
+- [من نحن: ATL Canada مستشار هجرة مرخَّص](https://www.atlcanada.com/ar/about/)
+- [احجز موعدًا مع مستشار هجرة](https://www.atlcanada.com/ar/book-consultation/)
+- [حاسبة ميزانية الهجرة إلى كندا](https://www.atlcanada.com/ar/budget-calculator/)
+- [هجرة رجال الأعمال إلى كندا وكيبيك: أين وصلت البرامج](https://www.atlcanada.com/ar/business-immigration/)
+- [الجنسية الكندية: شروط المقيمين الدائمين](https://www.atlcanada.com/ar/canadian-citizenship/)
+- [كيف يسير ملف الهجرة مع ATL Canada](https://www.atlcanada.com/ar/case-process/)
+- [الوثائق المطلوب تحضيرها لطلب الهجرة إلى كندا](https://www.atlcanada.com/ar/documents-checklist/)
+- [قيّم ملفك للهجرة إلى كندا: توجيه مجاني](https://www.atlcanada.com/ar/evaluate-my-case/)
+- [الدخول السريع: البرامج والنقاط وتغييرات 2026](https://www.atlcanada.com/ar/express-entry/)
+- [حاسبة نقاط الدخول السريع (CRS): قدّر درجتك](https://www.atlcanada.com/ar/express-entry-calculator/)
+- [الكفالة الأسرية في كندا: الزوج والأبناء والوالدان](https://www.atlcanada.com/ar/family-sponsorship/)
+- [أتعاب الاستشارة في الهجرة إلى كندا](https://www.atlcanada.com/ar/fees/)
+- [الهجرة إلى كيبيك: اختيار كيبيك، PSTQ، CSQ](https://www.atlcanada.com/ar/immigrate-to-quebec/)
+- [الرسوم الرسمية للهجرة إلى كندا (IRCC) السارية](https://www.atlcanada.com/ar/official-fees/)
+- [الإقامة الدائمة في كندا: أي مسار تختار؟](https://www.atlcanada.com/ar/permanent-residence/)
+- [برنامج المرشحين الإقليميين في كندا](https://www.atlcanada.com/ar/provincial-nominee/)
+- [رُفض طلب الهجرة إلى كندا: ماذا أفعل؟](https://www.atlcanada.com/ar/refused-application/)
+- [كم تكلفة تصريح الدراسة في كندا؟](https://www.atlcanada.com/ar/study-permit-cost/)
+- [كم تكلفة تأشيرة الزيارة أو السوبر فيزا لكندا؟](https://www.atlcanada.com/ar/visitor-visa-cost/)
+- [تأشيرة الزيارة والتأشيرة الفائقة لكندا](https://www.atlcanada.com/ar/visitor-visa-super-visa/)
+- [ما الذي يتغير في الهجرة الكندية](https://www.atlcanada.com/ar/whats-changing/)
+- [تصريح العمل في كندا: الطلب والتمديد](https://www.atlcanada.com/ar/work-permit/)
 
 ## Liens
 - Profil au registre public, consultant réglementé CRIC (permis R705645) : https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629

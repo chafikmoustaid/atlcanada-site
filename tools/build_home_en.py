@@ -150,7 +150,7 @@ R_ = [
  ('<p class="eyebrow">Contact</p>', '<p class="eyebrow">Contact</p>'), ('Discutons de votre projet', "Let's talk about your project"),
  ('<h3>Horaires</h3>', '<h3>Opening hours</h3>'), ('Lundi au vendredi : 10 h 00 – 18 h 00<br>Samedi : 10 h 00 – 12 h 30', 'Monday to Friday: 10 a.m. – 6 p.m.<br>Saturday: 10 a.m. – 12:30 p.m. (Montréal time)'),
  ('<h3>Téléphone</h3>', '<h3>Phone</h3>'), ('<h3>Courriel</h3>', '<h3>Email</h3>'), ('<h3>Emplacements</h3>', '<h3>Locations</h3>'), ('<h3>Réseaux sociaux</h3>', '<h3>Social media</h3>'),
- ('Montréal : 8405 Viau, H1R 2T6<br>Casablanca : 325 Emile Zola', 'Montréal: 8405 Viau, H1R 2T6<br>Casablanca: 325 Emile Zola'),
+ ('Montréal : 8405, boulevard Viau, H1R 2T6<br>Casablanca : 325 Emile Zola', 'Montréal: 8405, boulevard Viau, H1R 2T6<br>Casablanca: 325 Emile Zola'),
  ('value="Nouveau message depuis atlcanada.com"', 'value="New message from atlcanada.com (English)"'),
  ('https://www.atlcanada.com/?envoye=1#contact', 'https://www.atlcanada.com/en/?envoye=1#contact'),
  ('<label for="fname">Prénom</label>', '<label for="fname">First name</label>'), ('<label for="lname">Nom</label>', '<label for="lname">Last name</label>'),

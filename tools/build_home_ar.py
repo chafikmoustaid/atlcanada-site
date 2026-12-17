@@ -134,7 +134,7 @@ R_ = [
  ('<p class="eyebrow">Contact</p>', '<p class="eyebrow">اتصال</p>'), ('Discutons de votre projet', 'لنتحدث عن مشروعك'),
  ('<h3>Horaires</h3>', '<h3>ساعات العمل</h3>'), ('Lundi au vendredi : 10 h 00 – 18 h 00<br>Samedi : 10 h 00 – 12 h 30', 'من الاثنين إلى الجمعة : <bdi dir="ltr">10:00 – 18:00</bdi><br>السبت : <bdi dir="ltr">10:00 – 12:30</bdi> (بتوقيت مونتريال)'),
  ('<h3>Téléphone</h3>', '<h3>الهاتف</h3>'), ('<h3>Courriel</h3>', '<h3>البريد الإلكتروني</h3>'), ('<h3>Emplacements</h3>', '<h3>العناوين</h3>'), ('<h3>Réseaux sociaux</h3>', '<h3>شبكات التواصل</h3>'),
- ('Montréal : 8405 Viau, H1R 2T6<br>Casablanca : 325 Emile Zola', 'مونتريال : <bdi dir="ltr">8405 Viau, H1R 2T6</bdi><br>الدار البيضاء : <bdi dir="ltr">325 Emile Zola</bdi>'),
+ ('Montréal : 8405, boulevard Viau, H1R 2T6<br>Casablanca : 325 Emile Zola', 'مونتريال : <bdi dir="ltr">8405, boulevard Viau, H1R 2T6</bdi><br>الدار البيضاء : <bdi dir="ltr">325 Emile Zola</bdi>'),
  ('value="Nouveau message depuis atlcanada.com"', 'value="New message from atlcanada.com (Arabic)"'),
  ('https://www.atlcanada.com/?envoye=1#contact', 'https://www.atlcanada.com/ar/?envoye=1#contact'),
  ('<label for="fname">Prénom</label>', '<label for="fname">الاسم الشخصي</label>'), ('<label for="lname">Nom</label>', '<label for="lname">الاسم العائلي</label>'),

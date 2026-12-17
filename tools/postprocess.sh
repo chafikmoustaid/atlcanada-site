@@ -24,3 +24,4 @@ python3 tools/seo_fix.py
 python3 tools/ar_typo.py
 python3 tools/fr_en_typo.py
 python3 tools/swap_offices.py
+python3 tools/sitemap_dates.py
