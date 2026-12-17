@@ -3,11 +3,12 @@
 > ATL Canada est un cabinet de consultation en immigration canadienne avec des bureaux à Montréal (Québec) et à Casablanca (Maroc). Il est dirigé par un consultant réglementé en immigration canadienne (CRIC/RCIC), membre du Collège des consultants en immigration et en citoyenneté (CCIC), permis R705645. Services en français, arabe et anglais.
 
 ## Faits clés
-- Services : permis d'études et CAQ, permis de travail, résidence permanente (Entrée express, sélection par le Québec, programmes des provinces), parrainage familial, visa visiteur et super visa.
-- Public principal : candidats à l'immigration au Canada résidant au Maroc, marocains du monde, et résidents du Québec/Canada.
+- Services : résidence permanente (Entrée express, programmes des candidats des provinces, parrainage familial), permis de travail (dont la mobilité francophone), permis d'études, visa de visiteur et super visa, immigration des gens d'affaires et investisseurs, citoyenneté. Les programmes du Québec sont aussi couverts.
+- Public : candidats de toutes nationalités, à l'étranger (notamment au Maroc) ou déjà au Canada (prolongation de permis, changement de statut, résidence permanente).
 - Bureau Casablanca : 325 Emile Zola, Casablanca, Maroc.
 - Bureau Montréal : 8405 Viau, Montréal (QC) H1R 2T6, Canada. Téléphone : +1 514 295 6635.
 - Courriel : contact@atlcanada.com
+- Honoraires : prix de départ publiés sur la page Honoraires, une seule grille pour tous les clients ; devis final après la consultation.
 - Aucun résultat ou visa n'est garanti : les décisions relèvent d'IRCC et des autorités québécoises.
 - Seuls les consultants réglementés (CRIC/RCIC), avocats et notaires du Québec peuvent représenter un client auprès d'IRCC contre rémunération.
 
@@ -15,14 +16,14 @@
 - [Accueil](https://www.atlcanada.com/): présentation des services et FAQ
 - [Immigrer au Canada depuis le Maroc (français)](https://www.atlcanada.com/maroc/): démarches, FAQ pour candidats marocains
 - [الهجرة إلى كندا من المغرب (العربية)](https://www.atlcanada.com/ar/): نفس المحتوى بالعربية
-- [Actualités de l'immigration (français)](https://www.atlcanada.com/actualites/): nouvelles expliquées, avec sources
-- [Permis d'études depuis le Maroc](https://www.atlcanada.com/permis-etudes-canada-maroc/): étapes, lettre d'attestation, preuves de fonds, biométrie
+- [Actualités de l'immigration (français)](https://www.atlcanada.com/actualites/): nouvelles de l'immigration expliquées simplement, la plus récente en premier
+- [Permis d'études au Canada](https://www.atlcanada.com/permis-etudes-canada-maroc/): demande de l'étranger ou depuis le Canada, lettre d'attestation, preuves de fonds, prolongation
 - [Entrée express pour francophones](https://www.atlcanada.com/entree-express-francophone-maroc/): points pour le français, programmes, préparation
 - [Documents marocains](https://www.atlcanada.com/documents-maroc-immigration-canada/): certificat de police (fiche anthropométrique), biométrie VFS
 - [تصريح الدراسة في كندا من المغرب (العربية)](https://www.atlcanada.com/ar/study-permit-morocco/): المراحل ورسالة التصديق والموارد المالية والبيانات البيومترية
 - [الدخول السريع للناطقين بالفرنسية (العربية)](https://www.atlcanada.com/ar/express-entry-french/): النقاط الإضافية للفرنسية والبرامج والإعداد
 - [الوثائق المغربية (العربية)](https://www.atlcanada.com/ar/moroccan-documents/): شهادة الشرطة (البطاقة الأنتروبومترية) والبيانات البيومترية
-- [Visa de visiteur et super visa depuis le Maroc](https://www.atlcanada.com/visa-visiteur-super-visa-canada/): conditions officielles, revenu de l'hôte, assurance, examen médical
+- [Visa de visiteur et super visa](https://www.atlcanada.com/visa-visiteur-super-visa-canada/): conditions officielles, revenu de l'hôte, assurance, examen médical
 - [Parrainage familial au Canada](https://www.atlcanada.com/parrainage-familial-canada/): qui peut être parrainé, relation authentique, déclaration de la famille
 - [Permis de travail pour le Canada](https://www.atlcanada.com/permis-de-travail-canada/): permis lié à un employeur, EIMT, permis ouvert
 - [Immigrer au Québec](https://www.atlcanada.com/immigration-quebec-canada/): sélection par le Québec, CSQ, PSTQ, état du PEQ
@@ -73,6 +74,7 @@
 - [English: applications pending at IRCC](https://www.atlcanada.com/en/pending-applications/): interactive chart
 
 ## Liens
+- Profil au registre public, consultant réglementé CRIC (permis R705645) : https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629
 - Facebook : https://www.facebook.com/atlcanada
 - Instagram : https://www.instagram.com/atl_immigration_canada/
 - Sources officielles : https://www.canada.ca/fr/immigration-refugies-citoyennete.html · https://www.quebec.ca/immigration · https://college-ic.ca
