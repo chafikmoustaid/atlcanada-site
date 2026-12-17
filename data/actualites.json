@@ -1500,5 +1500,28 @@
         "caption_fr": "Seuil CRS minimal et invitations des trois derniers tirages de la catégorie compétence en français. Aucune invitation n'est garantie."
       }
     ]
+  },
+  {
+    "id": "eic-2027-bassins-ouverts-17-decembre-2026",
+    "date": "2026-12-17",
+    "tag_fr": "Permis de travail",
+    "title_fr": "EIC 2027 : les bassins sont ouverts pour le PVT, Jeunes professionnels et Stage coop",
+    "summary_fr": "La saison 2027 d'Expérience internationale Canada (EIC) est ouverte depuis le 14 décembre. Les jeunes de 18 à 35 ans (18 à 30 ans dans certains pays) des pays partenaires, dont la France, la Belgique, la Suisse et le Luxembourg, peuvent créer leur profil et le soumettre aux bassins Vacances-Travail (PVT), Jeunes professionnels et Stage coop international. Les invitations partent dans cet ordre : Stage coop, Jeunes professionnels, puis Vacances-Travail, où elles sont tirées au hasard. La date de la première ronde varie selon le pays. Les frais EIC sont passés à 187,75 $ le 1er décembre.",
+    "impact_fr": "si vous êtes admissible, inscrivez-vous tôt, car votre profil reste dans le bassin jusqu'à une invitation ou la fin de la saison. Préparez vos documents dès maintenant : une fois l'invitation acceptée, vous n'avez que 20 jours pour déposer votre demande de permis. Une expérience de travail qualifiée au Canada peut ensuite compter pour l'Expérience canadienne de l'Entrée express. Le Maroc ne fait pas partie des pays partenaires d'EIC, mais d'autres voies existent et nous pouvons les étudier avec vous.",
+    "sources": [
+      {
+        "name": "IRCC (canada.ca) : Expérience internationale Canada",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/eic-2027-bassins-ouverts-17-decembre-2026.png",
+        "width": 1600,
+        "height": 751,
+        "alt_fr": "Les quatre étapes d'EIC 2027 : 60 jours pour remplir le profil, invitations Vacances-Travail tirées au hasard, 10 jours pour accepter l'invitation, 20 jours après l'acceptation pour déposer la demande de permis. Frais EIC de 187,75 $ depuis le 1er décembre 2026.",
+        "caption_fr": "Une fois invité, vous avez 10 jours pour accepter, puis 20 jours pour déposer la demande de permis et vos documents."
+      }
+    ]
   }
 ]
