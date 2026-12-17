@@ -3,7 +3,8 @@
 
 La date vient de l'historique git : le dernier commit qui a changé la page,
 sans compter les commits qui touchent plus de 40 pages d'un coup (gabarit,
-pied de page, coordonnées). Idempotent. Ne fait rien sur un clone superficiel.
+pied de page, coordonnées), ou la date « dateModified » de la page si elle
+est plus récente. Idempotent. Ne fait rien sur un clone superficiel.
 """
 import os, re, subprocess, sys
 
@@ -32,7 +33,15 @@ sm = open('sitemap.xml', encoding='utf-8').read()
 
 def date_de(u):
     f = 'index.html' if u == '/' else u.strip('/') + '/index.html'
-    return next((d for h, d, fs in pages if f in fs), None)
+    d = next((d for h, d, fs in pages if f in fs), None)
+    # la date « dateModified » de la page compte aussi, si elle est plus récente
+    try:
+        m = re.search(r'"dateModified": "(\d{4}-\d{2}-\d{2})', open(f, encoding='utf-8').read())
+    except OSError:
+        m = None
+    if m and (d is None or m.group(1) > d):
+        d = m.group(1)
+    return d
 
 def repl(m):
     d = date_de(m.group(1))
