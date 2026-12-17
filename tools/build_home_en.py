@@ -167,8 +167,10 @@ R_ = [
  ('Envoi en cours…', 'Sending…'), ('Envoi impossible pour le moment. Écrivez-nous directement à contact@atlcanada.com ou appelez le +1 514 295 6635.', 'Unable to send right now. Write to us directly at contact@atlcanada.com or call +1 514 295 6635.'),
  ('Highlight the targeted service when reached via a "Nous prenons en charge" link', 'Highlight the targeted service'),
 ]
+# fr_en_typo.py lie les mots courts par des espaces insécables : on les retire avant de traduire (il les remet ensuite pour l'anglais)
+body = body.replace('\xa0', ' ')
 for a, b in R_:
-    body = body.replace(a, b)
+    body = body.replace(a.replace('\xa0', ' '), b)
 # FAQ du corps
 for (qf, af), (qe, ae) in zip([
   ("Ai-je besoin d'un consultant en immigration ?", None), ("Combien de temps prend une demande de résidence permanente ?", None), ("Quelle est la différence entre un permis d'études et un permis de travail ?", None), ("Qu'est-ce que le CCIC ?", None), ("Travaillez-vous avec des clients hors du Canada et du Maroc ?", None)], FAQ):

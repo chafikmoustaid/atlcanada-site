@@ -22,7 +22,7 @@ for f in files:
     if '/_vercel/speed-insights/script.js' not in t and '</body>' in t:
         t = t.replace('</body>', '<script>window.si=window.si||function(){(window.siq=window.siq||[]).push(arguments)}</script>\n<script defer src="/_vercel/speed-insights/script.js"></script>\n</body>', 1)
     # 1. lien Confidentialité
-    if '/confidentialite/' not in t and rel != 'confidentialite/index.html':
+    if not any(u in t for u in ('/confidentialite/', '/en/privacy/', '/ar/privacy/')) and rel != 'confidentialite/index.html':
         lab = 'سياسة الخصوصية' if ar else 'Confidentialité'
         href = '/confidentialite/'
         if '<footer' in t:

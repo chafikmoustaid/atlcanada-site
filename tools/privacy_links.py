@@ -14,6 +14,8 @@ for f in glob.glob(R + 'en/**/*.html', recursive=True) + glob.glob(R + 'ar/**/*.
     # case de consentement
     s = re.sub(r'<a href="/confidentialite/" target="_blank">', f'<a href="{tgt}" target="_blank">', s)
     s = s.replace('</a> (in French)', '</a>').replace('</a> (بالفرنسية)', '</a>')
+    # doublons dans le pied de page (anciennes versions de site_extras.py en ajoutaient un à chaque passage)
+    s = re.sub(r'(<a href="(?:/en/privacy/|/ar/privacy/)" style="color:inherit">[^<]*</a> )\1+', r'\1', s)
     if s != o:
         open(f, 'w', encoding='utf-8').write(s); n += 1
 rj = R + 'assets/rdv.js'
