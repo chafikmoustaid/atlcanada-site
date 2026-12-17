@@ -263,3 +263,8 @@ nav.primary a.nav-eval{display:none}
 [dir=rtl] .why .section-head p{max-width:none}
 @media (min-width:1100px){[dir=rtl] .why .section-head p{text-wrap:nowrap}}
 [dir=rtl] p,[dir=rtl] li{text-wrap:balance}
+/* LinkedIn (page entreprise) */
+.tb-li{background:#0A66C2}.tb-li svg{fill:#fff;stroke:none}
+.sp-li{background:#0A66C2}.sp-li svg{fill:#fff;stroke:none}
+.social-btn[aria-label="LinkedIn"],.social-btn[aria-label="LinkedIn"]:hover{background:#0A66C2}
+.social-btn[aria-label="LinkedIn"] svg{fill:#fff;stroke:none}
