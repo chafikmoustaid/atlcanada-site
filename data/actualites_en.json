@@ -718,5 +718,17 @@
         "caption": "On top of these amounts: first-year tuition and a round-trip ticket."
       }
     ]
+  },
+  "entree-express-premier-tirage-chercheurs-17-decembre-2026": {
+    "tag": "Express Entry",
+    "title": "Express Entry: first draw for researchers, 500 invitations on December 17",
+    "summary": "On December 17, 2026, IRCC held the very first draw in the \"researchers with Canadian work experience\" category: 500 invitations, with a minimum score of 518 points, compared with 550 for the Canadian Experience Class on December 9. This little-known stream targets university professors and lecturers (NOC 41200), including postdoctoral researchers, who have at least 12 months of full-time work in Canada in the last 3 years. Since November 17, 2026, work paid through a scholarship, grant or stipend also counts, even though it was not recognized as a salary before.",
+    "impact": "If you are a postdoc or teach at a Canadian university, this stream can open the door to permanent residence with a lower score than general draws. Teaching and research assistants (NOC 41201) are no longer included. Make sure your Express Entry profile shows the experience paid by a scholarship or grant. We can check whether your position fits this category.",
+    "vis": [
+      {
+        "alt": "Infographic: the three conditions of the researchers category (university professor or lecturer, NOC 41200; 12 months full time in Canada in the last 3 years; scholarship, grant or stipend accepted since November 17, 2026) and the minimum score in the latest draws: 550 for the Canadian Experience Class on December 9, 518 for researchers on December 17, 424 for French speakers on December 16.",
+        "caption": "The three conditions of the researchers category, and the minimum score in the latest Express Entry draws."
+      }
+    ]
   }
 }

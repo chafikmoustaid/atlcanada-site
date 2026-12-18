@@ -1550,5 +1550,32 @@
         "caption_fr": "En plus de ces montants : les droits de scolarité de la première année et le billet aller-retour."
       }
     ]
+  },
+  {
+    "id": "entree-express-premier-tirage-chercheurs-17-decembre-2026",
+    "date": "2026-12-18",
+    "tag_fr": "Entrée express",
+    "title_fr": "Entrée express : premier tirage pour les chercheurs, 500 invitations le 17 décembre",
+    "summary_fr": "Le 17 décembre 2026, IRCC a tenu le tout premier tirage de la catégorie « chercheurs ayant une expérience de travail au Canada » : 500 invitations, avec un score minimum de 518 points, contre 550 pour l'Expérience canadienne le 9 décembre. Ce volet peu connu vise les professeurs et chargés de cours d'université (CNP 41200), y compris les chercheurs postdoctoraux, qui ont au moins 12 mois de travail à temps plein au Canada au cours des 3 dernières années. Depuis le 17 novembre 2026, le travail payé par une bourse, une subvention ou une stipende compte aussi, alors qu'il n'était pas reconnu comme un salaire.",
+    "impact_fr": "si vous faites un postdoctorat ou enseignez dans une université canadienne, ce volet peut vous ouvrir la résidence permanente avec un score plus bas que les tirages généraux. Les assistants d'enseignement et de recherche (CNP 41201) n'en font plus partie. Pensez à déclarer dans votre profil Entrée express l'expérience payée par bourse ou subvention. Nous pouvons vérifier si votre poste entre dans cette catégorie.",
+    "sources": [
+      {
+        "name": "IRCC (canada.ca) : sélection par catégorie d'Entrée express",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html"
+      },
+      {
+        "name": "IRCC (canada.ca) : politique publique temporaire pour les chercheurs (17 novembre 2026)",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/public-policies/remove-barriers-researchers-express-entry.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/entree-express-premier-tirage-chercheurs-17-decembre-2026.png",
+        "width": 1600,
+        "height": 1031,
+        "alt_fr": "Infographie : les trois conditions de la catégorie des chercheurs (poste de professeur ou chargé de cours d'université, CNP 41200; 12 mois à temps plein au Canada en 3 ans; bourse, subvention ou stipende acceptée depuis le 17 novembre 2026) et le score minimum des derniers tirages : 550 pour l'Expérience canadienne le 9 décembre, 518 pour les chercheurs le 17 décembre, 424 pour les francophones le 16 décembre.",
+        "caption_fr": "Les trois conditions de la catégorie des chercheurs, et le score minimum des derniers tirages d'Entrée express."
+      }
+    ]
   }
 ]
