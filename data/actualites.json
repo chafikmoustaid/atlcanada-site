@@ -1577,5 +1577,32 @@
         "caption_fr": "Les trois conditions de la catégorie des chercheurs, et le score minimum des derniers tirages d'Entrée express."
       }
     ]
+  },
+  {
+    "id": "achat-logement-etrangers-prolongation-2029-19-decembre-2026",
+    "date": "2026-12-19",
+    "tag_fr": "Logement",
+    "title_fr": "Achat de logement au Canada : l'interdiction pour les étrangers prolongée jusqu'en 2029",
+    "summary_fr": "La loi adoptée le 16 décembre 2026 prolonge de deux ans, jusqu'au 1er janvier 2029, l'interdiction pour les non-Canadiens d'acheter un logement existant au Canada. Elle vise les maisons, condos et immeubles de 3 logements ou moins situés dans les villes et leurs environs. Les résidents permanents ne sont pas concernés. Les travailleurs temporaires peuvent acheter un logement si leur permis de travail est encore valide au moins 183 jours. Ottawa prévoit d'exempter les logements neufs par règlement, mais cette exemption n'est pas encore en vigueur.",
+    "impact_fr": "si vous êtes étudiant, les conditions sont très strictes : 5 ans de déclarations de revenus, au moins 244 jours au Canada chaque année et un prix de 500 000 $ au plus. Pour la plupart des nouveaux arrivants, la résidence permanente reste la voie la plus simple pour acheter. Un achat qui ne respecte pas la règle peut entraîner une amende jusqu'à 10 000 $ et une vente forcée. Nous pouvons faire le point sur votre statut avant votre projet d'achat.",
+    "sources": [
+      {
+        "name": "Finance Canada (canada.ca) : loi adoptée le 16 décembre 2026",
+        "url": "https://www.canada.ca/en/department-finance/news/2026/12/legislation-passes-to-ease-grocery-costs-support-homeownership-and-encourage-homebuilding.html"
+      },
+      {
+        "name": "Règlement fédéral sur l'interdiction d'achat d'immeubles résidentiels par des non-Canadiens",
+        "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2022-250/page-1.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/achat-logement-etrangers-prolongation-2029-19-decembre-2026.png",
+        "width": 1600,
+        "height": 1121,
+        "alt_fr": "Infographie : qui peut acheter un logement existant au Canada jusqu'au 1er janvier 2029. Citoyens et résidents permanents : oui. Travailleurs temporaires : oui, si le permis est valide 183 jours ou plus, pour un seul logement. Étudiants étrangers : rarement (5 ans de déclarations d'impôts, 244 jours au Canada chaque année, prix de 500 000 $ au plus). Acheteurs vivant à l'étranger : non, sauf hors des villes. Frise : début le 1er janvier 2023, fin prévue le 1er janvier 2027, nouvelle fin le 1er janvier 2029.",
+        "caption_fr": "Qui peut acheter un logement existant au Canada jusqu'au 1er janvier 2029."
+      }
+    ]
   }
 ]
