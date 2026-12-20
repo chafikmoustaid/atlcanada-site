@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
-"""Génère l'accueil anglais (en/index.html) à partir de l'accueil français : même structure, textes traduits.
-À lancer après build_news.py (qui met à jour index.html) ; idempotent."""
-import re, os, json, html
+"""Accueil anglais (en/index.html).
+Par défaut (lancé par build_news.py) : met à jour seulement la section « News » et le bandeau « Latest draws » de en/index.html.
+Les tirages Entrée express vont dans le bandeau et ne sont pas répétés dans la section (règles dans tools/news_common.py).
+Option --full : regénère toute la page à partir de l'accueil français (textes traduits) ; à relire avant de publier,
+car cela écrase les retouches faites directement dans en/index.html. Idempotent."""
+import re, os, sys, json, html
 from datetime import date
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..') + '/'
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from news_common import home_news, latest_draws
 SITE = 'https://www.atlcanada.com'
 e = html.escape
 fr = open(R + 'index.html', encoding='utf-8').read()
@@ -69,14 +74,22 @@ def card(it):
     th = ''
     if it.get('visuels'):
         v = it['visuels'][0]
-        th = f'<a href="/en/news/#{it["id"]}" tabindex="-1" aria-hidden="true"><img class="news-thumb" src="{e(img(v["src"]))}" alt="" width="{v["width"]}" height="{v["height"]}" loading="lazy" decoding="async"></a>'
+        s, w, h = v['src'], v.get('width'), v.get('height')
+        s2 = s[:-4] + '-en.png' if s.lower().endswith('.png') else s  # image en anglais si elle existe
+        if os.path.exists(R + s2.lstrip('/')): s = s2
+        try:
+            from PIL import Image
+            with Image.open(R + s.lstrip('/')) as im: w, h = im.size
+        except Exception:
+            pass
+        th = f'<a href="/en/news/#{it["id"]}" tabindex="-1" aria-hidden="true"><img class="news-thumb" src="{e(img(s))}" alt="" width="{w}" height="{h}" loading="lazy" decoding="async"></a>'
     return (f'<article class="news-card reveal">{th}<p class="news-meta"><span class="news-tag">{e(it["tag_en"])}</span><time datetime="{it["date"]}">{fd(it["date"])}</time></p>'
             f'<h3>{e(it["title_en"])}</h3><p>{e(it["summary_en"])}</p><a class="more" href="/en/news/#{it["id"]}">Read more →</a></article>')
 NEWS = ('<!-- NEWS:START -->\n  <section class="news-section" id="actualites">\n    <div class="wrap">\n      <div class="section-head reveal">\n        <p class="eyebrow">News</p>\n'
         '        <h2>Canadian immigration news</h2>\n        <p>The news that matters for applicants, explained simply, with their official sources.</p>\n      </div>\n'
-        '      <div class="news-grid">\n        ' + '\n        '.join(card(i) for i in items_en[:3]) + '\n      </div>\n'
+        '      <div class="news-grid">\n        ' + '\n        '.join(card(i) for i in home_news(items_en)) + '\n      </div>\n'
         '      <p class="news-all reveal"><a href="/en/news/">All news →</a></p>\n    </div>\n  </section>\n  <!-- NEWS:END -->\n')
-draws = [i for i in items_en if i['tag_en'] == 'Express Entry' and ('tirage' in i['id'] or i.get('tirage'))][:3]
+draws = latest_draws(items_en)
 once = ''.join(f'<a class="ls-item" href="/en/news/#{i["id"]}">{e(i["title_en"])}<span class="ls-date">{fd(i["date"])}</span></a>' for i in draws)
 STRIP = ('<!-- LIVE:START -->\n  <section class="live-strip" aria-label="Latest Express Entry draws"><div class="ls-inner"><span class="ls-tag"><span class="live-dot" aria-hidden="true"></span>Latest draws</span>'
          f'<div class="ls-track"><div class="ls-move">{once}<span class="ls-dup" aria-hidden="true">{once.replace("<a ", "<a tabindex=\"-1\" ")}</span></div></div></div></section>\n  <!-- LIVE:END -->\n')
@@ -204,5 +217,22 @@ body = re.sub(r'(<h4>Our services</h4>\s*<ul>\s*).*?(</ul>)', lambda m: m.group(
 body = body.replace('src="assets/', 'src="/assets/')
 body = body.replace('@@NEWS@@', NEWS)
 body = body.replace('  <section class="hero">', STRIP + '\n  <section class="hero">', 1)
-open(R + 'en/index.html', 'w', encoding='utf-8').write(head + body)
-print('en/index.html', len(head + body), 'octets')
+
+def update_in_place(path, news, strip):
+    """Mise à jour normale : remplace seulement les blocs NEWS et LIVE de la page existante (comme build_news.py pour l'accueil français),
+    sans regénérer le reste, pour ne jamais écraser les corrections faites à la main sur la page."""
+    t = open(path, encoding='utf-8').read()
+    t, a = re.subn(r'<!-- NEWS:START.*?<!-- NEWS:END -->\n', lambda m: news, t, count=1, flags=re.S)
+    t, b = re.subn(r'<!-- LIVE:START.*?<!-- LIVE:END -->\n', lambda m: strip, t, count=1, flags=re.S)
+    if not a:
+        raise SystemExit(path + ' : bloc <!-- NEWS:START --> introuvable')
+    if not b:
+        t = t.replace('  <section class="hero">', strip + '\n  <section class="hero">', 1)
+    open(path, 'w', encoding='utf-8').write(t)
+    print(path[len(R):], 'mis à jour (actualités et tirages)')
+
+if '--full' in sys.argv:
+    open(R + 'en/index.html', 'w', encoding='utf-8').write(head + body)
+    print('en/index.html', len(head + body), 'octets (page complète)')
+else:
+    update_in_place(R + 'en/index.html', NEWS, STRIP)

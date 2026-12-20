@@ -96,17 +96,9 @@ def img_src(src):
         pass
     return src
 
-THEMES = {'ar': [('all','الكل'),('express','الدخول السريع'),('rp','الإقامة الدائمة'),('prov','المقاطعات وكيبيك'),('work','العمل والدراسة'),('autre','أخرى')], 'fr': [('all', 'Tout'), ('express', 'Entrée express'), ('rp', 'Résidence permanente'),
-                 ('prov', 'Provinces et Québec'), ('work', 'Travail et études'), ('autre', 'Autres')]}
-THEMES['en'] = [('all', 'All'), ('express', 'Express Entry'), ('rp', 'Permanent residence'), ('prov', 'Provinces and Quebec'), ('work', 'Work and study'), ('autre', 'Other')]
-TAG_THEME = {'Entrée express': 'express', 'Résidence permanente': 'rp', "Niveaux d'immigration": 'rp', 'Parrainage': 'rp',
-             'Provinces': 'prov', 'Québec': 'prov', 'Travail': 'work', 'Permis de travail': 'work'}
-def theme_of(it):
-    t = TAG_THEME.get(it['tag_fr'])
-    if t: return t
-    hay = (it['id'] + ' ' + it['title_fr']).lower()
-    if 'express' in hay: return 'express'
-    return 'autre'
+import sys
+sys.path.insert(0, R + 'tools')
+from news_common import THEMES, themes_of, home_news  # thèmes multiples + accueil sans les tirages (déjà dans le bandeau)
 
 def card(it, lang):
     base = {'ar': '/ar/actualites/', 'en': '/en/news/'}.get(lang, '/actualites/')
@@ -127,7 +119,7 @@ section = ('<!-- NEWS:START (généré par tools/build_news.py) -->\n'
   '      <div class="section-head reveal">\n        <p class="eyebrow">Actualités</p>\n'
   "        <h2>L'actualité de l'immigration au Canada</h2>\n"
   '        <p>Les nouvelles qui comptent pour les candidats, avec leurs sources officielles ou reconnues.</p>\n      </div>\n'
-  '      <div class="news-grid">\n        ' + '\n        '.join(card(i, 'fr') for i in items[:3]) + '\n      </div>\n'
+  '      <div class="news-grid">\n        ' + '\n        '.join(card(i, 'fr') for i in home_news(items)) + '\n      </div>\n'
   '      <p class="news-all reveal"><a href="/actualites/">Toutes les actualités →</a></p>\n'
   '    </div>\n  </section>\n  <!-- NEWS:END -->\n')
 if '<!-- NEWS:START' in idx:
@@ -195,9 +187,10 @@ def liens_for(it):
 def filters(lang, L=None):
     L = items if L is None else L
     th = THEMES.get(lang, THEMES['fr'])
-    counts = {k: sum(1 for i in L if k == 'all' or theme_of(i) == k) for k, _ in th}
+    counts = {k: sum(1 for i in L if k == 'all' or k in themes_of(i)) for k, _ in th}
     chips = ''.join(f'<button type="button" class="news-chip" data-theme="{k}" aria-pressed="{"true" if k == "all" else "false"}">{e(lbl)} <span>{counts[k]}</span></button>' for k, lbl in th if counts[k])
-    return f'<div class="news-filters" role="group" aria-label="{'تصفية حسب الموضوع' if lang == 'ar' else 'Filter by topic' if lang == 'en' else 'Filtrer par thème'}" data-more="{'Show more news' if lang == 'en' else "Afficher plus d\'actualités"}" hidden>{chips}</div>'
+    lab = {'ar': 'تصفية حسب الموضوع', 'en': 'Filter by topic'}.get(lang, 'Filtrer par thème')
+    return f'<div class="news-filters" role="group" aria-label="{lab}" hidden>{chips}</div>'
 
 EN_LINK = {'/dossiers-en-attente-ircc/': '/en/pending-applications/', '/residence-permanente-canada/': '/en/permanent-residence/', '/visa-visiteur-super-visa-canada/': '/en/visitor-visa/',
            '/immigration-quebec-canada/': '/en/immigrate-to-quebec/', '/candidats-provinces-canada/': '/en/provincial-nominee/', '/entree-express-canada/': '/en/express-entry/',
@@ -235,7 +228,7 @@ def article(it, p, lang):
         go = '<p class="news-go">Pour aller plus loin : ' + ' · '.join(f'<a href="{u}">{e(l)}</a>' for u, l in liens_for(it)) + '</p>'
     figs = ''.join((f'<h3>{e(v["heading_"+lang])}</h3><p>{e(v["text_"+lang])}</p>' if v.get('heading_'+lang) else '') + f'<figure class="news-figure"><img src="{e(img_src(v["src"]))}" decoding="async" alt="{e(v["alt_"+lang])}" width="{v["width"]}" height="{v["height"]}" loading="lazy">'
                    f'<figcaption>{e(v["caption_"+lang])}</figcaption></figure>' for v in it.get('visuels', []))
-    return (f'<article class="news-item" id="{it["id"]}" data-theme="{theme_of(it)}"><p class="news-meta"><span class="news-tag">{e(it["tag_"+lang])}</span>'
+    return (f'<article class="news-item" id="{it["id"]}" data-theme="{" ".join(themes_of(it))}"><p class="news-meta"><span class="news-tag">{e(it["tag_"+lang])}</span>'
             f'<time datetime="{it["date"]}">{fdate(it["date"], lang)}</time></p>'
             f'<h2>{e(it["title_"+lang])}</h2><p>{e(it["summary_"+lang])}</p>{figs}'
             f'<div class="news-impact"><strong>{p["impact"]}</strong>{e(it["impact_"+lang])}</div>'

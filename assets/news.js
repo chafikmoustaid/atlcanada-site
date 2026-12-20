@@ -1,4 +1,4 @@
-/* Page Actualités : filtres par thème et affichage progressif (amélioration progressive :
+/* Page Actualités : filtres par thème (une actualité peut avoir plusieurs thèmes) et affichage progressif (amélioration progressive :
    sans JavaScript, toutes les actualités restent visibles). */
 (function () {
   var list = document.getElementById('news-list');
@@ -13,7 +13,7 @@
   function render() {
     var n = 0, rest = 0;
     items.forEach(function (it) {
-      var ok = theme === 'all' || it.getAttribute('data-theme') === theme;
+      var ok = theme === 'all' || (' ' + it.getAttribute('data-theme') + ' ').indexOf(' ' + theme + ' ') !== -1;
       if (ok && n < shown) { it.hidden = false; n++; }
       else { it.hidden = true; if (ok) rest++; }
     });
@@ -29,7 +29,10 @@
   }
   bar.hidden = false;
   chips.forEach(function (c) {
-    c.addEventListener('click', function () { theme = c.getAttribute('data-theme'); shown = PAGE; render(); });
+    c.addEventListener('click', function () {
+      theme = c.getAttribute('data-theme'); shown = PAGE; render();
+      if (c.scrollIntoView && bar.scrollWidth > bar.clientWidth) c.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    });
   });
   btn.addEventListener('click', function () { shown += PAGE; render(); });
   window.addEventListener('hashchange', function () { reveal(location.hash.slice(1)); });

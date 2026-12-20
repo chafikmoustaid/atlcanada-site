@@ -9,7 +9,10 @@ WA_FR = 'Bonjour ATL Canada, j\'aimerais avoir des informations sur mon projet d
 WA_AR = 'مرحبا ATL Canada، أرغب في الحصول على معلومات حول مشروع الهجرة إلى كندا.'
 from urllib.parse import quote
 items = sorted(json.load(open(R + 'data/actualites.json', encoding='utf-8')), key=lambda x: x['date'], reverse=True)
-draws = [i for i in items if i['tag_fr'] == 'Entrée express' and ('tirage' in i['id'] or i.get('tirage'))][:3]
+import sys
+sys.path.insert(0, R + 'tools')
+from news_common import latest_draws
+draws = latest_draws(items)
 n = 0
 for f in files:
     t = o = open(f, encoding='utf-8').read()

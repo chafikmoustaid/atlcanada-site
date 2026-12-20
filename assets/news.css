@@ -45,3 +45,5 @@ nav.primary a.nav-news:hover,nav.primary a.nav-news:focus-visible{background:#c9
 .news-more-btn{font:inherit;font-weight:700;color:#fff;background:#E1232B;border:0;border-radius:999px;padding:13px 30px;cursor:pointer;box-shadow:0 8px 20px rgba(225,35,43,.28)}
 .news-more-btn:hover{background:#B5342A}
 [dir=rtl] body{font-family:'Cairo',sans-serif}
+/* Filtres sur téléphone : une seule ligne qui défile horizontalement */
+@media (max-width:700px){.news-filters{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -24px 22px;padding:2px 24px 6px;gap:8px}.news-filters::-webkit-scrollbar{display:none}.news-chip{flex:0 0 auto;white-space:nowrap;font-size:.9rem;padding:7px 14px}}
