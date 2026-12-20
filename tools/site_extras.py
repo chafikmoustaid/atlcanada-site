@@ -6,7 +6,8 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 e = html.escape
 files = [f for f in glob.glob(R + '**/*.html', recursive=True) if '/social/' not in f]
 WA_FR = 'Bonjour ATL Canada, j\'aimerais avoir des informations sur mon projet d\'immigration au Canada.'
-WA_AR = 'مرحبا ATL Canada، أرغب في الحصول على معلومات حول مشروع الهجرة إلى كندا.'
+WA_AR = 'مرحبا ATL Canada، أرغب في الحصول على معلومات حول مشروع هجرتي إلى كندا.'
+WA_EN = 'Hello ATL Canada, I would like some information about my plans to immigrate to Canada.'
 from urllib.parse import quote
 items = sorted(json.load(open(R + 'data/actualites.json', encoding='utf-8')), key=lambda x: x['date'], reverse=True)
 import sys
@@ -56,8 +57,16 @@ for f in files:
         t = re.sub(r'\s*<!-- LIVE:START.*?<!-- LIVE:END -->\n', '\n', t, flags=re.S)
         t = t.replace('  <section class="hero">', strip + '\n  <section class="hero">', 1)
     # 4. WhatsApp préremplis
-    msg = quote(WA_AR if ar else WA_FR, safe='')
-    t = t.replace('https://wa.me/15142956635"', f'https://wa.me/15142956635?text={msg}"')
+    # Pages arabes (/ar/) : message arabe ; pages anglaises (/en/) : message anglais si le lien est nu ou en français.
+    if rel.startswith('ar/'):
+        msg = quote(WA_AR, safe='')
+        t = re.sub(r'https://wa\.me/15142956635(?:\?text=[^"\']*)?(?=["\'])', 'https://wa.me/15142956635?text=' + msg, t)
+    elif rel.startswith('en/'):
+        msg = quote(WA_EN, safe='')
+        t = re.sub(r'https://wa\.me/15142956635(?:\?text=Bonjour[^"\']*)?(?=["\'])', 'https://wa.me/15142956635?text=' + msg, t)
+    else:
+        msg = quote(WA_AR if ar else WA_FR, safe='')
+        t = t.replace('https://wa.me/15142956635"', f'https://wa.me/15142956635?text={msg}"')
     if t != o:
         open(f, 'w', encoding='utf-8').write(t); n += 1
 print('modifié :', n, 'fichiers')
