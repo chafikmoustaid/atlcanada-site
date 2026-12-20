@@ -1604,5 +1604,28 @@
         "caption_fr": "Qui peut acheter un logement existant au Canada jusqu'au 1er janvier 2029."
       }
     ]
+  },
+  {
+    "id": "alberta-aaip-invitations-quota-2026-20-decembre-2026",
+    "date": "2026-12-20",
+    "tag_fr": "Provinces",
+    "title_fr": "Alberta : 678 invitations du 15 au 17 décembre, et le quota 2026 est atteint",
+    "summary_fr": "Le programme des candidats de l'Alberta (AAIP) a envoyé 678 invitations en trois tirages : 284 pour le volet Opportunité de l'Alberta le 15 décembre (score minimum 55), 68 pour le volet Renouveau rural le 16 (score 52) et 326 pour le volet Entrée express de l'Alberta, secteurs prioritaires, le 17 (score 58). La province a aussi rempli son quota de 2026 : 6 612 nominations émises pour 6 603 places, grâce à une petite marge accordée par Ottawa pour l'Entrée express. Il ne reste aucune place cette année, et 1 177 demandes attendent encore d'être traitées. Les places de 2027 seront annoncées au début de l'année.",
+    "impact_fr": "si vous avez reçu une invitation, déposez une demande complète sans attendre. Si vous attendez une nomination, les nouvelles nominations dépendront du quota de 2027. Si vous visez l'Alberta, c'est le bon moment pour préparer votre profil et vos documents avant la reprise des tirages. Nous pouvons voir avec vous quel volet correspond à votre profil.",
+    "sources": [
+      {
+        "name": "Gouvernement de l'Alberta (alberta.ca) : AAIP, processing information",
+        "url": "https://www.alberta.ca/aaip-processing-information"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/alberta-aaip-invitations-quota-2026-20-decembre-2026.png",
+        "width": 1600,
+        "height": 1283,
+        "alt_fr": "Graphique en barres des tirages de l'Alberta en décembre 2026 : 284 invitations pour le volet Opportunité de l'Alberta le 15 (score minimum 55), 68 pour le Renouveau rural le 16 (score 52), 326 pour l'Entrée express de l'Alberta, secteurs prioritaires, le 17 (score 58), et 480 pour le volet Opportunité le 1er décembre (score 57). Quota 2026 : 6 612 nominations émises pour 6 603 places, aucune place restante, 1 177 demandes à traiter.",
+        "caption_fr": "Les tirages de décembre en Alberta, et le quota de nominations 2026 maintenant rempli."
+      }
+    ]
   }
 ]
