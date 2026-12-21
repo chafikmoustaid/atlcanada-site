@@ -173,6 +173,7 @@ LIENS = [
  (('bc-pnp', 'pnp', 'candidats des provinces', 'colombie', 'provinc', 'ontario', 'alberta'), [('/candidats-provinces-canada/', 'Candidats des provinces')]),
  (('entree-express', 'entrée express', 'express'), [('/entree-express-canada/', 'Entrée express'), ('/calculateur-entree-express/', 'Calculateur de points')]),
  (('permis-de-travail', 'permis de travail', 'travail'), [('/permis-de-travail-canada/', 'Permis de travail')]),
+ (('réfugi', 'refugi'), []),  # parrainage de réfugiés : pas de page de service correspondante
  (('parrainage',), [('/parrainage-familial-canada/', 'Parrainage familial')]),
  (('etudes', 'études', 'etudiant', 'étudiant'), [('/permis-etudes-canada-maroc/', "Permis d'études")]),
  (('citoyennet',), [('/citoyennete-canadienne/', 'Citoyenneté canadienne')]),
