@@ -1627,5 +1627,28 @@
         "caption_fr": "Les tirages de décembre en Alberta, et le quota de nominations 2026 maintenant rempli."
       }
     ]
+  },
+  {
+    "id": "parrainage-prive-refugies-pause-prolongee-2027-21-decembre-2026",
+    "date": "2026-12-21",
+    "tag_fr": "Parrainage",
+    "title_fr": "Parrainage de réfugiés : la pause pour les groupes de cinq est prolongée jusqu'à fin 2027",
+    "summary_fr": "Le 18 décembre, IRCC a annoncé deux mesures pour réduire l'attente dans le Programme de parrainage privé de réfugiés. La pause sur les nouvelles demandes des groupes de cinq et des répondants communautaires, qui devait se terminer le 31 décembre 2026, est prolongée d'un an, jusqu'au 31 décembre 2027. De leur côté, les signataires d'entente de parrainage (SEP) pourront présenter des demandes pour un maximum de 8 000 personnes en 2027. Les demandes déjà reçues continuent d'être traitées.",
+    "impact_fr": "si vous comptiez parrainer un réfugié avec un groupe de cinq ou un répondant communautaire, aucune nouvelle demande n'est acceptée jusqu'au 31 décembre 2027. Le parrainage par un signataire d'entente reste possible, dans la limite des places de 2027. Si votre demande est déjà déposée, elle suit son cours. Nous pouvons voir avec vous les options qui s'appliquent à votre situation.",
+    "sources": [
+      {
+        "name": "IRCC (canada.ca) : avis du 18 décembre 2026 sur la gestion des programmes de réinstallation",
+        "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/nouvelles/avis/canada-prend-mesures-gerer-maniere-programmes-reinstallation.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/parrainage-prive-refugies-pause-prolongee-2027-21-decembre-2026.png",
+        "width": 1600,
+        "height": 1276,
+        "alt_fr": "Graphique sur le parrainage privé de réfugiés : la pause sur les nouvelles demandes des groupes de cinq et des répondants communautaires devait finir le 31 décembre 2026 et est prolongée d'un an, jusqu'au 31 décembre 2027. Autres points : jusqu'à 8 000 personnes en 2027 pour les signataires d'entente de parrainage, et le traitement des demandes déjà reçues continue.",
+        "caption_fr": "Ce que l'avis d'IRCC du 18 décembre change pour le parrainage privé de réfugiés en 2027."
+      }
+    ]
   }
 ]
