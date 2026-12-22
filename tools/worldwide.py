@@ -67,34 +67,23 @@ KEEP = ('maroc/', 'documents-maroc-immigration-canada/', 'en/moroccan-documents/
 CTA = {'fr': ('/rendez-vous/', 'Prendre rendez-vous', '/evaluer-mon-dossier/', 'Évaluer mon dossier'),
        'en': ('/en/book-consultation/', 'Book a consultation', '/en/evaluate-my-case/', 'Assess my case'),
        'ar': ('/ar/book-consultation/', 'احجز موعدًا', '/ar/evaluate-my-case/', 'قيّم ملفك')}
-WORLD = {
- 'fr': ('Partout dans le monde', 'Votre pays de départ ne change rien à notre accompagnement', "D'Afrique, d'Europe, d'Asie, des Amériques ou déjà au Canada : nous préparons votre dossier avec vous, à distance.",
-        [('Toutes les nationalités', "Nous regardons les règles qui s'appliquent à votre pays et à votre situation."), ('Tout à distance', 'Consultation par téléphone, WhatsApp ou Teams, à une heure confirmée avec vous.'), ('En trois langues', 'Français, anglais et arabe.')],
-        'Illustration : carte du monde avec des trajets de plusieurs continents vers le Canada'),
- 'en': ('Worldwide', 'Wherever you start from, you get the same support', 'From Africa, Europe, Asia, the Americas or already in Canada: we prepare your application with you, remotely.',
-        [('All nationalities', 'We look at the rules that apply to your country and your situation.'), ('Fully remote', 'Consultation by phone, WhatsApp or Teams, at a time confirmed with you.'), ('In three languages', 'French, English and Arabic.')],
-        'Illustration: world map with routes from several continents to Canada'),
- 'ar': ('في جميع أنحاء العالم', 'أينما كنت، تحظى بالمرافقة نفسها', 'من إفريقيا أو أوروبا أو آسيا أو الأمريكتين، أو من داخل كندا: نُعدّ ملفك معك عن بُعد.',
-        [('جميع الجنسيات', 'ننظر في القواعد التي تنطبق على بلدك وعلى وضعك.'), ('كل شيء عن بُعد', 'استشارة عبر الهاتف أو واتساب أو Teams، في وقت نؤكده معك.'), ('بثلاث لغات', 'العربية والفرنسية والإنجليزية.')],
-        'رسم توضيحي: خريطة العالم مع مسارات من عدة قارات نحو كندا'),
-}
-# icônes des trois puces (monde, téléphone, bulles) ; le séparateur n'est visible que si la feuille de style ne se charge pas
-ICO = ('<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>',
-       '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.9 2z"/></svg>',
-       '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/><path d="M8.5 10.5h7M8.5 14h4.5"/></svg>')
-SEP = {'fr': ' : ', 'en': ': ', 'ar': ': '}
+QUICK = {'fr': ('Écrire sur WhatsApp', "Bonjour ATL Canada, j'ai un projet d'immigration au Canada : ", 'Accès rapide',
+                [('/honoraires/', 'Nos honoraires'), ('/frais-officiels-immigration-canada/', 'Frais officiels'), ('/actualites/', 'Actualités')]),
+         'en': ('Message us on WhatsApp', 'Hello ATL Canada, I have an immigration project for Canada: ', 'Quick links',
+                [('/en/fees/', 'Our fees'), ('/en/official-fees/', 'Official fees'), ('/en/news/', 'News')]),
+         'ar': ('راسلنا عبر واتساب', 'مرحبا ATL Canada، لدي مشروع هجرة إلى كندا: ', 'روابط سريعة',
+                [('/ar/fees/', 'أتعابنا'), ('/ar/official-fees/', 'الرسوم الرسمية'), ('/ar/actualites/', 'الأخبار')])}
 def home(s, l):
     a, b, c, d = CTA[l]
-    cta = f'<!-- HCTA --><div class="cta-row"><a class="btn btn-solid" href="{a}">{b}</a><a class="btn btn-outline" href="{c}">{d}</a></div><!-- /HCTA -->'
+    # Raccourcis choisis d'après Vercel Analytics (22 nov. - 22 déc. 2026) : prix et actualités sont les pages les plus consultées, le rendez-vous est peu atteint.
+    from urllib.parse import quote
+    wai = re.search(r'class="fab-wa"[^>]*>(<svg.*?</svg>)', s, re.S).group(1).replace('<svg ', '<svg class="wa-ico" ', 1)
+    wt, wm, lab, links = QUICK[l]
+    cta = (f'<!-- HCTA --><div class="cta-row"><a class="btn btn-solid" href="{a}">{b}</a><a class="btn hc-wa" href="https://wa.me/15142956635?text={quote(wm)}" target="_blank" rel="noopener">{wai}{wt}</a></div>'
+           f'<p class="hero-quick"><span class="hq-l">{lab}</span>' + ''.join(f'<a href="{u}">{t}</a>' for u, t in [*links, (c, d)]) + '</p><!-- /HCTA -->')
     s = re.sub(r'\n? *<!-- HCTA -->.*?<!-- /HCTA -->', '', s, flags=re.S)
     s, n = re.subn(r'(<section class="hero">.*?<p class="lede">.*?</p>)', lambda m: m.group(1) + '\n        ' + cta, s, count=1, flags=re.S)
-    k, h, p, li, alt = WORLD[l]
-    sec = (f'  <!-- WORLD:START -->\n  <section class="world"><div class="wrap world-in"><div class="world-copy"><p class="eyebrow">{k}</p><h2>{h}</h2><p class="world-p">{p}</p><ul>'
-           + ''.join(f'<li><span class="w-ico">{ic}</span><span class="w-txt"><strong>{x}</strong><span class="w-sep" aria-hidden="true">{SEP[l]}</span><span class="w-d">{y}</span></span></li>' for ic, (x, y) in zip(ICO, li))
-           + f'</ul></div><img src="/assets/monde-sombre.svg" alt="{alt}" width="1000" height="431" loading="lazy" decoding="async"></div></section>\n  <!-- WORLD:END -->\n')
-    s = re.sub(r' *<!-- WORLD:START -->.*?<!-- WORLD:END -->\n', '', s, flags=re.S)
-    s, q = re.subn(r'(<section class="trust">.*?</section>\n)', lambda m: m.group(1) + sec, s, count=1, flags=re.S)
-    if not (n and q): raise SystemExit('worldwide.py : repère absent sur l’accueil ' + l)
+    if not n: raise SystemExit('worldwide.py : repère absent sur l’accueil ' + l)
     return s
 
 # ---------- blocs « En bref » ----------

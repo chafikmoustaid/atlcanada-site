@@ -270,19 +270,6 @@ nav.primary a.nav-eval{display:none}
 .social-btn[aria-label="LinkedIn"] svg{fill:#fff;stroke:none}
 
 /* Accueil : carte du monde ; pages de services : bloc « En bref » (tools/worldwide.py) */
-.world{background:#fff;padding:72px 0;border-bottom:1px solid #E6E0D3}
-.world-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:48px;align-items:center}
-.world img{width:100%;height:auto;display:block}
-.world h2{font-size:clamp(1.7rem,2.7vw,2.3rem);line-height:1.2;margin:0 0 14px;text-wrap:balance}
-.world .world-p{margin:0 0 20px;font-size:1.08rem;text-wrap:pretty}
-.world ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:12px}
-.world li{display:flex;align-items:flex-start;gap:16px;margin:0;padding:16px 18px;background:#FBF8F2;border:1px solid #E6E0D3;border-radius:12px}
-.world .w-ico{flex:none;width:42px;height:42px;border-radius:50%;background:#E1232B;display:flex;align-items:center;justify-content:center;margin-top:1px}
-.world .w-ico svg{width:21px;height:21px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.world .w-txt{display:block;min-width:0}
-.world li strong{display:block;color:#16233D;font-size:1.06rem;font-weight:700;line-height:1.3;margin:0 0 5px}
-.world .w-sep{display:none}
-.world .w-d{display:block;color:#4A566E;line-height:1.55;text-wrap:pretty}
 .bref{padding:36px 0}
 .bref-box{background:#fff;border:1px solid #DCD4C2;border-top:4px solid #E1232B;padding:26px 30px 28px;box-shadow:0 10px 30px rgba(22,35,61,.07)}
 .bref-head{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px}
@@ -290,42 +277,20 @@ nav.primary a.nav-eval{display:none}
 .bref dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 36px;margin:0}
 .bref dt{font-weight:700;color:#B5342A;font-size:.92rem;margin-bottom:4px}
 .bref dd{margin:0;color:#16233D;line-height:1.55;text-wrap:pretty}
-@media (max-width:860px){.world{padding:52px 0}.world-in{grid-template-columns:1fr;gap:28px}.world img{order:-1}}
-@media (max-width:620px){.world{padding:44px 0}.world h2{font-size:1.6rem}.world li{gap:13px;padding:14px 15px}.world .w-ico{width:36px;height:36px}.world .w-ico svg{width:18px;height:18px}.world li strong{font-size:1.02rem}}
 @media (max-width:620px){.bref dl{grid-template-columns:1fr;gap:16px}.bref-box{padding:22px 20px}}
 /* Accueil « Partout dans le monde » : carte plus grande, bloc de texte plus compact (22 déc. 2026) */
-.world{padding:60px 0}
-.world .world-in{max-width:1380px;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:44px}
-.world h2{font-size:clamp(1.5rem,2.1vw,1.95rem);margin:0 0 10px}
-.world .world-p{font-size:1rem;line-height:1.55;margin:0 0 16px}
-.world ul{gap:8px;margin:0}
-.world li{gap:12px;padding:11px 14px;border-radius:10px}
-.world .w-ico{width:34px;height:34px;margin-top:0}
-.world .w-ico svg{width:17px;height:17px}
-.world li strong{font-size:.98rem;margin:0 0 2px}
-.world .w-d{font-size:.93rem;line-height:1.45}
-.world img{width:100%;max-width:none}
-@media (min-width:861px) and (max-width:1100px){.world .world-in{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:32px}}
-@media (max-width:860px){.world{padding:44px 0}.world .world-in{grid-template-columns:1fr;gap:24px}.world img{order:-1;width:calc(100% + 24px);margin-inline:-12px}}
 /* Accueil « Partout dans le monde » : fond bleu marine (22 déc. 2026) */
-.world{background:linear-gradient(120deg,#0E1930,#16233D);border-bottom:1px solid rgba(255,255,255,.14)}
-.world h2{color:#fff}
-.world .world-p{color:#D3DBEA}
-.world .eyebrow{color:#FF6A70}
-.world li{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
-.world li strong{color:#fff}
-.world .w-d,.world .w-sep{color:#C6D0E2}
 /* Accueil : section du score en fond clair, après la carte bleu marine (les autres pages gardent le fond foncé) */
-.world+.calc-promo{background:#fff;color:#16233D;border-bottom:1px solid #E6E0D3}
-.world+.calc-promo::after{background:radial-gradient(circle,rgba(225,35,43,.1),transparent 68%)}
-.world+.calc-promo h2{color:#16233D}
-.world+.calc-promo .cp-eyebrow{color:#C41A22}
-.world+.calc-promo .cp-copy p:not(.cp-eyebrow){color:#3C4A63}
-.world+.calc-promo .cp-btn2{border-color:#16233D;color:#16233D}
-.world+.calc-promo .cp-btn2:hover{background:#16233D;color:#fff}
-.world+.calc-promo .cp-gauge rect{fill:#16233D;stroke:#16233D}
-.world+.calc-promo .cp-gauge rect+rect{fill:#2B3B5E;stroke:none}
-.world+.calc-promo .cp-gauge circle[fill^="rgba"]{fill:#8D9AB5}
+.trust+.calc-promo{background:#fff;color:#16233D;border-bottom:1px solid #E6E0D3}
+.trust+.calc-promo::after{background:radial-gradient(circle,rgba(225,35,43,.1),transparent 68%)}
+.trust+.calc-promo h2{color:#16233D}
+.trust+.calc-promo .cp-eyebrow{color:#C41A22}
+.trust+.calc-promo .cp-copy p:not(.cp-eyebrow){color:#3C4A63}
+.trust+.calc-promo .cp-btn2{border-color:#16233D;color:#16233D}
+.trust+.calc-promo .cp-btn2:hover{background:#16233D;color:#fff}
+.trust+.calc-promo .cp-gauge rect{fill:#16233D;stroke:#16233D}
+.trust+.calc-promo .cp-gauge rect+rect{fill:#2B3B5E;stroke:none}
+.trust+.calc-promo .cp-gauge circle[fill^="rgba"]{fill:#8D9AB5}
 /* Pages de prix : contact dès le haut (22 déc. 2026) */
 .pg-hero .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 0}
 .pg-hero .hero-cta .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:11px 24px;border-radius:999px;font-weight:700;color:#fff;border:2px solid rgba(255,255,255,.6);background:transparent;text-decoration:none}
@@ -357,3 +322,47 @@ nav.primary a.nav-eval{display:none}
 /* Résultat du questionnaire : boutons entiers sur téléphone */
 .ev-cta .btn{white-space:normal;text-align:center;max-width:100%}
 @media (max-width:620px){.ev-cta{display:flex;flex-direction:column;gap:10px}.ev-cta .btn{width:100%}}
+/* Accueil : haut de page avec carte du monde animée et services en tuiles (22 déc. 2026) */
+section.hero{padding:52px 0 44px;background:radial-gradient(760px 480px at 72% 34%,rgba(225,35,43,.20),transparent 66%),radial-gradient(900px 600px at 100% 100%,rgba(70,104,170,.24),transparent 62%),linear-gradient(140deg,#0A1326,#14223F 58%,#1A2B4E)}
+section.hero .wrap.grid{max-width:1380px;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:34px 28px;align-items:center}
+section.hero .eyebrow{color:#FF6A70;margin:0 0 16px}
+section.hero h1{max-width:none;font-size:clamp(2.2rem,3.5vw,3.25rem);line-height:1.14;margin:0 0 18px;text-wrap:balance}
+section.hero h1 br{display:none}
+section.hero p.lede{font-size:1.1rem;margin:0 0 26px;text-wrap:pretty}
+.hero-globe{position:relative;direction:ltr;margin-inline-end:-10px}
+.hero-globe img{display:block;width:100%;height:auto}
+.hg-ca{position:absolute;left:27.1%;top:24.3%;transform:translate(-50%,-172%);padding:4px 13px;border-radius:999px;background:#E1232B;color:#fff;font-weight:700;font-size:.92rem;line-height:1.4;white-space:nowrap;box-shadow:0 6px 18px rgba(4,9,20,.5)}
+.hero-tiles{grid-column:1/-1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.hero-tiles a{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:16px;border-radius:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#fff;text-decoration:none;font-weight:600;line-height:1.3;transition:transform .15s,background .15s,border-color .15s}
+.hero-tiles a:hover,.hero-tiles a:focus-visible{background:#fff;border-color:#fff;color:#16233D;transform:translateY(-3px)}
+.ht-ico{flex:none;width:40px;height:40px;border-radius:10px;background:#E1232B;display:flex;align-items:center;justify-content:center}
+.ht-ico svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ht-t{text-wrap:balance}
+@media (min-width:861px){.trust .wrap{justify-content:center;gap:12px 40px}}
+@media (max-width:1100px){.hero-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.hero-tiles a{flex-direction:row;align-items:center}}
+@media (max-width:860px){
+section.hero{padding:22px 0 30px}
+section.hero .wrap.grid{grid-template-columns:minmax(0,1fr);gap:18px}
+.hero-globe{order:-1;margin-inline:-14px}
+section.hero .eyebrow{margin:0 0 10px}
+section.hero h1{font-size:clamp(1.9rem,8vw,2.5rem);margin:0 0 12px}
+section.hero p.lede{font-size:1.05rem;margin:0 0 20px}
+.hg-ca{font-size:.8rem;padding:2px 10px;transform:translate(-50%,-155%)}
+}
+@media (max-width:620px){.hero-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.hero-tiles a{padding:12px;gap:10px;font-size:.96rem}.ht-ico{width:34px;height:34px}.ht-ico svg{width:19px;height:19px}}
+@media (prefers-reduced-motion:reduce){.hero-tiles a{transition:none}.hero-tiles a:hover{transform:none}}
+@media (min-width:861px){section.hero .wrap.grid{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}section.hero h1{font-size:clamp(1.9rem,3.25vw,3.1rem)}}
+@media (min-width:861px) and (max-width:1540px){.hero-tiles{margin-inline-end:62px}}
+@media (max-width:860px){section.hero h1{font-size:clamp(1.55rem,7.3vw,2.5rem);line-height:1.2}}
+@media (max-width:620px){.hero-tiles a{font-size:.93rem;padding:12px 10px;gap:9px}}
+.trust+.calc-promo{padding-top:56px;padding-bottom:56px}
+section.hero .hc-wa{display:inline-flex;align-items:center;justify-content:center;background:#25D366;border-color:#25D366;color:#0B2A17}
+section.hero .hc-wa:hover,section.hero .hc-wa:focus-visible{background:#1FBF5B;border-color:#1FBF5B;color:#0B2A17}
+section.hero .hc-wa .wa-ico{width:20px;height:20px;fill:currentColor;flex:none;margin-inline-end:9px}
+.hero-quick{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:20px 0 0}
+.hero-quick .hq-l{flex-basis:100%;color:#B9C4D9;font-size:.92rem;font-weight:600}
+.hero-quick a{display:inline-flex;align-items:center;min-height:40px;padding:6px 15px;border-radius:999px;border:1px solid rgba(255,255,255,.34);color:#fff;font-size:.95rem;font-weight:600;text-decoration:none;white-space:nowrap}
+.hero-quick a:hover,.hero-quick a:focus-visible{background:#fff;border-color:#fff;color:#16233D}
+@media (min-width:1541px){section.hero h1{font-size:2.9rem}}
+@media (max-width:860px){section.hero h1{font-size:clamp(1.45rem,7vw,2.5rem)}.trust+.calc-promo{padding-top:36px;padding-bottom:40px}}
+@media (min-width:861px){.hero-quick{gap:7px}.hero-quick a{font-size:.9rem;padding:5px 11px;min-height:36px}}

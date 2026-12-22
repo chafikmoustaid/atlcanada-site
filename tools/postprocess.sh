@@ -25,6 +25,7 @@ python3 tools/lang_switch_fix.py
 python3 tools/consultant_name.py
 python3 tools/linkedin_links.py
 python3 tools/worldwide.py
+python3 tools/home_hero.py
 python3 tools/price_cta.py
 python3 tools/price_faq.py
 python3 tools/ar_typo.py
