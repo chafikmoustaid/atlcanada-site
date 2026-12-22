@@ -42,7 +42,7 @@ for slug, (fr, en) in SVC.items():
         node = {'@type': 'Service', '@id': sid, 'name': name, 'serviceType': fr if lang == 'fr' else en,
                 'description': html.unescape(d.group(1)) if d else name,
                 'provider': {'@id': SITE + '/#organization'},
-                'areaServed': [{'@type': 'Country', 'name': 'Canada'}, {'@type': 'Country', 'name': 'Maroc' if lang != 'en' else 'Morocco'}],
+                'areaServed': {'@type': 'Place', 'name': {'fr': 'Monde entier', 'en': 'Worldwide', 'ar': 'جميع أنحاء العالم'}[lang]},
                 'availableChannel': {'@type': 'ServiceChannel', 'serviceUrl': SITE + {'fr': '/rendez-vous/', 'en': '/en/book-consultation/', 'ar': '/ar/book-consultation/'}[lang]},
                 'inLanguage': lang, 'url': SITE + p}
         g.append(node)

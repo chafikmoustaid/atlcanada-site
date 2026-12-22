@@ -1,6 +1,6 @@
 # ATL Canada : contenu intégral du site
 
-> Cabinet de consultation en immigration canadienne (Montréal et Casablanca), dirigé par Chafik Moustaid, consultant réglementé en immigration canadienne (CRIC/RCIC), permis CCIC R705645. Texte des pages du site atlcanada.com en français, anglais et arabe. Les actualités (archive datée) sont listées sur https://www.atlcanada.com/actualites/. Index court : https://www.atlcanada.com/llms.txt. Les décisions d'immigration relèvent d'IRCC et des autorités du Québec ; aucun résultat n'est garanti.
+> Cabinet de consultation en immigration canadienne basé à Montréal, au service de clients du monde entier, dirigé par Chafik Moustaid, consultant réglementé en immigration canadienne (CRIC/RCIC), permis CCIC R705645. Texte des pages du site atlcanada.com en français, anglais et arabe. Les actualités (archive datée) sont listées sur https://www.atlcanada.com/actualites/. Index court : https://www.atlcanada.com/llms.txt. Les décisions d'immigration relèvent d'IRCC et des autorités du Québec ; aucun résultat n'est garanti.
 
 
 
@@ -13,11 +13,11 @@ URL : https://www.atlcanada.com/a-propos/
 
 [Accueil](https://www.atlcanada.com/) › À propos
 
-Montréal · Casablanca
+Clients du monde entier
 
 ## À propos d'ATL Canada
 
-Un cabinet d'immigration dirigé par un consultant réglementé, avec des bureaux à Montréal et à Casablanca, au service des candidats du Maroc, d'ailleurs et des personnes déjà au Canada.
+Un cabinet d'immigration dirigé par un consultant réglementé, au service de clients du monde entier, à l'étranger ou déjà au Canada.
 
 ### Qui nous sommes
 
@@ -52,9 +52,9 @@ Oui. Il est dirigé par Chafik Moustaid, consultant réglementé en immigration 
 
 À Montréal (8405, boulevard Viau, Québec H1R 2T6) et à Casablanca (325 Emile Zola). Les consultations se font aussi par téléphone, WhatsApp ou Teams.
 
-### Servez-vous seulement les candidats du Maroc ?
+### Dans quels pays acceptez-vous des clients ?
 
-Non. Nous accompagnons aussi des personnes d'autres nationalités et des personnes déjà au Canada.
+Partout dans le monde, toutes nationalités confondues, y compris les personnes déjà au Canada. Les consultations se font à distance, par téléphone, WhatsApp ou Teams.
 
 Dernière mise à jour : 17 décembre 2026.
 
@@ -196,11 +196,23 @@ URL : https://www.atlcanada.com/candidats-provinces-canada/
 
 [Accueil](https://www.atlcanada.com/) › Candidats des provinces
 
-Provinces · Montréal
+Provinces · Clients du monde entier
 
 ## Programme des candidats des provinces
 
 Chaque province ou territoire peut nommer des personnes qui ont les compétences dont elle a besoin et qui veulent s'y établir. Voici comment fonctionne cette voie vers la résidence permanente.
+
+### En bref
+
+[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
+
+Pour qui Les personnes dont le métier ou le projet correspond aux besoins d'une province et qui veulent s'y établir.
+
+L'essentiel La province vous nomme, puis IRCC décide de la résidence permanente. Avec Entrée express, la nomination ajoute 600 points.
+
+Nos honoraires à partir de 3 000 $ (candidats des provinces)
+
+De votre pays Consultation à distance, où que vous soyez, en français, en anglais ou en arabe.
 
 Outil gratuit · 2 minutes
 
@@ -350,11 +362,23 @@ URL : https://www.atlcanada.com/citoyennete-canadienne/
 
 [Accueil](https://www.atlcanada.com/) › Citoyenneté canadienne
 
-Citoyenneté · Montréal
+Citoyenneté · Clients du monde entier
 
 ## Citoyenneté canadienne : les conditions pour les adultes
 
 Après la résidence permanente, la citoyenneté est l'étape suivante pour beaucoup de familles. Voici les conditions officielles à vérifier avant de présenter une demande.
+
+### En bref
+
+[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
+
+Pour qui Les résidents permanents de 18 ans et plus.
+
+L'essentiel 1 095 jours de présence au Canada sur 5 ans, 3 années de déclarations de revenus et, de 18 à 54 ans, une preuve de langue.
+
+Nos honoraires à partir de 500 $ (citoyenneté canadienne)
+
+De votre pays Consultation à distance, où que vous soyez, en français, en anglais ou en arabe.
 
 ### Les conditions pour un adulte (18 ans et plus)
 
@@ -686,7 +710,7 @@ URL : https://www.atlcanada.com/deroulement-dossier-immigration/
 
 [Accueil](https://www.atlcanada.com/) › Déroulement d'un dossier
 
-Accompagnement · Montréal
+Accompagnement · Clients du monde entier
 
 ## Comment se déroule un dossier avec ATL Canada
 
@@ -1008,11 +1032,23 @@ URL : https://www.atlcanada.com/entree-express-canada/
 
 [Accueil](https://www.atlcanada.com/) › Entrée express
 
-Entrée express · Montréal
+Entrée express · Clients du monde entier
 
 ## Entrée express : programmes, points et changements 2026
 
 Entrée express gère les demandes de résidence permanente de trois programmes fédéraux. Voici les conditions de base, comment fonctionne le classement et ce qui change depuis le 3 novembre 2026.
+
+### En bref
+
+[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
+
+Pour qui Les travailleurs qualifiés, les gens de métier et les personnes avec une expérience de travail canadienne.
+
+L'essentiel Un profil en ligne, un score calculé par points, puis une invitation pour les candidats les mieux classés.
+
+Nos honoraires à partir de 2 150 $ (profil et demande de résidence permanente)
+
+De votre pays Consultation à distance, où que vous soyez, en français, en anglais ou en arabe.
 
 Outil gratuit · 2 minutes
 
@@ -1130,11 +1166,23 @@ URL : https://www.atlcanada.com/entree-express-francophone-maroc/
 
 [Accueil](https://www.atlcanada.com/) › Entrée express francophone
 
-Résidence permanente · Montréal
+Résidence permanente · Clients du monde entier
 
 ## Entrée express : le français, un atout pour les candidats
 
 Un bon niveau de français peut rapporter jusqu'à 50 points supplémentaires dans Entrée express et donne accès à des tirages réservés aux francophones. Voici comment cela fonctionne et ce qu'il faut préparer.
+
+### En bref
+
+[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
+
+Pour qui Les candidats de tous les pays qui parlent bien français, même si ce n'est pas leur langue maternelle.
+
+L'essentiel Le niveau NCLC 7 dans les quatre compétences donne jusqu'à 50 points de plus et l'accès aux tirages francophones.
+
+Nos honoraires à partir de 2 150 $ (profil et demande de résidence permanente)
+
+De votre pays Consultation à distance, où que vous soyez, en français, en anglais ou en arabe.
 
 Outil gratuit · 2 minutes
 
@@ -1270,9 +1318,9 @@ Non. C'est une orientation générale qui vous indique la page la plus utile. Se
 
 Non. Tout se fait dans votre navigateur et rien n'est envoyé à ATL Canada.
 
-### Le service est-il réservé aux candidats du Maroc ?
+### Le service est-il ouvert à toutes les nationalités ?
 
-Non. Nous accompagnons aussi des personnes d'autres nationalités et des personnes déjà au Canada, par exemple pour prolonger un permis de travail.
+Oui. Nous accompagnons des personnes de tous les pays, y compris celles qui sont déjà au Canada, par exemple pour prolonger un permis de travail.
 
 ### Puis-je avoir une réponse sur mes chances d'être accepté ?
 
@@ -1426,11 +1474,23 @@ URL : https://www.atlcanada.com/gens-affaires-immigration-canada/
 
 [Accueil](https://www.atlcanada.com/) › Gens d'affaires
 
-Gens d'affaires · Montréal
+Gens d'affaires · Clients du monde entier
 
 ## Immigration des gens d'affaires : où en sont les programmes ?
 
 Les programmes d'immigration pour entrepreneurs et investisseurs changent beaucoup. Voici l'état indiqué par les gouvernements du Canada et du Québec, et les autres voies à envisager.
+
+### En bref
+
+[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
+
+Pour qui Les entrepreneurs, investisseurs et travailleurs autonomes.
+
+L'essentiel Les programmes fédéraux n'acceptent plus de nouvelles demandes pour le moment. D'autres voies existent : permis de travail, Entrée express, provinces.
+
+Nos honoraires Devis précis après la consultation.
+
+De votre pays Consultation à distance, où que vous soyez, en français, en anglais ou en arabe.
 
 ### Au niveau fédéral
 
@@ -1520,7 +1580,7 @@ URL : https://www.atlcanada.com/honoraires/
 
 [Accueil](https://www.atlcanada.com/) › Honoraires
 
-Transparence · Montréal
+Transparence · Clients du monde entier
 
 ## Nos honoraires
 
@@ -1626,11 +1686,23 @@ URL : https://www.atlcanada.com/immigration-quebec-canada/
 
 [Accueil](https://www.atlcanada.com/) › Immigrer au Québec
 
-Québec · Montréal
+Québec · Clients du monde entier
 
 ## Immigrer au Québec
 
 Le Québec choisit lui-même une partie de ses immigrants économiques. Voici comment fonctionne ce parcours en deux temps et où en sont les programmes principaux.
+
+### En bref
+
+[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
+
+Pour qui Les travailleurs qualifiés qui veulent s'établir au Québec.
+
+L'essentiel Deux temps : la sélection par le Québec (CSQ), puis la résidence permanente auprès d'IRCC.
+
+Nos honoraires Devis précis après la consultation.
+
+De votre pays Consultation à distance, où que vous soyez, en français, en anglais ou en arabe.
 
 ### Un parcours en deux temps
 
@@ -1638,7 +1710,7 @@ Le Québec choisit lui-même une partie de ses immigrants économiques. Voici co
 
 - La demande de résidence permanente : une fois le CSQ obtenu, vous déposez ensuite votre demande auprès d'IRCC, qui vérifie notamment l'admissibilité (médicale, sécurité, criminalité).
 
-Pour étudier au Québec, une étape provinciale s'ajoute aussi avant le permis d'études : le CAQ. Voyez notre page sur le [permis d'études depuis le Maroc](https://www.atlcanada.com/permis-etudes-canada-maroc/).
+Pour étudier au Québec, une étape provinciale s'ajoute aussi avant le permis d'études : le CAQ. Voyez notre page sur le [permis d'études](https://www.atlcanada.com/permis-etudes-canada-maroc/).
 
 ### Où en sont les programmes ?
 
@@ -1710,7 +1782,9 @@ Derniers tirages [Entrée express : premier tirage pour les chercheurs, 500 invi
 
 ## Votre vie au Canada commence par un dossier bien préparé.
 
-ATL Canada accompagne les étudiants, travailleurs, familles et visiteurs à chaque étape de leur projet d'immigration, de l'évaluation initiale jusqu'à l'installation.
+Où que vous soyez dans le monde, ATL Canada accompagne les étudiants, travailleurs, familles et visiteurs à chaque étape de leur projet d'immigration, de l'évaluation initiale jusqu'à l'installation.
+
+[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)[Évaluer mon dossier](https://www.atlcanada.com/evaluer-mon-dossier/)
 
 ### Nous prenons en charge
 
@@ -1730,9 +1804,19 @@ Consultant réglementé en immigration canadienne (CRIC)
 
 [Membre du CCIC · Permis R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629)
 
-Basé à [Montréal](#adresses), consultations à distance partout dans le monde
+Clients du monde entier , consultations à distance
 
 Service en français , anglais et arabe
+
+Partout dans le monde
+
+### Votre pays de départ ne change rien à notre accompagnement
+
+D'Afrique, d'Europe, d'Asie, des Amériques ou déjà au Canada : nous préparons votre dossier avec vous, à distance.
+
+- Toutes les nationalités Nous regardons les règles qui s'appliquent à votre pays et à votre situation.
+- Tout à distance Consultation par téléphone, WhatsApp ou Teams, à une heure confirmée avec vous.
+- En trois langues Français, anglais et arabe.
 
 Outil gratuit · 2 minutes
 
@@ -1922,9 +2006,9 @@ Le permis d'études autorise à étudier dans un établissement désigné et, so
 
 Le Collège des consultants en immigration et en citoyenneté (CCIC) est l'organisme fédéral qui réglemente les consultants en immigration au Canada. Seuls ses membres, identifiés par un numéro comme le nôtre ([R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629)), sont autorisés à fournir des conseils rémunérés en immigration.
 
-### Travaillez-vous avec des clients hors du Canada et du Maroc ?
+### Travaillez-vous avec des clients de tous les pays ?
 
-Oui. Nos consultations se font aussi à distance par téléphone et visioconférence, ce qui nous permet d'accompagner des clients partout dans le monde.
+Oui. Nos consultations se font à distance, par téléphone et visioconférence, ce qui nous permet d'accompagner des clients partout dans le monde.
 
 Contact
 
@@ -2066,11 +2150,23 @@ URL : https://www.atlcanada.com/parrainage-familial-canada/
 
 [Accueil](https://www.atlcanada.com/) › Parrainage familial
 
-Famille · Montréal
+Famille · Clients du monde entier
 
 ## Parrainage familial : réunir votre famille au Canada
 
 Conjoint, enfants à charge, parents ou grands-parents : le parrainage permet à votre famille de venir vivre au Canada. Voici qui peut être parrainé et les points où un dossier se joue.
+
+### En bref
+
+[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
+
+Pour qui Les citoyens et résidents permanents qui veulent faire venir un conjoint, un enfant à charge, un parent ou un grand-parent.
+
+L'essentiel Prouver une relation authentique et déclarer tous les membres de la famille.
+
+Nos honoraires à partir de 2 200 $ (parrainage d'un époux ou conjoint)
+
+De votre pays Consultation à distance, où que vous soyez, en français, en anglais ou en arabe.
 
 ### Qui peut être parrainé ?
 
@@ -2170,11 +2266,23 @@ URL : https://www.atlcanada.com/permis-de-travail-canada/
 
 [Accueil](https://www.atlcanada.com/) › Permis de travail
 
-Travail · Montréal
+Travail · Clients du monde entier
 
 ## Permis de travail au Canada : demande, prolongation, changement
 
 Que vous soyez à l'étranger ou déjà au Canada, de toute nationalité : travailler au Canada demande presque toujours un permis. Voici les deux grands types de permis, le rôle de l'employeur, et ce qu'il faut savoir pour prolonger ou modifier votre permis.
+
+### En bref
+
+[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
+
+Pour qui Les travailleurs de toute nationalité, à l'étranger ou déjà au Canada.
+
+L'essentiel Deux types : le permis lié à un employeur, qui demande une offre d'emploi, et le permis ouvert, réservé à des situations précises.
+
+Nos honoraires à partir de 650 $ (prolongation ou permis postdiplôme)
+
+De votre pays Consultation à distance, où que vous soyez, en français, en anglais ou en arabe.
 
 ### Deux grands types de permis
 
@@ -2308,11 +2416,23 @@ URL : https://www.atlcanada.com/permis-etudes-canada-maroc/
 
 [Accueil](https://www.atlcanada.com/) › Permis d'études
 
-Études · Montréal
+Études · Clients du monde entier
 
 ## Permis d'études au Canada : demande, prolongation, changement
 
-Que vous partiez de l'étranger (notamment du Maroc) ou que vous étudiiez déjà au Canada : voici les étapes, les pièces à préparer, ce qu'il faut savoir pour prolonger ou changer d'école, et les points où un dossier se joue.
+Que vous partiez de n'importe quel pays ou que vous étudiiez déjà au Canada : voici les étapes, les pièces à préparer, ce qu'il faut savoir pour prolonger ou changer d'école, et les points où un dossier se joue.
+
+### En bref
+
+[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
+
+Pour qui Les personnes admises dans un établissement d'enseignement désigné, à l'étranger ou déjà au Canada.
+
+L'essentiel Une lettre d'admission, une lettre d'attestation dans la plupart des cas, et des preuves de fonds.
+
+Nos honoraires à partir de 900 $ (permis d'études)
+
+De votre pays Consultation à distance, où que vous soyez, en français, en anglais ou en arabe.
 
 ### Les étapes, de l'admission au départ
 
@@ -2434,7 +2554,7 @@ URL : https://www.atlcanada.com/rendez-vous/
 
 [Accueil](https://www.atlcanada.com/) › Prendre rendez-vous
 
-Consultation · Montréal
+Consultation · Clients du monde entier
 
 ## Prendre rendez-vous
 
@@ -2460,7 +2580,7 @@ ATL Canada est dirigé par un consultant réglementé en immigration canadienne 
 
 Non. Elle nous indique vos préférences ; nous vous contactons pour confirmer l'heure exacte.
 
-### Puis-je consulter depuis le Maroc ou un autre pays ?
+### Puis-je consulter depuis n'importe quel pays ?
 
 Oui. Les consultations se font par téléphone, WhatsApp ou visioconférence, et aussi en bureau à Montréal ou à Casablanca.
 
@@ -2490,11 +2610,23 @@ URL : https://www.atlcanada.com/residence-permanente-canada/
 
 [Accueil](https://www.atlcanada.com/) › Résidence permanente
 
-Résidence permanente · Montréal
+Résidence permanente · Clients du monde entier
 
 ## Résidence permanente au Canada : quelle voie choisir ?
 
 Il n'existe pas une seule porte d'entrée vers la résidence permanente, mais plusieurs voies, avec chacune ses règles. Voici les principales et comment choisir la plus réaliste pour votre profil.
+
+### En bref
+
+[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
+
+Pour qui Les personnes qui veulent s'établir au Canada : travailleurs qualifiés, diplômés, familles.
+
+L'essentiel Plusieurs voies : Entrée express, provinces, Québec, parrainage familial et Atlantique. Le bon choix dépend de votre profil.
+
+Nos honoraires à partir de 2 150 $ (demande de résidence permanente)
+
+De votre pays Consultation à distance, où que vous soyez, en français, en anglais ou en arabe.
 
 Outil gratuit · 2 minutes
 
@@ -2596,11 +2728,23 @@ URL : https://www.atlcanada.com/visa-visiteur-super-visa-canada/
 
 [Accueil](https://www.atlcanada.com/) › Visa de visiteur et super visa
 
-Visiteurs · Montréal
+Visiteurs · Clients du monde entier
 
 ## Visa de visiteur, super visa et prolongation de séjour
 
 Rendre visite à un proche, voyager ou venir voir vos enfants et petits-enfants : le visa de visiteur couvre la plupart des séjours, et le super visa est conçu pour les parents et grands-parents. Voici les conditions officielles et les pièces à préparer.
+
+### En bref
+
+[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
+
+Pour qui Les touristes, les proches et les voyageurs d'affaires. Le super visa est réservé aux parents et grands-parents.
+
+L'essentiel Le visa de visiteur convient aux séjours de 6 mois ou moins. Le super visa permet des séjours plus longs, avec une assurance médicale.
+
+Nos honoraires à partir de 450 $ (visa de visiteur)
+
+De votre pays Consultation à distance, où que vous soyez, en français, en anglais ou en arabe.
 
 ### Visa de visiteur ou super visa : lequel choisir ?
 
@@ -2762,11 +2906,11 @@ URL : https://www.atlcanada.com/en/about/
 
 [Home](https://www.atlcanada.com/en/) › About
 
-Montréal · Casablanca
+Clients worldwide
 
 ## About ATL Canada
 
-An immigration firm led by a regulated consultant, with offices in Montréal and Casablanca, serving candidates from Morocco and elsewhere and people already in Canada.
+An immigration firm led by a regulated consultant, serving clients worldwide, whether abroad or already in Canada.
 
 ### Who we are
 
@@ -2801,9 +2945,9 @@ Yes. It is led by Chafik Moustaid, a regulated Canadian immigration consultant (
 
 In Montréal (8405, boulevard Viau, Québec H1R 2T6) and Casablanca (325 Emile Zola). Consultations are also held by phone, WhatsApp or Teams.
 
-### Do you serve only candidates from Morocco?
+### Which countries do you accept clients from?
 
-No. We also support people from other countries and people already in Canada.
+Anywhere in the world, all nationalities, including people already in Canada. Consultations are held remotely, by phone, WhatsApp or Teams.
 
 Last updated: December 17, 2026.
 
@@ -2827,7 +2971,7 @@ URL : https://www.atlcanada.com/en/book-consultation/
 
 [Home](https://www.atlcanada.com/en/) › Book a consultation
 
-Consultation · Montréal
+Consultation · Clients worldwide
 
 ## Book a consultation
 
@@ -2855,7 +2999,7 @@ ATL Canada is led by a regulated Canadian immigration consultant (RCIC), a membe
 
 No. It tells us your preferences; we contact you to confirm the exact time.
 
-### Can I consult from Morocco or another country?
+### Can I consult from any country?
 
 Yes. Consultations are held by phone, WhatsApp or video call, and also in person in Montréal or Casablanca.
 
@@ -2935,11 +3079,23 @@ URL : https://www.atlcanada.com/en/business-immigration/
 
 [Home](https://www.atlcanada.com/en/) › Business immigration
 
-Business · Montréal
+Business · Clients worldwide
 
 ## Business immigration: where do the programs stand?
 
 Immigration programs for entrepreneurs and investors change a lot. Here is the state indicated by the Canadian and Quebec governments, and the other routes to consider.
+
+### At a glance
+
+[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
+
+Who it is for Entrepreneurs, investors and self-employed people.
+
+The essentials The federal programs are not taking new applications for now. Other routes exist: work permit, Express Entry, provinces.
+
+Our fees Exact quote after the consultation.
+
+From your country Remote consultation wherever you are, in French, English or Arabic.
 
 ### At the federal level
 
@@ -3029,7 +3185,7 @@ URL : https://www.atlcanada.com/en/case-process/
 
 [Home](https://www.atlcanada.com/en/) › How a case works
 
-Support · Montréal
+Support · Clients worldwide
 
 ## How a case works with ATL Canada
 
@@ -3103,11 +3259,23 @@ URL : https://www.atlcanada.com/en/citizenship/
 
 [Home](https://www.atlcanada.com/en/) › Canadian citizenship
 
-Citizenship · Montréal
+Citizenship · Clients worldwide
 
 ## Canadian citizenship: requirements for adults
 
 After permanent residence, citizenship is the next step for many families. Here are the official requirements to check before applying.
+
+### At a glance
+
+[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
+
+Who it is for Permanent residents aged 18 and over.
+
+The essentials 1,095 days of presence in Canada over 5 years, 3 years of tax filings and, from age 18 to 54, proof of language.
+
+Our fees from $500 (Canadian citizenship)
+
+From your country Remote consultation wherever you are, in French, English or Arabic.
 
 ### Requirements for an adult (18 and over)
 
@@ -3305,9 +3473,9 @@ No. It is general guidance pointing you to the most useful page. Only a full ana
 
 No. Everything happens in your browser and nothing is sent to ATL Canada.
 
-### Is the service reserved for candidates from Morocco?
+### Is the service open to all nationalities?
 
-No. We also support people of other nationalities and people already in Canada, for example to extend a work permit.
+Yes. We support people from every country, including people already in Canada, for example to extend a work permit.
 
 ### Can you tell me my chances of being accepted?
 
@@ -3403,11 +3571,23 @@ URL : https://www.atlcanada.com/en/express-entry-french/
 
 [Home](https://www.atlcanada.com/en/) › Express Entry for French speakers
 
-Permanent residence · Montréal
+Permanent residence · Clients worldwide
 
 ## Express Entry: French is an asset for candidates
 
 A good level of French can earn up to 50 additional points in Express Entry and gives access to draws reserved for French speakers. Here is how it works and what to prepare.
+
+### At a glance
+
+[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
+
+Who it is for Candidates from any country who speak French well, even as a second language.
+
+The essentials NCLC 7 in all four skills gives up to 50 extra points and access to French-language draws.
+
+Our fees from $2,150 (profile and permanent residence application)
+
+From your country Remote consultation wherever you are, in French, English or Arabic.
 
 Free tool · 2 minutes
 
@@ -3513,11 +3693,23 @@ URL : https://www.atlcanada.com/en/express-entry/
 
 [Home](https://www.atlcanada.com/en/) › Express Entry
 
-Express Entry · Montréal
+Express Entry · Clients worldwide
 
 ## Express Entry: programs, points and 2026 changes
 
 Express Entry manages permanent residence applications for three federal programs. Here are the basic requirements, how the ranking works and what has changed since November 3, 2026.
+
+### At a glance
+
+[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
+
+Who it is for Skilled workers, tradespeople and people with Canadian work experience.
+
+The essentials An online profile, a points-based score, then an invitation for the highest-ranked candidates.
+
+Our fees from $2,150 (profile and permanent residence application)
+
+From your country Remote consultation wherever you are, in French, English or Arabic.
 
 Free tool · 2 minutes
 
@@ -3633,11 +3825,23 @@ URL : https://www.atlcanada.com/en/family-sponsorship/
 
 [Home](https://www.atlcanada.com/en/) › Family sponsorship
 
-Family · Montréal
+Family · Clients worldwide
 
 ## Family sponsorship: reuniting your family in Canada
 
 Spouse, dependent children, parents or grandparents: sponsorship lets your family come to live in Canada. Here is who can be sponsored and the points where a case is won or lost.
+
+### At a glance
+
+[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
+
+Who it is for Citizens and permanent residents who want to bring a spouse or partner, a dependent child, a parent or a grandparent.
+
+The essentials Prove a genuine relationship and declare every family member.
+
+Our fees from $2,200 (sponsorship of a spouse or partner)
+
+From your country Remote consultation wherever you are, in French, English or Arabic.
 
 ### Who can be sponsored?
 
@@ -3737,7 +3941,7 @@ URL : https://www.atlcanada.com/en/fees/
 
 [Home](https://www.atlcanada.com/en/) › Fees
 
-Transparency · Montréal
+Transparency · Clients worldwide
 
 ## Our fees
 
@@ -3839,11 +4043,23 @@ URL : https://www.atlcanada.com/en/immigrate-to-quebec/
 
 [Home](https://www.atlcanada.com/en/) › Immigrate to Quebec
 
-Quebec · Montréal
+Quebec · Clients worldwide
 
 ## Immigrating to Quebec
 
 Quebec itself chooses part of its economic immigrants. Here is how this two-stage path works and where the main programs stand.
+
+### At a glance
+
+[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
+
+Who it is for Skilled workers who want to settle in Quebec.
+
+The essentials Two stages: selection by Quebec (CSQ), then permanent residence with IRCC.
+
+Our fees Exact quote after the consultation.
+
+From your country Remote consultation wherever you are, in French, English or Arabic.
 
 ### A two-stage path
 
@@ -3923,7 +4139,9 @@ Latest draws [Express Entry: first draw for researchers, 500 invitations on Dece
 
 ## Your life in Canada starts with a well-prepared application.
 
-ATL Canada supports students, workers, families and visitors at every step of their immigration project, from the first assessment to settling in.
+Wherever you are in the world, ATL Canada supports students, workers, families and visitors at every step of their immigration project, from the first assessment to settling in.
+
+[Book a consultation](https://www.atlcanada.com/en/book-consultation/)[Assess my case](https://www.atlcanada.com/en/evaluate-my-case/)
 
 ### We take care of
 
@@ -3943,9 +4161,19 @@ Regulated Canadian immigration consultant (RCIC)
 
 [CICC member · Licence R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629)
 
-Based in [Montréal](#adresses), remote consultations worldwide
+Clients worldwide , remote consultations
 
 Service in French , English and Arabic
+
+Worldwide
+
+### Wherever you start from, you get the same support
+
+From Africa, Europe, Asia, the Americas or already in Canada: we prepare your application with you, remotely.
+
+- All nationalities We look at the rules that apply to your country and your situation.
+- Fully remote Consultation by phone, WhatsApp or Teams, at a time confirmed with you.
+- In three languages French, English and Arabic.
 
 Free tool · 2 minutes
 
@@ -4135,9 +4363,9 @@ A study permit lets you study at a designated institution and, under conditions,
 
 The College of Immigration and Citizenship Consultants (CICC) is the federal body that regulates immigration consultants in Canada. Only its members, identified by a licence number like ours ([R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629)), may provide paid immigration advice.
 
-### Do you work with clients outside Canada and Morocco?
+### Do you work with clients from every country?
 
-Yes. Our consultations also take place remotely by phone and video call, so we can support clients anywhere in the world.
+Yes. Our consultations take place remotely, by phone and video call, so we can support clients anywhere in the world.
 
 Contact
 
@@ -4474,11 +4702,23 @@ URL : https://www.atlcanada.com/en/permanent-residence/
 
 [Home](https://www.atlcanada.com/en/) › Permanent residence
 
-Permanent residence · Montréal
+Permanent residence · Clients worldwide
 
 ## Permanent residence in Canada: which route to choose?
 
 There is not one single door to permanent residence, but several routes, each with its own rules. Here are the main ones and how to choose the most realistic for your profile.
+
+### At a glance
+
+[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
+
+Who it is for People who want to settle in Canada: skilled workers, graduates, families.
+
+The essentials Several routes: Express Entry, provinces, Quebec, family sponsorship and Atlantic. The right one depends on your profile.
+
+Our fees from $2,150 (permanent residence application)
+
+From your country Remote consultation wherever you are, in French, English or Arabic.
 
 Free tool · 2 minutes
 
@@ -4626,11 +4866,23 @@ URL : https://www.atlcanada.com/en/provincial-nominee/
 
 [Home](https://www.atlcanada.com/en/) › Provincial nominee
 
-Provinces · Montréal
+Provinces · Clients worldwide
 
 ## Provincial Nominee Program
 
 Each province or territory can nominate people who have the skills it needs and want to settle there. Here is how this route to permanent residence works.
+
+### At a glance
+
+[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
+
+Who it is for People whose occupation or project matches a province's needs and who want to settle there.
+
+The essentials The province nominates you, then IRCC decides on permanent residence. With Express Entry, a nomination adds 600 points.
+
+Our fees from $3,000 (provincial nominees)
+
+From your country Remote consultation wherever you are, in French, English or Arabic.
 
 Free tool · 2 minutes
 
@@ -4860,11 +5112,23 @@ URL : https://www.atlcanada.com/en/study-permit/
 
 [Home](https://www.atlcanada.com/en/) › Study permit
 
-Study · Montréal
+Study · Clients worldwide
 
 ## Study permit in Canada: application, extension, change
 
 Whether you are applying from abroad or already studying in Canada: the steps, the documents to prepare, what to know to extend your permit or change schools, and the points where a case is won or lost.
+
+### At a glance
+
+[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
+
+Who it is for People admitted to a designated learning institution, abroad or already in Canada.
+
+The essentials A letter of acceptance, an attestation letter in most cases, and proof of funds.
+
+Our fees from $900 (study permit)
+
+From your country Remote consultation wherever you are, in French, English or Arabic.
 
 ### The steps, from admission to departure
 
@@ -4944,7 +5208,7 @@ The two are separate: government fees are not included in our fees. [See our fee
 
 ### Do I need a study permit?
 
-Generally yes (this is the case for Moroccan citizens) when the program lasts more than six months. For a shorter course the rules differ: we check your case with you.
+Generally yes when the program lasts more than six months. For a shorter course the rules differ: we check your case with you.
 
 ### Which documents do I need to provide?
 
@@ -5060,11 +5324,23 @@ URL : https://www.atlcanada.com/en/visitor-visa/
 
 [Home](https://www.atlcanada.com/en/) › Visitor visa and super visa
 
-Visitors · Montréal
+Visitors · Clients worldwide
 
 ## Visitor visa, super visa and extending your stay
 
 Visiting a relative, travelling or coming to see your children and grandchildren: the visitor visa covers most stays, and the super visa is designed for parents and grandparents. Here are the official requirements and the documents to prepare.
+
+### At a glance
+
+[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
+
+Who it is for Tourists, relatives and business travellers. The super visa is for parents and grandparents only.
+
+The essentials The visitor visa suits stays of 6 months or less. The super visa allows longer stays, with medical insurance.
+
+Our fees from $450 (visitor visa)
+
+From your country Remote consultation wherever you are, in French, English or Arabic.
 
 ### Visitor visa or super visa: which to choose?
 
@@ -5280,11 +5556,23 @@ URL : https://www.atlcanada.com/en/work-permit/
 
 [Home](https://www.atlcanada.com/en/) › Work permit
 
-Work · Montréal
+Work · Clients worldwide
 
 ## Work permit in Canada: application, extension, change
 
 Whether you are abroad or already in Canada, of any nationality: working in Canada almost always requires a permit. Here are the two main types of permit, the employer's role, and what to know to extend or change your permit.
+
+### At a glance
+
+[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
+
+Who it is for Workers of any nationality, abroad or already in Canada.
+
+The essentials Two types: the employer-specific permit, which requires a job offer, and the open permit, for specific situations only.
+
+Our fees from $650 (extension or post-graduation permit)
+
+From your country Remote consultation wherever you are, in French, English or Arabic.
 
 ### Two main types of permit
 
@@ -5420,11 +5708,11 @@ URL : https://www.atlcanada.com/ar/about/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › من نحن
 
-مونتريال · الدار البيضاء
+زبناء من كل أنحاء العالم
 
 ## من نحن
 
-مكتب هجرة يديره مستشار مرخَّص، بمكتبين في مونتريال والدار البيضاء، في خدمة المرشحين من المغرب ومن غيره، والمقيمين أصلًا في كندا.
+مكتب هجرة يديره مستشار مرخَّص، في خدمة زبناء من جميع أنحاء العالم، سواء كانوا في الخارج أو داخل كندا.
 
 ### من نحن
 
@@ -5459,9 +5747,9 @@ URL : https://www.atlcanada.com/ar/about/
 
 في مونتريال (8405, boulevard Viau, Québec H1R 2T6) وفي الدار البيضاء (325 Emile Zola). وتتم الاستشارات أيضًا عبر الهاتف أو واتساب أو Teams.
 
-### هل تخدمون المرشحين المغاربة فقط؟
+### من أي بلدان تقبلون الزبناء؟
 
-لا. نرافق أيضًا أشخاصًا من جنسيات أخرى ومقيمين أصلًا في كندا.
+من أي مكان في العالم ومن جميع الجنسيات، بمن فيهم المقيمون في كندا. تتم الاستشارات عن بُعد عبر الهاتف أو واتساب أو Teams.
 
 آخر تحديث: 17 ديسمبر 2026.
 
@@ -5485,7 +5773,7 @@ URL : https://www.atlcanada.com/ar/book-consultation/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › احجز موعدًا
 
-استشارة · مونتريال
+استشارة · زبناء من كل أنحاء العالم
 
 ## احجز موعدًا
 
@@ -5511,7 +5799,7 @@ URL : https://www.atlcanada.com/ar/book-consultation/
 
 لا. يخبرنا بتفضيلاتك، ثم نتصل بك لتأكيد الوقت المحدد.
 
-### هل يمكنني الاستشارة من المغرب أو من بلد آخر؟
+### هل يمكنني الاستشارة من أي بلد؟
 
 نعم. تتم الاستشارات بالهاتف أو واتساب أو الفيديو، وكذلك في مكتبنا بمونتريال أو الدار البيضاء.
 
@@ -5591,11 +5879,23 @@ URL : https://www.atlcanada.com/ar/business-immigration/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › رجال الأعمال
 
-رجال الأعمال · مونتريال
+رجال الأعمال · زبناء من كل أنحاء العالم
 
 ## هجرة رجال الأعمال: أين وصلت البرامج؟
 
 تتغير برامج الهجرة الموجهة لرواد الأعمال والمستثمرين كثيرًا. إليك الوضع الذي تذكره حكومتا كندا وكيبيك، والمسارات الأخرى التي ينبغي النظر فيها.
+
+### باختصار
+
+[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
+
+لمن؟ لرواد الأعمال والمستثمرين والعمال المستقلين.
+
+الأهم لا تستقبل البرامج الفدرالية طلبات جديدة حاليًا. وتوجد مسارات أخرى: تصريح العمل والدخول السريع والمقاطعات.
+
+أتعابنا سعر محدد بعد الاستشارة.
+
+من بلدك استشارة عن بُعد أينما كنت، بالعربية أو الفرنسية أو الإنجليزية.
 
 ### على المستوى الفدرالي
 
@@ -5685,11 +5985,23 @@ URL : https://www.atlcanada.com/ar/canadian-citizenship/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › الجنسية الكندية
 
-الجنسية · مونتريال
+الجنسية · زبناء من كل أنحاء العالم
 
 ## الجنسية الكندية: شروط البالغين
 
 بعد الإقامة الدائمة، تكون الجنسية الخطوة التالية لدى كثير من الأسر. إليك الشروط الرسمية التي ينبغي التحقق منها قبل تقديم الطلب.
+
+### باختصار
+
+[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
+
+لمن؟ للمقيمين الدائمين البالغين 18 سنة فأكثر.
+
+الأهم إقامة فعلية في كندا مدتها 1 095 يومًا خلال 5 سنوات، وإقرارات ضريبية عن 3 سنوات، وإثبات اللغة لمن هم بين 18 و54 سنة.
+
+أتعابنا ابتداءً من 500 $ (الجنسية الكندية)
+
+من بلدك استشارة عن بُعد أينما كنت، بالعربية أو الفرنسية أو الإنجليزية.
 
 ### شروط البالغ (18 سنة فأكثر)
 
@@ -5769,7 +6081,7 @@ URL : https://www.atlcanada.com/ar/case-process/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › سير الملف
 
-مرافقة · مونتريال
+مرافقة · زبناء من كل أنحاء العالم
 
 ## كيف يسير ملفك مع ATL Canada
 
@@ -5959,9 +6271,9 @@ URL : https://www.atlcanada.com/ar/evaluate-my-case/
 
 لا. كل شيء يتم داخل متصفحك ولا يُرسل شيء إلى ATL Canada.
 
-### هل الخدمة خاصة بالمرشحين من المغرب؟
+### هل الخدمة مفتوحة لجميع الجنسيات؟
 
-لا. نرافق أيضًا أشخاصًا من جنسيات أخرى وأشخاصًا موجودين في كندا، مثلًا لتمديد تصريح العمل.
+نعم. نرافق أشخاصًا من جميع البلدان، بمن فيهم الموجودون في كندا، مثلًا لتمديد تصريح العمل.
 
 ### هل يمكنني معرفة فرص قبولي؟
 
@@ -6057,11 +6369,23 @@ URL : https://www.atlcanada.com/ar/express-entry-french/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › الدخول السريع
 
-الإقامة الدائمة · مونتريال
+الإقامة الدائمة · زبناء من كل أنحاء العالم
 
 ## الدخول السريع: الفرنسية ميزة للمرشحين
 
 قد يمنحك مستوى جيد في الفرنسية حتى 50 نقطة إضافية في نظام الدخول السريع (Express Entry)، ويفتح لك سحوبات مخصصة للناطقين بالفرنسية. إليك كيف يعمل ذلك وما ينبغي إعداده.
+
+### باختصار
+
+[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
+
+لمن؟ للمرشحين من جميع البلدان الذين يتقنون الفرنسية، حتى إن لم تكن لغتهم الأم.
+
+الأهم مستوى NCLC 7 في المهارات الأربع يمنح حتى 50 نقطة إضافية ويفتح باب السحوبات المخصصة للناطقين بالفرنسية.
+
+أتعابنا ابتداءً من 2 150 $ (الملف وطلب الإقامة الدائمة)
+
+من بلدك استشارة عن بُعد أينما كنت، بالعربية أو الفرنسية أو الإنجليزية.
 
 أداة مجانية · دقيقتان
 
@@ -6167,11 +6491,23 @@ URL : https://www.atlcanada.com/ar/express-entry/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › الدخول السريع
 
-الدخول السريع · مونتريال
+الدخول السريع · زبناء من كل أنحاء العالم
 
 ## الدخول السريع: البرامج والنقاط وتغييرات 2026
 
 يدير الدخول السريع طلبات الإقامة الدائمة لثلاثة برامج فدرالية. إليك الشروط الأساسية وطريقة الترتيب وما تغيّر منذ 3 نوفمبر 2026.
+
+### باختصار
+
+[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
+
+لمن؟ للعمال المهرة وأصحاب المهن ومن لديهم خبرة عمل في كندا.
+
+الأهم ملف إلكتروني، ودرجة تُحسب بالنقاط، ثم دعوة للمرشحين الأعلى ترتيبًا.
+
+أتعابنا ابتداءً من 2 150 $ (الملف وطلب الإقامة الدائمة)
+
+من بلدك استشارة عن بُعد أينما كنت، بالعربية أو الفرنسية أو الإنجليزية.
 
 أداة مجانية · دقيقتان
 
@@ -6289,11 +6625,23 @@ URL : https://www.atlcanada.com/ar/family-sponsorship/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › الكفالة الأسرية
 
-الأسرة · مونتريال
+الأسرة · زبناء من كل أنحاء العالم
 
 ## الكفالة الأسرية: لمّ شمل أسرتك في كندا
 
 الزوج أو الزوجة، الأبناء المعالون، الوالدان أو الأجداد: تتيح الكفالة لأسرتك القدوم للعيش في كندا. إليك من يمكن كفالته والنقاط التي يتحدد فيها مصير الملف.
+
+### باختصار
+
+[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
+
+لمن؟ للمواطنين والمقيمين الدائمين الراغبين في استقدام الزوج أو الابن المعال أو الوالدين أو الأجداد.
+
+الأهم إثبات علاقة حقيقية والتصريح بجميع أفراد الأسرة.
+
+أتعابنا ابتداءً من 2 200 $ (كفالة الزوج أو الزوجة)
+
+من بلدك استشارة عن بُعد أينما كنت، بالعربية أو الفرنسية أو الإنجليزية.
 
 ### من يمكن كفالته؟
 
@@ -6393,7 +6741,7 @@ URL : https://www.atlcanada.com/ar/fees/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › الأتعاب
 
-شفافية · مونتريال
+شفافية · زبناء من كل أنحاء العالم
 
 ## أتعابنا
 
@@ -6499,11 +6847,23 @@ URL : https://www.atlcanada.com/ar/immigrate-to-quebec/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › الهجرة إلى كيبيك
 
-كيبيك · مونتريال
+كيبيك · زبناء من كل أنحاء العالم
 
 ## الهجرة إلى كيبيك
 
 تختار كيبيك بنفسها جزءًا من مهاجريها الاقتصاديين. إليك كيف يسير هذا المسار على مرحلتين، ووضع البرامج الرئيسية.
+
+### باختصار
+
+[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
+
+لمن؟ للعمال المهرة الراغبين في الاستقرار في كيبيك.
+
+الأهم مرحلتان: الاختيار من طرف كيبيك (CSQ)، ثم الإقامة الدائمة لدى IRCC.
+
+أتعابنا سعر محدد بعد الاستشارة.
+
+من بلدك استشارة عن بُعد أينما كنت، بالعربية أو الفرنسية أو الإنجليزية.
 
 ### مسار على مرحلتين
 
@@ -6576,14 +6936,16 @@ CSQ هو الاختيار الذي تجريه كيبيك. أما الإقامة 
 
 ---
 
-# الهجرة إلى كندا من المغرب مع مستشار مرخَّص | ATL Canada
+# الهجرة إلى كندا من أي بلد مع مستشار مرخَّص | ATL Canada
 URL : https://www.atlcanada.com/ar/
 
 آخر السحوبات [الدخول السريع: أول سحب خاص بالباحثين، 500 دعوة في 17 ديسمبر18 ديسمبر 2026](https://www.atlcanada.com/ar/actualites/#entree-express-premier-tirage-chercheurs-17-decembre-2026)[الدخول السريع: 3,000 دعوة للمرشحين الناطقين بالفرنسية يوم 16 ديسمبر16 ديسمبر 2026](https://www.atlcanada.com/ar/actualites/#express-entree-tirage-francais-16-decembre-2026)[الدخول السريع: جولة 14 ديسمبر لفئة المجندين العسكريين المؤهلين14 ديسمبر 2026](https://www.atlcanada.com/ar/actualites/#entree-express-recrues-militaires-qualifiees-14-decembre-2026) [الدخول السريع: أول سحب خاص بالباحثين، 500 دعوة في 17 ديسمبر18 ديسمبر 2026](https://www.atlcanada.com/ar/actualites/#entree-express-premier-tirage-chercheurs-17-decembre-2026)[الدخول السريع: 3,000 دعوة للمرشحين الناطقين بالفرنسية يوم 16 ديسمبر16 ديسمبر 2026](https://www.atlcanada.com/ar/actualites/#express-entree-tirage-francais-16-decembre-2026)[الدخول السريع: جولة 14 ديسمبر لفئة المجندين العسكريين المؤهلين14 ديسمبر 2026](https://www.atlcanada.com/ar/actualites/#entree-express-recrues-militaires-qualifiees-14-decembre-2026)
 
 ## حياتك في كندا تبدأ بملف مُعدّ جيدًا.
 
-يرافق ATL Canada الطلبة والعمال والعائلات والزوار في كل مرحلة من مشروع هجرتهم، من التقييم الأولي إلى الاستقرار.
+أينما كنت في العالم، يرافق ATL Canada الطلبة والعمال والعائلات والزوار في كل مرحلة من مشروع هجرتهم، من التقييم الأولي إلى الاستقرار.
+
+[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)[قيّم ملفك](https://www.atlcanada.com/ar/evaluate-my-case/)
 
 ### نتكفّل بملفات
 
@@ -6603,9 +6965,19 @@ URL : https://www.atlcanada.com/ar/
 
 [عضو في CCIC · ترخيص رقم R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629)
 
-مقرّنا في [مونتريال](#adresses)، و استشارات عن بُعد في جميع أنحاء العالم
+زبناء من جميع أنحاء العالم ، استشارات عن بُعد
 
 خدمة بـ العربية و الفرنسية و الإنجليزية
+
+في جميع أنحاء العالم
+
+### أينما كنت، تحظى بالمرافقة نفسها
+
+من إفريقيا أو أوروبا أو آسيا أو الأمريكتين، أو من داخل كندا: نُعدّ ملفك معك عن بُعد.
+
+- جميع الجنسيات ننظر في القواعد التي تنطبق على بلدك وعلى وضعك.
+- كل شيء عن بُعد استشارة عبر الهاتف أو واتساب أو Teams، في وقت نؤكده معك.
+- بثلاث لغات العربية والفرنسية والإنجليزية.
 
 أداة مجانية · دقيقتان
 
@@ -6795,9 +7167,9 @@ URL : https://www.atlcanada.com/ar/
 
 الهيئة الكندية لمستشاري الهجرة والمواطنة (CICC) هي الجهة الفدرالية التي تنظّم مهنة مستشاري الهجرة في كندا. وحدهم أعضاؤها، المعرَّفون برقم ترخيص مثل رقمنا ([R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629))، مخوَّلون بتقديم مشورة في الهجرة وتمثيل الزبناء لدى IRCC مقابل أجر.
 
-### هل تعملون مع زبناء خارج كندا والمغرب؟
+### هل تعملون مع زبناء من جميع البلدان؟
 
-نعم. تتم استشاراتنا أيضًا عن بُعد عبر الهاتف والفيديو، ما يتيح لنا مرافقة زبناء في أي مكان في العالم.
+نعم. تتم استشاراتنا عن بُعد عبر الهاتف والفيديو، ما يتيح لنا مرافقة زبناء في أي مكان في العالم.
 
 اتصال
 
@@ -7044,11 +7416,23 @@ URL : https://www.atlcanada.com/ar/permanent-residence/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › الإقامة الدائمة
 
-الإقامة الدائمة · مونتريال
+الإقامة الدائمة · زبناء من كل أنحاء العالم
 
 ## الإقامة الدائمة في كندا: أي مسار تختار؟
 
 ليس هناك باب واحد إلى الإقامة الدائمة، بل عدة مسارات لكل منها قواعده. إليك أهمها وكيف تختار الأنسب لملفك.
+
+### باختصار
+
+[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
+
+لمن؟ للراغبين في الاستقرار في كندا: العمال المهرة والخريجون والأسر.
+
+الأهم عدة مسارات: الدخول السريع والمقاطعات وكيبيك والكفالة الأسرية والأطلسي. والاختيار المناسب يتوقف على ملفك.
+
+أتعابنا ابتداءً من 2 150 $ (طلب الإقامة الدائمة)
+
+من بلدك استشارة عن بُعد أينما كنت، بالعربية أو الفرنسية أو الإنجليزية.
 
 أداة مجانية · دقيقتان
 
@@ -7196,11 +7580,23 @@ URL : https://www.atlcanada.com/ar/provincial-nominee/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › المرشحون الإقليميون
 
-المقاطعات · مونتريال
+المقاطعات · زبناء من كل أنحاء العالم
 
 ## برنامج المرشحين الإقليميين
 
 يمكن لكل مقاطعة أو إقليم أن ترشّح أشخاصًا يملكون المهارات التي تحتاج إليها ويريدون الاستقرار فيها. إليك كيف يعمل هذا المسار إلى الإقامة الدائمة.
+
+### باختصار
+
+[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
+
+لمن؟ لمن تتوافق مهنتهم أو مشروعهم مع حاجيات مقاطعة ويريدون الاستقرار فيها.
+
+الأهم ترشّحك المقاطعة، ثم تقرر IRCC بشأن الإقامة الدائمة. ومع الدخول السريع، يضيف الترشيح 600 نقطة.
+
+أتعابنا ابتداءً من 3 000 $ (برامج المقاطعات)
+
+من بلدك استشارة عن بُعد أينما كنت، بالعربية أو الفرنسية أو الإنجليزية.
 
 أداة مجانية · دقيقتان
 
@@ -7430,11 +7826,23 @@ URL : https://www.atlcanada.com/ar/study-permit-morocco/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › تصريح الدراسة
 
-الدراسة · مونتريال
+الدراسة · زبناء من كل أنحاء العالم
 
 ## تصريح الدراسة في كندا: الطلب والتمديد والتغيير
 
-سواء سافرت من الخارج (لا سيما من المغرب) أو كنت تدرس في كندا أصلًا: إليك المراحل، والوثائق التي ينبغي إعدادها، وما يجب معرفته لتمديد التصريح أو تغيير المدرسة، والنقاط التي يتحدد فيها مصير الملف.
+سواء سافرت من أي بلد في العالم أو كنت تدرس في كندا أصلًا: إليك المراحل، والوثائق التي ينبغي إعدادها، وما يجب معرفته لتمديد التصريح أو تغيير المدرسة، والنقاط التي يتحدد فيها مصير الملف.
+
+### باختصار
+
+[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
+
+لمن؟ للمقبولين في مؤسسة تعليمية معتمدة، سواء كانوا في الخارج أو داخل كندا.
+
+الأهم رسالة قبول، ورسالة تصديق في معظم الحالات، وما يثبت الموارد المالية.
+
+أتعابنا ابتداءً من 900 $ (تصريح الدراسة)
+
+من بلدك استشارة عن بُعد أينما كنت، بالعربية أو الفرنسية أو الإنجليزية.
 
 ### المراحل، من القبول إلى السفر
 
@@ -7444,7 +7852,7 @@ URL : https://www.atlcanada.com/ar/study-permit-morocco/
 
 - جمع ما يثبت الموارد المالية: مصاريف الدراسة للسنة الأولى، ومصاريف المعيشة، وتكاليف السفر.
 
-- إيداع الطلب عبر الإنترنت لدى IRCC، ثم تقديم البيانات البيومترية (البصمات والصورة) في مركز VFS Global بالمغرب.
+- إيداع الطلب عبر الإنترنت لدى IRCC، ثم تقديم البيانات البيومترية (البصمات والصورة) (من المغرب: في مركز VFS Global).
 
 - الرد على طلبات IRCC إلى حين صدور القرار، ثم التحضير للوصول إلى كندا.
 
@@ -7460,7 +7868,7 @@ URL : https://www.atlcanada.com/ar/study-permit-morocco/
 
 #### البيانات البيومترية
 
-تُقدَّم البصمات والصورة بموعد مسبق في مركز VFS Global بالمغرب، وتبقى صالحة 10 سنوات بالنسبة للمقيم المؤقت.
+تُقدَّم البصمات والصورة بموعد مسبق (من المغرب: في مركز VFS Global)، وتبقى صالحة 10 سنوات بالنسبة للمقيم المؤقت.
 
 #### رسالة القبول
 
@@ -7510,7 +7918,7 @@ URL : https://www.atlcanada.com/ar/study-permit-morocco/
 
 ### أسئلة شائعة
 
-### هل يحتاج المواطن المغربي إلى تصريح دراسة؟
+### هل أحتاج إلى تصريح دراسة؟
 
 عمومًا نعم، متى زادت مدة البرنامج عن ستة أشهر. أما التكوينات الأقصر فقواعدها مختلفة، ونتحقق من حالتك معك.
 
@@ -7624,11 +8032,23 @@ URL : https://www.atlcanada.com/ar/visitor-visa-super-visa/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › تأشيرة الزيارة والتأشيرة الفائقة
 
-الزائرون · مونتريال
+الزائرون · زبناء من كل أنحاء العالم
 
 ## تأشيرة الزيارة والتأشيرة الفائقة وتمديد الإقامة
 
 زيارة أحد أقاربك، أو السفر، أو رؤية أبنائك وأحفادك: تأشيرة الزيارة تغطي معظم الإقامات، والتأشيرة الفائقة مخصصة للوالدين والأجداد. إليك الشروط الرسمية والوثائق التي ينبغي إعدادها.
+
+### باختصار
+
+[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
+
+لمن؟ للسياح والأقارب ومسافري الأعمال. والتأشيرة الفائقة مخصصة للوالدين والأجداد.
+
+الأهم تأشيرة الزيارة تناسب الإقامات التي لا تتجاوز 6 أشهر. والتأشيرة الفائقة تتيح إقامات أطول مع تأمين صحي.
+
+أتعابنا ابتداءً من 450 $ (تأشيرة الزيارة)
+
+من بلدك استشارة عن بُعد أينما كنت، بالعربية أو الفرنسية أو الإنجليزية.
 
 ### تأشيرة الزيارة أم التأشيرة الفائقة: أيهما تختار؟
 
@@ -7842,11 +8262,23 @@ URL : https://www.atlcanada.com/ar/work-permit/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › تصريح العمل
 
-العمل · مونتريال
+العمل · زبناء من كل أنحاء العالم
 
 ## تصريح العمل في كندا: الطلب والتمديد والتغيير
 
 سواء كنت في الخارج أو داخل كندا، ومن أي جنسية: العمل في كندا يتطلب تصريحًا في أغلب الحالات. إليك النوعين الرئيسيين للتصريح، ودور صاحب العمل، وما ينبغي معرفته لتمديد تصريحك أو تعديله.
+
+### باختصار
+
+[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
+
+لمن؟ للعمال من أي جنسية، سواء كانوا في الخارج أو داخل كندا.
+
+الأهم نوعان: تصريح مرتبط بصاحب عمل ويتطلب عرض عمل، وتصريح مفتوح لحالات محددة فقط.
+
+أتعابنا ابتداءً من 650 $ (التمديد أو تصريح ما بعد التخرج)
+
+من بلدك استشارة عن بُعد أينما كنت، بالعربية أو الفرنسية أو الإنجليزية.
 
 ### نوعان رئيسيان من التصاريح
 

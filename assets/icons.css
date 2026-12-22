@@ -268,3 +268,22 @@ nav.primary a.nav-eval{display:none}
 .sp-li{background:#0A66C2}.sp-li svg{fill:#fff;stroke:none}
 .social-btn[aria-label="LinkedIn"],.social-btn[aria-label="LinkedIn"]:hover{background:#0A66C2}
 .social-btn[aria-label="LinkedIn"] svg{fill:#fff;stroke:none}
+
+/* Accueil : carte du monde ; pages de services : bloc « En bref » (tools/worldwide.py) */
+.world{background:#fff;padding:72px 0;border-bottom:1px solid #E6E0D3}
+.world-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:48px;align-items:center}
+.world img{width:100%;height:auto;display:block}
+.world h2{font-size:clamp(1.7rem,2.7vw,2.3rem);line-height:1.2;margin:0 0 14px;text-wrap:balance}
+.world .world-p{margin:0 0 20px;font-size:1.08rem;text-wrap:pretty}
+.world ul{list-style:none;margin:0;padding:0}
+.world li{padding:12px 0;border-top:1px solid #E6E0D3}
+.world li strong{display:block;color:#16233D}
+.bref{padding:36px 0}
+.bref-box{background:#fff;border:1px solid #DCD4C2;border-top:4px solid #E1232B;padding:26px 30px 28px;box-shadow:0 10px 30px rgba(22,35,61,.07)}
+.bref-head{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.bref .bref-head h2{margin:0;font-size:1.5rem}
+.bref dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 36px;margin:0}
+.bref dt{font-weight:700;color:#B5342A;font-size:.92rem;margin-bottom:4px}
+.bref dd{margin:0;color:#16233D;line-height:1.55;text-wrap:pretty}
+@media (max-width:860px){.world{padding:52px 0}.world-in{grid-template-columns:1fr;gap:28px}.world img{order:-1}}
+@media (max-width:620px){.bref dl{grid-template-columns:1fr;gap:16px}.bref-box{padding:22px 20px}}

@@ -30,7 +30,7 @@ for f in sorted(glob.glob(R + '**/index.html', recursive=True)):
     body = md(m.group(1))
     if len(body) < 200: continue
     groups[lang].append('# %s\nURL : %s\n\n%s\n' % (title, page_url(f), body))
-head = ('# ATL Canada : contenu intégral du site\n\n> Cabinet de consultation en immigration canadienne (Montréal et Casablanca), dirigé par Chafik Moustaid, '
+head = ('# ATL Canada : contenu intégral du site\n\n> Cabinet de consultation en immigration canadienne basé à Montréal, au service de clients du monde entier, dirigé par Chafik Moustaid, '
         'consultant réglementé en immigration canadienne (CRIC/RCIC), permis CCIC R705645. Texte des pages du site atlcanada.com en français, anglais et arabe. '
         'Les actualités (archive datée) sont listées sur %s/actualites/. Index court : %s/llms.txt. Les décisions d\'immigration relèvent d\'IRCC et des autorités du Québec ; aucun résultat n\'est garanti.\n\n' % (SITE, SITE))
 out = head
