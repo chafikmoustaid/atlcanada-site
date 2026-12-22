@@ -78,6 +78,11 @@ WORLD = {
         [('جميع الجنسيات', 'ننظر في القواعد التي تنطبق على بلدك وعلى وضعك.'), ('كل شيء عن بُعد', 'استشارة عبر الهاتف أو واتساب أو Teams، في وقت نؤكده معك.'), ('بثلاث لغات', 'العربية والفرنسية والإنجليزية.')],
         'رسم توضيحي: خريطة العالم مع مسارات من عدة قارات نحو كندا'),
 }
+# icônes des trois puces (monde, téléphone, bulles) ; le séparateur n'est visible que si la feuille de style ne se charge pas
+ICO = ('<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>',
+       '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.9 2z"/></svg>',
+       '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/><path d="M8.5 10.5h7M8.5 14h4.5"/></svg>')
+SEP = {'fr': ' : ', 'en': ': ', 'ar': ': '}
 def home(s, l):
     a, b, c, d = CTA[l]
     cta = f'<!-- HCTA --><div class="cta-row"><a class="btn btn-solid" href="{a}">{b}</a><a class="btn btn-outline" href="{c}">{d}</a></div><!-- /HCTA -->'
@@ -85,7 +90,7 @@ def home(s, l):
     s, n = re.subn(r'(<section class="hero">.*?<p class="lede">.*?</p>)', lambda m: m.group(1) + '\n        ' + cta, s, count=1, flags=re.S)
     k, h, p, li, alt = WORLD[l]
     sec = (f'  <!-- WORLD:START -->\n  <section class="world"><div class="wrap world-in"><div class="world-copy"><p class="eyebrow">{k}</p><h2>{h}</h2><p class="world-p">{p}</p><ul>'
-           + ''.join(f'<li><strong>{x}</strong><span>{y}</span></li>' for x, y in li)
+           + ''.join(f'<li><span class="w-ico">{ic}</span><span class="w-txt"><strong>{x}</strong><span class="w-sep" aria-hidden="true">{SEP[l]}</span><span class="w-d">{y}</span></span></li>' for ic, (x, y) in zip(ICO, li))
            + f'</ul></div><img src="/assets/monde.svg" alt="{alt}" width="1000" height="431" loading="lazy" decoding="async"></div></section>\n  <!-- WORLD:END -->\n')
     s = re.sub(r' *<!-- WORLD:START -->.*?<!-- WORLD:END -->\n', '', s, flags=re.S)
     s, q = re.subn(r'(<section class="trust">.*?</section>\n)', lambda m: m.group(1) + sec, s, count=1, flags=re.S)

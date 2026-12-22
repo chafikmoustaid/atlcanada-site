@@ -275,9 +275,14 @@ nav.primary a.nav-eval{display:none}
 .world img{width:100%;height:auto;display:block}
 .world h2{font-size:clamp(1.7rem,2.7vw,2.3rem);line-height:1.2;margin:0 0 14px;text-wrap:balance}
 .world .world-p{margin:0 0 20px;font-size:1.08rem;text-wrap:pretty}
-.world ul{list-style:none;margin:0;padding:0}
-.world li{padding:12px 0;border-top:1px solid #E6E0D3}
-.world li strong{display:block;color:#16233D}
+.world ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:12px}
+.world li{display:flex;align-items:flex-start;gap:16px;margin:0;padding:16px 18px;background:#FBF8F2;border:1px solid #E6E0D3;border-radius:12px}
+.world .w-ico{flex:none;width:42px;height:42px;border-radius:50%;background:#E1232B;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.world .w-ico svg{width:21px;height:21px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.world .w-txt{display:block;min-width:0}
+.world li strong{display:block;color:#16233D;font-size:1.06rem;font-weight:700;line-height:1.3;margin:0 0 5px}
+.world .w-sep{display:none}
+.world .w-d{display:block;color:#4A566E;line-height:1.55;text-wrap:pretty}
 .bref{padding:36px 0}
 .bref-box{background:#fff;border:1px solid #DCD4C2;border-top:4px solid #E1232B;padding:26px 30px 28px;box-shadow:0 10px 30px rgba(22,35,61,.07)}
 .bref-head{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px}
@@ -286,4 +291,5 @@ nav.primary a.nav-eval{display:none}
 .bref dt{font-weight:700;color:#B5342A;font-size:.92rem;margin-bottom:4px}
 .bref dd{margin:0;color:#16233D;line-height:1.55;text-wrap:pretty}
 @media (max-width:860px){.world{padding:52px 0}.world-in{grid-template-columns:1fr;gap:28px}.world img{order:-1}}
+@media (max-width:620px){.world{padding:44px 0}.world h2{font-size:1.6rem}.world li{gap:13px;padding:14px 15px}.world .w-ico{width:36px;height:36px}.world .w-ico svg{width:18px;height:18px}.world li strong{font-size:1.02rem}}
 @media (max-width:620px){.bref dl{grid-template-columns:1fr;gap:16px}.bref-box{padding:22px 20px}}
