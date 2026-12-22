@@ -84,6 +84,8 @@ Outil gratuit · estimation en 30 secondes
 
 Choisissez votre service pour estimer ce que coûte votre dossier : nos honoraires, les frais du gouvernement et la biométrie. Rien n'est envoyé ni enregistré.
 
+[Poser ma question sur WhatsApp](https://wa.me/15142956635?text=Bonjour%20ATL%20Canada%2C%20j%27ai%20une%20question%20sur%20le%20budget%20%C3%A0%20pr%C3%A9voir.%20Mon%20projet%20%3A%20)[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
+
 -
 
 Ce calculateur demande JavaScript. Consultez plutôt nos [honoraires](https://www.atlcanada.com/honoraires/) et les [frais officiels](https://www.atlcanada.com/frais-officiels-immigration-canada/).
@@ -484,7 +486,7 @@ Uniquement pour répondre à votre demande, vous proposer un rendez-vous et, si 
 
 - WhatsApp, Facebook et Instagram : si vous cliquez sur ces liens, vous quittez notre site et leurs propres politiques s'appliquent.
 
-Nous mesurons la fréquentation du site avec Vercel Web Analytics , un outil qui ne dépose aucun témoin (cookie) et ne crée aucun profil de visiteur : il compte les pages vues de façon anonyme et agrégée. Nous mesurons aussi la vitesse de chargement des pages avec Vercel Speed Insights , avec les mêmes garanties (aucun témoin, données anonymes). Ce site n'utilise aucun témoin de publicité.
+Nous mesurons la fréquentation du site avec Vercel Web Analytics , un outil qui ne dépose aucun témoin (cookie) et ne crée aucun profil de visiteur : il compte de façon anonyme et agrégée les pages vues ainsi que les clics sur nos moyens de contact (WhatsApp, téléphone, courriel, formulaire), sans rien enregistrer du contenu de vos messages. Nous mesurons aussi la vitesse de chargement des pages avec Vercel Speed Insights , avec les mêmes garanties (aucun témoin, données anonymes). Ce site n'utilise aucun témoin de publicité.
 
 ### Conservation et sécurité
 
@@ -509,6 +511,8 @@ Budget · à jour au 24 novembre 2026
 ## Combien coûte un permis d'études au Canada ?
 
 Le coût de la demande se compose de deux parties distinctes : les frais du gouvernement et nos honoraires. Voici le détail, sans surprise.
+
+[Poser ma question sur WhatsApp](https://wa.me/15142956635?text=Bonjour%20ATL%20Canada%2C%20j%27ai%20une%20question%20sur%20le%20co%C3%BBt%20d%27un%20permis%20d%27%C3%A9tudes.%20Ma%20situation%20%3A%20)[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
 
 ### Le coût de la demande
 
@@ -577,6 +581,8 @@ Budget · à jour au 24 novembre 2026
 ## Combien coûte un visa de visiteur ou un super visa ?
 
 Les frais du gouvernement et nos honoraires sont deux montants distincts. Voici ce que coûte la demande, personne par personne.
+
+[Poser ma question sur WhatsApp](https://wa.me/15142956635?text=Bonjour%20ATL%20Canada%2C%20j%27ai%20une%20question%20sur%20le%20co%C3%BBt%20d%27un%20visa%20de%20visiteur.%20Ma%20situation%20%3A%20)[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
 
 ### Le coût de la demande
 
@@ -1354,6 +1360,8 @@ Frais du gouvernement · à jour au 24 novembre 2026
 
 Les frais du gouvernement canadien (IRCC) pour les demandes les plus courantes, en dollars canadiens, tels qu'ils étaient affichés au 24 novembre 2026.
 
+[Poser ma question sur WhatsApp](https://wa.me/15142956635?text=Bonjour%20ATL%20Canada%2C%20j%27ai%20une%20question%20sur%20les%20frais%20officiels.%20Mon%20projet%20%3A%20)[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
+
 #### Visiteurs
 
 Demande Frais
@@ -1585,6 +1593,8 @@ Transparence · Clients du monde entier
 ## Nos honoraires
 
 Des prix de départ clairs, un devis final après la consultation selon la complexité de votre dossier, et une entente écrite avant que vous ne payiez quoi que ce soit.
+
+[Poser ma question sur WhatsApp](https://wa.me/15142956635?text=Bonjour%20ATL%20Canada%2C%20j%27ai%20une%20question%20sur%20vos%20honoraires.%20Mon%20projet%20%3A%20)[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
 
 ### Honoraires à partir de
 
@@ -3035,6 +3045,8 @@ Free tool · estimate in 30 seconds
 
 Choose your service to estimate the cost of your case: our fees, government fees and biometrics. Nothing is sent or saved.
 
+[Ask my question on WhatsApp](https://wa.me/15142956635?text=Hello%20ATL%20Canada%2C%20I%20have%20a%20question%20about%20the%20budget%20I%20need.%20My%20plans%3A%20)[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
+
 -
 
 This calculator needs JavaScript. See our [fees](https://www.atlcanada.com/en/fees/) and the [official fees](https://www.atlcanada.com/en/official-fees/) instead.
@@ -3947,6 +3959,8 @@ Transparency · Clients worldwide
 
 Clear starting prices, a final quote after the consultation based on the complexity of your case, and a written agreement before you pay anything.
 
+[Ask my question on WhatsApp](https://wa.me/15142956635?text=Hello%20ATL%20Canada%2C%20I%20have%20a%20question%20about%20your%20fees.%20My%20plans%3A%20)[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
+
 ### Fees starting from
 
 Service Starting from (CAD)
@@ -4492,6 +4506,8 @@ Government fees · as of November 24, 2026
 
 Canadian government (IRCC) fees for the most common applications, in Canadian dollars, as displayed on November 24, 2026.
 
+[Ask my question on WhatsApp](https://wa.me/15142956635?text=Hello%20ATL%20Canada%2C%20I%20have%20a%20question%20about%20the%20official%20fees.%20My%20plans%3A%20)[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
+
 #### Visitors
 
 Application Fee (CAD)
@@ -4846,7 +4862,7 @@ Only to answer your request, offer you an appointment and, if you become a clien
 
 - WhatsApp, Facebook and Instagram : if you click these links, you leave our site and their own policies apply.
 
-We measure site traffic with Vercel Web Analytics , a tool that sets no cookie and creates no visitor profile: it counts page views anonymously and in aggregate. We also measure page loading speed with Vercel Speed Insights , with the same guarantees (no cookie, anonymous data). This site uses no advertising cookie.
+We measure site traffic with Vercel Web Analytics , a tool that sets no cookie and creates no visitor profile: it counts, anonymously and in aggregate, page views and clicks on our contact options (WhatsApp, phone, email, form), without recording anything from your messages. We also measure page loading speed with Vercel Speed Insights , with the same guarantees (no cookie, anonymous data). This site uses no advertising cookie.
 
 ### Retention and security
 
@@ -5049,6 +5065,8 @@ Budget · up to date as of November 24, 2026
 ## How much does a study permit for Canada cost?
 
 The cost of the application has two separate parts: the government fees and our fees. Here is the breakdown, with no surprises.
+
+[Ask my question on WhatsApp](https://wa.me/15142956635?text=Hello%20ATL%20Canada%2C%20I%20have%20a%20question%20about%20the%20cost%20of%20a%20study%20permit.%20My%20situation%3A%20)[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
 
 ### The cost of the application
 
@@ -5257,6 +5275,8 @@ Budget · up to date as of November 24, 2026
 ## How much does a visitor visa or super visa cost?
 
 The government fees and our fees are two separate amounts. Here is what the application costs, person by person.
+
+[Ask my question on WhatsApp](https://wa.me/15142956635?text=Hello%20ATL%20Canada%2C%20I%20have%20a%20question%20about%20the%20cost%20of%20a%20visitor%20visa.%20My%20situation%3A%20)[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
 
 ### The cost of the application
 
@@ -5834,6 +5854,8 @@ URL : https://www.atlcanada.com/ar/budget-calculator/
 ## حاسبة الميزانية
 
 اختر خدمتك لتقدّر تكلفة ملفك: أتعابنا ورسوم الحكومة والبيانات البيومترية. لا يُرسَل شيء ولا يُحفَظ.
+
+[اطرح سؤالك عبر واتساب](https://wa.me/15142956635?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20ATL%20Canada%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%AD%D9%88%D9%84%20%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D9%84%D8%A7%D8%B2%D9%85%D8%A9.%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A%3A%20)[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
 
 -
 
@@ -6747,6 +6769,8 @@ URL : https://www.atlcanada.com/ar/fees/
 
 أسعار ابتدائية واضحة، وسعر نهائي بعد الاستشارة بحسب تعقيد ملفك، وعقد مكتوب قبل أن تدفع أي مبلغ.
 
+[اطرح سؤالك عبر واتساب](https://wa.me/15142956635?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20ATL%20Canada%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%AD%D9%88%D9%84%20%D8%A3%D8%AA%D8%B9%D8%A7%D8%A8%D9%83%D9%85.%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A%3A%20)[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
+
 ### الأتعاب ابتداءً من
 
 الخدمة ابتداءً من
@@ -7296,6 +7320,8 @@ URL : https://www.atlcanada.com/ar/official-fees/
 
 رسوم الحكومة الكندية (IRCC) لأكثر الطلبات شيوعًا، بالدولار الكندي، كما كانت معروضة في 24 نوفمبر 2026.
 
+[اطرح سؤالك عبر واتساب](https://wa.me/15142956635?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20ATL%20Canada%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%AD%D9%88%D9%84%20%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%85%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9.%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A%3A%20)[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
+
 #### الزوار
 
 الطلب الرسوم
@@ -7560,7 +7586,7 @@ ATL Canada مكتب استشارات في الهجرة الكندية، ومست
 
 - واتساب وفيسبوك وإنستغرام : إذا نقرت على هذه الروابط فإنك تغادر موقعنا وتسري سياساتها الخاصة.
 
-نقيس عدد زيارات الموقع باستخدام Vercel Web Analytics ، وهي أداة لا تضع أي ملف تعريف ارتباط (كوكي) ولا تنشئ أي ملف عن الزوار: فهي تحصي مشاهدات الصفحات بشكل مجهول ومجمَّع. كما نقيس سرعة تحميل الصفحات باستخدام Vercel Speed Insights ، بالضمانات نفسها (لا كوكي، وبيانات مجهولة). ولا يستخدم هذا الموقع أي كوكي إعلاني.
+نقيس عدد زيارات الموقع باستخدام Vercel Web Analytics ، وهي أداة لا تضع أي ملف تعريف ارتباط (كوكي) ولا تنشئ أي ملف عن الزوار: فهي تحصي، بشكل مجهول ومجمَّع، مشاهدات الصفحات والنقرات على وسائل الاتصال بنا (واتساب والهاتف والبريد الإلكتروني والنموذج)، دون تسجيل أي شيء من محتوى رسائلكم. كما نقيس سرعة تحميل الصفحات باستخدام Vercel Speed Insights ، بالضمانات نفسها (لا كوكي، وبيانات مجهولة). ولا يستخدم هذا الموقع أي كوكي إعلاني.
 
 ### الاحتفاظ والأمان
 
@@ -7764,6 +7790,8 @@ URL : https://www.atlcanada.com/ar/study-permit-cost/
 
 تتكوّن تكلفة الطلب من جزأين منفصلين: رسوم الحكومة وأتعابنا. إليكم التفصيل بلا مفاجآت.
 
+[اطرح سؤالك عبر واتساب](https://wa.me/15142956635?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20ATL%20Canada%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%AD%D9%88%D9%84%20%D8%AA%D9%83%D9%84%D9%81%D8%A9%20%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9.%20%D9%88%D8%B6%D8%B9%D9%8A%3A%20)[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
+
 ### تكلفة الطلب
 
 البند المبلغ
@@ -7965,6 +7993,8 @@ URL : https://www.atlcanada.com/ar/visitor-visa-cost/
 ## كم تكلفة تأشيرة الزيارة أو السوبر فيزا؟
 
 رسوم الحكومة وأتعابنا مبلغان منفصلان. إليكم تكلفة الطلب لكل شخص.
+
+[اطرح سؤالك عبر واتساب](https://wa.me/15142956635?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20ATL%20Canada%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%AD%D9%88%D9%84%20%D8%AA%D9%83%D9%84%D9%81%D8%A9%20%D8%AA%D8%A3%D8%B4%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9.%20%D9%88%D8%B6%D8%B9%D9%8A%3A%20)[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
 
 ### تكلفة الطلب
 

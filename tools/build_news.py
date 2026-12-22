@@ -207,6 +207,17 @@ SRC_NAME = {'en': {'canada.ca': 'IRCC and Government of Canada (canada.ca)', 'gc
             'ar': {'canada.ca': 'IRCC وحكومة كندا (canada.ca)', 'gc.ca': 'حكومة كندا (gc.ca)', 'alberta.ca': 'حكومة ألبرتا (alberta.ca)', 'gov.bc.ca': 'حكومة كولومبيا البريطانية (gov.bc.ca)',
                    'welcomebc.ca': 'WelcomeBC (welcomebc.ca)', 'quebec.ca': 'حكومة كيبيك (quebec.ca)', 'college-ic.ca': 'كلية مستشاري الهجرة والمواطنة (college-ic.ca)', 'atlcanada.com': 'ATL Canada', 'gnb.ca': 'حكومة نيو برونزويك (gnb.ca)', 'ontario.ca': 'حكومة أونتاريو (ontario.ca)', 'ourcommons.ca': 'مجلس العموم الكندي (ourcommons.ca)'}}
 
+# Appel à l'action sous chaque actualité : question, début du message WhatsApp, bouton WhatsApp, bouton évaluation, page d'évaluation
+from urllib.parse import quote
+WAI = re.search(r'class="fab-wa"[^>]*>(<svg.*?</svg>)', open(R + 'index.html', encoding='utf-8').read(), re.S).group(1).replace('<svg ', '<svg class="wa-ico" ', 1)
+NCTA = {'fr': ('Cette nouvelle vous concerne ?', "Bonjour ATL Canada, j'ai une question sur cette actualité : ", 'En parler sur WhatsApp', 'Évaluer mon dossier', '/evaluer-mon-dossier/'),
+        'en': ('Does this news affect you?', 'Hello ATL Canada, I have a question about this news: ', 'Ask us on WhatsApp', 'Assess my case', '/en/evaluate-my-case/'),
+        'ar': ('هل يعنيك هذا الخبر؟', 'مرحبا ATL Canada، لدي سؤال حول هذا الخبر: ', 'اسألنا عبر واتساب', 'قيّم ملفك', '/ar/evaluate-my-case/')}
+def news_cta(it, lang):
+    q, msg, wa, ev, url = NCTA[lang]
+    return (f'<div class="news-cta"><strong>{q}</strong><span class="nc-btns"><a class="nc-wa" href="https://wa.me/15142956635?text={quote(msg + it["title_"+lang])}" target="_blank" rel="noopener">{WAI}{wa}</a>'
+            f'<a class="nc-ev" href="{url}">{ev}</a></span></div>')
+
 def article(it, p, lang):
     _s = it['sources']
     _s = [x for x in _s if any(d in x['url'] for d in OFFICIAL)]
@@ -233,7 +244,7 @@ def article(it, p, lang):
             f'<time datetime="{it["date"]}">{fdate(it["date"], lang)}</time></p>'
             f'<h2>{e(it["title_"+lang])}</h2><p>{e(it["summary_"+lang])}</p>{figs}'
             f'<div class="news-impact"><strong>{p["impact"]}</strong>{e(it["impact_"+lang])}</div>'
-            f'{go}'
+            f'{go}{news_cta(it, lang)}'
             + (f'<p class="news-sources">{p["src"]}{'' if lang in ('en', 'ar') else ' '}: {srcs}</p>' if _s else '') + '</article>')
 
 for lang, p in T.items():

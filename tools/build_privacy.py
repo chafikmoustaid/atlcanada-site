@@ -42,7 +42,7 @@ body = '''<main>
 <li><strong>Google Fonts</strong> et <strong>Pexels</strong> fournissent les polices et certaines photos du site : votre navigateur contacte leurs serveurs, qui peuvent voir votre adresse IP.</li>
 <li><strong>WhatsApp, Facebook et Instagram</strong> : si vous cliquez sur ces liens, vous quittez notre site et leurs propres politiques s'appliquent.</li>
 </ul>
-<p>Nous mesurons la fréquentation du site avec <strong>Vercel Web Analytics</strong>, un outil qui ne dépose aucun témoin (cookie) et ne crée aucun profil de visiteur : il compte les pages vues de façon anonyme et agrégée. Nous mesurons aussi la vitesse de chargement des pages avec <strong>Vercel Speed Insights</strong>, avec les mêmes garanties (aucun témoin, données anonymes). Ce site n'utilise aucun témoin de publicité.</p>
+<p>Nous mesurons la fréquentation du site avec <strong>Vercel Web Analytics</strong>, un outil qui ne dépose aucun témoin (cookie) et ne crée aucun profil de visiteur : il compte de façon anonyme et agrégée les pages vues ainsi que les clics sur nos moyens de contact (WhatsApp, téléphone, courriel, formulaire), sans rien enregistrer du contenu de vos messages. Nous mesurons aussi la vitesse de chargement des pages avec <strong>Vercel Speed Insights</strong>, avec les mêmes garanties (aucun témoin, données anonymes). Ce site n'utilise aucun témoin de publicité.</p>
 <h2>Conservation et sécurité</h2>
 <p>Nous conservons vos renseignements le temps nécessaire pour traiter votre demande et assurer le suivi de votre dossier, puis nous les supprimons ou les anonymisons. Le site est servi en HTTPS avec des en-têtes de sécurité, et l'accès à notre boîte courriel est limité à l'équipe d'ATL Canada.</p>
 <h2>Vos droits</h2>
@@ -83,7 +83,7 @@ BODIES = {
 <li><strong>Google Fonts</strong> and <strong>Pexels</strong> provide the fonts and some photos of the site: your browser contacts their servers, which can see your IP address.</li>
 <li><strong>WhatsApp, Facebook and Instagram</strong>: if you click these links, you leave our site and their own policies apply.</li>
 </ul>
-<p>We measure site traffic with <strong>Vercel Web Analytics</strong>, a tool that sets no cookie and creates no visitor profile: it counts page views anonymously and in aggregate. We also measure page loading speed with <strong>Vercel Speed Insights</strong>, with the same guarantees (no cookie, anonymous data). This site uses no advertising cookie.</p>
+<p>We measure site traffic with <strong>Vercel Web Analytics</strong>, a tool that sets no cookie and creates no visitor profile: it counts, anonymously and in aggregate, page views and clicks on our contact options (WhatsApp, phone, email, form), without recording anything from your messages. We also measure page loading speed with <strong>Vercel Speed Insights</strong>, with the same guarantees (no cookie, anonymous data). This site uses no advertising cookie.</p>
 <h2>Retention and security</h2>
 <p>We keep your information for as long as needed to handle your request and follow up on your file, then we delete or anonymize it. The site is served over HTTPS with security headers, and access to our mailbox is limited to the ATL Canada team.</p>
 <h2>Your rights</h2>
@@ -115,7 +115,7 @@ BODIES = {
 <li><strong>Google Fonts</strong> و<strong>Pexels</strong> يوفّران الخطوط وبعض صور الموقع: يتصل متصفحك بخوادمهما، وقد ترى عنوان IP الخاص بك.</li>
 <li><strong>واتساب وفيسبوك وإنستغرام</strong>: إذا نقرت على هذه الروابط فإنك تغادر موقعنا وتسري سياساتها الخاصة.</li>
 </ul>
-<p>نقيس عدد زيارات الموقع باستخدام <strong>Vercel Web Analytics</strong>، وهي أداة لا تضع أي ملف تعريف ارتباط (كوكي) ولا تنشئ أي ملف عن الزوار: فهي تحصي مشاهدات الصفحات بشكل مجهول ومجمَّع. كما نقيس سرعة تحميل الصفحات باستخدام <strong>Vercel Speed Insights</strong>، بالضمانات نفسها (لا كوكي، وبيانات مجهولة). ولا يستخدم هذا الموقع أي كوكي إعلاني.</p>
+<p>نقيس عدد زيارات الموقع باستخدام <strong>Vercel Web Analytics</strong>، وهي أداة لا تضع أي ملف تعريف ارتباط (كوكي) ولا تنشئ أي ملف عن الزوار: فهي تحصي، بشكل مجهول ومجمَّع، مشاهدات الصفحات والنقرات على وسائل الاتصال بنا (واتساب والهاتف والبريد الإلكتروني والنموذج)، دون تسجيل أي شيء من محتوى رسائلكم. كما نقيس سرعة تحميل الصفحات باستخدام <strong>Vercel Speed Insights</strong>، بالضمانات نفسها (لا كوكي، وبيانات مجهولة). ولا يستخدم هذا الموقع أي كوكي إعلاني.</p>
 <h2>الاحتفاظ والأمان</h2>
 <p>نحتفظ بمعلوماتك للمدة اللازمة لمعالجة طلبك ومتابعة ملفك، ثم نحذفها أو نجعلها مجهولة الهوية. يُقدَّم الموقع عبر HTTPS مع ترويسات أمان، ويقتصر الولوج إلى صندوق بريدنا على فريق ATL Canada.</p>
 <h2>حقوقك</h2>

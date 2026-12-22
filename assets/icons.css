@@ -326,3 +326,20 @@ nav.primary a.nav-eval{display:none}
 .world+.calc-promo .cp-gauge rect{fill:#16233D;stroke:#16233D}
 .world+.calc-promo .cp-gauge rect+rect{fill:#2B3B5E;stroke:none}
 .world+.calc-promo .cp-gauge circle[fill^="rgba"]{fill:#8D9AB5}
+/* Pages de prix : contact dès le haut (22 déc. 2026) */
+.pg-hero .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 0}
+.pg-hero .hero-cta .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:11px 24px;border-radius:999px;font-weight:700;color:#fff;border:2px solid rgba(255,255,255,.6);background:transparent;text-decoration:none}
+.pg-hero .hero-cta .hc-wa{background:#25D366;border-color:#25D366;color:#0B2A17}
+.pg-hero .hero-cta .hc-wa:hover,.pg-hero .hero-cta .hc-wa:focus-visible{background:#1FBF5B;border-color:#1FBF5B;color:#0B2A17}
+.pg-hero .hero-cta .hc-rdv:hover,.pg-hero .hero-cta .hc-rdv:focus-visible{background:#fff;border-color:#fff;color:#16233D}
+.hero-cta .wa-ico,.news-cta .wa-ico{width:20px;height:20px;fill:currentColor;flex:none;margin-inline-end:9px}
+@media (max-width:560px){.pg-hero .hero-cta{flex-direction:column}.pg-hero .hero-cta .btn{width:100%}}
+/* Actualités : appel à l'action sous chaque nouvelle */
+.news-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin:20px 0 14px;padding:14px 18px;background:#16233D;border-radius:12px;color:#fff}
+.news-cta strong{font-size:1.05rem;color:#fff}
+.news-cta .nc-btns{display:flex;flex-wrap:wrap;gap:10px}
+.news-cta a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;border-radius:999px;font-weight:700;font-size:.95rem;text-decoration:none;white-space:nowrap;border:2px solid rgba(255,255,255,.55);color:#fff}
+.news-cta .nc-wa{background:#25D366;border-color:#25D366;color:#0B2A17}
+.news-cta .nc-wa:hover,.news-cta .nc-wa:focus-visible{background:#1FBF5B;border-color:#1FBF5B}
+.news-cta .nc-ev:hover,.news-cta .nc-ev:focus-visible{background:#fff;border-color:#fff;color:#16233D}
+@media (max-width:560px){.news-cta .nc-btns{width:100%;flex-direction:column}.news-cta a{width:100%}}
