@@ -49,7 +49,7 @@ def fix(html):
     html = re.sub(r'([ \t]*)<a class="social-btn" href="' + re.escape(IG) + r'"[^>]*>.*?</a>', ft, html, flags=re.S)
     # Nouvelle version de la feuille de style des icônes (cache)
     html = html.replace('<link rel="stylesheet" href="/assets/icons.css">',
-                        '<link rel="stylesheet" href="/assets/icons.css?v=w2">')
+                        '<link rel="stylesheet" href="/assets/icons.css?v=w3">')
     # Données structurées
     if CO not in html:
         html = html.replace(f'"{IG}", "{REG}"]', f'"{IG}", "{CO}", "{REG}"]')

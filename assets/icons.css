@@ -293,3 +293,17 @@ nav.primary a.nav-eval{display:none}
 @media (max-width:860px){.world{padding:52px 0}.world-in{grid-template-columns:1fr;gap:28px}.world img{order:-1}}
 @media (max-width:620px){.world{padding:44px 0}.world h2{font-size:1.6rem}.world li{gap:13px;padding:14px 15px}.world .w-ico{width:36px;height:36px}.world .w-ico svg{width:18px;height:18px}.world li strong{font-size:1.02rem}}
 @media (max-width:620px){.bref dl{grid-template-columns:1fr;gap:16px}.bref-box{padding:22px 20px}}
+/* Accueil « Partout dans le monde » : carte plus grande, bloc de texte plus compact (22 déc. 2026) */
+.world{padding:60px 0}
+.world .world-in{max-width:1380px;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:44px}
+.world h2{font-size:clamp(1.5rem,2.1vw,1.95rem);margin:0 0 10px}
+.world .world-p{font-size:1rem;line-height:1.55;margin:0 0 16px}
+.world ul{gap:8px;margin:0}
+.world li{gap:12px;padding:11px 14px;border-radius:10px}
+.world .w-ico{width:34px;height:34px;margin-top:0}
+.world .w-ico svg{width:17px;height:17px}
+.world li strong{font-size:.98rem;margin:0 0 2px}
+.world .w-d{font-size:.93rem;line-height:1.45}
+.world img{width:100%;max-width:none}
+@media (min-width:861px) and (max-width:1100px){.world .world-in{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:32px}}
+@media (max-width:860px){.world{padding:44px 0}.world .world-in{grid-template-columns:1fr;gap:24px}.world img{order:-1;width:calc(100% + 24px);margin-inline:-12px}}
