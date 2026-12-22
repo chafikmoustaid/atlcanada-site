@@ -10,6 +10,10 @@ SITE = 'https://www.atlcanada.com'
 OG = SITE + '/assets/og-image.png?v=2'
 # Règle : la dernière publication ajoutée est toujours la première en haut (à date égale, l'ordre d'ajout dans le JSON décide).
 _raw = json.load(open(R + 'data/actualites.json', encoding='utf-8'))
+# Espaces insécables en français : ni nombre coupé en deux (309 670), ni « : » ou « $ » en début de ligne.
+for _x in _raw:
+    for _k in ('title_fr', 'summary_fr', 'impact_fr'):
+        _x[_k] = re.sub(r' (?=[:;?!»%$])|(?<=«) |(?<=\d) (?=\d{3}(?!\d))', '\u00a0', _x[_k])
 items = [it for _, it in sorted(enumerate(_raw), key=lambda t: (t[1]['date'], t[0]), reverse=True)]
 MOIS_FR = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.']
 MOIS_EN = ['Jan.', 'Feb.', 'Mar.', 'Apr.', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.']
@@ -98,19 +102,37 @@ def img_src(src):
 
 import sys
 sys.path.insert(0, R + 'tools')
-from news_common import THEMES, themes_of, home_news  # thèmes multiples + accueil sans les tirages (déjà dans le bandeau)
+from news_common import THEMES, themes_of, home_news, load_pages, news_url  # thèmes multiples + accueil sans les tirages (déjà dans le bandeau)
+
+def slugify(t, n=9):
+    import unicodedata
+    t = unicodedata.normalize('NFKD', t.replace('œ', 'oe').replace("'", ' ').replace('’', ' ')).encode('ascii', 'ignore').decode().lower()
+    return '-'.join(re.sub(r'(?<=\d)[ ,](?=\d{3})', '', t).replace('.', ' ').translate({ord(c): ' ' for c in ':;,!?()/%$«»"'}).split()[:n]).strip('-')
+# Toute actualité ajoutée depuis le 22 déc. 2026 reçoit sa page si elle a assez de contenu (130 mots et plus) et existe dans les 3 langues.
+# Les tirages courts restent seulement dans la page Actualités. L'adresse est enregistrée dans data/actualites_pages.json et ne change plus.
+PAGES = load_pages(); _n0 = len(PAGES)
+_en_ids, _ar_ids = {i['id']: i for i in items_en}, {i['id'] for i in items_ar}
+for _it in items:
+    if _it['id'] in PAGES or _it['date'] < '2026-12-22' or _it['id'] not in _en_ids or _it['id'] not in _ar_ids: continue
+    if len((_it['summary_fr'] + ' ' + _it['impact_fr']).split()) < 130: continue
+    _p = [slugify(_it['title_fr']), slugify(_en_ids[_it['id']]['title_en'])]
+    for _k in (0, 1):
+        if _p[_k] in {v[_k] for v in PAGES.values()}: _p[_k] += '-' + _it['date']
+    PAGES[_it['id']] = _p
+if len(PAGES) != _n0:
+    open(R + 'data/actualites_pages.json', 'w', encoding='utf-8').write('{\n' + ',\n'.join(' ' + json.dumps(k) + ': ' + json.dumps(v) for k, v in PAGES.items()) + '\n}\n')
 
 def card(it, lang):
-    base = {'ar': '/ar/actualites/', 'en': '/en/news/'}.get(lang, '/actualites/')
+    url = news_url(it['id'], lang)
     more = {'ar': 'اقرأ المزيد ←', 'en': 'Read more →'}.get(lang, 'Lire la suite →')
     th = ''
     if it.get('visuels'):
         v0 = it['visuels'][0]
-        th = f'<a href="{base}#{it["id"]}" tabindex="-1" aria-hidden="true"><img class="news-thumb" src="{e(img_src(v0["src"]))}" alt="" width="{v0["width"]}" height="{v0["height"]}" loading="lazy" decoding="async"></a>'
+        th = f'<a href="{url}" tabindex="-1" aria-hidden="true"><img class="news-thumb" src="{e(img_src(v0["src"]))}" alt="" width="{v0["width"]}" height="{v0["height"]}" loading="lazy" decoding="async"></a>'
     return (f'<article class="news-card reveal">{th}<p class="news-meta"><span class="news-tag">{e(it["tag_"+lang])}</span>'
             f'<time datetime="{it["date"]}">{fdate(it["date"], lang)}</time></p>'
             f'<h3>{e(it["title_"+lang])}</h3><p>{e(it["summary_"+lang])}</p>'
-            f'<a class="more" href="{base}#{it["id"]}">{more}</a></article>')
+            f'<a class="more" href="{url}">{more}</a></article>')
 
 # ---------------- accueil ----------------
 idx = open(R + 'index.html', encoding='utf-8').read()
@@ -218,7 +240,10 @@ def news_cta(it, lang):
     return (f'<div class="news-cta"><strong>{q}</strong><span class="nc-btns"><a class="nc-wa" href="https://wa.me/15142956635?text={quote(msg + it["title_"+lang])}" target="_blank" rel="noopener">{WAI}{wa}</a>'
             f'<a class="nc-ev" href="{url}">{ev}</a></span></div>')
 
-def article(it, p, lang):
+def phrases(t):
+    """Découpe un texte en phrases (sans couper après une abréviation courte)."""
+    return [x for x in re.split(r'(?:(?<=[^\W\d_]{3}[.!?؟])|(?<=[\d)»%$][.!?؟]))\s+(?=[A-ZÀ-ÖØ-Þ«\u0600-\u06FF\d])', t) if x]
+def article(it, p, lang, solo=False):
     _s = it['sources']
     _s = [x for x in _s if any(d in x['url'] for d in OFFICIAL)]
     if lang in ('ar', 'en'):
@@ -240,12 +265,63 @@ def article(it, p, lang):
         go = '<p class="news-go">Pour aller plus loin : ' + ' · '.join(f'<a href="{u}">{e(l)}</a>' for u, l in liens_for(it)) + '</p>'
     figs = ''.join((f'<h3>{e(v["heading_"+lang])}</h3><p>{e(v["text_"+lang])}</p>' if v.get('heading_'+lang) else '') + f'<figure class="news-figure"><img src="{e(img_src(v["src"]))}" decoding="async" alt="{e(v["alt_"+lang])}" width="{v["width"]}" height="{v["height"]}" loading="lazy">'
                    f'<figcaption>{e(v["caption_"+lang])}</figcaption></figure>' for v in it.get('visuels', []))
+    ttl = e(it['title_' + lang])
+    if it['id'] in PAGES:
+        ttl = f'<a href="{news_url(it["id"], lang)}">{ttl}</a>'
+    if solo:
+        parts = phrases(it['summary_' + lang])
+        body = ''.join(f'<p>{e(" ".join(parts[k:k + 2]))}</p>' for k in range(1, len(parts), 2))
+        imp = it['impact_' + lang]; imp = imp[:1].upper() + imp[1:]
+        return (f'{body}{figs}<h2>{e(p["impact"].strip().rstrip(":").strip())}</h2>' + ''.join(f'<p>{e(x)}</p>' for x in [' '.join(phrases(imp)[k:k + 2]) for k in range(0, len(phrases(imp)), 2)])
+                + news_cta(it, lang) + go + (f'<p class="news-sources">{p["src"]}{"" if lang in ("en", "ar") else " "}: {srcs}</p>' if _s else ''))
     return (f'<article class="news-item" id="{it["id"]}" data-theme="{" ".join(themes_of(it))}"><p class="news-meta"><span class="news-tag">{e(it["tag_"+lang])}</span>'
             f'<time datetime="{it["date"]}">{fdate(it["date"], lang)}</time></p>'
-            f'<h2>{e(it["title_"+lang])}</h2><p>{e(it["summary_"+lang])}</p>{figs}'
+            f'<h2>{ttl}</h2><p>{e(it["summary_"+lang])}</p>{figs}'
             f'<div class="news-impact"><strong>{p["impact"]}</strong>{e(it["impact_"+lang])}</div>'
             f'{go}{news_cta(it, lang)}'
             + (f'<p class="news-sources">{p["src"]}{'' if lang in ('en', 'ar') else ' '}: {srcs}</p>' if _s else '') + '</article>')
+
+SOLO = {'fr': ('À lire aussi', 'Toutes les actualités'), 'en': ('Read next', 'All news'), 'ar': ('اقرأ أيضًا', 'كل الأخبار')}
+def solo_pages(page, p, lang, L):
+    """Une page par actualité retenue (data/actualites_pages.json), à partir du gabarit de la page Actualités."""
+    base = '/' + p['path']; arch = SITE + base; byid = {i['id']: i for i in L}
+    for nid in PAGES:
+        it = byid.get(nid)
+        if not it: continue
+        path = news_url(nid, lang); url = SITE + path; ti = it['title_' + lang]; parts = phrases(it['summary_' + lang])
+        desc = it['summary_' + lang]
+        if len(desc) > 158: desc = desc[:157].rsplit(' ', 1)[0].rstrip(' ,;:،0123456789$') + '…'
+        full = ti + ' | ATL Canada' if len(ti) <= 60 else ti
+        v = it['visuels'][0] if it.get('visuels') else None
+        img = SITE + v['src'] if v else OG
+        ld = {"@context": "https://schema.org", "@graph": [
+            {"@type": "NewsArticle", "@id": url + '#article', "headline": ti[:110], "description": desc, "datePublished": it['date'], "dateModified": it['date'], "inLanguage": p['lang'],
+             "url": url, "mainEntityOfPage": url, "image": img, "articleSection": it['tag_' + lang], "isPartOf": {"@id": SITE + '/#website'},
+             "author": {"@type": "Person", "@id": SITE + '/#chafik-moustaid', "name": "Chafik Moustaid", "url": SITE + {'en': '/en/about/', 'ar': '/ar/about/'}.get(lang, '/a-propos/')},
+             "publisher": {"@type": "Organization", "@id": SITE + '/#organization', "name": "ATL Canada", "url": SITE + '/', "logo": {"@type": "ImageObject", "url": SITE + '/assets/logo.png'}},
+             "citation": [s['url'] for s in it['sources'] if any(o in s['url'] for o in OFFICIAL)]},
+            {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": p['home'], "item": SITE + {'ar': '/ar/', 'en': '/en/'}.get(lang, '/')},
+                {"@type": "ListItem", "position": 2, "name": p['crumb'], "item": arch}, {"@type": "ListItem", "position": 3, "name": ti, "item": url}]}]}
+        th = set(themes_of(it))
+        rel = sorted((i for i in L if i['id'] != nid and i['id'] in PAGES), key=lambda i: len(th & set(themes_of(i))), reverse=True)[:3]
+        s = page
+        s = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>', s, count=1, flags=re.S)
+        s = s.replace(f'<title>{e(p["title"])}</title>', f'<title>{e(full)}</title>').replace(f'content="{e(p["title"])}"', f'content="{e(ti)}"').replace(f'content="{e(p["desc"])}"', f'content="{e(desc)}"')
+        s = s.replace(f'<link rel="canonical" href="{arch}">', f'<link rel="canonical" href="{url}">').replace(f'<meta property="og:url" content="{arch}">', f'<meta property="og:url" content="{url}">')
+        for l2, a2 in (('fr', '/actualites/'), ('ar', '/ar/actualites/'), ('en', '/en/news/')):
+            s = re.sub(r'(<link rel="alternate" hreflang="[^"]+" href=")' + re.escape(SITE + a2) + '"', lambda m: m.group(1) + SITE + news_url(nid, l2) + '"', s)
+            s = re.sub(r'(<a [^>]*?href=")' + re.escape(a2) + r'(" lang="(?:fr|en|ar)")', lambda m: m.group(1) + news_url(nid, l2) + m.group(2), s)
+        s = s.replace('content="website"', 'content="article"', 1)
+        if v: s = s.replace(f'content="{OG}"', f'content="{img}"').replace('og:image:width" content="1200"', f'og:image:width" content="{v["width"]}"').replace('og:image:height" content="630"', f'og:image:height" content="{v["height"]}"')
+        main = (f'<main>\n<section class="pg-hero news-hero"><div class="wrap">\n  <p class="crumb"><a href="{ {"ar": "/ar/", "en": "/en/"}.get(lang, "/") }">{p["home"]}</a> › <a href="{base}">{p["crumb"]}</a></p>\n'
+                f'  <p class="eyebrow">{e(it["tag_" + lang])} · <time datetime="{it["date"]}">{fdate(it["date"], lang)}</time></p>\n  <h1>{e(ti)}</h1>\n  <p class="lede">{e(parts[0])}</p>\n</div></section>\n'
+                f'<section class="news-solo"><div class="wrap">\n<article class="solo">{article(it, p, lang, solo=True)}</article>\n<p class="news-disclaimer">{p["note"]}</p>\n</div></section>\n'
+                f'<section class="news-section"><div class="wrap"><h2 class="solo-h">{SOLO[lang][0]}</h2><div class="news-grid">{"".join(card(i, lang).replace(" reveal", "") for i in rel)}</div>'
+                f'<p class="news-all"><a href="{base}">{SOLO[lang][1]} {"←" if lang == "ar" else "→"}</a></p></div></section>\n</main>')
+        s = re.sub(r'<main>.*?</main>', lambda m: main, s, flags=re.S).replace('<script src="/assets/news.js" defer></script>\n', '')
+        os.makedirs(R + path.strip('/'), exist_ok=True)
+        open(R + path.strip('/') + '/index.html', 'w', encoding='utf-8').write(s)
 
 for lang, p in T.items():
     L = {'ar': items_ar, 'en': items_en}.get(lang, items)
@@ -258,7 +334,7 @@ for lang, p in T.items():
             {"@type": "ListItem", "position": 2, "name": p['crumb'], "item": url}]},
         {"@type": "ItemList", "itemListElement": [
             {"@type": "ListItem", "position": n + 1, "item": {"@type": "NewsArticle", "headline": it['title_'+lang], "datePublished": it['date'],
-              "inLanguage": p['lang'], "url": f'{url}#{it["id"]}', "description": it['summary_'+lang],
+              "inLanguage": p['lang'], "url": SITE + news_url(it["id"], lang), "description": it['summary_'+lang],
               "author": {"@id": SITE + '/#organization'}, "publisher": {"@id": SITE + '/#organization'},
               "citation": [s['url'] for s in it['sources'] if any(o in s['url'] for o in OFFICIAL)], "image": (SITE + it["visuels"][0]["src"]) if it.get("visuels") else OG}} for n, it in enumerate(L)]}]}
     nav = ''.join(f'<a href="{h}">{t}</a>' for h, t in p['nav'])
@@ -325,6 +401,7 @@ for lang, p in T.items():
 </body></html>'''
     os.makedirs(R + p['path'], exist_ok=True)
     open(R + p['path'] + 'index.html', 'w', encoding='utf-8').write(page)
+    solo_pages(page, p, lang, L)
 
 # ---------------- sitemap + llms.txt ----------------
 last = items[0]['date']
@@ -355,6 +432,8 @@ urls = [('/', '1.0', last), ('/maroc/', '0.9', '2026-10-09'), ('/ar/', '0.9', '2
         ('/confidentialite/', '0.3', '2026-11-05'), ('/en/privacy/', '0.3', '2026-12-14'), ('/ar/privacy/', '0.3', '2026-12-14'),
         ('/ar/study-permit-morocco/', '0.8', '2026-10-26'), ('/ar/express-entry-french/', '0.8', '2026-10-26'),
         ('/ar/moroccan-documents/', '0.8', '2026-10-26') ]
+_d = {i['id']: i['date'] for i in items}
+urls += [(news_url(k, l), '0.6', _d[k]) for k in PAGES if k in _d for l in ('fr', 'en', 'ar')]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 for u, pr, lm in urls:
     sm += f'  <url>\n    <loc>{SITE}{u}</loc>\n    <lastmod>{lm}</lastmod>\n    <priority>{pr}</priority>\n  </url>\n'
@@ -417,7 +496,11 @@ if '/budget-immigration-canada/' not in ll:
 if '/deroulement-dossier-immigration/' not in ll:
     ll = ll.replace('\n## Liens', f"- [Déroulement d'un dossier]({SITE}/deroulement-dossier-immigration/): étapes de l'accompagnement et ce qu'un consultant ne peut pas promettre\n\n## Liens", 1)
     open(R + 'llms.txt', 'w', encoding='utf-8').write(ll)
-print('ok', len(items), 'actualités')
+_f = {i['id']: i['title_fr'] for i in items}
+_blk = '## Actualités expliquées\n\n' + ''.join(f'- [{_f[k]}]({SITE}{news_url(k, "fr")}) ({_d[k]}) · [English]({SITE}{news_url(k, "en")}) · [العربية]({SITE}{news_url(k, "ar")})\n' for k in sorted((k for k in PAGES if k in _d), key=lambda k: _d[k], reverse=True)) + '\n'
+ll = re.sub(r'## Actualités expliquées\n.*?(?=## Liens)', '', ll, flags=re.S).replace('## Liens', _blk + '## Liens', 1)
+open(R + 'llms.txt', 'w', encoding='utf-8').write(ll)
+print('ok', len(items), 'actualités,', len(PAGES), 'pages individuelles')
 
 # post-traitement automatique (design, contacts, confidentialité) : évite qu'une régénération n'écrase les ajouts
 import subprocess

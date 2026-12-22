@@ -67,3 +67,15 @@ def themes_of(it):
     if ("permis d'études" in h or 'permis-etudes' in h) and 'etudes' not in out:
         out.append('etudes')
     return out or ['autre']
+
+# ---------- pages individuelles ----------
+import json as _json, os as _os
+_PG = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), 'data', 'actualites_pages.json')
+def load_pages():
+    """id -> [adresse courte FR, adresse courte EN] ; l'arabe reprend l'adresse EN. Ne jamais changer une adresse déjà publiée."""
+    return _json.load(open(_PG, encoding='utf-8')) if _os.path.exists(_PG) else {}
+def news_url(nid, lang):
+    """Page de l'actualité si elle existe, sinon son ancre dans la page Actualités."""
+    base = {'ar': '/ar/actualites/', 'en': '/en/news/'}.get(lang, '/actualites/')
+    p = load_pages().get(nid)
+    return f'{base}{p[0 if lang == "fr" else 1]}/' if p else f'{base}#{nid}'

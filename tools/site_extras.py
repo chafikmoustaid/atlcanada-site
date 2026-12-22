@@ -60,7 +60,7 @@ for f in files:
     # Pages arabes (/ar/) : message arabe ; pages anglaises (/en/) : message anglais si le lien est nu ou en français.
     if rel.startswith('ar/'):
         msg = quote(WA_AR, safe='')
-        t = re.sub(r'https://wa\.me/15142956635(?:\?text=[^"\']*)?(?=["\'])', 'https://wa.me/15142956635?text=' + msg, t)
+        t = re.sub(r'https://wa\.me/15142956635(?:\?text=(?:Bonjour|Hello)[^"\']*)?(?=["\'])', 'https://wa.me/15142956635?text=' + msg, t)
     elif rel.startswith('en/'):
         msg = quote(WA_EN, safe='')
         t = re.sub(r'https://wa\.me/15142956635(?:\?text=Bonjour[^"\']*)?(?=["\'])', 'https://wa.me/15142956635?text=' + msg, t)

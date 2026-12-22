@@ -47,3 +47,19 @@ nav.primary a.nav-news:hover,nav.primary a.nav-news:focus-visible{background:#c9
 [dir=rtl] body{font-family:'Cairo',sans-serif}
 /* Filtres sur téléphone : une seule ligne qui défile horizontalement */
 @media (max-width:700px){.news-filters{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -24px 22px;padding:2px 24px 6px;gap:8px}.news-filters::-webkit-scrollbar{display:none}.news-chip{flex:0 0 auto;white-space:nowrap;font-size:.9rem;padding:7px 14px}}
+/* Page d'une seule actualité */
+.news-hero h1,.solo h2,.solo-h,.news-card h3,.news-item h2{text-wrap:balance}
+.news-hero h1{font-size:clamp(1.75rem,3.6vw,2.6rem)!important;line-height:1.22!important;max-width:26ch;max-width:min(100%,980px)}
+.news-solo{padding:52px 0 60px}
+.solo{max-width:860px;margin:0 auto;background:#fff;border:1px solid var(--line);border-top:4px solid #E1232B;border-radius:4px;padding:34px 38px}
+.solo p{font-size:1.08rem;line-height:1.7;margin:0 0 18px;color:var(--ink-soft)}
+.solo h2{font-family:'Lora',serif;font-size:1.5rem;line-height:1.3;margin:28px 0 12px;color:var(--ink)}
+.solo h3{font-family:'Lora',serif;font-size:1.2rem;margin:22px 0 10px;color:var(--ink)}
+.solo .news-figure{margin:24px 0}
+.solo .news-figure figcaption,.solo .news-sources{font-size:.92rem;margin-bottom:0}
+.news-solo .news-disclaimer{max-width:860px;margin:24px auto 0}
+.solo-h{font-family:'Lora',serif;font-weight:600;font-size:1.6rem;margin:0 0 20px;color:var(--ink)}
+[dir=rtl] .solo h2,[dir=rtl] .solo h3,[dir=rtl] .solo-h{font-family:'Cairo',sans-serif}
+.news-item h2 a{color:inherit;text-decoration:none}
+.news-item h2 a:hover,.news-item h2 a:focus-visible{color:#B5342A;text-decoration:underline}
+@media (max-width:620px){.news-solo{padding:28px 0 40px}.solo{padding:24px 18px}}

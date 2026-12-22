@@ -21,7 +21,7 @@ groups = {'fr': [], 'en': [], 'ar': []}
 for f in sorted(glob.glob(R + '**/index.html', recursive=True)):
     rel = os.path.relpath(f, R)
     if rel.startswith(('tools/', 'social/')) or rel in ('index.html', 'en/index.html', 'ar/index.html') and False: continue
-    if rel in ('actualites/index.html', 'en/news/index.html', 'ar/actualites/index.html') or ('/actualites/' in '/' + rel and rel.count('/') > 1): continue
+    if rel in ('actualites/index.html', 'en/news/index.html', 'ar/actualites/index.html') or ('/actualites/' in '/' + rel and rel.count('/') > 1) or rel.startswith('en/news/'): continue
     s = open(f, encoding='utf-8').read()
     m = re.search(r'<main[^>]*>(.*?)</main>', s, re.S)
     if not m: continue

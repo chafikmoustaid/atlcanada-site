@@ -8,7 +8,7 @@ import re, os, sys, json, html
 from datetime import date
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..') + '/'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from news_common import home_news, latest_draws
+from news_common import home_news, latest_draws, news_url
 SITE = 'https://www.atlcanada.com'
 e = html.escape
 fr = open(R + 'index.html', encoding='utf-8').read()
@@ -82,15 +82,15 @@ def card(it):
             with Image.open(R + s.lstrip('/')) as im: w, h = im.size
         except Exception:
             pass
-        th = f'<a href="/en/news/#{it["id"]}" tabindex="-1" aria-hidden="true"><img class="news-thumb" src="{e(img(s))}" alt="" width="{w}" height="{h}" loading="lazy" decoding="async"></a>'
+        th = f'<a href="{news_url(it["id"], "en")}" tabindex="-1" aria-hidden="true"><img class="news-thumb" src="{e(img(s))}" alt="" width="{w}" height="{h}" loading="lazy" decoding="async"></a>'
     return (f'<article class="news-card reveal">{th}<p class="news-meta"><span class="news-tag">{e(it["tag_en"])}</span><time datetime="{it["date"]}">{fd(it["date"])}</time></p>'
-            f'<h3>{e(it["title_en"])}</h3><p>{e(it["summary_en"])}</p><a class="more" href="/en/news/#{it["id"]}">Read more →</a></article>')
+            f'<h3>{e(it["title_en"])}</h3><p>{e(it["summary_en"])}</p><a class="more" href="{news_url(it["id"], "en")}">Read more →</a></article>')
 NEWS = ('<!-- NEWS:START -->\n  <section class="news-section" id="actualites">\n    <div class="wrap">\n      <div class="section-head reveal">\n        <p class="eyebrow">News</p>\n'
         '        <h2>Canadian immigration news</h2>\n        <p>The news that matters for applicants, explained simply, with their official sources.</p>\n      </div>\n'
         '      <div class="news-grid">\n        ' + '\n        '.join(card(i) for i in home_news(items_en)) + '\n      </div>\n'
         '      <p class="news-all reveal"><a href="/en/news/">All news →</a></p>\n    </div>\n  </section>\n  <!-- NEWS:END -->\n')
 draws = latest_draws(items_en)
-once = ''.join(f'<a class="ls-item" href="/en/news/#{i["id"]}">{e(i["title_en"])}<span class="ls-date">{fd(i["date"])}</span></a>' for i in draws)
+once = ''.join(f'<a class="ls-item" href="{news_url(i["id"], "en")}">{e(i["title_en"])}<span class="ls-date">{fd(i["date"])}</span></a>' for i in draws)
 STRIP = ('<!-- LIVE:START -->\n  <section class="live-strip" aria-label="Latest Express Entry draws"><div class="ls-inner"><span class="ls-tag"><span class="live-dot" aria-hidden="true"></span>Latest draws</span>'
          f'<div class="ls-track"><div class="ls-move">{once}<span class="ls-dup" aria-hidden="true">{once.replace("<a ", "<a tabindex=\"-1\" ")}</span></div></div></div></section>\n  <!-- LIVE:END -->\n')
 
