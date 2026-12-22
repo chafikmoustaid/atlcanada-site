@@ -4,7 +4,7 @@ var root=document.getElementById('eval-app'); if(!root) return;
 var AR=root.getAttribute('data-lang')==='ar', EN=root.getAttribute('data-lang')==='en';
 var P=AR?'/ar/':'/';
 var U={study:AR?'/ar/study-permit-morocco/':'/permis-etudes-canada-maroc/',work:AR?'/ar/work-permit/':'/permis-de-travail-canada/',pr:AR?'/ar/permanent-residence/':'/residence-permanente-canada/',ee:AR?'/ar/express-entry/':'/entree-express-canada/',eef:AR?'/ar/express-entry-french/':'/entree-express-francophone-maroc/',pnp:AR?'/ar/provincial-nominee/':'/candidats-provinces-canada/',qc:AR?'/ar/immigrate-to-quebec/':'/immigration-quebec-canada/',fam:AR?'/ar/family-sponsorship/':'/parrainage-familial-canada/',visit:AR?'/ar/visitor-visa-super-visa/':'/visa-visiteur-super-visa-canada/',biz:AR?'/ar/business-immigration/':'/gens-affaires-immigration-canada/',cit:AR?'/ar/canadian-citizenship/':'/citoyennete-canadienne/',docs:AR?'/ar/moroccan-documents/':'/documents-maroc-immigration-canada/',calc:AR?'/ar/express-entry-calculator/':'/calculateur-entree-express/'};
-var UE={study:'/en/study-permit/',work:'/en/work-permit/',pr:'/en/permanent-residence/',ee:'/en/express-entry/',eef:'/en/express-entry-french/',pnp:'/en/provincial-nominee/',qc:'/en/immigrate-to-quebec/',fam:'/en/family-sponsorship/',visit:'/en/visitor-visa/',biz:'/en/business-immigration/',cit:'/en/citizenship/',docs:'/en/moroccan-documents/',calc:'/calculateur-entree-express/'};
+var UE={study:'/en/study-permit/',work:'/en/work-permit/',pr:'/en/permanent-residence/',ee:'/en/express-entry/',eef:'/en/express-entry-french/',pnp:'/en/provincial-nominee/',qc:'/en/immigrate-to-quebec/',fam:'/en/family-sponsorship/',visit:'/en/visitor-visa/',biz:'/en/business-immigration/',cit:'/en/citizenship/',docs:'/en/moroccan-documents/',calc:'/en/express-entry-calculator/'};
 if(EN)U=UE;
 var TE={
  q:[
@@ -16,10 +16,10 @@ var TE={
  next:'Next',back:'Back',restart:'Start over',step:function(a,b){return 'Question '+a+' of '+b},
  title:'Our guidance for you',lead:'This is general guidance based on your answers, not a legal assessment of your case. Your answers are neither sent nor saved.',
  main:'The most suitable page',more:'Also worth a look',points:'Points to review at the consultation',
- cta:'Book a consultation with a regulated consultant',call:'Call: +1 514 295 6635',wa:'WhatsApp',
+ cta:'Book a consultation with a regulated consultant',call:'Call: +1 514 295 6635',wa:'Send my answers on WhatsApp',msg:'Hello ATL Canada, I completed the questionnaire on your website. My answers:',
  note:'No consultant can guarantee a result: the decision belongs solely to the Canadian and Quebec authorities.',
  tx:{
-  calc:'Estimate my Express Entry score (in French)',ee:'Express Entry',eef:'Express Entry for French speakers',pnp:'Provincial nominees',docs:'Moroccan documents',pr:'Permanent residence',qc:'Immigrating to Quebec',study:'Study permit',work:'Work permit',fam:'Family sponsorship',visit:'Visitor visa and super visa',biz:'Business immigration',cit:'Canadian citizenship'},
+  calc:'Estimate my Express Entry score',ee:'Express Entry',eef:'Express Entry for French speakers',pnp:'Provincial nominees',docs:'Moroccan documents',pr:'Permanent residence',qc:'Immigrating to Quebec',study:'Study permit',work:'Work permit',fam:'Family sponsorship',visit:'Visitor visa and super visa',biz:'Business immigration',cit:'Canadian citizenship'},
  pt:{
   nolang:'The first step is often a recognized language test (TEF or TCF for French, IELTS or CELPIP for English).',
   age45:'Express Entry age points decrease with age: we therefore compare other routes, such as provincial programs.',
@@ -42,7 +42,7 @@ var T=EN?TE:AR?{
  next:'التالي',back:'رجوع',restart:'إعادة التقييم',step:function(a,b){return 'السؤال '+a+' من '+b},
  title:'توجيهنا الأولي لك',lead:'هذا توجيه عام انطلاقًا من إجاباتك، وليس تقييمًا قانونيًا لملفك. لا تُرسل إجاباتك ولا تُحفظ.',
  main:'الصفحة الأنسب لك',more:'قد يهمك أيضًا',points:'نقاط نناقشها في الاستشارة',
- cta:'احجز استشارة مع مستشار مرخَّص',call:'اتصل: <bdi dir="ltr">+1 514 295 6635</bdi>',wa:'واتساب',
+ cta:'احجز استشارة مع مستشار مرخَّص',call:'اتصل: <bdi dir="ltr">+1 514 295 6635</bdi>',wa:'أرسل إجاباتي عبر واتساب',msg:'مرحبا ATL Canada، ملأت الاستبيان على موقعكم. هذه إجاباتي:',
  note:'لا يمكن لأي مستشار ضمان نتيجة: القرار يعود حصريًا للسلطات الكندية والكيبيكية.',
  tx:{
   calc:'قدّر درجتك في الدخول السريع',ee:'الدخول السريع',eef:'الدخول السريع للناطقين بالفرنسية',pnp:'برامج المقاطعات',docs:'وثائق المغرب المطلوبة',pr:'الإقامة الدائمة',qc:'الهجرة إلى كيبيك',study:'تصريح الدراسة',work:'تصريح العمل',fam:'الكفالة العائلية',visit:'تأشيرة الزيارة والسوبر فيزا',biz:'الهجرة لرجال الأعمال',cit:'الجنسية الكندية'},
@@ -67,7 +67,7 @@ var T=EN?TE:AR?{
  next:'Suivant',back:'Retour',restart:'Recommencer',step:function(a,b){return 'Question '+a+' sur '+b},
  title:'Notre orientation pour vous',lead:'Il s\'agit d\'une orientation générale d\'après vos réponses, pas d\'une évaluation juridique de votre dossier. Vos réponses ne sont ni envoyées ni enregistrées.',
  main:'La page la plus adaptée',more:'À regarder aussi',points:'Points à voir en consultation',
- cta:'Réserver une consultation avec un consultant réglementé',call:'Appeler : +1 514 295 6635',wa:'WhatsApp',
+ cta:'Réserver une consultation avec un consultant réglementé',call:'Appeler : +1 514 295 6635',wa:'Envoyer mes réponses sur WhatsApp',msg:'Bonjour ATL Canada, j\'ai rempli le questionnaire sur votre site. Mes réponses :',
  note:'Aucun consultant ne peut garantir un résultat : la décision appartient uniquement aux autorités canadiennes et québécoises.',
  tx:{
   calc:'Estimer mon score Entrée express',ee:'Entrée express',eef:'Entrée express pour les francophones',pnp:'Candidats des provinces',docs:'Documents du Maroc',pr:'Résidence permanente',qc:'Immigrer au Québec',study:'Permis d\'études',work:'Permis de travail',fam:'Parrainage familial',visit:'Visa de visiteur et super visa',biz:'Gens d\'affaires',cit:'Citoyenneté canadienne'},
@@ -85,6 +85,9 @@ var T=EN?TE:AR?{
 };
 function h(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 var ans={},i=0,Q=T.q;
+function waText(){
+ return T.msg+Q.map(function(q){var a=q[2].filter(function(o){return o[0]===ans[q[1]]})[0];return a?'\n- '+q[0]+' '+a[1]:''}).join('');
+}
 function result(){
  var g=ans.goal,main,more=[],pts=[],tx=T.tx,pt=T.pt;
  var skilled=(ans.edu==='bac'||ans.edu==='mst'||ans.edu==='pro');
@@ -109,7 +112,7 @@ function result(){
  o+='<div class="ev-main"><span>'+h(T.main)+'</span><a class="btn btn-solid" href="'+U[main]+'">'+h(tx[main])+(AR?' ←':' →')+'</a></div>';
  o+='<h3>'+h(T.more)+'</h3><ul class="ev-more">'+more.map(function(k){return '<li><a href="'+U[k]+'">'+h(tx[k])+'</a></li>'}).join('')+'</ul>';
  o+='<h3>'+h(T.points)+'</h3><ul class="ev-pts">'+pts.map(function(x){return '<li>'+h(x)+'</li>'}).join('')+'</ul>';
- o+='<div class="ev-cta"><a class="btn btn-solid" href="'+(EN?'/en/book-consultation/':AR?'/ar/book-consultation/':'/rendez-vous/')+'">'+h(T.cta)+'</a> <a class="btn" href="tel:+15142956635">'+T.call+'</a> <a class="btn" href="https://wa.me/15142956635" rel="noopener">'+h(T.wa)+'</a></div>';
+ o+='<div class="ev-cta"><a class="btn btn-solid" href="'+(EN?'/en/book-consultation/':AR?'/ar/book-consultation/':'/rendez-vous/')+'">'+h(T.cta)+'</a> <a class="btn" href="tel:+15142956635">'+T.call+'</a> <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/15142956635?text='+encodeURIComponent(waText())+'">'+h(T.wa)+'</a></div>';
  o+='<p class="note">'+h(T.note)+'</p><p><button type="button" class="ev-link" id="ev-restart">'+h(T.restart)+'</button></p></div>';
  return o;
 }

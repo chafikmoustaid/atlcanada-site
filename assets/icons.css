@@ -343,3 +343,17 @@ nav.primary a.nav-eval{display:none}
 .news-cta .nc-wa:hover,.news-cta .nc-wa:focus-visible{background:#1FBF5B;border-color:#1FBF5B}
 .news-cta .nc-ev:hover,.news-cta .nc-ev:focus-visible{background:#fff;border-color:#fff;color:#16233D}
 @media (max-width:560px){.news-cta .nc-btns{width:100%;flex-direction:column}.news-cta a{width:100%}}
+/* Pages de prix : liens vers les outils gratuits (22 déc. 2026) */
+.ptools{background:linear-gradient(120deg,#0E1930,#16233D);color:#fff;padding:48px 0}
+.ptools h2{color:#fff;margin:0 0 20px}
+.pt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.pt-grid a{position:relative;display:block;padding:20px 48px 20px 22px;border-radius:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);color:#fff;text-decoration:none;transition:background .15s,border-color .15s}
+[dir=rtl] .pt-grid a{padding:20px 22px 20px 48px}
+.pt-grid a:hover,.pt-grid a:focus-visible{background:rgba(255,255,255,.13);border-color:#E1232B}
+.pt-grid strong{display:block;font-size:1.08rem;margin:0 0 4px}
+.pt-grid span{display:block;color:#D3DBEA;font-size:.96rem;line-height:1.5}
+.pt-grid i{position:absolute;inset-inline-end:18px;top:50%;transform:translateY(-50%);font-style:normal;font-size:1.3rem;color:#FF6A70}
+@media (max-width:620px){.ptools{padding:36px 0}}
+/* Résultat du questionnaire : boutons entiers sur téléphone */
+.ev-cta .btn{white-space:normal;text-align:center;max-width:100%}
+@media (max-width:620px){.ev-cta{display:flex;flex-direction:column;gap:10px}.ev-cta .btn{width:100%}}

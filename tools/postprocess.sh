@@ -26,6 +26,7 @@ python3 tools/consultant_name.py
 python3 tools/linkedin_links.py
 python3 tools/worldwide.py
 python3 tools/price_cta.py
+python3 tools/price_faq.py
 python3 tools/ar_typo.py
 python3 tools/fr_en_typo.py
 python3 tools/swap_offices.py
