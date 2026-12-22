@@ -415,3 +415,11 @@ section.trust .wrap{display:block;max-width:1380px}
 section.trust{display:flow-root}
 .cph li span,.cph-btns a,.cph .cph-p{text-wrap:balance}
 @media (max-width:620px){.tr-lic b{margin-inline-start:0}}
+/* Page Permis de travail : lien vers le renouvellement */
+.renew{padding:22px 0;background:#16233D;color:#fff}
+.renew .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px}
+.renew strong{display:block;font-size:1.2rem;color:#fff}
+.renew .wrap>div span{color:#D3DBEA}
+.renew .btn{background:#E1232B;border-color:#E1232B;color:#fff}
+@media (max-width:620px){.renew .btn{width:100%;text-align:center}}
+.pg-hero h1{text-wrap:balance}

@@ -7,6 +7,7 @@ SITE = 'https://www.atlcanada.com'
 SVC = {  # slug FR : (serviceType FR, serviceType EN)
  'permis-etudes-canada-maroc': ("Permis d'études", 'Study permit'),
  'permis-de-travail-canada': ('Permis de travail', 'Work permit'),
+ 'renouvellement-permis-travail-canada': ('Renouvellement de permis de travail', 'Work permit renewal'),
  'residence-permanente-canada': ('Résidence permanente', 'Permanent residence'),
  'entree-express-canada': ('Entrée express', 'Express Entry'),
  'entree-express-francophone-maroc': ('Entrée express francophone', 'Francophone Express Entry'),

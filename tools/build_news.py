@@ -281,6 +281,7 @@ def article(it, p, lang, solo=False):
             f'{go}{news_cta(it, lang)}'
             + (f'<p class="news-sources">{p["src"]}{'' if lang in ('en', 'ar') else ' '}: {srcs}</p>' if _s else '') + '</article>')
 
+SHORT = json.load(open(R + 'data/actualites_titres.json', encoding='utf-8')) if os.path.exists(R + 'data/actualites_titres.json') else {}
 SOLO = {'fr': ('À lire aussi', 'Toutes les actualités'), 'en': ('Read next', 'All news'), 'ar': ('اقرأ أيضًا', 'كل الأخبار')}
 def solo_pages(page, p, lang, L):
     """Une page par actualité retenue (data/actualites_pages.json), à partir du gabarit de la page Actualités."""
@@ -291,7 +292,9 @@ def solo_pages(page, p, lang, L):
         path = news_url(nid, lang); url = SITE + path; ti = it['title_' + lang]; parts = phrases(it['summary_' + lang])
         desc = it['summary_' + lang]
         if len(desc) > 158: desc = desc[:157].rsplit(' ', 1)[0].rstrip(' ,;:،0123456789$') + '…'
-        full = ti + ' | ATL Canada' if len(ti) <= 60 else ti
+        # titre court pour Google (data/actualites_titres.json : [FR, EN, AR]) ; sinon le titre complet
+        st = SHORT.get(nid, [None] * 3)[('fr', 'en', 'ar').index(lang)] or ti
+        full = st + ' | ATL Canada' if len(st) <= 50 else st
         v = it['visuels'][0] if it.get('visuels') else None
         img = SITE + v['src'] if v else OG
         ld = {"@context": "https://schema.org", "@graph": [
@@ -412,6 +415,7 @@ urls = [('/', '1.0', last), ('/maroc/', '0.9', '2026-10-09'), ('/ar/', '0.9', '2
         ('/visa-visiteur-super-visa-canada/', '0.8', '2026-11-05'),
         ('/parrainage-familial-canada/', '0.8', '2026-11-05'),
         ('/permis-de-travail-canada/', '0.8', '2026-11-05'),
+        ('/renouvellement-permis-travail-canada/', '0.8', '2026-12-22'), ('/en/work-permit-renewal/', '0.8', '2026-12-22'), ('/ar/work-permit-renewal/', '0.8', '2026-12-22'),
         ('/immigration-quebec-canada/', '0.8', '2026-11-05'),
         ('/ar/visitor-visa-super-visa/', '0.8', '2026-11-05'), ('/ar/family-sponsorship/', '0.8', '2026-11-05'),
         ('/ar/work-permit/', '0.8', '2026-11-05'), ('/ar/immigrate-to-quebec/', '0.8', '2026-11-05'),

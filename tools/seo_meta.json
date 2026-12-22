@@ -1,46 +1,186 @@
 {
-"/a-propos/": {"t":"À propos : consultant réglementé en immigration | ATL Canada","d":"ATL Canada est dirigé par un consultant réglementé en immigration canadienne (CCIC R705645), au service de clients du monde entier. Qui nous sommes et ce que nous faisons."},
-"/budget-immigration-canada/": {"d":"Estimez le budget de votre dossier : honoraires de départ, frais du gouvernement et biométrie, selon le service et la taille de la famille."},
-"/calculateur-entree-express/": {"t":"Calculateur de points Entrée express (SCG) | ATL Canada","d":"Estimez votre score Entrée express avec la grille d'IRCC en vigueur depuis le 3 novembre 2026 : âge, études, langues, expérience, offre d'emploi."},
-"/candidats-provinces-canada/": {"t":"Programme des candidats des provinces | ATL Canada"},
-"/citoyennete-canadienne/": {"t":"Citoyenneté canadienne : les conditions | ATL Canada"},
-"/cout-visa-visiteur-canada/": {"t":"Coût d'un visa de visiteur ou super visa | ATL Canada"},
-"/demande-refusee-immigration-canada/": {"t":"Demande d'immigration refusée : que faire ? | ATL Canada","d":"Demande refusée ou lettre d'équité procédurale ? Les premières choses à faire, les délais à surveiller et comment un consultant peut vous aider."},
-"/deroulement-dossier-immigration/": {"t":"Déroulement d'un dossier d'immigration | ATL Canada","d":"Les étapes de l'accompagnement : consultation, choix de la voie, entente écrite, documents, dépôt et suivi. Et ce qu'un consultant ne peut pas promettre."},
-"/documents-a-preparer-immigration-canada/": {"t":"Documents à préparer pour immigrer au Canada | ATL Canada"},
-"/dossiers-en-attente-ircc/": {"t":"Dossiers en attente chez IRCC : graphique interactif | ATL Canada","d":"Environ 1,5 million de dossiers non finalisés chez IRCC au 30 septembre 2026 : visas de visiteur, permis, résidence permanente, citoyenneté."},
-"/entree-express-canada/": {"t":"Entrée express : programmes, points et changements | ATL Canada","d":"Les trois programmes d'Entrée express, les conditions, le classement par points (SRG) et les changements officiels du 3 novembre 2026."},
-"/evaluer-mon-dossier/": {"t":"Évaluer mon dossier : orientation gratuite | ATL Canada","d":"Cinq questions pour savoir quelle voie regarder en premier : études, travail, résidence permanente, Québec, famille. Orientation gratuite, puis consultation."},
-"/frais-officiels-immigration-canada/": {"t":"Frais officiels d'immigration au Canada (IRCC) | ATL Canada","d":"Les frais du gouvernement canadien en vigueur : visa de visiteur, permis d'études et de travail, résidence permanente, parrainage, citoyenneté, biométrie."},
-"/gens-affaires-immigration-canada/": {"t":"Immigration d'affaires au Canada et au Québec | ATL Canada","d":"Visa pour démarrage d'entreprise, travailleurs autonomes, programmes d'affaires du Québec : l'état des programmes et les autres voies possibles."},
-"/honoraires/": {"d":"Nos honoraires de départ : permis d'études et de travail, Entrée express, parrainage, citoyenneté et plus. Devis final après consultation, entente écrite."},
-"/immigration-quebec-canada/": {"t":"Immigrer au Québec : sélection, PSTQ, CSQ | ATL Canada","h1":"Immigrer au Québec","d":"La sélection par le Québec (CSQ), le Programme de sélection des travailleurs qualifiés et l'état du PEQ. Un consultant réglementé vous guide."},
-"/parrainage-familial-canada/": {"t":"Parrainage familial : conjoint, enfants, parents | ATL Canada","d":"Réunir votre famille au Canada : qui peut être parrainé, preuves de la relation, déclaration des membres de la famille. Un consultant prépare votre dossier."},
-"/permis-de-travail-canada/": {"t":"Permis de travail au Canada : demande, prolongation | ATL Canada","d":"Permis de travail, de l'étranger ou depuis le Canada : permis lié à un employeur ou ouvert, EIMT, prolongation, statut maintenu, permis postdiplôme."},
-"/permis-etudes-canada-maroc/": {"t":"Permis d'études au Canada : demande, prolongation | ATL Canada","d":"Permis d'études, de l'étranger ou depuis le Canada : lettre d'attestation, preuves de fonds, prolongation, changement d'établissement. Un consultant vous guide."},
-"/rendez-vous/": {"t":"Prendre rendez-vous avec un consultant | ATL Canada","d":"Demandez une consultation avec un consultant réglementé : appel, WhatsApp ou Teams depuis n'importe quel pays, ou en bureau. Nous confirmons l'heure avec vous."},
-"/residence-permanente-canada/": {"t":"Résidence permanente au Canada : quelle voie ? | ATL Canada","d":"Les voies vers la résidence permanente : Entrée express, candidats des provinces, Québec, parrainage familial, Atlantique. Un consultant vous aide à choisir."},
-"/visa-visiteur-super-visa-canada/": {"t":"Visa de visiteur et super visa pour le Canada | ATL Canada","d":"Visa de visiteur ou super visa pour vos parents et grands-parents : conditions, revenu minimal de l'hôte, assurance, examen médical."},
-"/en/about/": {"d":"ATL Canada is led by a regulated Canadian immigration consultant (RCIC R705645), serving clients worldwide. Who we are and what we do."},
-"/en/book-consultation/": {"d":"Request a consultation with a regulated Canadian immigration consultant: phone, WhatsApp or Teams from any country, or in person."},
-"/en/business-immigration/": {"t":"Business immigration to Canada and Quebec | ATL Canada","d":"Start-up visa, self-employed persons, Quebec business programs: where the programs stand and other possible routes. A regulated consultant helps you."},
-"/en/case-process/": {"d":"The steps of our support: consultation, choosing the route, written agreement, documents, filing and follow-up. And what no consultant can promise."},
-"/en/citizenship/": {"t":"Canadian citizenship: the requirements | ATL Canada"},
-"/en/documents-checklist/": {"t":"Documents to prepare to immigrate to Canada | ATL Canada"},
-"/en/express-entry-calculator/": {"t":"Express Entry points calculator (CRS) | ATL Canada","d":"Estimate your Express Entry score with the IRCC grid in force since November 3, 2026: age, education, languages, experience, job offer."},
-"/en/express-entry-french/": {"t":"Express Entry for French speakers | ATL Canada"},
-"/en/express-entry/": {"t":"Express Entry: programs, points, 2026 changes | ATL Canada"},
-"/en/family-sponsorship/": {"t":"Family sponsorship: spouse, children, parents | ATL Canada"},
-"/en/fees/": {"d":"Our starting fees for study and work permits, Express Entry, sponsorship, citizenship and more. Final quote after the consultation, written agreement first."},
-"/en/pending-applications/": {"t":"Applications pending at IRCC: interactive chart | ATL Canada","d":"About 1.5 million applications not yet finalized at IRCC on September 30, 2026: visitor visas, permits, permanent residence, citizenship."},
-"/en/study-permit/": {"t":"Study permit in Canada: application, extension | ATL Canada","d":"Study permit for Canada, from abroad or from inside Canada: attestation letter, proof of funds, extension, change of institution."},
-"/en/visitor-visa-cost/": {"t":"Cost of a Canada visitor visa or super visa | ATL Canada"},
-"/en/visitor-visa/": {"t":"Visitor visa and super visa for Canada | ATL Canada"},
-"/en/work-permit/": {"t":"Work permit in Canada: application, extension | ATL Canada","d":"Work permit for Canada, from abroad or from inside Canada: employer-specific or open permit, LMIA, extension, maintained status, post-graduation permit."},
-"/ar/express-entry/": {"t":"الدخول السريع: البرامج والنقاط وتغييرات 2026 | ATL Canada"},
-"/ar/immigrate-to-quebec/": {"t":"الهجرة إلى كيبيك: اختيار كيبيك، PSTQ، CSQ | ATL Canada","h1":"الهجرة إلى كيبيك"},
-"/ar/permanent-residence/": {"t":"الإقامة الدائمة في كندا: أي مسار تختار؟ | ATL Canada","d":"المسارات المؤدية إلى الإقامة الدائمة: الدخول السريع، برنامج المرشحين الإقليميين، كيبيك، الكفالة الأسرية، برنامج كندا الأطلسية. مستشار مرخَّص يساعدك."},
-"/ar/provincial-nominee/": {"t":"برنامج المرشحين الإقليميين في كندا | ATL Canada"},
-"/ar/visitor-visa-super-visa/": {"t":"تأشيرة الزيارة والتأشيرة الفائقة لكندا | ATL Canada"},
-"/ar/work-permit/": {"t":"تصريح العمل في كندا: الطلب والتمديد | ATL Canada","d":"تصريح العمل في كندا من الخارج أو من داخلها: المرتبط بصاحب عمل أو المفتوح، LMIA، التمديد، الوضع المحتفَظ به، تصريح العمل بعد التخرج."}
+ "/a-propos/": {
+  "t": "À propos : consultant réglementé en immigration | ATL Canada",
+  "d": "ATL Canada est dirigé par un consultant réglementé en immigration canadienne (CCIC R705645), au service de clients du monde entier. Qui nous sommes et ce que nous faisons."
+ },
+ "/budget-immigration-canada/": {
+  "d": "Estimez le budget de votre dossier : honoraires de départ, frais du gouvernement et biométrie, selon le service et la taille de la famille."
+ },
+ "/calculateur-entree-express/": {
+  "t": "Calculateur Entrée express : vos points SCG | ATL Canada",
+  "d": "Calculez gratuitement vos points Entrée express (score SCG ou CRS) avec la grille d'IRCC en vigueur depuis le 3 novembre 2026. Sans inscription, en 2 minutes."
+ },
+ "/candidats-provinces-canada/": {
+  "t": "Programme des candidats des provinces | ATL Canada"
+ },
+ "/citoyennete-canadienne/": {
+  "t": "Citoyenneté canadienne : les conditions | ATL Canada"
+ },
+ "/cout-visa-visiteur-canada/": {
+  "t": "Coût d'un visa de visiteur Canada : 100 $ + 85 $ | ATL Canada",
+  "d": "Un visa de visiteur pour le Canada coûte 100 $ par personne, plus 85 $ de biométrie, soit 185 $. Maximum de 500 $ de visa par famille. Prix du super visa inclus."
+ },
+ "/demande-refusee-immigration-canada/": {
+  "t": "Demande d'immigration refusée : que faire ? | ATL Canada",
+  "d": "Demande refusée ou lettre d'équité procédurale ? Les premières choses à faire, les délais à surveiller et comment un consultant peut vous aider."
+ },
+ "/deroulement-dossier-immigration/": {
+  "t": "Déroulement d'un dossier d'immigration | ATL Canada",
+  "d": "Les étapes de l'accompagnement : consultation, choix de la voie, entente écrite, documents, dépôt et suivi. Et ce qu'un consultant ne peut pas promettre."
+ },
+ "/documents-a-preparer-immigration-canada/": {
+  "t": "Documents à préparer pour immigrer au Canada | ATL Canada"
+ },
+ "/dossiers-en-attente-ircc/": {
+  "t": "Dossiers en attente chez IRCC : graphique interactif | ATL Canada",
+  "d": "Environ 1,5 million de dossiers non finalisés chez IRCC au 30 septembre 2026 : visas de visiteur, permis, résidence permanente, citoyenneté."
+ },
+ "/entree-express-canada/": {
+  "t": "Entrée express : programmes, points et changements | ATL Canada",
+  "d": "Les trois programmes d'Entrée express, les conditions, le classement par points (SRG) et les changements officiels du 3 novembre 2026."
+ },
+ "/evaluer-mon-dossier/": {
+  "t": "Évaluer mon dossier : orientation gratuite | ATL Canada",
+  "d": "Cinq questions pour savoir quelle voie regarder en premier : études, travail, résidence permanente, Québec, famille. Orientation gratuite, puis consultation."
+ },
+ "/frais-officiels-immigration-canada/": {
+  "t": "Liste des frais IRCC : visas, permis, résidence | ATL Canada",
+  "d": "Tous les frais d'IRCC au même endroit : visa de visiteur 100 $, permis d'études 150 $, permis de travail 155 $, résidence permanente 1 590 $, biométrie 85 $."
+ },
+ "/gens-affaires-immigration-canada/": {
+  "t": "Immigration d'affaires au Canada et au Québec | ATL Canada",
+  "d": "Visa pour démarrage d'entreprise, travailleurs autonomes, programmes d'affaires du Québec : l'état des programmes et les autres voies possibles."
+ },
+ "/honoraires/": {
+  "d": "Nos honoraires de départ : permis d'études et de travail, Entrée express, parrainage, citoyenneté et plus. Devis final après consultation, entente écrite."
+ },
+ "/immigration-quebec-canada/": {
+  "t": "Immigrer au Québec : sélection, PSTQ, CSQ | ATL Canada",
+  "h1": "Immigrer au Québec",
+  "d": "La sélection par le Québec (CSQ), le Programme de sélection des travailleurs qualifiés et l'état du PEQ. Un consultant réglementé vous guide."
+ },
+ "/parrainage-familial-canada/": {
+  "t": "Parrainer un enfant, un conjoint ou un parent | ATL Canada",
+  "d": "Parrainer un enfant, un conjoint ou un parent au Canada : conditions, âge limite, coût (180 $ par enfant) et preuves de la relation."
+ },
+ "/permis-de-travail-canada/": {
+  "t": "Permis de travail au Canada : demande, prolongation | ATL Canada",
+  "d": "Permis de travail, de l'étranger ou depuis le Canada : permis lié à un employeur ou ouvert, EIMT, prolongation, statut maintenu, permis postdiplôme."
+ },
+ "/permis-etudes-canada-maroc/": {
+  "t": "Permis d'études au Canada : demande, prolongation | ATL Canada",
+  "d": "Permis d'études, de l'étranger ou depuis le Canada : lettre d'attestation, preuves de fonds, prolongation, changement d'établissement. Un consultant vous guide."
+ },
+ "/rendez-vous/": {
+  "t": "Prendre rendez-vous avec un consultant | ATL Canada",
+  "d": "Demandez une consultation avec un consultant réglementé : appel, WhatsApp ou Teams depuis n'importe quel pays, ou en bureau. Nous confirmons l'heure avec vous."
+ },
+ "/residence-permanente-canada/": {
+  "t": "Résidence permanente au Canada : quelle voie ? | ATL Canada",
+  "d": "Les voies vers la résidence permanente : Entrée express, candidats des provinces, Québec, parrainage familial, Atlantique. Un consultant vous aide à choisir."
+ },
+ "/visa-visiteur-super-visa-canada/": {
+  "t": "Visa de visiteur et super visa pour le Canada | ATL Canada",
+  "d": "Visa de visiteur ou super visa pour vos parents et grands-parents : conditions, revenu minimal de l'hôte, assurance, examen médical."
+ },
+ "/en/about/": {
+  "d": "ATL Canada is led by a regulated Canadian immigration consultant (RCIC R705645), serving clients worldwide. Who we are and what we do."
+ },
+ "/en/book-consultation/": {
+  "d": "Request a consultation with a regulated Canadian immigration consultant: phone, WhatsApp or Teams from any country, or in person."
+ },
+ "/en/business-immigration/": {
+  "t": "Business immigration to Canada and Quebec | ATL Canada",
+  "d": "Start-up visa, self-employed persons, Quebec business programs: where the programs stand and other possible routes. A regulated consultant helps you."
+ },
+ "/en/case-process/": {
+  "d": "The steps of our support: consultation, choosing the route, written agreement, documents, filing and follow-up. And what no consultant can promise."
+ },
+ "/en/citizenship/": {
+  "t": "Canadian citizenship: the requirements | ATL Canada"
+ },
+ "/en/documents-checklist/": {
+  "t": "Documents to prepare to immigrate to Canada | ATL Canada"
+ },
+ "/en/express-entry-calculator/": {
+  "t": "Express Entry Calculator: free CRS points estimate | ATL Canada",
+  "d": "Free Express Entry points calculator for Canada: estimate your CRS score with the IRCC grid in force since November 3, 2026. No sign-up, 2 minutes."
+ },
+ "/en/express-entry-french/": {
+  "t": "Express Entry for French speakers | ATL Canada"
+ },
+ "/en/express-entry/": {
+  "t": "Express Entry: programs, points, 2026 changes | ATL Canada"
+ },
+ "/en/family-sponsorship/": {
+  "t": "Sponsor a child, spouse or parent to Canada | ATL Canada",
+  "d": "Sponsor a child, spouse or parent to Canada: conditions, age limit, cost ($180 per child) and proof of the relationship."
+ },
+ "/en/fees/": {
+  "d": "Our starting fees for study and work permits, Express Entry, sponsorship, citizenship and more. Final quote after the consultation, written agreement first."
+ },
+ "/en/pending-applications/": {
+  "t": "Applications pending at IRCC: interactive chart | ATL Canada",
+  "d": "About 1.5 million applications not yet finalized at IRCC on September 30, 2026: visitor visas, permits, permanent residence, citizenship."
+ },
+ "/en/study-permit/": {
+  "t": "Study permit in Canada: application, extension | ATL Canada",
+  "d": "Study permit for Canada, from abroad or from inside Canada: attestation letter, proof of funds, extension, change of institution."
+ },
+ "/en/visitor-visa-cost/": {
+  "t": "Canada visitor visa cost: $100 + $85 biometrics | ATL Canada",
+  "d": "A Canadian visitor visa costs $100 per person plus $85 for biometrics: $185 in total. Family maximum of $500 for visas. Super visa cost included."
+ },
+ "/en/visitor-visa/": {
+  "t": "Visitor visa and super visa for Canada | ATL Canada"
+ },
+ "/en/work-permit/": {
+  "t": "Work permit in Canada: application, extension | ATL Canada",
+  "d": "Work permit for Canada, from abroad or from inside Canada: employer-specific or open permit, LMIA, extension, maintained status, post-graduation permit."
+ },
+ "/ar/express-entry/": {
+  "t": "الدخول السريع: البرامج والنقاط وتغييرات 2026 | ATL Canada"
+ },
+ "/ar/immigrate-to-quebec/": {
+  "t": "الهجرة إلى كيبيك: اختيار كيبيك، PSTQ، CSQ | ATL Canada",
+  "h1": "الهجرة إلى كيبيك"
+ },
+ "/ar/permanent-residence/": {
+  "t": "الإقامة الدائمة في كندا: أي مسار تختار؟ | ATL Canada",
+  "d": "المسارات المؤدية إلى الإقامة الدائمة: الدخول السريع، برنامج المرشحين الإقليميين، كيبيك، الكفالة الأسرية، برنامج كندا الأطلسية. مستشار مرخَّص يساعدك."
+ },
+ "/ar/provincial-nominee/": {
+  "t": "برنامج المرشحين الإقليميين في كندا | ATL Canada"
+ },
+ "/ar/visitor-visa-super-visa/": {
+  "t": "تأشيرة الزيارة والتأشيرة الفائقة لكندا | ATL Canada"
+ },
+ "/ar/work-permit/": {
+  "t": "تصريح العمل في كندا: الطلب والتمديد | ATL Canada",
+  "d": "تصريح العمل في كندا من الخارج أو من داخلها: المرتبط بصاحب عمل أو المفتوح، LMIA، التمديد، الوضع المحتفَظ به، تصريح العمل بعد التخرج."
+ },
+ "/ar/visitor-visa-cost/": {
+  "t": "تكلفة تأشيرة الزيارة إلى كندا: 100 $ + 85 $ | ATL Canada",
+  "d": "تكلف تأشيرة الزيارة إلى كندا 100 $ للشخص، تُضاف إليها 85 $ للبيانات البيومترية، أي 185 $. والحد الأقصى للتأشيرات 500 $ للعائلة. مع تكلفة السوبر فيزا."
+ },
+ "/en/official-fees/": {
+  "t": "IRCC fees list: visas, permits, permanent residence | ATL Canada",
+  "d": "All IRCC fees in one place: visitor visa $100, study permit $150, work permit $155, permanent residence $1,590, biometrics $85. Updated December 22, 2026."
+ },
+ "/ar/official-fees/": {
+  "t": "لائحة رسوم IRCC: التأشيرات والتصاريح والإقامة | ATL Canada",
+  "d": "كل رسوم IRCC في مكان واحد: تأشيرة الزيارة 100 $، تصريح الدراسة 150 $، تصريح العمل 155 $، الإقامة الدائمة 1 590 $، البيانات البيومترية 85 $."
+ },
+ "/cout-permis-etudes-canada/": {
+  "t": "Frais du permis d'études au Canada : 150 $ + 85 $ | ATL Canada",
+  "d": "Un permis d'études canadien coûte 150 $, plus 85 $ de biométrie, soit 235 $ en frais du gouvernement. Voyez aussi les frais à prévoir en plus et nos honoraires."
+ },
+ "/en/study-permit-cost/": {
+  "t": "Canada study permit fee: $150 + $85 biometrics | ATL Canada",
+  "d": "A Canadian study permit costs $150 plus $85 for biometrics: $235 in government fees. See the extra costs to plan for and our own fees."
+ },
+ "/ar/study-permit-cost/": {
+  "t": "رسوم تصريح الدراسة في كندا: 150 $ + 85 $ | ATL Canada",
+  "d": "يكلف تصريح الدراسة في كندا 150 $، تُضاف إليها 85 $ للبيانات البيومترية، أي 235 $ رسومًا حكومية. واطّلع على التكاليف الإضافية وعلى أتعابنا."
+ }
 }

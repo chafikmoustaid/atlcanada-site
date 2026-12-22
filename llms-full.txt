@@ -129,7 +129,7 @@ Les informations de cette page sont générales et ne remplacent pas une évalua
 
 ---
 
-# Calculateur de points Entrée express (SCG) | ATL Canada
+# Calculateur Entrée express : vos points SCG | ATL Canada
 URL : https://www.atlcanada.com/calculateur-entree-express/
 
 [Accueil](https://www.atlcanada.com/) › Calculateur Entrée express
@@ -158,7 +158,31 @@ La décision appartient uniquement à IRCC : nous ne pouvons ni garantir un rés
 
 ATL Canada est dirigé par un consultant réglementé en immigration canadienne (CRIC), membre du Collège des consultants en immigration et en citoyenneté (CCIC), permis [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629). Le permis se vérifie dans le [registre public du CCIC](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629).
 
+### Comment les points Entrée express sont calculés
+
+Le score SCG (CRS en anglais) additionne quatre blocs. Voici le maximum de chacun selon la grille en vigueur depuis le 3 novembre 2026.
+
+Bloc Maximum
+
+Âge, études, langues et expérience canadienne, sans conjoint 570
+
+Les mêmes facteurs, avec un conjoint 530
+
+Études, langue et expérience du conjoint 40
+
+Combinaisons de compétences 100
+
+Points additionnels, dont 600 pour une désignation provinciale 600
+
 ### Questions fréquentes
+
+### Quel est le score maximum dans Entrée express ?
+
+1 270 points selon la grille en vigueur depuis le 3 novembre 2026 : 670 pour votre profil et 600 pour les points additionnels.
+
+### Comment augmenter son score Entrée express ?
+
+Les gains les plus fréquents viennent d'un meilleur résultat au test de langue, du français, d'une année d'expérience de plus ou d'une désignation provinciale. En consultation, nous repérons ce qui est réaliste pour vous.
 
 ### Ce calculateur est-il officiel ?
 
@@ -505,7 +529,7 @@ Cette politique est une information générale et peut être mise à jour : la d
 
 ---
 
-# Combien coûte un permis d'études au Canada ? | ATL Canada
+# Frais du permis d'études au Canada : 150 $ + 85 $ | ATL Canada
 URL : https://www.atlcanada.com/cout-permis-etudes-canada/
 
 [Accueil](https://www.atlcanada.com/) › Coût d'un permis d'études
@@ -579,7 +603,7 @@ Les informations de cette page sont générales et ne remplacent pas une évalua
 
 ---
 
-# Coût d'un visa de visiteur ou super visa | ATL Canada
+# Coût d'un visa de visiteur Canada : 100 $ + 85 $ | ATL Canada
 URL : https://www.atlcanada.com/cout-visa-visiteur-canada/
 
 [Accueil](https://www.atlcanada.com/) › Coût d'un visa de visiteur
@@ -1361,7 +1385,7 @@ Les informations de cette page sont générales et ne remplacent pas une évalua
 
 ---
 
-# Frais officiels d'immigration au Canada (IRCC) | ATL Canada
+# Liste des frais IRCC : visas, permis, résidence | ATL Canada
 URL : https://www.atlcanada.com/frais-officiels-immigration-canada/
 
 [Accueil](https://www.atlcanada.com/) › Frais officiels
@@ -1384,7 +1408,7 @@ Visa de visiteur, maximum par famille (5 personnes ou plus) 500 $
 
 Prolonger le séjour comme visiteur 100 $
 
-Permis de séjour temporaire 246,25 $
+Permis de séjour temporaire 250,50 $
 
 Autorisation de voyage électronique (AVE) 7 $
 
@@ -1400,7 +1424,7 @@ Titulaire d'un permis de travail ouvert 100 $
 
 Frais de conformité de l'employeur 230 $
 
-Expérience internationale Canada 184,75 $
+Expérience internationale Canada 187,75 $
 
 Biométrie, par personne 85 $
 
@@ -1448,7 +1472,7 @@ Citoyenneté, mineur 100 $
 
 Preuve de citoyenneté 75 $
 
-Autorisation de retour au Canada 492,50 $
+Autorisation de retour au Canada 501 $
 
 Ces frais sont payés directement au gouvernement et s'ajoutent à nos honoraires. Ils peuvent changer : la liste officielle sur le site d'IRCC (canada.ca) fait foi. Les frais du Québec (certificat d'acceptation, sélection) et ceux des tests de langue, de VFS et des traductions ne figurent pas ici.
 
@@ -2181,7 +2205,7 @@ Les informations de cette page sont générales et ne remplacent pas une évalua
 
 ---
 
-# Parrainage familial : conjoint, enfants, parents | ATL Canada
+# Parrainer un enfant, un conjoint ou un parent | ATL Canada
 URL : https://www.atlcanada.com/parrainage-familial-canada/
 
 [Accueil](https://www.atlcanada.com/) › Parrainage familial
@@ -2228,6 +2252,24 @@ Vos parents et grands-parents, par le sang ou par adoption, avec leurs enfants �
 
 Dans tous les cas, la personne parrainée ne doit pas être interdite de territoire au Canada.
 
+### Parrainer son enfant
+
+#### Moins de 22 ans
+
+Votre enfant est à charge s'il a moins de 22 ans et n'a ni époux ni conjoint de fait. Cela vaut aussi pour l'enfant de votre conjoint et l'enfant adopté.
+
+#### 22 ans ou plus
+
+Le parrainage reste possible s'il dépend de vous financièrement depuis avant ses 22 ans et ne peut pas subvenir à ses besoins en raison d'un état physique ou mental.
+
+#### Votre engagement
+
+Hors Québec, vous vous engagez en général pour 10 ans ou jusqu'aux 25 ans de l'enfant, selon la première échéance. Le Québec a ses propres règles.
+
+#### Le coût
+
+180 $ par enfant en frais du gouvernement, plus 85 $ de biométrie à partir de 14 ans.
+
 ### Les points à préparer avec soin
 
 - Vérifier que le répondant et la personne parrainée remplissent les conditions d'IRCC, notamment le statut du répondant au Canada.
@@ -2259,6 +2301,14 @@ ATL Canada est dirigé par un consultant réglementé en immigration canadienne 
 Les deux sont distincts : les frais du gouvernement ne sont pas inclus dans nos honoraires. [Voir les honoraires](https://www.atlcanada.com/honoraires/) · [Voir les frais officiels](https://www.atlcanada.com/frais-officiels-immigration-canada/) · [Envoyer à un proche (WhatsApp)](https://wa.me/?text=ATL%20Canada%20%3A%20combien%20co%C3%BBte%20ce%20dossier%20https%3A//www.atlcanada.com/parrainage-familial-canada/)
 
 ### Questions fréquentes
+
+### Combien coûte le parrainage d'un enfant au Canada ?
+
+180 $ par enfant en frais du gouvernement, plus 85 $ de biométrie à partir de 14 ans. Nos honoraires s'ajoutent et sont confirmés par un devis après la consultation.
+
+### Jusqu'à quel âge peut-on parrainer son enfant ?
+
+Jusqu'à 21 ans inclus, s'il n'a ni époux ni conjoint de fait. À partir de 22 ans, c'est possible seulement s'il dépend de vous en raison d'un état physique ou mental.
 
 ### Qui peut parrainer un membre de sa famille ?
 
@@ -2319,6 +2369,10 @@ L'essentiel Deux types : le permis lié à un employeur, qui demande une offre d
 Nos honoraires à partir de 650 $ (prolongation ou permis postdiplôme)
 
 De votre pays Consultation à distance, où que vous soyez, en français, en anglais ou en arabe.
+
+Votre permis expire bientôt ? Délais, coût, travail pendant le traitement et permis expiré : tout est expliqué ici.
+
+[Renouveler mon permis de travail →](https://www.atlcanada.com/renouvellement-permis-travail-canada/)
 
 ### Deux grands types de permis
 
@@ -2625,6 +2679,168 @@ Oui. Les consultations se font par téléphone, WhatsApp ou visioconférence, et
 Ils servent uniquement à répondre à votre demande. Consultez notre politique de confidentialité.
 
 Dernière mise à jour : 23 novembre 2026.
+
+### Nos bureaux
+
+#### Montréal
+
+8405, boulevard Viau, Montréal (Québec) H1R 2T6, Canada
+
+#### Casablanca
+
+325 Emile Zola, Casablanca, Maroc
+
+Les informations de cette page sont générales et ne remplacent pas une évaluation personnalisée. Les règles d'immigration changent souvent : contactez-nous ou appelez-nous pour une évaluation de votre situation. Aucun résultat n'est garanti.
+
+
+---
+
+# Renouvellement de permis de travail au Canada | ATL Canada
+URL : https://www.atlcanada.com/renouvellement-permis-travail-canada/
+
+[Accueil](https://www.atlcanada.com/) › [Permis de travail](https://www.atlcanada.com/permis-de-travail-canada/) › Renouvellement du permis de travail
+
+Travail · Déjà au Canada
+
+## Renouvellement du permis de travail : délais, coût et statut maintenu
+
+Votre permis de travail expire bientôt ? Déposez votre demande au moins 30 jours avant la date d'expiration. Si vous le faites à temps, vous pouvez rester au Canada et, en général, continuer à travailler en attendant la décision.
+
+### En bref
+
+[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
+
+Pour qui Les travailleurs déjà au Canada dont le permis expire bientôt, ou a expiré depuis moins de 90 jours.
+
+L'essentiel Déposer au moins 30 jours avant l'expiration, et jamais après, pour garder votre statut.
+
+Nos honoraires à partir de 650 $ (prolongation ou permis postdiplôme)
+
+De votre pays Consultation à distance, où que vous soyez, en français, en anglais ou en arabe.
+
+### Quand déposer votre demande ?
+
+#### Au moins 30 jours avant
+
+C'est le délai conseillé par IRCC. Le plus tôt est le mieux, surtout si votre employeur doit d'abord obtenir un document.
+
+#### Jamais après la date limite
+
+Une demande en ligne doit partir avant minuit, temps universel, le jour de l'expiration : à Montréal, cela correspond à 19 h en hiver et à 20 h en été.
+
+#### Votre passeport compte aussi
+
+Le nouveau permis ne peut pas dépasser la date d'expiration de votre passeport. Renouvelez-le d'abord s'il expire bientôt.
+
+### Puis-je continuer à travailler pendant le traitement ?
+
+Oui, si votre demande a été reçue avant l'expiration du permis : c'est le statut maintenu. Les conditions dépendent de votre type de permis.
+
+#### Permis lié à un employeur
+
+Travail Vous continuez pour le même employeur, dans le même poste et au même lieu.
+
+Changement Changer d'employeur demande des démarches particulières : parlez-nous-en avant.
+
+#### Permis ouvert
+
+Travail Vous continuez à travailler.
+
+Changement Vous pouvez changer d'employeur et de poste.
+
+Pendant cette période, vous ne pouvez pas renouveler certains documents, comme le permis de conduire ou la carte d'assurance maladie. Faites-le avant l'expiration du permis.
+
+### Le renouvellement, étape par étape
+
+- Vérifier votre type de permis et la date d'expiration de votre passeport.
+
+- Voir avec votre employeur ce qu'il doit fournir : une nouvelle EIMT ou, si le poste en est exempté, une nouvelle offre d'emploi transmise à IRCC. Au Québec, un CAQ peut aussi être nécessaire.
+
+- Réunir les pièces et remplir le formulaire de demande.
+
+- Payer les frais et déposer la demande en ligne avant l'expiration.
+
+- Donner vos données biométriques si IRCC les demande, puis conserver la preuve de dépôt pour votre employeur.
+
+### Votre permis est déjà expiré ?
+
+#### Moins de 90 jours
+
+Vous pouvez demander le rétablissement de votre statut en même temps qu'un nouveau permis. Vous devez arrêter de travailler jusqu'à la décision.
+
+#### Plus de 90 jours
+
+En règle générale, il faut quitter le Canada et présenter une nouvelle demande de l'étranger.
+
+#### Dans les deux cas
+
+Contactez-nous vite : chaque jour compte, et travailler sans autorisation peut nuire à vos demandes futures.
+
+### Combien coûte le renouvellement ?
+
+Frais du gouvernement Montant
+
+Permis de travail 155 $
+
+Permis ouvert : frais en plus 100 $
+
+Biométrie, si elle est exigée 85 $
+
+Rétablissement du statut et nouveau permis 405,50 $
+
+Nos honoraires pour une prolongation commencent à 650 $, avec un devis final après la consultation.
+
+### Les erreurs qui coûtent cher
+
+#### Attendre la dernière semaine
+
+Un document manquant peut faire refuser la demande et vous faire perdre le statut maintenu.
+
+#### Changer d'emploi trop tôt
+
+Avec un permis lié à un employeur, commencer ailleurs sans autorisation est un travail non autorisé.
+
+#### Oublier la famille
+
+Le statut de votre conjoint et de vos enfants a ses propres dates : il se renouvelle séparément.
+
+### Un consultant réglementé, pas un intermédiaire
+
+ATL Canada est dirigé par un consultant réglementé en immigration canadienne (CRIC), membre du Collège des consultants en immigration et en citoyenneté (CCIC), permis [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629). Le permis se vérifie dans le [registre public du CCIC](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629).
+
+### Combien ça coûte ?
+
+[Nos honorairesà partir de 650 $Prolongation ou permis postdiplôme · devis final après la consultation](https://www.atlcanada.com/honoraires/)[Frais du gouvernement155 $payés directement à IRCC · biométrie 85 $ en plus](https://www.atlcanada.com/frais-officiels-immigration-canada/)
+
+Les deux sont distincts : les frais du gouvernement ne sont pas inclus dans nos honoraires. [Voir les honoraires](https://www.atlcanada.com/honoraires/) · [Voir les frais officiels](https://www.atlcanada.com/frais-officiels-immigration-canada/) · [Envoyer à un proche (WhatsApp)](https://wa.me/?text=ATL%20Canada%20%3A%20combien%20co%C3%BBte%20ce%20dossier%20https%3A//www.atlcanada.com/renouvellement-permis-travail-canada/)
+
+### Questions fréquentes
+
+### Combien coûte le renouvellement d'un permis de travail ?
+
+155 $ en frais du gouvernement, plus 100 $ pour un permis ouvert et 85 $ de biométrie si elle est exigée.
+
+### Combien de temps avant l'expiration faut-il faire la demande ?
+
+Au moins 30 jours avant, selon le conseil d'IRCC. La demande doit absolument être reçue avant la date d'expiration pour garder votre statut.
+
+### Puis-je travailler si mon permis expire pendant le traitement ?
+
+Oui, si vous avez demandé le renouvellement avant l'expiration. Vous devez respecter les mêmes conditions que sur votre permis actuel.
+
+### Mon permis est expiré depuis moins de 90 jours : que faire ?
+
+Vous pouvez demander le rétablissement de votre statut et un nouveau permis, pour 405,50 $. Vous ne pouvez pas travailler avant d'avoir reçu le nouveau permis.
+
+### Peut-on renouveler un permis de travail postdiplôme ?
+
+En général, non. L'exception la plus courante est un permis écourté parce que le passeport expirait : la durée restante peut alors être demandée.
+
+### Garantissez-vous le renouvellement ?
+
+Non. La décision appartient uniquement à IRCC. Notre rôle est de déposer une demande complète, à temps.
+
+Dernière mise à jour : 22 décembre 2026.
 
 ### Nos bureaux
 
@@ -3540,7 +3756,7 @@ The information on this page is general and does not replace a personal assessme
 
 ---
 
-# Express Entry points calculator (CRS) | ATL Canada
+# Express Entry Calculator: free CRS points estimate | ATL Canada
 URL : https://www.atlcanada.com/en/express-entry-calculator/
 
 [Home](https://www.atlcanada.com/en/) › Express Entry calculator
@@ -3569,7 +3785,35 @@ The decision belongs solely to IRCC: we cannot guarantee a result or promise a t
 
 ATL Canada is led by a regulated Canadian immigration consultant (RCIC), a member of the College of Immigration and Citizenship Consultants (CICC), licence [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629). The licence can be checked in the College's public register.
 
+### How Express Entry points are calculated
+
+Your Comprehensive Ranking System (CRS) score adds up four blocks. Here is the maximum for each one under the grid in force since November 3, 2026.
+
+Block Maximum
+
+Age, education, languages and Canadian experience, without a spouse 570
+
+The same factors, with a spouse 530
+
+Spouse's education, language and experience 40
+
+Skill combinations 100
+
+Additional points, including 600 for a provincial nomination 600
+
 ### Frequently asked questions
+
+### What is the maximum CRS score in Express Entry?
+
+1,270 points under the grid in force since November 3, 2026: 670 for your profile and 600 in additional points.
+
+### How can I increase my Express Entry score?
+
+The most common gains come from a better language test result, French, one more year of experience or a provincial nomination. In a consultation, we identify what is realistic for you.
+
+### Is this Express Entry calculator free?
+
+Yes. It is free, requires no sign-up and your answers stay in your browser.
 
 ### Is this calculator official?
 
@@ -3862,7 +4106,7 @@ The information on this page is general and does not replace a personal assessme
 
 ---
 
-# Family sponsorship: spouse, children, parents | ATL Canada
+# Sponsor a child, spouse or parent to Canada | ATL Canada
 URL : https://www.atlcanada.com/en/family-sponsorship/
 
 [Home](https://www.atlcanada.com/en/) › Family sponsorship
@@ -3909,6 +4153,24 @@ Your parents and grandparents, by blood or adoption, with their dependent childr
 
 In all cases, the sponsored person must not be inadmissible to Canada.
 
+### Sponsoring your child
+
+#### Under 22
+
+Your child is a dependant if they are under 22 and have no spouse or common-law partner. This also covers your partner's child and an adopted child.
+
+#### 22 or older
+
+Sponsorship is still possible if they have depended on you financially since before age 22 and cannot support themselves because of a physical or mental condition.
+
+#### Your undertaking
+
+Outside Quebec, you generally commit for 10 years or until the child turns 25, whichever comes first. Quebec has its own rules.
+
+#### The cost
+
+$180 per child in government fees, plus $85 for biometrics from age 14.
+
 ### Points to prepare carefully
 
 - Check that the sponsor and the sponsored person meet IRCC's conditions, notably the sponsor's status in Canada.
@@ -3940,6 +4202,14 @@ ATL Canada is led by a regulated Canadian immigration consultant (RCIC), a membe
 The two are separate: government fees are not included in our fees. [See our fees](https://www.atlcanada.com/en/fees/) · [See the official fees](https://www.atlcanada.com/en/official-fees/) · [Envoyer à un proche (WhatsApp)](https://wa.me/?text=ATL%20Canada%20%3A%20combien%20co%C3%BBte%20ce%20dossier%20https%3A//www.atlcanada.com/en/family-sponsorship/)
 
 ### Frequently asked questions
+
+### How much does it cost to sponsor a child to Canada?
+
+$180 per child in government fees, plus $85 for biometrics from age 14. Our own fees are extra and confirmed by a quote after the consultation.
+
+### Up to what age can I sponsor my child?
+
+Up to and including age 21, if they have no spouse or common-law partner. From age 22, only if they depend on you because of a physical or mental condition.
 
 ### Who can sponsor a family member?
 
@@ -4519,7 +4789,7 @@ The information on this page is general and does not replace a personal assessme
 
 ---
 
-# Official Canadian immigration fees (IRCC) in force | ATL Canada
+# IRCC fees list: visas, permits, permanent residence | ATL Canada
 URL : https://www.atlcanada.com/en/official-fees/
 
 [Home](https://www.atlcanada.com/en/) › Official fees
@@ -4542,7 +4812,7 @@ Visitor visa, family maximum (5 people or more) $500
 
 Extending your stay as a visitor $100
 
-Temporary resident permit $246.25
+Temporary resident permit $250.50
 
 Electronic travel authorization (eTA) $7
 
@@ -4558,7 +4828,7 @@ Open work permit holder $100
 
 Employer compliance fee $230
 
-International Experience Canada $184.75
+International Experience Canada $187.75
 
 Biometrics, per person $85
 
@@ -4606,7 +4876,7 @@ Citizenship, minor $100
 
 Proof of citizenship $75
 
-Authorization to return to Canada $492.50
+Authorization to return to Canada $501
 
 These fees are paid directly to the government and are in addition to our fees. They can change: the official list on the IRCC website (canada.ca) prevails. Quebec fees (acceptance certificate, selection), language tests, VFS and translation fees are not listed here.
 
@@ -4650,7 +4920,7 @@ IRCC publishes its changes in advance on its website. The last increase in perma
 
 It is a $600 fee added to the processing of a permanent residence application for the principal applicant and spouse. It does not apply to dependent children.
 
-Last updated: November 24, 2026.
+Last updated: December 22, 2026.
 
 ### Our offices
 
@@ -5099,7 +5369,7 @@ The information on this page is general and does not replace a personal assessme
 
 ---
 
-# How much does a study permit for Canada cost? | ATL Canada
+# Canada study permit fee: $150 + $85 biometrics | ATL Canada
 URL : https://www.atlcanada.com/en/study-permit-cost/
 
 [Home](https://www.atlcanada.com/en/) › Study permit cost
@@ -5313,7 +5583,7 @@ The information on this page is general and does not replace a personal assessme
 
 ---
 
-# Cost of a Canada visitor visa or super visa | ATL Canada
+# Canada visitor visa cost: $100 + $85 biometrics | ATL Canada
 URL : https://www.atlcanada.com/en/visitor-visa-cost/
 
 [Home](https://www.atlcanada.com/en/) › Visitor visa cost
@@ -5623,6 +5893,168 @@ The information on this page is general and does not replace a personal assessme
 
 ---
 
+# Work permit renewal in Canada: timing and cost | ATL Canada
+URL : https://www.atlcanada.com/en/work-permit-renewal/
+
+[Home](https://www.atlcanada.com/en/) › [Work permit](https://www.atlcanada.com/en/work-permit/) › Work permit renewal
+
+Work · Already in Canada
+
+## Work permit renewal in Canada: timing, cost and maintained status
+
+Is your work permit about to expire? Apply at least 30 days before the expiry date. If you apply on time, you can stay in Canada and, in general, keep working while you wait for the decision.
+
+### At a glance
+
+[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
+
+Who it is for Workers already in Canada whose permit expires soon, or expired less than 90 days ago.
+
+The essentials Apply at least 30 days before expiry, and never after, to keep your status.
+
+Our fees from $650 (extension or post-graduation permit)
+
+From your country Remote consultation wherever you are, in French, English or Arabic.
+
+### When should you apply?
+
+#### At least 30 days before
+
+This is the timing IRCC recommends. Earlier is better, especially if your employer must first obtain a document.
+
+#### Never after the deadline
+
+An online application must be sent before midnight, Coordinated Universal Time, on the expiry date: in Montréal, that is 7 p.m. in winter and 8 p.m. in summer.
+
+#### Your passport matters too
+
+The new permit cannot go past the expiry date of your passport. Renew your passport first if it expires soon.
+
+### Can I keep working while I wait?
+
+Yes, if your application was received before the permit expired: this is called maintained status. The conditions depend on your type of permit.
+
+#### Employer-specific permit
+
+Work You continue with the same employer, in the same job and at the same location.
+
+Changes Changing employers requires specific steps: talk to us first.
+
+#### Open permit
+
+Work You keep working.
+
+Changes You can change employers and jobs.
+
+During this period, you cannot renew some documents, such as your driver's licence or health card. Renew them before your permit expires.
+
+### Renewal, step by step
+
+- Check your type of permit and the expiry date of your passport.
+
+- Ask your employer what they must provide: a new LMIA or, if the job is exempt, a new offer of employment submitted to IRCC. In Quebec, a CAQ may also be required.
+
+- Gather the documents and fill out the application form.
+
+- Pay the fees and apply online before the permit expires.
+
+- Give your biometrics if IRCC asks for them, then keep the proof of submission for your employer.
+
+### Has your permit already expired?
+
+#### Less than 90 days ago
+
+You can apply to restore your status together with a new permit. You must stop working until the decision.
+
+#### More than 90 days ago
+
+As a general rule, you must leave Canada and apply again from abroad.
+
+#### In both cases
+
+Contact us quickly: every day counts, and working without authorization can hurt your future applications.
+
+### How much does a renewal cost?
+
+Government fees Amount
+
+Work permit $155
+
+Open work permit: additional fee $100
+
+Biometrics, if required $85
+
+Restoration of status and new permit $405.50
+
+Our fees for an extension start at $650, with a final quote after the consultation.
+
+### Costly mistakes
+
+#### Waiting until the last week
+
+A missing document can lead to a refusal and cost you your maintained status.
+
+#### Changing jobs too early
+
+With an employer-specific permit, starting elsewhere without authorization is unauthorized work.
+
+#### Forgetting your family
+
+The status of your spouse and children has its own dates: it is renewed separately.
+
+### A regulated consultant, not an intermediary
+
+ATL Canada is led by a regulated Canadian immigration consultant (RCIC), a member of the College of Immigration and Citizenship Consultants (CICC), licence [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629). The licence can be checked in the College's public register.
+
+### How much does it cost?
+
+[Our feesfrom $650Extension or post-graduation permit · final quote after the consultation](https://www.atlcanada.com/en/fees/)[Government fees$155paid directly to IRCC · biometrics $85 extra](https://www.atlcanada.com/en/official-fees/)
+
+The two are separate: government fees are not included in our fees. [See our fees](https://www.atlcanada.com/en/fees/) · [See the official fees](https://www.atlcanada.com/en/official-fees/) · [Envoyer à un proche (WhatsApp)](https://wa.me/?text=ATL%20Canada%20%3A%20combien%20co%C3%BBte%20ce%20dossier%20https%3A//www.atlcanada.com/en/work-permit-renewal/)
+
+### Frequently asked questions
+
+### How much does it cost to renew a work permit in Canada?
+
+$155 in government fees, plus $100 for an open work permit and $85 for biometrics if required.
+
+### How long before expiry should I apply?
+
+At least 30 days before, as IRCC recommends. The application must be received before the expiry date for you to keep your status.
+
+### Can I work if my permit expires while my application is in process?
+
+Yes, if you applied before it expired. You must follow the same conditions as on your current permit.
+
+### My permit expired less than 90 days ago: what can I do?
+
+You can apply to restore your status and get a new permit, for $405.50. You cannot work until you receive the new permit.
+
+### Can a post-graduation work permit be renewed?
+
+Generally, no. The most common exception is a permit that was cut short because the passport was expiring: the remaining time can then be requested.
+
+### Do you guarantee the renewal?
+
+No. The decision belongs to IRCC alone. Our role is to submit a complete application, on time.
+
+Last updated: December 22, 2026.
+
+### Our offices
+
+#### Montréal
+
+8405, boulevard Viau, Montréal, Québec H1R 2T6, Canada
+
+#### Casablanca
+
+325 Emile Zola, Casablanca, Morocco
+
+The information on this page is general and does not replace a personal assessment. Immigration rules change often: contact us for a review of your situation. No result is guaranteed.
+
+
+---
+
 # Work permit in Canada: application, extension | ATL Canada
 URL : https://www.atlcanada.com/en/work-permit/
 
@@ -5645,6 +6077,10 @@ The essentials Two types: the employer-specific permit, which requires a job off
 Our fees from $650 (extension or post-graduation permit)
 
 From your country Remote consultation wherever you are, in French, English or Arabic.
+
+Is your permit about to expire? Timing, cost, working while you wait and expired permits: everything is explained here.
+
+[Renew my work permit →](https://www.atlcanada.com/en/work-permit-renewal/)
 
 ### Two main types of permit
 
@@ -6403,7 +6839,31 @@ URL : https://www.atlcanada.com/ar/express-entry-calculator/
 
 يديره مستشار هجرة كندي مرخَّص (CRIC)، عضو في الهيئة الكندية لمستشاري الهجرة والمواطنة (CICC/CCIC)، ترخيص رقم [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629). ويمكن التحقق من الترخيص في [السجل العمومي للهيئة](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629).
 
+### كيف تُحسب نقاط الدخول السريع
+
+تجمع درجة CRS أربع مجموعات من النقاط. إليك الحد الأقصى لكل مجموعة وفق الجدول المعمول به منذ 3 نوفمبر 2026.
+
+المجموعة الحد الأقصى
+
+العمر والدراسة واللغات والخبرة الكندية، بدون شريك 570
+
+العوامل نفسها، مع شريك 530
+
+دراسة الشريك ولغته وخبرته 40
+
+الجمع بين المهارات 100
+
+النقاط الإضافية، منها 600 للترشيح من مقاطعة 600
+
 ### أسئلة شائعة
+
+### ما أعلى درجة ممكنة في الدخول السريع؟
+
+1 270 نقطة وفق الجدول المعمول به منذ 3 نوفمبر 2026: 670 لملفك و600 للنقاط الإضافية.
+
+### كيف أرفع درجتي في الدخول السريع؟
+
+تأتي أكثر الزيادات شيوعًا من تحسين نتيجة اختبار اللغة، أو إتقان الفرنسية، أو سنة خبرة إضافية، أو ترشيح من مقاطعة. وفي الاستشارة نحدد ما هو واقعي بالنسبة لك.
 
 ### هل هذه الحاسبة رسمية؟
 
@@ -6745,6 +7205,24 @@ URL : https://www.atlcanada.com/ar/family-sponsorship/
 
 في جميع الحالات، يجب ألا يكون الشخص المكفول غير مقبول للدخول إلى كندا.
 
+### كفالة ابنك أو ابنتك
+
+#### أقل من 22 سنة
+
+يُعتبر الابن معالًا إذا كان عمره أقل من 22 سنة وليس له زوج أو شريك. ويشمل ذلك ابن شريكك والابن المتبنّى.
+
+#### 22 سنة فأكثر
+
+تبقى الكفالة ممكنة إذا كان يعتمد عليك ماليًا منذ ما قبل سن 22 ولا يستطيع إعالة نفسه بسبب حالة جسدية أو ذهنية.
+
+#### التزامك
+
+خارج كيبيك، تلتزم عمومًا لمدة 10 سنوات أو حتى يبلغ الابن 25 سنة، أيهما أقرب. ولكيبيك قواعدها الخاصة.
+
+#### التكلفة
+
+180 $ لكل طفل رسومًا حكومية، تُضاف إليها 85 $ للبيانات البيومترية ابتداءً من سن 14.
+
 ### النقاط التي تستحق عناية خاصة
 
 - التحقق من أن الكافل والشخص المكفول يستوفيان شروط IRCC، ومنها وضع الكافل في كندا.
@@ -6776,6 +7254,14 @@ URL : https://www.atlcanada.com/ar/family-sponsorship/
 الاثنان منفصلان: رسوم الحكومة غير مشمولة في أتعابنا. [الأتعاب](https://www.atlcanada.com/ar/fees/) · [الرسوم الرسمية](https://www.atlcanada.com/ar/official-fees/) · [أرسل إلى قريب عبر واتساب](https://wa.me/?text=ATL%20Canada%3A%20%D9%83%D9%85%20%D8%AA%D9%83%D9%84%D9%81%D8%A9%20%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%85%D9%84%D9%81%20https%3A//www.atlcanada.com/ar/family-sponsorship/)
 
 ### أسئلة شائعة
+
+### كم تكلفة كفالة طفل إلى كندا؟
+
+180 $ لكل طفل رسومًا حكومية، تُضاف إليها 85 $ للبيانات البيومترية ابتداءً من سن 14. وتُضاف أتعابنا وتُؤكَّد بعرض سعر بعد الاستشارة.
+
+### حتى أي سن يمكن كفالة الابن؟
+
+حتى سن 21 سنة، إذا لم يكن له زوج أو شريك. وابتداءً من 22 سنة، فقط إذا كان يعتمد عليك بسبب حالة جسدية أو ذهنية.
 
 ### من يمكنه كفالة أحد أفراد أسرته؟
 
@@ -7359,7 +7845,7 @@ URL : https://www.atlcanada.com/ar/moroccan-documents/
 
 ---
 
-# الرسوم الرسمية للهجرة إلى كندا (IRCC) السارية | ATL Canada
+# لائحة رسوم IRCC: التأشيرات والتصاريح والإقامة | ATL Canada
 URL : https://www.atlcanada.com/ar/official-fees/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › الرسوم الرسمية
@@ -7382,7 +7868,7 @@ URL : https://www.atlcanada.com/ar/official-fees/
 
 تمديد الإقامة كزائر 100 $
 
-تصريح الإقامة المؤقتة 246,25 $
+تصريح الإقامة المؤقتة 250,50 $
 
 إذن السفر الإلكتروني (eTA) 7 $
 
@@ -7398,7 +7884,7 @@ URL : https://www.atlcanada.com/ar/official-fees/
 
 رسوم امتثال صاحب العمل 230 $
 
-برنامج التجربة الدولية كندا 184,75 $
+برنامج التجربة الدولية كندا 187,75 $
 
 البيانات البيومترية، للشخص 85 $
 
@@ -7446,7 +7932,7 @@ URL : https://www.atlcanada.com/ar/official-fees/
 
 إثبات الجنسية 75 $
 
-إذن العودة إلى كندا 492,50 $
+إذن العودة إلى كندا 501 $
 
 تُدفع هذه الرسوم مباشرة إلى الحكومة وتُضاف إلى أتعابنا. وهي قابلة للتغيير: تبقى القائمة الرسمية على موقع IRCC (canada.ca) هي المرجع. ولا تشمل هذه الصفحة رسوم كيبيك (شهادة القبول، الاختيار) ولا رسوم اختبارات اللغة وVFS والترجمة.
 
@@ -7849,7 +8335,7 @@ URL : https://www.atlcanada.com/ar/refused-application/
 
 ---
 
-# كم تكلفة تصريح الدراسة في كندا؟ | ATL Canada
+# رسوم تصريح الدراسة في كندا: 150 $ + 85 $ | ATL Canada
 URL : https://www.atlcanada.com/ar/study-permit-cost/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › تكلفة تصريح الدراسة
@@ -8057,7 +8543,7 @@ URL : https://www.atlcanada.com/ar/study-permit-morocco/
 
 ---
 
-# كم تكلفة تأشيرة الزيارة أو السوبر فيزا لكندا؟ | ATL Canada
+# تكلفة تأشيرة الزيارة إلى كندا: 100 $ + 85 $ | ATL Canada
 URL : https://www.atlcanada.com/ar/visitor-visa-cost/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › تكلفة تأشيرة الزيارة
@@ -8365,6 +8851,168 @@ URL : https://www.atlcanada.com/ar/whats-changing/
 
 ---
 
+# تجديد تصريح العمل في كندا: المواعيد والتكلفة | ATL Canada
+URL : https://www.atlcanada.com/ar/work-permit-renewal/
+
+[الرئيسية](https://www.atlcanada.com/ar/) › [تصريح العمل](https://www.atlcanada.com/ar/work-permit/) › تجديد تصريح العمل
+
+العمل · داخل كندا
+
+## تجديد تصريح العمل في كندا: المواعيد والتكلفة ومواصلة العمل
+
+هل اقترب انتهاء تصريح عملك؟ قدّم طلبك قبل 30 يومًا على الأقل من تاريخ الانتهاء. إذا قدّمته في الوقت المناسب، يمكنك البقاء في كندا ومواصلة العمل عمومًا في انتظار القرار.
+
+### باختصار
+
+[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
+
+لمن؟ للعمال الموجودين في كندا الذين اقترب انتهاء تصريحهم أو انتهى منذ أقل من 90 يومًا.
+
+الأهم قدّم الطلب قبل 30 يومًا على الأقل من تاريخ الانتهاء، وليس بعده أبدًا، للحفاظ على وضعك القانوني.
+
+أتعابنا ابتداءً من 650 $ (التمديد أو تصريح ما بعد التخرج)
+
+من بلدك استشارة عن بُعد أينما كنت، بالعربية أو الفرنسية أو الإنجليزية.
+
+### متى تقدّم طلبك؟
+
+#### قبل 30 يومًا على الأقل
+
+هذه هي المدة التي تنصح بها IRCC. وكلما بكّرت كان أفضل، خصوصًا إذا كان على صاحب العمل الحصول على وثيقة أولًا.
+
+#### ليس بعد الموعد النهائي أبدًا
+
+يجب إرسال الطلب الإلكتروني قبل منتصف الليل بالتوقيت العالمي يوم انتهاء التصريح، أي الساعة 19:00 شتاءً و20:00 صيفًا بتوقيت مونتريال.
+
+#### انتبه إلى جواز سفرك
+
+لا يمكن أن تتجاوز مدة التصريح الجديد تاريخ انتهاء جواز سفرك. جدّد الجواز أولًا إذا كان سينتهي قريبًا.
+
+### هل يمكنني مواصلة العمل أثناء المعالجة؟
+
+نعم، إذا وصل طلبك قبل انتهاء التصريح: يُسمى ذلك الحفاظ على الوضع القانوني. وتختلف الشروط حسب نوع تصريحك.
+
+#### تصريح مرتبط بصاحب عمل
+
+العمل تواصل العمل لدى صاحب العمل نفسه، في الوظيفة نفسها والمكان نفسه.
+
+التغيير تغيير صاحب العمل يتطلب إجراءات خاصة: استشرنا أولًا.
+
+#### تصريح مفتوح
+
+العمل تواصل العمل.
+
+التغيير يمكنك تغيير صاحب العمل والوظيفة.
+
+خلال هذه الفترة، لا يمكنك تجديد بعض الوثائق مثل رخصة السياقة أو بطاقة التأمين الصحي. جدّدها قبل انتهاء التصريح.
+
+### التجديد خطوة بخطوة
+
+- التحقق من نوع تصريحك ومن تاريخ انتهاء جواز سفرك.
+
+- معرفة ما يجب أن يوفره صاحب العمل: دراسة جديدة لتأثير سوق العمل (LMIA)، أو عرض عمل جديد يُرسل إلى IRCC إذا كانت الوظيفة معفاة. وفي كيبيك، قد تكون شهادة CAQ مطلوبة أيضًا.
+
+- جمع الوثائق وملء استمارة الطلب.
+
+- دفع الرسوم وتقديم الطلب عبر الإنترنت قبل انتهاء التصريح.
+
+- تقديم البيانات البيومترية إذا طلبتها IRCC، ثم الاحتفاظ بإثبات الإيداع لصاحب العمل.
+
+### هل انتهت صلاحية تصريحك؟
+
+#### منذ أقل من 90 يومًا
+
+يمكنك طلب استعادة وضعك القانوني مع تصريح جديد. ويجب أن تتوقف عن العمل إلى حين صدور القرار.
+
+#### منذ أكثر من 90 يومًا
+
+القاعدة العامة هي مغادرة كندا وتقديم طلب جديد من الخارج.
+
+#### في الحالتين
+
+اتصل بنا بسرعة: كل يوم مهم، والعمل بدون تصريح قد يضر بطلباتك المقبلة.
+
+### كم يكلف التجديد؟
+
+الرسوم الحكومية المبلغ
+
+تصريح العمل 155 $
+
+التصريح المفتوح: رسم إضافي 100 $
+
+البيانات البيومترية، إذا كانت مطلوبة 85 $
+
+استعادة الوضع القانوني مع تصريح جديد 405,50 $
+
+تبدأ أتعابنا للتمديد من 650 $ ، مع سعر نهائي بعد الاستشارة.
+
+### أخطاء مكلفة
+
+#### انتظار الأسبوع الأخير
+
+قد تؤدي وثيقة ناقصة إلى رفض الطلب وفقدان وضعك القانوني.
+
+#### تغيير العمل قبل الأوان
+
+مع تصريح مرتبط بصاحب عمل، يُعد بدء العمل في مكان آخر بدون إذن عملًا غير مصرح به.
+
+#### نسيان العائلة
+
+لوضع زوجك أو زوجتك وأبنائك تواريخه الخاصة، ويُجدَّد على حدة.
+
+### مستشار هجرة مرخَّص، وليس وسيطًا
+
+يديره مستشار هجرة كندي مرخَّص (CRIC)، عضو في الهيئة الكندية لمستشاري الهجرة والمواطنة (CICC/CCIC)، ترخيص رقم [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629). ويمكن التحقق من الترخيص في [السجل العمومي للهيئة](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629).
+
+### كم التكلفة؟
+
+[أتعابناابتداءً من 650 $التمديد أو تصريح ما بعد التخرج · السعر النهائي بعد الاستشارة](https://www.atlcanada.com/ar/fees/)[رسوم الحكومة155 $تُدفع مباشرة إلى IRCC · البيومترية 85$ إضافية](https://www.atlcanada.com/ar/official-fees/)
+
+الاثنان منفصلان: رسوم الحكومة غير مشمولة في أتعابنا. [الأتعاب](https://www.atlcanada.com/ar/fees/) · [الرسوم الرسمية](https://www.atlcanada.com/ar/official-fees/) · [أرسل إلى قريب عبر واتساب](https://wa.me/?text=ATL%20Canada%3A%20%D9%83%D9%85%20%D8%AA%D9%83%D9%84%D9%81%D8%A9%20%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%85%D9%84%D9%81%20https%3A//www.atlcanada.com/ar/work-permit-renewal/)
+
+### أسئلة شائعة
+
+### كم تكلفة تجديد تصريح العمل في كندا؟
+
+155 $ رسومًا حكومية، تُضاف إليها 100 $ للتصريح المفتوح و85 $ للبيانات البيومترية إذا كانت مطلوبة.
+
+### كم من الوقت قبل الانتهاء يجب أن أقدّم الطلب؟
+
+قبل 30 يومًا على الأقل كما تنصح IRCC. ويجب أن يصل الطلب قبل تاريخ الانتهاء حتى تحافظ على وضعك القانوني.
+
+### هل يمكنني العمل إذا انتهى تصريحي أثناء المعالجة؟
+
+نعم، إذا طلبت التجديد قبل انتهائه. ويجب أن تلتزم بالشروط نفسها المكتوبة في تصريحك الحالي.
+
+### انتهى تصريحي منذ أقل من 90 يومًا، فما العمل؟
+
+يمكنك طلب استعادة وضعك القانوني مع تصريح جديد مقابل 405,50 $. ولا يمكنك العمل قبل تسلّم التصريح الجديد.
+
+### هل يمكن تجديد تصريح العمل بعد التخرج؟
+
+عمومًا لا. والاستثناء الأكثر شيوعًا هو تصريح قُصّرت مدته بسبب قرب انتهاء جواز السفر: يمكن حينها طلب المدة المتبقية.
+
+### هل تضمنون التجديد؟
+
+لا. القرار يعود إلى IRCC وحدها. ودورنا هو تقديم طلب كامل في الوقت المناسب.
+
+آخر تحديث: 22 ديسمبر 2026.
+
+### مكاتبنا
+
+#### مونتريال
+
+8405, boulevard Viau, Montréal (Québec) H1R 2T6, Canada
+
+#### الدار البيضاء
+
+325 Emile Zola, Casablanca, Maroc
+
+المعلومات الواردة في هذه الصفحة عامة، ولا تغني عن تقييم شخصي لملفك. قوانين الهجرة تتغير كثيرًا، فتواصل معنا أو اتصل بنا لتقييم حالتك. لا نضمن أي نتيجة.
+
+
+---
+
 # تصريح العمل في كندا: الطلب والتمديد | ATL Canada
 URL : https://www.atlcanada.com/ar/work-permit/
 
@@ -8387,6 +9035,10 @@ URL : https://www.atlcanada.com/ar/work-permit/
 أتعابنا ابتداءً من 650 $ (التمديد أو تصريح ما بعد التخرج)
 
 من بلدك استشارة عن بُعد أينما كنت، بالعربية أو الفرنسية أو الإنجليزية.
+
+هل اقترب انتهاء تصريحك؟ المواعيد والتكلفة والعمل أثناء المعالجة والتصريح المنتهي: كل شيء مشروح هنا.
+
+[جدّد تصريح عملك ←](https://www.atlcanada.com/ar/work-permit-renewal/)
 
 ### نوعان رئيسيان من التصاريح
 

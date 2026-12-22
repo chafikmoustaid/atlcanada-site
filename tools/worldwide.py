@@ -99,6 +99,10 @@ P = {  # page FR : (EN, AR, {langue: (pour qui, l'essentiel)}) ; faits repris du
   'fr': ("Les travailleurs de toute nationalité, à l'étranger ou déjà au Canada.", "Deux types : le permis lié à un employeur, qui demande une offre d'emploi, et le permis ouvert, réservé à des situations précises."),
   'en': ('Workers of any nationality, abroad or already in Canada.', 'Two types: the employer-specific permit, which requires a job offer, and the open permit, for specific situations only.'),
   'ar': ('للعمال من أي جنسية، سواء كانوا في الخارج أو داخل كندا.', 'نوعان: تصريح مرتبط بصاحب عمل ويتطلب عرض عمل، وتصريح مفتوح لحالات محددة فقط.')}),
+ 'renouvellement-permis-travail-canada': ('work-permit-renewal', 'work-permit-renewal', {
+  'fr': ("Les travailleurs déjà au Canada dont le permis expire bientôt, ou a expiré depuis moins de 90 jours.", "Déposer au moins 30 jours avant l'expiration, et jamais après, pour garder votre statut."),
+  'en': ('Workers already in Canada whose permit expires soon, or expired less than 90 days ago.', 'Apply at least 30 days before expiry, and never after, to keep your status.'),
+  'ar': ('للعمال الموجودين في كندا الذين اقترب انتهاء تصريحهم أو انتهى منذ أقل من 90 يومًا.', 'قدّم الطلب قبل 30 يومًا على الأقل من تاريخ الانتهاء، وليس بعده أبدًا، للحفاظ على وضعك القانوني.')}),
  'residence-permanente-canada': ('permanent-residence', 'permanent-residence', {
   'fr': ("Les personnes qui veulent s'établir au Canada : travailleurs qualifiés, diplômés, familles.", 'Plusieurs voies : Entrée express, provinces, Québec, parrainage familial et Atlantique. Le bon choix dépend de votre profil.'),
   'en': ('People who want to settle in Canada: skilled workers, graduates, families.', 'Several routes: Express Entry, provinces, Quebec, family sponsorship and Atlantic. The right one depends on your profile.'),
