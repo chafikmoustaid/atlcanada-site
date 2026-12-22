@@ -21,7 +21,7 @@ for f in glob.glob(R + '**/*.html', recursive=True):
     if '/.git/' in f or f.endswith('googled5add6c8d8050298.html'): continue
     t = open(f, encoding='utf-8').read(); o = t
     ar = '/ar/' in f.replace(R, '/')
-    if LINK not in t:
+    if '/assets/icons.css' not in t:
         t = t.replace('</head>', LINK + '\n</head>', 1)
     if 'class="fab-contact"' not in t:
         lt, lw = ('اتصل بنا', 'واتساب') if ar else ('Appeler', 'WhatsApp')

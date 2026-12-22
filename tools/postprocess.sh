@@ -31,3 +31,4 @@ python3 tools/swap_offices.py
 python3 tools/sitemap_dates.py
 python3 tools/service_schema.py
 python3 tools/build_llms_full.py
+python3 tools/css_version.py
