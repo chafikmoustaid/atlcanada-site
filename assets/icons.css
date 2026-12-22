@@ -307,3 +307,22 @@ nav.primary a.nav-eval{display:none}
 .world img{width:100%;max-width:none}
 @media (min-width:861px) and (max-width:1100px){.world .world-in{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:32px}}
 @media (max-width:860px){.world{padding:44px 0}.world .world-in{grid-template-columns:1fr;gap:24px}.world img{order:-1;width:calc(100% + 24px);margin-inline:-12px}}
+/* Accueil « Partout dans le monde » : fond bleu marine (22 déc. 2026) */
+.world{background:linear-gradient(120deg,#0E1930,#16233D);border-bottom:1px solid rgba(255,255,255,.14)}
+.world h2{color:#fff}
+.world .world-p{color:#D3DBEA}
+.world .eyebrow{color:#FF6A70}
+.world li{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
+.world li strong{color:#fff}
+.world .w-d,.world .w-sep{color:#C6D0E2}
+/* Accueil : section du score en fond clair, après la carte bleu marine (les autres pages gardent le fond foncé) */
+.world+.calc-promo{background:#fff;color:#16233D;border-bottom:1px solid #E6E0D3}
+.world+.calc-promo::after{background:radial-gradient(circle,rgba(225,35,43,.1),transparent 68%)}
+.world+.calc-promo h2{color:#16233D}
+.world+.calc-promo .cp-eyebrow{color:#C41A22}
+.world+.calc-promo .cp-copy p:not(.cp-eyebrow){color:#3C4A63}
+.world+.calc-promo .cp-btn2{border-color:#16233D;color:#16233D}
+.world+.calc-promo .cp-btn2:hover{background:#16233D;color:#fff}
+.world+.calc-promo .cp-gauge rect{fill:#16233D;stroke:#16233D}
+.world+.calc-promo .cp-gauge rect+rect{fill:#2B3B5E;stroke:none}
+.world+.calc-promo .cp-gauge circle[fill^="rgba"]{fill:#8D9AB5}

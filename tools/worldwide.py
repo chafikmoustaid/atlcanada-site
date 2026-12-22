@@ -68,10 +68,10 @@ CTA = {'fr': ('/rendez-vous/', 'Prendre rendez-vous', '/evaluer-mon-dossier/', '
        'en': ('/en/book-consultation/', 'Book a consultation', '/en/evaluate-my-case/', 'Assess my case'),
        'ar': ('/ar/book-consultation/', 'احجز موعدًا', '/ar/evaluate-my-case/', 'قيّم ملفك')}
 WORLD = {
- 'fr': ('Partout dans le monde', 'Votre pays de départ ne change rien à notre accompagnement', "D'Afrique, d'Europe, d'Asie, des Amériques ou déjà au Canada : nous préparons votre dossier avec vous, à distance.",
-        [('Toutes les nationalités', "Nous regardons les règles qui s'appliquent à votre pays et à votre situation."), ('Tout à distance', 'Consultation par téléphone, WhatsApp ou Teams, à une heure confirmée avec vous.'), ('En trois langues', 'Français, anglais et arabe.')],
+ 'fr': ('Partout dans le monde', 'Votre pays de départ ne change rien à notre accompagnement', "D'Afrique, d'Europe, d'Asie, des Amériques ou déjà au Canada : nous préparons votre dossier avec vous, à distance.",
+        [('Toutes les nationalités', "Nous regardons les règles qui s'appliquent à votre pays et à votre situation."), ('Tout à distance', 'Consultation par téléphone, WhatsApp ou Teams, à une heure confirmée avec vous.'), ('En trois langues', 'Français, anglais et arabe.')],
         'Illustration : carte du monde avec des trajets de plusieurs continents vers le Canada'),
- 'en': ('Worldwide', 'Wherever you start from, you get the same support', 'From Africa, Europe, Asia, the Americas or already in Canada: we prepare your application with you, remotely.',
+ 'en': ('Worldwide', 'Wherever you start from, you get the same support', 'From Africa, Europe, Asia, the Americas or already in Canada: we prepare your application with you, remotely.',
         [('All nationalities', 'We look at the rules that apply to your country and your situation.'), ('Fully remote', 'Consultation by phone, WhatsApp or Teams, at a time confirmed with you.'), ('In three languages', 'French, English and Arabic.')],
         'Illustration: world map with routes from several continents to Canada'),
  'ar': ('في جميع أنحاء العالم', 'أينما كنت، تحظى بالمرافقة نفسها', 'من إفريقيا أو أوروبا أو آسيا أو الأمريكتين، أو من داخل كندا: نُعدّ ملفك معك عن بُعد.',
@@ -91,7 +91,7 @@ def home(s, l):
     k, h, p, li, alt = WORLD[l]
     sec = (f'  <!-- WORLD:START -->\n  <section class="world"><div class="wrap world-in"><div class="world-copy"><p class="eyebrow">{k}</p><h2>{h}</h2><p class="world-p">{p}</p><ul>'
            + ''.join(f'<li><span class="w-ico">{ic}</span><span class="w-txt"><strong>{x}</strong><span class="w-sep" aria-hidden="true">{SEP[l]}</span><span class="w-d">{y}</span></span></li>' for ic, (x, y) in zip(ICO, li))
-           + f'</ul></div><img src="/assets/monde.svg" alt="{alt}" width="1000" height="431" loading="lazy" decoding="async"></div></section>\n  <!-- WORLD:END -->\n')
+           + f'</ul></div><img src="/assets/monde-sombre.svg" alt="{alt}" width="1000" height="431" loading="lazy" decoding="async"></div></section>\n  <!-- WORLD:END -->\n')
     s = re.sub(r' *<!-- WORLD:START -->.*?<!-- WORLD:END -->\n', '', s, flags=re.S)
     s, q = re.subn(r'(<section class="trust">.*?</section>\n)', lambda m: m.group(1) + sec, s, count=1, flags=re.S)
     if not (n and q): raise SystemExit('worldwide.py : repère absent sur l’accueil ' + l)

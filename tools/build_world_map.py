@@ -43,4 +43,8 @@ svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W
        f'@media (prefers-reduced-motion:reduce){{.a path{{animation:none}}}}</style><path d="{"".join(dots)}" stroke="#B4BDCD" stroke-width="5" stroke-linecap="round"/>'
        f'<g class="a" fill="none" stroke="#E1232B" stroke-width="1.8" stroke-opacity=".75">{paths}</g><g fill="#16233D">{pins}</g>'
        f'<circle cx="{MTL[0]:.0f}" cy="{MTL[1]:.0f}" r="17" fill="#E1232B" fill-opacity=".2"/><circle cx="{MTL[0]:.0f}" cy="{MTL[1]:.0f}" r="8" fill="#E1232B" stroke="#fff" stroke-width="2.5"/></svg>')
-open(R + 'assets/monde.svg', 'w').write(svg); print(W, H, len(dots), len(svg) // 1024, 'Ko')
+open(R + 'assets/monde.svg', 'w').write(svg)
+# version pour fond bleu marine (accueil)
+open(R + 'assets/monde-sombre.svg', 'w').write(svg.replace('#B4BDCD', '#5A6D96').replace('<g fill="#16233D">', '<g fill="#fff">')
+    .replace('stroke="#E1232B" stroke-width="1.8" stroke-opacity=".75"', 'stroke="#FF4D55" stroke-width="2.2" stroke-opacity=".95"').replace('fill-opacity=".2"', 'fill-opacity=".35"'))
+ print(W, H, len(dots), len(svg) // 1024, 'Ko')
