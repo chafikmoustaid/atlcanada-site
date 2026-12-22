@@ -110,3 +110,9 @@ section.hf-sec{padding:0 24px 40px}.hf-wrap{padding:26px 20px}
 @media (prefers-reduced-motion:reduce){.service-row,.service-row:hover{transition:none;transform:none!important}}
 .hf-wrap{max-width:1332px!important}
 .service-row{scroll-margin-top:118px}
+/* Liens du menu : le titre reste visible sous l'en-tête fixe */
+section.services{scroll-margin-top:112px}
+section.why,section.contact{scroll-margin-top:92px}
+section.news-section,section.cabinet,section.faq{scroll-margin-top:66px}
+/* Citation : photo assombrie pour la lecture */
+.quote-panel{background-image:linear-gradient(180deg,rgba(14,25,48,.72),rgba(14,25,48,.86)),url("https://images.pexels.com/photos/28930467/pexels-photo-28930467.jpeg?auto=compress&cs=tinysrgb&w=1200")}
