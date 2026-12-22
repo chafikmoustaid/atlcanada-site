@@ -73,6 +73,7 @@ QUICK = {'fr': ('Écrire sur WhatsApp', "Bonjour ATL Canada, j'ai un projet d'im
                 [('/en/fees/', 'Our fees'), ('/en/official-fees/', 'Official fees'), ('/en/news/', 'News')]),
          'ar': ('راسلنا عبر واتساب', 'مرحبا ATL Canada، لدي مشروع هجرة إلى كندا: ', 'روابط سريعة',
                 [('/ar/fees/', 'أتعابنا'), ('/ar/official-fees/', 'الرسوم الرسمية'), ('/ar/actualites/', 'الأخبار')])}
+HQM = ' class="hq-m"'  # déjà dans le menu : visible seulement sans menu (téléphone, tablette)
 def home(s, l):
     a, b, c, d = CTA[l]
     # Raccourcis choisis d'après Vercel Analytics (22 nov. - 22 déc. 2026) : prix et actualités sont les pages les plus consultées, le rendez-vous est peu atteint.
@@ -80,7 +81,7 @@ def home(s, l):
     wai = re.search(r'class="fab-wa"[^>]*>(<svg.*?</svg>)', s, re.S).group(1).replace('<svg ', '<svg class="wa-ico" ', 1)
     wt, wm, lab, links = QUICK[l]
     cta = (f'<!-- HCTA --><div class="cta-row"><a class="btn btn-solid" href="{a}">{b}</a><a class="btn hc-wa" href="https://wa.me/15142956635?text={quote(wm)}" target="_blank" rel="noopener">{wai}{wt}</a></div>'
-           f'<p class="hero-quick"><span class="hq-l">{lab}</span>' + ''.join(f'<a href="{u}">{t}</a>' for u, t in [*links, (c, d)]) + '</p><!-- /HCTA -->')
+           f'<p class="hero-quick"><span class="hq-l">{lab}</span>' + ''.join(f'<a{"" if i in (1, 3) else HQM} href="{u}">{t}</a>' for i, (u, t) in enumerate([*links, (c, d)])) + '</p><!-- /HCTA -->')
     s = re.sub(r'\n? *<!-- HCTA -->.*?<!-- /HCTA -->', '', s, flags=re.S)
     s, n = re.subn(r'(<section class="hero">.*?<p class="lede">.*?</p>)', lambda m: m.group(1) + '\n        ' + cta, s, count=1, flags=re.S)
     if not n: raise SystemExit('worldwide.py : repère absent sur l’accueil ' + l)
