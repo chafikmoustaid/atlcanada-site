@@ -3,7 +3,6 @@
 « Nous prenons en charge » et la photo ; la section carte séparée n'existe plus. Idempotent. Lancé par postprocess.sh après worldwide.py."""
 import re, os
 R = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')) + '/'
-EY = {'': 'Partout dans le monde', 'en/': 'Worldwide', 'ar/': 'في جميع أنحاء العالم'}
 ALT = {'': 'Carte du monde : des trajets de plusieurs continents mènent au Canada', 'en/': 'World map: routes from several continents lead to Canada',
        'ar/': 'خريطة العالم: مسارات من عدة قارات نحو كندا'}
 CA = {'': 'Canada', 'en/': 'Canada', 'ar/': 'كندا'}
@@ -25,7 +24,14 @@ for p in ('', 'en/', 'ar/'):
         mp = (f'<div class="hero-globe"><img src="/assets/monde-sombre.svg" alt="{ALT[p]}" width="1000" height="431" fetchpriority="high" decoding="async"><span class="hg-ca" aria-hidden="true">{CA[p]}</span></div>')
         s = s.replace(m.group(0), mp, 1)
         s = re.sub(r'(<section class="hero">.*?)(\n    </div>\n  </section>)', lambda k: k.group(1) + '\n      ' + tiles + k.group(2), s, count=1, flags=re.S)
-        s = s.replace('<span class="hero-bar" aria-hidden="true"></span>', f'<p class="eyebrow">{EY[p]}</p>', 1)
+    # Titre en haut de bloc (ni trait ni surtitre) ; accès rapide sorti du bloc de texte, sur toute la largeur au-dessus des tuiles
+    i = s.index('<section class="hero">'); j = s.index('</section>', i); h = s[i:j]
+    h = re.sub(r' *(?:<p class="eyebrow">.*?</p>|<span class="hero-bar"[^>]*></span>)\n', '', h, count=1)
+    q = re.search(r'<p class="hero-quick">.*?</p>(?=<!-- /HCTA -->)', h, re.S)
+    if q:
+        h = re.sub(r' *<!-- HQ -->.*?<!-- /HQ -->\n', '', h.replace(q.group(0) + '<!-- /HCTA -->', '<!-- /HCTA -->', 1), flags=re.S)
+        h = h.replace('      <nav class="hero-tiles"', f'      <!-- HQ -->{q.group(0)}<!-- /HQ -->\n      <nav class="hero-tiles"', 1)
+    s = s[:i] + h + s[j:]
     if '<section class="hero">' not in s or 'hero-tiles' not in s: raise SystemExit('home_hero.py : haut de page inattendu ' + p)
     if s != o: open(f, 'w', encoding='utf-8').write(s)
 print('home_hero : ok')
