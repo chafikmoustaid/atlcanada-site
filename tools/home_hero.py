@@ -1,17 +1,13 @@
 #!/usr/bin/env python3
 """Accueil (FR/EN/AR) : haut de page avec la carte du monde animée et les six services en tuiles. Remplace l'ancien encadré
 « Nous prenons en charge » et la photo ; la section carte séparée n'existe plus. Idempotent. Lancé par postprocess.sh après worldwide.py."""
-import re, os
+import re, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from home_icons import IC
 R = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')) + '/'
 ALT = {'': 'Carte du monde : des trajets de plusieurs continents mènent au Canada', 'en/': 'World map: routes from several continents lead to Canada',
        'ar/': 'خريطة العالم: مسارات من عدة قارات نحو كندا'}
 CA = {'': 'Canada', 'en/': 'Canada', 'ar/': 'كندا'}
-IC = {'etudiants': '<path d="M12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.5M22 9v6"/>',
-      'travailleurs': '<rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/>',
-      'residence': '<path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10M10 20v-5.5h4V20"/>',
-      'parrainage': '<circle cx="8.5" cy="8" r="3.2"/><circle cx="16.8" cy="9.2" r="2.5"/><path d="M2.5 20c0-3.6 2.6-6 6-6s6 2.4 6 6M16 14.2c3.2-.4 5.5 1.8 5.5 5.3"/>',
-      'visiteurs': '<rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10.5" r="3.6"/><path d="M8.5 17.5h7"/>',
-      'affaires': '<path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/>'}
 for p in ('', 'en/', 'ar/'):
     f = R + p + 'index.html'; s = o = open(f, encoding='utf-8').read()
     s = re.sub(r' *<!-- WORLD:START -->.*?<!-- WORLD:END -->\n', '', s, flags=re.S)

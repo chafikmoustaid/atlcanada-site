@@ -140,7 +140,7 @@ section = ('<!-- NEWS:START (généré par tools/build_news.py) -->\n'
   '  <section class="news-section" id="actualites">\n    <div class="wrap">\n'
   '      <div class="section-head reveal">\n        <p class="eyebrow">Actualités</p>\n'
   "        <h2>L'actualité de l'immigration au Canada</h2>\n"
-  '        <p>Les nouvelles qui comptent pour les candidats, avec leurs sources officielles ou reconnues.</p>\n      </div>\n'
+  '        <p>Les nouvelles qui comptent pour les candidats, expliquées simplement.</p>\n      </div>\n'
   '      <div class="news-grid">\n        ' + '\n        '.join(card(i, 'fr') for i in home_news(items)) + '\n      </div>\n'
   '      <p class="news-all reveal"><a href="/actualites/">Toutes les actualités →</a></p>\n'
   '    </div>\n  </section>\n  <!-- NEWS:END -->\n')

@@ -86,7 +86,7 @@ def card(it):
     return (f'<article class="news-card reveal">{th}<p class="news-meta"><span class="news-tag">{e(it["tag_en"])}</span><time datetime="{it["date"]}">{fd(it["date"])}</time></p>'
             f'<h3>{e(it["title_en"])}</h3><p>{e(it["summary_en"])}</p><a class="more" href="{news_url(it["id"], "en")}">Read more →</a></article>')
 NEWS = ('<!-- NEWS:START -->\n  <section class="news-section" id="actualites">\n    <div class="wrap">\n      <div class="section-head reveal">\n        <p class="eyebrow">News</p>\n'
-        '        <h2>Canadian immigration news</h2>\n        <p>The news that matters for applicants, explained simply, with their official sources.</p>\n      </div>\n'
+        '        <h2>Canadian immigration news</h2>\n        <p>The news that matters for applicants, explained simply.</p>\n      </div>\n'
         '      <div class="news-grid">\n        ' + '\n        '.join(card(i) for i in home_news(items_en)) + '\n      </div>\n'
         '      <p class="news-all reveal"><a href="/en/news/">All news →</a></p>\n    </div>\n  </section>\n  <!-- NEWS:END -->\n')
 draws = latest_draws(items_en)
