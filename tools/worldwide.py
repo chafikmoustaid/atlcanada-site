@@ -74,7 +74,7 @@ WORLD = {
  'en': ('Worldwide', 'Wherever you start from, you get the same support', 'From Africa, Europe, Asia, the Americas or already in Canada: we prepare your application with you, remotely.',
         [('All nationalities', 'We look at the rules that apply to your country and your situation.'), ('Fully remote', 'Consultation by phone, WhatsApp or Teams, at a time confirmed with you.'), ('In three languages', 'French, English and Arabic.')],
         'Illustration: world map with routes from several continents to Canada'),
- 'ar': ('في جميع أنحاء العالم', 'أينما كنت، تحظى بالمرافقة نفسها', 'من إفريقيا أو أوروبا أو آسيا أو الأمريكتين، أو من داخل كندا: نُعدّ ملفك معك عن بُعد.',
+ 'ar': ('في جميع أنحاء العالم', 'أينما كنت، تحظى بالمرافقة نفسها', 'من إفريقيا أو أوروبا أو آسيا أو الأمريكتين، أو من داخل كندا: نُعدّ ملفك معك عن بُعد.',
         [('جميع الجنسيات', 'ننظر في القواعد التي تنطبق على بلدك وعلى وضعك.'), ('كل شيء عن بُعد', 'استشارة عبر الهاتف أو واتساب أو Teams، في وقت نؤكده معك.'), ('بثلاث لغات', 'العربية والفرنسية والإنجليزية.')],
         'رسم توضيحي: خريطة العالم مع مسارات من عدة قارات نحو كندا'),
 }
