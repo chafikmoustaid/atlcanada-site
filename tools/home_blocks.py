@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""Accueil (FR/EN/AR) : panneau de confiance (permis, clients, langues) et bloc du calculateur Entrée express avec aperçu.
+Réécrit les deux blocs à chaque passage. Idempotent. Lancé par postprocess.sh après home_hero.py, avant les scripts de typographie."""
+import re, os
+R = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')) + '/'
+REG = 'https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629'
+sv = lambda d: f'<svg viewBox="0 0 24 24" aria-hidden="true">{d}</svg>'
+GLOBE = sv('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>')
+CHAT = sv('<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/><path d="M8.5 10.5h7M8.5 14h4.5"/>')
+CHECK = sv('<path d="m5 12.5 4.5 4.5L19 7.5"/>')
+# Le total affiché (1 270) est le maximum de la grille utilisée par assets/crs.js : le changer ici si la grille change.
+T = {'': dict(alt='Logo du CCIC', role='Consultant réglementé (CRIC)', mem='Membre du CCIC · Permis', ver='Vérifier au registre',
+              w1='Clients du monde entier', w2='Consultations à distance', l1='Service en trois langues', l2='Français, anglais et arabe',
+              al='Calculateur de points Entrée express', eb='Outil gratuit · 2 minutes', h='Quel est votre score Entrée express ?',
+              p='Découvrez où vous vous situez avant de vous lancer.', li=["Grille d'IRCC en vigueur depuis le 3\u00a0novembre\u00a02026", 'Sans inscription', 'Vos réponses restent dans votre navigateur'],
+              c=('/calculateur-entree-express/', 'Calculer mon score'), e=('/evaluer-mon-dossier/', 'Évaluer mon dossier en 5\u00a0questions'),
+              s='Votre score', of='sur 1\u00a0270', f=['Âge', 'Études', 'Langues', 'Expérience'], ar='→'),
+     'en/': dict(alt='CICC logo', role='Regulated consultant (RCIC)', mem='CICC member · Licence', ver='Check the register',
+                 w1='Clients worldwide', w2='Remote consultations', l1='Service in three languages', l2='French, English and Arabic',
+                 al='Express Entry points calculator', eb='Free tool · 2 minutes', h='What is your Express Entry score?',
+                 p='See where you stand before you start.', li=['IRCC grid in force since November\u00a03,\u00a02026', 'No sign-up', 'Your answers stay in your browser'],
+                 c=('/en/express-entry-calculator/', 'Calculate my score'), e=('/en/evaluate-my-case/', 'Assess my case in 5\u00a0questions'),
+                 s='Your score', of='out of 1,270', f=['Age', 'Education', 'Languages', 'Experience'], ar='→'),
+     'ar/': dict(alt='شعار الهيئة الكندية لمستشاري الهجرة والمواطنة (CICC)', role='مستشار هجرة مرخَّص (CRIC)', mem='عضو في CCIC · ترخيص رقم', ver='تحقق من السجل',
+                 w1='زبناء من جميع أنحاء العالم', w2='استشارات عن بُعد', l1='خدمة بثلاث لغات', l2='العربية والفرنسية والإنجليزية',
+                 al='حاسبة نقاط الدخول السريع', eb='أداة مجانية · دقيقتان', h='كم درجتك في الدخول السريع؟',
+                 p='اعرف موقعك قبل أن تبدأ.', li=['جدول IRCC المعمول به منذ 3\u00a0نوفمبر\u00a02026', 'بدون تسجيل', 'تبقى إجاباتك داخل متصفحك'],
+                 c=('/ar/express-entry-calculator/', 'احسب درجتي'), e=('/ar/evaluate-my-case/', 'قيّم ملفك في 5\u00a0أسئلة'),
+                 s='درجتك', of='من أصل 1\u00a0270', f=['العمر', 'الدراسة', 'اللغات', 'الخبرة'], ar='←')}
+for p, t in T.items():
+    f = R + p + 'index.html'; s = o = open(f, encoding='utf-8').read()
+    trust = (f'<section class="trust"><div class="wrap"><div class="tr-panel">'
+             f'<div class="tr-it tr-main"><img src="/assets/ccic-logo.png" alt="{t["alt"]}" width="60" height="60"><div><strong>{t["role"]}</strong>'
+             f'<span class="tr-lic">{t["mem"]} <b dir="ltr">R705645</b></span><a href="{REG}" target="_blank" rel="noopener">{t["ver"]} <span aria-hidden="true">{t["ar"]}</span></a></div></div>'
+             f'<div class="tr-it"><span class="tr-ico">{GLOBE}</span><div><strong>{t["w1"]}</strong><span>{t["w2"]}</span></div></div>'
+             f'<div class="tr-it"><span class="tr-ico">{CHAT}</span><div><strong>{t["l1"]}</strong><span>{t["l2"]}</span></div></div>'
+             f'</div></div></section>\n')
+    calc = (f'<section class="calc-promo" aria-label="{t["al"]}"><div class="wrap"><div class="cph"><div class="cph-copy"><p class="cph-eb">{t["eb"]}</p><h2>{t["h"]}</h2><p class="cph-p">{t["p"]}</p>'
+            f'<ul>{"".join(f"<li>{CHECK}<span>{x}</span></li>" for x in t["li"])}</ul>'
+            f'<div class="cph-btns"><a class="cph-b1" href="{t["c"][0]}">{t["c"][1]} <span aria-hidden="true">{t["ar"]}</span></a><a class="cph-b2" href="{t["e"][0]}">{t["e"][1]}</a></div></div>'
+            f'<a class="cph-view" href="{t["c"][0]}" tabindex="-1" aria-hidden="true"><span class="cv-l">{t["s"]}</span>'
+            f'<span class="cv-g"><svg viewBox="0 0 220 122"><path class="g0" d="M16 110a94 94 0 0 1 188 0" pathLength="100"/><path class="g1" d="M16 110a94 94 0 0 1 188 0" pathLength="100"/></svg><b>?</b><i>{t["of"]}</i></span>'
+            f'<span class="cv-f">{"".join(f"<span>{x}<em></em></span>" for x in t["f"])}</span></a></div></div></section>')
+    s, a = re.subn(r'<section class="trust">.*?</section>\n', lambda m: trust, s, count=1, flags=re.S)
+    s, b = re.subn(r'<section class="calc-promo".*?</section>', lambda m: calc, s, count=1, flags=re.S)
+    if not (a and b): raise SystemExit('home_blocks.py : bloc absent, ' + (p or 'fr'))
+    if s != o: open(f, 'w', encoding='utf-8').write(s)
+print('home_blocks : ok')
