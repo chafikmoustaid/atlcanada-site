@@ -1,5 +1,28 @@
 [
   {
+    "id": "voie-rt-rp-2021-permis-ouvert-fin-31-decembre-2026",
+    "date": "2026-12-23",
+    "tag_fr": "Permis de travail",
+    "title_fr": "Voie 2021 vers la résidence permanente : le permis de travail ouvert prend fin le 31 décembre",
+    "summary_fr": "Les personnes qui ont demandé la résidence permanente par la voie d'accès de la résidence temporaire à la résidence permanente, ouverte en 2021, et qui attendent encore une décision ont jusqu'au 31 décembre 2026 pour demander le permis de travail ouvert prévu pour elles. Ce permis ne peut pas aller au-delà du 31 décembre 2026. Il faut vivre au Canada et avoir un statut valide, maintenu ou pouvant être rétabli. Les frais de traitement de 155 $ s'appliquent, sans les 100 $ habituels du permis ouvert. L'époux ou le conjoint de fait et les enfants à charge de 18 ans et plus inclus dans la demande peuvent aussi le demander. Tout se fait en ligne.",
+    "impact_fr": "si la décision sur votre résidence permanente n'est pas encore rendue et que vous avez besoin de ce permis pour continuer à travailler, la demande doit être présentée en ligne d'ici le 31 décembre. Après cette date, cette mesure ne sera plus offerte. Nous pouvons voir avec vous la solution qui convient à votre situation.",
+    "sources": [
+      {
+        "name": "IRCC (canada.ca) : permis de travail ouverts pour les demandeurs de la voie d'accès RT à RP",
+        "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/voie-dacces-rt-rp/permis-travail-ouvert.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/voie-rt-rp-2021-permis-ouvert-fin-31-decembre-2026.png",
+        "width": 1600,
+        "height": 1232,
+        "alt_fr": "Calendrier de décembre 2026 où le 31 décembre est marqué comme dernier jour. Trois points : le 31 décembre est le dernier jour pour demander le permis de travail ouvert de la voie 2021 vers la résidence permanente et sa date de fin maximale ; les frais de traitement sont de 155 $, sans les 100 $ habituels du permis ouvert ; l'époux ou le conjoint de fait et les enfants à charge de 18 ans et plus inclus dans la demande peuvent aussi le demander.",
+        "caption_fr": "Le 31 décembre 2026 est le dernier jour pour demander ce permis ouvert."
+      }
+    ]
+  },
+  {
     "id": "express-entree-metiers-1er-octobre-2026",
     "date": "2026-10-01",
     "tag_fr": "Entrée express",
