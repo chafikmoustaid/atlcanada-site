@@ -23,6 +23,35 @@
     ]
   },
   {
+    "id": "entree-express-bilan-decembre-2026-23-decembre-2026",
+    "tirage": false,
+    "themes": [
+      "tirages",
+      "express",
+      "chiffres"
+    ],
+    "date": "2026-12-23",
+    "tag_fr": "Entrée express",
+    "title_fr": "Entrée express en décembre : 5 tirages et 10 219 invitations",
+    "summary_fr": "Décembre 2026 compte cinq tirages Entrée express et 10 219 invitations, contre 8 599 en novembre. Le plus important est celui de l'Expérience canadienne, le 9 décembre : 6 000 invitations à partir de 550 points. Les francophones ont suivi le 16 décembre avec 3 000 invitations dès 424 points. Les candidats des provinces ont été invités dès 688 points (717 invitations le 7 décembre), les chercheurs avec expérience canadienne dès 518 points (500 invitations le 17 décembre), et deux recrues militaires qualifiées l'ont été le 14 décembre. Aucun nouveau tirage n'a eu lieu depuis le 17 décembre.",
+    "impact_fr": "sous 500 points, seuls le tirage francophone et celui des recrues militaires ont invité des candidats ce mois-ci. Le français reste un vrai atout : il donne accès à ces tirages ciblés et ajoute des points au score. Nous pouvons évaluer votre profil et voir avec vous la catégorie qui vous convient.",
+    "sources": [
+      {
+        "name": "IRCC (canada.ca) : Entrée express, rondes d'invitations",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/entree-express-bilan-decembre-2026-23-decembre-2026.png",
+        "width": 1600,
+        "height": 1250,
+        "alt_fr": "Graphique des cinq tirages Entrée express de décembre 2026 : candidats des provinces le 7 décembre, 717 invitations, CRS minimal 688 ; Expérience canadienne le 9 décembre, 6 000 invitations, CRS 550 ; recrues militaires qualifiées le 14 décembre, 2 invitations, CRS 367 ; francophones le 16 décembre, 3 000 invitations, CRS 424 ; chercheurs avec expérience canadienne le 17 décembre, 500 invitations, CRS 518. Total de décembre : 10 219 invitations, contre 8 599 en novembre (3 tirages) et 17 694 en octobre (7 tirages).",
+        "caption_fr": "Invitations et score CRS minimal des cinq tirages de décembre, et total des trois derniers mois."
+      }
+    ]
+  },
+  {
     "id": "express-entree-metiers-1er-octobre-2026",
     "date": "2026-10-01",
     "tag_fr": "Entrée express",
