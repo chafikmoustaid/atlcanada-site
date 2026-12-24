@@ -1,5 +1,36 @@
 [
   {
+    "id": "quebec-travailleurs-pstq-mesure-prolongee-2027-24-decembre-2026",
+    "date": "2026-12-24",
+    "tag_fr": "Québec",
+    "themes": [
+      "prov",
+      "work"
+    ],
+    "title_fr": "Québec : la mesure pour les travailleurs du PSTQ est prolongée jusqu'à fin 2027",
+    "summary_fr": "Le 23 décembre, IRCC a prolongé d'un an, jusqu'au 31 décembre 2027, la mesure créée le 13 mars 2026 pour les travailleurs temporaires du Québec qui visent la résidence permanente. Elle s'adresse à ceux qui ont reçu une invitation du Québec et déposé, comme demandeur principal, leur demande de sélection permanente au Programme de sélection des travailleurs qualifiés (PSTQ), avec un permis lié à un employeur québécois. Ils peuvent obtenir un nouveau permis chez le même employeur pour une durée maximale de 12 mois, sans nouvelle EIMT ni CAQ. L'époux ou le conjoint de fait inclus dans la demande peut obtenir un permis de travail ouvert. Tout se fait en ligne.",
+    "impact_fr": "si votre permis arrive à échéance pendant que le Québec traite votre dossier, cette mesure vous permet de continuer à travailler chez le même employeur. Votre employeur doit d'abord soumettre une offre d'emploi dans le Portail des employeurs. Un permis expiré depuis le 13 mars 2026 peut aussi être visé, avec une demande de rétablissement de statut. Les frais de traitement sont de 155 $, et de 155 $ plus 100 $ pour le conjoint. Nous pouvons préparer la demande avec vous et votre employeur.",
+    "sources": [
+      {
+        "name": "IRCC (canada.ca) : avis du 23 décembre 2026 sur la prolongation de la mesure pour les travailleurs du Québec",
+        "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/nouvelles/avis/canada-prolonge-mesure-temporaire-soutenir-travailleurs-employeurs-quebec.html"
+      },
+      {
+        "name": "IRCC (canada.ca) : instructions sur le permis de travail des travailleurs qualifiés du Québec (PSTQ)",
+        "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/travailler-canada/instructions-speciales/permis-travail-travailleurs-qualifies-quebec-pstq.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/quebec-travailleurs-pstq-mesure-prolongee-2027-24-decembre-2026.png",
+        "width": 1600,
+        "height": 1134,
+        "alt_fr": "Frise de la mesure pour les travailleurs du PSTQ au Québec : créée le 13 mars 2026, élargie aux conjoints le 5 juin 2026, fin prévue au départ le 31 décembre 2026, nouvelle date de fin le 31 décembre 2027 (un an de plus). Trois points : jusqu'à 12 mois de plus chez le même employeur avec un permis lié à cet employeur ; permis de travail ouvert pour le conjoint inclus dans la demande au PSTQ ; frais de traitement de 155 $, sans nouvelle EIMT ni CAQ (conjoint : 155 $ plus 100 $). La demande se fait en ligne, au plus tard le 31 décembre 2027.",
+        "caption_fr": "La mesure pour les travailleurs du PSTQ est prolongée d'un an, jusqu'au 31 décembre 2027."
+      }
+    ]
+  },
+  {
     "id": "voie-rt-rp-2021-permis-ouvert-fin-31-decembre-2026",
     "date": "2026-12-23",
     "tag_fr": "Permis de travail",
