@@ -116,11 +116,11 @@ nav.primary .nav-social svg,.mobile-nav .nav-social svg{width:19px;height:19px}
 .legal p,.legal li{line-height:1.7;color:#3C4A63}
 .legal ul{padding-left:20px;margin:8px 0}
 .legal li{margin:6px 0}
-.legal a{color:#B5342A}
+.legal a{color:#C2161E}
 /* consentement formulaire */
 .consent{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;line-height:1.5;color:#3C4A63}
-.consent input{margin-top:4px;flex:none;width:18px;height:18px;accent-color:#B5342A}
-.consent a{color:#B5342A}
+.consent input{margin-top:4px;flex:none;width:18px;height:18px;accent-color:#C2161E}
+.consent a{color:#C2161E}
 /* bandeau dernier tirage (défilant) */
 .live-strip{background:#16233D;color:#fff;border-bottom:3px solid #E1232B;overflow:hidden}
 .live-strip .ls-inner{display:flex;align-items:center;gap:0;min-height:48px}
@@ -137,7 +137,7 @@ nav.primary .nav-social svg,.mobile-nav .nav-social svg{width:19px;height:19px}
 @media (prefers-reduced-motion:reduce){.live-strip .ls-move{animation:none}.live-strip .ls-track{overflow-x:auto}.live-strip .ls-dup{display:none}}
 @media (max-width:640px){.live-strip .ls-tag{padding:0 12px;font-size:.72rem}.live-strip .ls-item{font-size:.92rem}}
 /* vignettes des actualités */
-.news-card .news-thumb{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:top;background:#F1ECE2;border-radius:6px;margin:0 0 14px;border:1px solid #E5E0D3}
+.news-card .news-thumb{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:top;background:#EEF3FA;border-radius:6px;margin:0 0 14px;border:1px solid #E5E0D3}
 .live-strip{padding:0 !important;margin:0}.live-strip .ls-inner{padding:0}
 @media (max-width:1500px){nav.primary{gap:14px}nav.primary a{font-size:.95rem}nav.primary .nav-social{margin-inline-start:4px;gap:8px}nav.primary .nav-social a{width:30px;height:30px}.nav-actions{gap:10px}.nav-actions .btn{padding-left:16px;padding-right:16px}}
 
@@ -149,9 +149,9 @@ nav.primary .nav-social svg,.mobile-nav .nav-social svg{width:19px;height:19px}
 .tbl th{background:#16233D;color:#fff;font-weight:600;letter-spacing:.02em;border-bottom:3px solid #E1232B}
 .tbl td{border-bottom:1px solid #eee7d8}
 .tbl td:first-child{font-weight:700;color:#16233D}
-.tbl tbody tr:nth-child(even) td{background:#faf6ec}
+.tbl tbody tr:nth-child(even) td{background:#F3F7FC}
 .tbl tbody tr:last-child td{border-bottom:0}
-.tbl tbody tr:hover td{background:#f4ecdb}
+.tbl tbody tr:hover td{background:#E6EDF7}
 .news-go{margin:0 0 12px;font-size:.95rem;color:var(--ink-soft)}
 .news-go a{color:var(--rust-deep);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 /* Titres de section : bloc plus large, retours à la ligne équilibrés */
@@ -172,7 +172,7 @@ nav.primary a.nav-calc:hover,nav.primary a.nav-calc:focus-visible{background:#FF
 .calc-promo h2{margin:0 0 10px;color:#fff;font-size:clamp(1.55rem,3vw,2.1rem);line-height:1.2;text-wrap:balance}
 .calc-promo .cp-copy p:not(.cp-eyebrow){margin:0 0 22px;color:#D5DBE8;max-width:60ch}
 .calc-promo .cp-btn{display:inline-flex;gap:10px;align-items:center;background:#E1232B;color:#fff;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:999px;box-shadow:0 8px 22px rgba(225,35,43,.35);transition:transform .15s,background .15s}
-.calc-promo .cp-btn:hover{background:#B5342A;transform:translateY(-2px)}
+.calc-promo .cp-btn:hover{background:#C2161E;transform:translateY(-2px)}
 .calc-promo .cp-gauge{width:170px;height:170px;display:block;margin-inline:auto}
 @media (max-width:720px){.calc-promo .cp-in{grid-template-columns:1fr;padding-top:34px;padding-bottom:34px}.calc-promo .cp-art{display:none}}
 @media (max-width:1420px){.nav-actions .btn{display:none}}
@@ -196,16 +196,16 @@ nav.primary a.nav-eval{display:none}
 .fee-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .fee-card{display:flex;flex-direction:column;gap:4px;padding:18px 20px;border:1px solid rgba(20,35,64,.16);border-radius:14px;background:#fff;color:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s}
 .fee-card:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(20,35,64,.12)}
-.fee-k{font-size:.82rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#c8102e}
+.fee-k{font-size:.82rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#C2161E}
 .fee-v{font-size:1.9rem;font-weight:800;line-height:1.15;color:#142340}
 .fee-v small{font-size:.85rem;font-weight:600;opacity:.7}
 .fee-s{font-size:.9rem;opacity:.75}
 .fee-note{margin:12px 0 0;font-size:.9rem;opacity:.85}
 @media (max-width:640px){.fee-grid{grid-template-columns:1fr}.fee-v{font-size:1.6rem}}
 /* bloc honoraires sur l'accueil */
-.hf-sec{padding:54px 20px;background:#faf7f2}
+.hf-sec{padding:54px 20px;background:#F5F8FC}
 .hf-wrap{max-width:1100px;margin:0 auto}
-.hf-eyebrow{margin:0 0 6px;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#c8102e}
+.hf-eyebrow{margin:0 0 6px;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#C2161E}
 .hf-sec h2{margin:0 0 10px;color:#142340}
 .hf-lede{margin:0 0 22px;max-width:720px;color:#4a566e}
 .hf-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -259,11 +259,11 @@ nav.primary a.nav-eval{display:none}
 
 /* Accueil : carte du monde ; pages de services : bloc « En bref » (tools/worldwide.py) */
 .bref{padding:36px 0}
-.bref-box{background:#fff;border:1px solid #DCD4C2;border-top:4px solid #E1232B;padding:26px 30px 28px;box-shadow:0 10px 30px rgba(22,35,61,.07)}
+.bref-box{background:#fff;border:1px solid #D5DDEA;border-top:4px solid #E1232B;padding:26px 30px 28px;box-shadow:0 10px 30px rgba(22,35,61,.07)}
 .bref-head{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px}
 .bref .bref-head h2{margin:0;font-size:1.5rem}
 .bref dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 36px;margin:0}
-.bref dt{font-weight:700;color:#B5342A;font-size:.92rem;margin-bottom:4px}
+.bref dt{font-weight:700;color:#C2161E;font-size:.92rem;margin-bottom:4px}
 .bref dd{margin:0;color:#16233D;line-height:1.55;text-wrap:pretty}
 @media (max-width:620px){.bref dl{grid-template-columns:1fr;gap:16px}.bref-box{padding:22px 20px}}
 /* Accueil « Partout dans le monde » : carte plus grande, bloc de texte plus compact (22 déc. 2026) */
@@ -362,7 +362,7 @@ section.hero h1{font-size:clamp(1.8rem,3.25vw,2.75rem)}
 @media (min-width:861px){section.hero h1{font-size:clamp(1.55rem,2.95vw,2.6rem)}}
 /* Accueil : panneau de confiance posé sur le bas du haut de page (22 déc. 2026) */
 section.hero{padding-bottom:84px}
-section.trust{position:relative;z-index:2;padding:0;background:#F4F1EA;border:0}
+section.trust{position:relative;z-index:2;padding:0;background:#F0F4FA;border:0}
 section.trust .wrap{display:block;max-width:1380px}
 .tr-panel{display:grid;grid-template-columns:1.35fr 1fr 1fr;margin-top:-50px;background:#fff;border-radius:16px;border-top:4px solid #E1232B;box-shadow:0 18px 44px rgba(11,20,40,.17)}
 .tr-it{display:flex;align-items:center;gap:16px;padding:22px 26px;min-width:0}
@@ -373,10 +373,10 @@ section.trust .wrap{display:block;max-width:1380px}
 .tr-ico{flex:none;width:48px;height:48px;border-radius:13px;background:#16233D;display:flex;align-items:center;justify-content:center}
 .tr-ico svg{width:25px;height:25px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .tr-lic b{display:inline-block;margin-inline-start:3px;padding:1px 9px;border-radius:5px;background:#E1232B;color:#fff;font-weight:700;letter-spacing:.04em}
-.tr-main a{display:inline-block;margin-top:5px;color:#B5342A;font-size:.93rem;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.tr-main a{display:inline-block;margin-top:5px;color:#C2161E;font-size:.93rem;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .tr-main a:hover{color:#16233D}
 /* Accueil : calculateur Entrée express avec aperçu */
-.trust+.calc-promo{background:#F4F1EA;color:#16233D;padding:44px 0 56px}
+.trust+.calc-promo{background:#F0F4FA;color:#16233D;padding:44px 0 56px}
 .trust+.calc-promo::after{content:none}
 .trust+.calc-promo .wrap{max-width:1380px}
 .cph{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 34px rgba(11,20,40,.09)}
@@ -437,7 +437,7 @@ header.site .nav-news{gap:0}
 .nav-drop{position:absolute;top:100%;inset-inline-start:-18px;min-width:220px;padding:8px;border-radius:10px;background:#fff;box-shadow:0 18px 40px rgba(8,14,28,.34);display:flex;flex-direction:column;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .15s,transform .15s,visibility .15s}
 .nav-sub:hover .nav-drop,.nav-sub:focus-within .nav-drop{opacity:1;visibility:visible;transform:none}
 header.site nav.primary .nav-drop a,[dir=rtl] header.site nav.primary .nav-drop a{padding:10px 12px;border:0;border-radius:6px;color:#16233D;font-size:1rem}
-header.site nav.primary .nav-drop a:hover,header.site nav.primary .nav-drop a:focus-visible{background:#F4F1EA;color:#B5161E}
+header.site nav.primary .nav-drop a:hover,header.site nav.primary .nav-drop a:focus-visible{background:#F0F4FA;color:#B5161E}
 header.site .nav-actions{gap:14px;flex:none}
 header.site .nav-actions .btn{display:none}
 header.site .menu-toggle{display:flex}
@@ -468,3 +468,13 @@ header.site .live-dot,.live-strip .live-dot{animation-name:livepulse-r}
 section.hero .h1-l{display:block;white-space:nowrap}
 @media (max-width:860px){html[lang^=en] section.hero h1{font-size:clamp(1.15rem,6.3vw,2.5rem)}}
 @media (max-width:340px){header.site .nav-row{padding-inline:12px;gap:8px}header.site .brand img{height:38px}}
+
+/* Pages intérieures : même haut de page et mêmes boutons que l'accueil (24 déc. 2026) */
+section.pg-hero{background:radial-gradient(640px 360px at 84% 30%,rgba(225,35,43,.20),transparent 68%),url(/assets/monde-points.svg) right 4% center/min(760px,70%) no-repeat,linear-gradient(180deg,#0B1529,#14223F 62%,#1A2B4E)}
+[dir=rtl] section.pg-hero{background-position:0 0,left 4% center,0 0}
+section.pg-hero .wrap{position:relative}
+.btn,header.site .btn-solid{border-radius:8px}
+.pg-hero .hero-cta .btn{border-radius:8px}
+main .btn-solid,section .btn-solid{background:#E1232B;border-color:#E1232B}
+main .btn-solid:hover,section .btn-solid:hover,section .btn-solid:focus-visible{background:#B5161E;border-color:#B5161E}
+@media (max-width:860px){section.pg-hero,[dir=rtl] section.pg-hero{background:radial-gradient(420px 260px at 90% 20%,rgba(225,35,43,.20),transparent 68%),linear-gradient(180deg,#0B1529,#1A2B4E)}}

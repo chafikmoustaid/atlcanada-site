@@ -2,12 +2,12 @@
   :root{
     --ink:#16233D;
     --ink-soft:#3C4A63;
-    --paper:#FBF9F5;
-    --paper-dim:#F1ECE2;
-    --rust:#B5342A;
-    --rust-deep:#8C2820;
+    --paper:#F9FBFE;
+    --paper-dim:#EEF3FA;
+    --rust:#C2161E;
+    --rust-deep:#941018;
     --moss:#48624B;
-    --line:#DCD4C2;
+    --line:#D5DDEA;
     --max:1120px;
   }
   *{box-sizing:border-box;}
@@ -196,7 +196,7 @@
     transition:padding-left .25s ease, background-color .6s ease;
     scroll-margin-top:100px;
   }
-  .service-row.is-target{background-color:#FBEFEC;}
+  .service-row.is-target{background-color:#FDECED;}
   .service-row:hover{padding-left:8px;}
   .service-row:last-child{border-bottom:1px solid var(--line);}
   .service-row h3{
@@ -236,7 +236,7 @@
     background:rgba(255,255,255,.14);
   }
   .why-card{background:var(--ink);padding:32px 28px;}
-  .why-card h3{font-size:1.1rem;font-weight:500;margin:0 0 12px;color:#F4EFE4;}
+  .why-card h3{font-size:1.1rem;font-weight:500;margin:0 0 12px;color:#EEF2FA;}
   .why-card p{margin:0;color:#B9C2D2;font-size:.95rem;}
 
   /* Process */
@@ -280,10 +280,10 @@
     display:flex;align-items:center;justify-content:center;transition:background .2s ease,border-color .2s ease;
   }
   .social-btn:hover{background:var(--rust);border-color:var(--rust);}
-  .social-btn svg{width:16px;height:16px;stroke:#F4EFE4;fill:none;}
+  .social-btn svg{width:16px;height:16px;stroke:#EEF2FA;fill:none;}
 
   /* Cabinet */
-  .cabinet{background:linear-gradient(180deg,#E9E1D2 0%,#F1EBDE 100%);}
+  .cabinet{background:linear-gradient(180deg,#E6EDF7 0%,#EEF3FA 100%);}
   .cabinet-copy{background:#fff;border-top:4px solid #E1232B;padding:44px 44px 36px;box-shadow:0 22px 50px rgba(22,35,61,.14);}
   .cabinet .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:stretch;}
   .quote-panel{
@@ -336,7 +336,7 @@
   /* Footer */
   footer{background:var(--ink);color:#B9C2D2;padding:56px 0 28px;}
   .footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1fr;gap:32px;margin-bottom:40px;}
-  footer h4{color:#F4EFE4;font-size:.9rem;font-weight:600;margin:0 0 14px;text-transform:none;}
+  footer h4{color:#EEF2FA;font-size:.9rem;font-weight:600;margin:0 0 14px;text-transform:none;}
   footer ul{list-style:none;margin:0;padding:0;}
   footer li{margin-bottom:8px;font-size:.9rem;}
   footer a{color:#B9C2D2;text-decoration:none;}

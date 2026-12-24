@@ -14,7 +14,7 @@ W = 1100
 SCALE = 1600 / W
 NB = ' '  # espace fine insécable
 
-INK, RED, MID, BEIGE, MUTED, PAPER = '#15233e', '#e2252b', '#3d5a8c', '#efe9dd', '#46506a', '#faf8f4'
+INK, RED, MID, BEIGE, MUTED, PAPER = '#15233e', '#e2252b', '#3d5a8c', '#edf2fa', '#46506a', '#f8fafe'
 COL = {'red': RED, 'navy': INK, 'mid': MID, 'gray': '#8a93a8', 'dash': 'transparent'}
 
 def T(fr, en, ar):
@@ -60,7 +60,7 @@ CSS = """
 @font-face{font-family:Cairo;font-weight:600;src:url(FONTS/cairo-arabic-600-normal.woff2)}
 @font-face{font-family:Cairo;font-weight:700;src:url(FONTS/cairo-arabic-700-normal.woff2)}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{background:#faf8f4}
+html,body{background:#f8fafe}
 body{width:%(W)dpx;font-family:'Source Sans 3','Liberation Sans',Arial,sans-serif;color:#15233e;font-size:17px;line-height:1.35}
 body.ar{font-family:Cairo,'Source Sans 3',sans-serif;line-height:1.55}
 .page{border-top:9px solid #e2252b;padding:34px 48px 30px}
@@ -84,7 +84,7 @@ h3{font-size:19px;font-weight:700;margin-bottom:10px}
 .stat b{display:block;font-family:Lora,Georgia,serif;font-size:50px;line-height:1.1;color:#15233e}
 body.ar .stat b{font-family:Cairo,sans-serif;font-size:44px}
 .stat span{color:#46506a;font-size:16px;line-height:1.3;display:block}
-.note{background:#efe9dd;border-radius:10px;padding:14px 22px;font-size:17.5px;line-height:1.4}
+.note{background:#edf2fa;border-radius:10px;padding:14px 22px;font-size:17.5px;line-height:1.4}
 .note ul{list-style:none}
 .note li{position:relative;padding-inline-start:20px;margin:5px 0}
 .note li:before{content:'';position:absolute;inset-inline-start:0;top:.55em;width:9px;height:9px;border-radius:50%%;background:#e2252b}
@@ -99,8 +99,8 @@ body.ar .card h4{font-family:Cairo,sans-serif;font-size:20px}
 .card p{font-size:16px;color:#26324c;line-height:1.4}
 .card ul{padding-inline-start:20px;font-size:16.5px;line-height:1.4}
 .card li{margin:5px 0}
-.card.navy{border-top-color:#15233e}.card.gray{border-top-color:#8a93a8;background:#efe9dd}
-.card.side{border-top:1px solid #ece6d8;border-inline-start:6px solid #e2252b;background:#efe9dd}
+.card.navy{border-top-color:#15233e}.card.gray{border-top-color:#8a93a8;background:#edf2fa}
+.card.side{border-top:1px solid #ece6d8;border-inline-start:6px solid #e2252b;background:#edf2fa}
 .card.side.navy{border-inline-start-color:#15233e}
 .card h4.big{font-size:25px}
 .card .hl{font-size:21px;font-weight:700;margin:2px 0 8px}
@@ -122,7 +122,7 @@ body.ar .panel h4{font-family:Cairo,sans-serif}
 .panel li{position:relative;padding-inline-start:26px;margin:9px 0;font-size:17px;line-height:1.4}
 .panel li:before{content:'';position:absolute;inset-inline-start:2px;top:.5em;width:11px;height:11px;border-radius:50%%;background:#15233e}
 .panel.chg{background:#fff;border:2.5px solid #e2252b}.panel.chg li:before{background:#e2252b}
-.panel.keep{background:#efe9dd}
+.panel.keep{background:#edf2fa}
 .vb{display:flex;align-items:flex-end;gap:44px;height:290px;border-bottom:2.5px solid #15233e;padding-inline:26px;margin:12px 0 6px}
 .vb div.c{width:180px;text-align:center}
 .vb div.c b{display:block;font-size:26px;margin-bottom:6px}
@@ -137,7 +137,7 @@ table.t td{padding:9px 10px;border-bottom:1px solid #e3dccb;vertical-align:top}
 table.t td.num{font-weight:700;white-space:nowrap}
 table.t tr.hi td{background:#fbe9e9}
 body.ar *{font-family:Cairo,'Source Sans 3',sans-serif !important}
-body.b,html:has(body.b){background:#f1ebde}
+body.b,html:has(body.b){background:#edf2fa}
 body.b .page{border-top:0;padding-top:30px}
 body.b .hdr{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
 body.b .hdr img{height:46px;margin-top:4px}
@@ -259,7 +259,7 @@ def block(b, lang):
         wide = d.get('wide')
         def barstyle(c, h):
             if c == 'hatch':
-                return f'height:{h:.0f}px;background:repeating-linear-gradient(135deg,#f0cfc5 0 9px,#f1ebde 9px 18px);border:3px dashed #e2252b;border-bottom:0'
+                return f'height:{h:.0f}px;background:repeating-linear-gradient(135deg,#f0cfc5 0 9px,#edf2fa 9px 18px);border:3px dashed #e2252b;border-bottom:0'
             if c == 'outline':
                 return f'height:{h:.0f}px;background:transparent;border:4px solid #15233e;border-bottom:0'
             return f'height:{h:.0f}px;background:{COL[c]}'

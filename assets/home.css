@@ -9,9 +9,9 @@ main .btn-solid,section .btn-solid{background:#E1232B;border-color:#E1232B}
 section .btn-solid:hover,section .btn-solid:focus-visible{background:#B5161E;border-color:#B5161E}
 section .btn{border-radius:6px}
 /* Services : six fiches */
-section.services{background:#F4F1EA;padding-top:8px}
+section.services{background:#F0F4FA;padding-top:8px}
 .service-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.service-row,.service-row:last-child{display:flex;flex-direction:column;gap:12px;padding:26px 26px 22px;background:#fff;border:1px solid #E9E4D8;border-radius:16px;box-shadow:0 8px 24px rgba(11,20,40,.06);transition:transform .18s,box-shadow .18s,border-color .18s,opacity .6s}
+.service-row,.service-row:last-child{display:flex;flex-direction:column;gap:12px;padding:26px 26px 22px;background:#fff;border:1px solid #DFE6F1;border-radius:16px;box-shadow:0 8px 24px rgba(11,20,40,.06);transition:transform .18s,box-shadow .18s,border-color .18s,opacity .6s}
 .service-row:hover{padding-left:26px;transform:translateY(-4px)!important;box-shadow:0 18px 38px rgba(11,20,40,.13);border-color:#E1232B}
 .service-row.is-target{background:#fff;border-color:#E1232B;box-shadow:0 0 0 3px rgba(225,35,43,.2)}
 .service-row h3{gap:14px;font-size:1.25rem;font-weight:600;line-height:1.25}
@@ -32,9 +32,9 @@ section.process{background:#fff}
 .process-step p{font-size:1rem;line-height:1.55;max-width:34ch;text-wrap:pretty}
 /* Honoraires : panneau */
 section.hf-sec{padding:0 24px 60px;background:#fff}
-.hf-wrap{padding:38px 40px;border-radius:18px;background:#F4F1EA;border:1px solid #E9E4D8;box-sizing:border-box}
+.hf-wrap{padding:38px 40px;border-radius:18px;background:#F0F4FA;border:1px solid #DFE6F1;box-sizing:border-box}
 .hf-lede{font-size:1.05rem;text-wrap:pretty}
-.hf-sec .fee-card{padding:20px 22px;border-color:#E9E4D8}
+.hf-sec .fee-card{padding:20px 22px;border-color:#DFE6F1}
 /* Pourquoi le Canada */
 section.why{background:linear-gradient(180deg,#101C35,#101C35 300px,#1A2B4E);padding:0}
 .why-banner{height:300px}
@@ -47,9 +47,9 @@ section.why{background:linear-gradient(180deg,#101C35,#101C35 300px,#1A2B4E);pad
 .why-card h3{font-size:1.15rem;font-weight:600;margin:0 0 7px;color:#fff}
 .why-card p{color:#D3DBEA;font-size:1rem;line-height:1.55;text-wrap:pretty}
 /* Actualités */
-section.news-section{background:#F4F1EA}
+section.news-section{background:#F0F4FA}
 .news-section .news-card .more,.news-section .news-all a{text-transform:none;letter-spacing:0;font-size:1rem}
-.news-section .news-card{border-radius:16px;border-color:#E9E4D8;border-top:4px solid #E1232B}
+.news-section .news-card{border-radius:16px;border-color:#DFE6F1;border-top:4px solid #E1232B}
 /* Cabinet */
 section.cabinet{background:#fff}
 .cabinet .grid{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:0;border-radius:18px;overflow:hidden;box-shadow:0 14px 40px rgba(11,20,40,.13)}
@@ -62,16 +62,16 @@ section.cabinet .wrap.grid{padding:0;width:calc(100% - 48px);max-width:1332px;bo
 .cabinet-copy p:not(.eyebrow){font-size:1.05rem;line-height:1.6;margin:0;text-wrap:pretty}
 .cabinet-copy p.cab-btns{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 0}
 /* Questions : titre à côté des réponses */
-section.faq{background:#F4F1EA}
+section.faq{background:#F0F4FA}
 .faq .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px;align-items:start}
 .faq .section-head{margin:14px 0 0}
 .faq .faq-list{border:0;display:grid;gap:10px}
-.faq .faq-item{border:1px solid #E9E4D8;border-radius:12px;background:#fff;padding:0 22px}
+.faq .faq-item{border:1px solid #DFE6F1;border-radius:12px;background:#fff;padding:0 22px}
 .faq .faq-item[open]{border-color:#C9D0DE;box-shadow:0 8px 24px rgba(11,20,40,.07)}
 .faq .faq-item summary{padding:16px 0;font-weight:600;font-size:1.08rem}
 .faq .faq-item p{margin:0 0 18px;line-height:1.6;max-width:none}
 /* Contact : panneau en deux parties */
-section.contact{background:#F4F1EA;padding-top:0}
+section.contact{background:#F0F4FA;padding-top:0}
 .contact .wrap.grid{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:0}
 .contact .grid>div:first-child{padding:38px 40px;border-start-start-radius:18px;border-end-start-radius:18px;background:radial-gradient(420px 280px at 20% 100%,rgba(225,35,43,.22),transparent 70%),linear-gradient(145deg,#0E1930,#1A2B4E);color:#fff}
 .contact .grid .eyebrow{color:#FF6A70}
@@ -116,3 +116,56 @@ section.why,section.contact{scroll-margin-top:92px}
 section.news-section,section.cabinet,section.faq{scroll-margin-top:66px}
 /* Citation : photo assombrie pour la lecture */
 .quote-panel{background-image:linear-gradient(180deg,rgba(14,25,48,.72),rgba(14,25,48,.86)),url("https://images.pexels.com/photos/28930467/pexels-photo-28930467.jpeg?auto=compress&cs=tinysrgb&w=1200")}
+
+/* ===== Style unifié de haut en bas (24 déc. 2026) =====
+   Même langage que le haut de page : bleu nuit + lueur rouge + points de la carte, pastilles rouges, cartes à bord fin. Sections claires : blanc et bleu très pâle, plus de beige. */
+:root{--nuit:linear-gradient(140deg,#0A1326,#14223F 58%,#1A2B4E);--bord:#DFE6F1}
+/* 1. Zone sombre du haut, jusqu'au calculateur */
+section.hero{padding-bottom:26px;background:radial-gradient(760px 480px at 72% 34%,rgba(225,35,43,.20),transparent 66%),radial-gradient(900px 600px at 100% 100%,rgba(70,104,170,.18),transparent 62%),linear-gradient(140deg,#0A1326,#14223F 62%,#14223F)}
+section.trust{background:linear-gradient(90deg,#101C35,#14223F)}
+.tr-panel{margin-top:0;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;box-shadow:none}
+.tr-it+.tr-it,.tr-it:nth-child(n+2){border-color:rgba(255,255,255,.16)}
+.tr-it strong{color:#fff}.tr-it div>span{color:#C9D3E6}
+.tr-it img{background:#fff;border-radius:50%;padding:3px;box-sizing:border-box}
+.tr-main a{color:#FF9AA0}.tr-main a:hover{color:#fff}
+.tr-ico{background:#E1232B;border-radius:10px;width:44px;height:44px}
+.trust+.calc-promo{color:#fff;padding:26px 0 64px;background:radial-gradient(700px 420px at 78% 60%,rgba(225,35,43,.16),transparent 68%),linear-gradient(180deg,#14223F,#1A2B4E)}
+.cph{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;box-shadow:none}
+.calc-promo .cph h2{color:#fff}.cph .cph-p{color:#D3DBEA}.cph li{color:#EEF2FA}
+.cph li svg{background:rgba(255,255,255,.12);stroke:#7FE0A0}
+.cph .cph-eb{background:none;padding:0;border-radius:0;color:#FF6A70;font-size:.95rem;letter-spacing:.04em}
+.cph-btns .cph-b2{border-color:rgba(255,255,255,.55);color:#fff}
+.cph-btns .cph-b2:hover,.cph-btns .cph-b2:focus-visible{background:#fff;border-color:#fff;color:#16233D}
+.cph-view{background:none;border-inline-start:1px solid rgba(255,255,255,.16)}
+.cph-btns a,section .btn,.hero .btn{border-radius:8px}
+/* 2. Sections claires */
+section.services{background:#F0F4FA;padding-top:60px}
+section.news-section,section.faq{background:#F0F4FA}
+.service-row,.service-row:last-child,.fee-card.fee-card,.faq .faq-item,.news-section .news-card{border:1px solid var(--bord);border-radius:14px;box-shadow:0 6px 20px rgba(11,20,40,.05)}
+.service-row h3 svg{background:#E1232B;border-radius:10px;width:44px;height:44px}
+.process-step::before{background:#E1232B}
+.process-step:not(:last-child)::after{border-color:#C3CEE0}
+section.hf-sec{padding-bottom:64px}
+.hf-wrap{padding:0;border:0;border-radius:0;background:none}
+.hf-sec .hf-eyebrow{display:flex;align-items:center;gap:14px;margin:0 0 10px;color:#E1232B}
+.hf-sec .hf-eyebrow::before{content:"";width:34px;height:3px;background:currentColor;flex:none}
+.hf-sec .fee-card:hover{border-color:#E1232B}
+.news-section .news-card:hover{border-color:#E1232B}
+.section-head .eyebrow,.cabinet-copy .eyebrow,.contact .grid .eyebrow,.why-banner .eyebrow,.hf-sec .hf-eyebrow{font-size:.92rem!important;font-weight:700;letter-spacing:.04em;text-transform:none}
+/* 3. Zones sombres du bas : la carte revient */
+section.why{background:linear-gradient(180deg,#0E1930,#0E1930 300px,#1A2B4E)}
+.why-banner::after{background:linear-gradient(180deg,rgba(14,25,48,.18) 0%,rgba(14,25,48,.55) 55%,#0E1930 100%)}
+section.cabinet{padding-top:64px;padding-bottom:64px}
+.cabinet .grid{border-radius:14px;border:1px solid var(--bord);box-shadow:0 10px 30px rgba(11,20,40,.08)}
+section.contact{padding:64px 0;background:radial-gradient(700px 420px at 14% 90%,rgba(225,35,43,.20),transparent 68%),url(/assets/monde-points.svg) 50% 46%/min(1300px,150%) no-repeat,var(--nuit)}
+.contact .wrap.grid{gap:0;border:1px solid rgba(255,255,255,.16);border-radius:14px;overflow:hidden;width:calc(100% - 48px);max-width:1332px;padding:0;box-sizing:border-box}
+.contact .grid>div:first-child{background:rgba(20,34,63,.86);border-radius:0}
+.contact form.contact-form{border-radius:0;box-shadow:none}
+main~footer,footer{border-top:1px solid rgba(255,255,255,.14);background:#0E1930}
+@media (max-width:860px){section.services{padding-top:40px}section.hero{padding-bottom:20px}.trust+.calc-promo{padding:18px 0 40px}section.contact,section.cabinet{padding:40px 0}section.hf-sec{padding-bottom:44px}.cph-view{border-inline-start:0;border-top:1px solid rgba(255,255,255,.16)}.contact .grid>div:first-child,.contact form.contact-form{border-radius:0}.faq .section-head{margin:0}}
+.service-row p,.cabinet-copy p:not(.eyebrow):not(.cab-btns),[dir=rtl] .service-row p{text-wrap:balance}
+.services .section-head,.services .section-head p:not(.eyebrow){max-width:none}
+.services .section-head p:not(.eyebrow){text-wrap:balance}
+section.hero{background:radial-gradient(760px 480px at 72% 34%,rgba(225,35,43,.20),transparent 66%),linear-gradient(180deg,#0B1529,#14223F)}
+section.trust{background:#14223F}
+@media (max-width:860px){section.contact{background:radial-gradient(420px 320px at 14% 96%,rgba(225,35,43,.20),transparent 68%),var(--nuit)}}
