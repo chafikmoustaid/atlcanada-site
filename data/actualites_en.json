@@ -1,4 +1,16 @@
 {
+  "quebec-mesure-temporaire-prolongee-31-decembre-2027": {
+    "tag": "Quebec",
+    "title": "Quebec: the temporary measure for workers is extended to December 31, 2027",
+    "summary": "On December 23, 2026, IRCC announced that the temporary measure for Quebec workers pursuing permanent residence is extended until December 31, 2027. Launched on March 13, 2026, it was expanded on June 5, 2026 to include spouses and common-law partners. Eligible workers in Quebec can get an employer-specific work permit valid for up to 12 additional months. The spouse or common-law partner can get an open work permit under the International Mobility Program, provided they are included as an accompanying family member in the principal applicant's application to the Quebec Skilled Worker Selection Program (PSTQ).",
+    "impact": "if you work in Quebec and are aiming for permanent residence, the measure stays in place until December 31, 2027. IRCC sets the eligibility conditions and each file is checked case by case: we can review your situation with you.",
+    "vis": [
+      {
+        "alt": "Timeline of the temporary measure for Quebec workers: launched March 13, 2026, extended to spouses June 5, 2026, new end date December 31, 2027. Three boxes: worker, employer-specific work permit; 12 months of additional validity at most; spouse, open work permit if included in the PSTQ application.",
+        "caption": "The measure's dates and what it provides for the worker and the spouse."
+      }
+    ]
+  },
   "entree-express-bilan-decembre-2026-23-decembre-2026": {
     "tag": "Express Entry",
     "title": "Express Entry in December: 5 draws and 10,219 invitations",

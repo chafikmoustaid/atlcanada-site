@@ -1,5 +1,32 @@
 [
   {
+    "id": "quebec-mesure-temporaire-prolongee-31-decembre-2027",
+    "date": "2026-12-23",
+    "tag_fr": "Québec",
+    "themes": [
+      "prov",
+      "work"
+    ],
+    "title_fr": "Québec : la mesure temporaire pour les travailleurs est prolongée jusqu’au 31 décembre 2027",
+    "summary_fr": "Le 23 décembre 2026, IRCC a annoncé la prolongation, jusqu’au 31 décembre 2027, de la mesure temporaire destinée aux travailleurs du Québec qui visent la résidence permanente. Lancée le 13 mars 2026, elle avait été étendue le 5 juin 2026 aux époux et conjoints de fait. Les travailleurs admissibles au Québec peuvent obtenir un permis de travail propre à un employeur, valide jusqu’à 12 mois supplémentaires. Le conjoint ou conjoint de fait peut obtenir un permis de travail ouvert du Programme de mobilité internationale, à condition d’être inclus comme membre de la famille dans la demande du demandeur principal au Programme de sélection des travailleurs qualifiés (PSTQ).",
+    "impact_fr": "si vous travaillez au Québec et visez la résidence permanente, la mesure reste en place jusqu’au 31 décembre 2027. Les conditions d’admissibilité sont fixées par IRCC et chaque dossier se vérifie au cas par cas : nous pouvons examiner votre situation avec vous.",
+    "sources": [
+      {
+        "name": "IRCC (canada.ca) : Le Canada prolonge la mesure temporaire pour soutenir les travailleurs et les employeurs du Québec",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/canada-extends-temporary-measure-support-workers-employers-quebec.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/quebec-mesure-temporaire-prolongee-31-decembre-2027.png",
+        "width": 1600,
+        "height": 1250,
+        "alt_fr": "Frise de la mesure temporaire pour les travailleurs du Québec : lancement le 13 mars 2026, extension aux conjoints le 5 juin 2026, nouvelle date de fin le 31 décembre 2027. Trois encadrés : travailleur, permis de travail propre à un employeur ; 12 mois de validité supplémentaire au maximum ; conjoint, permis de travail ouvert si le conjoint est inclus dans la demande au PSTQ.",
+        "caption_fr": "Les dates de la mesure et ce qu’elle prévoit pour le travailleur et son conjoint."
+      }
+    ]
+  },
+  {
     "id": "voie-rt-rp-2021-permis-ouvert-fin-31-decembre-2026",
     "date": "2026-12-23",
     "tag_fr": "Permis de travail",
