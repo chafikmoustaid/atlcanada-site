@@ -87,5 +87,22 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/immigrer-canada-algerie/:p*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/en/immigrate-from-algeria/:p*",
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/immigrate-from-algeria/:p*",
+      "destination": "/ar/",
+      "permanent": false
+    }
   ]
 }

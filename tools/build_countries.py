@@ -6,7 +6,8 @@ import re, os, json, html
 R = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')) + '/'
 SITE = 'https://www.atlcanada.com'; ISO = '2026-12-24'; e = lambda t: html.escape(t, quote=True)
 SRC = {'fr': 'permis-de-travail-canada/', 'en': 'en/work-permit/', 'ar': 'ar/work-permit/'}
-SLUG = {'dz': ('immigrer-canada-algerie/', 'immigrate-from-algeria/'), 'tn': ('immigrer-canada-tunisie/', 'immigrate-from-tunisia/'), 'sn': ('immigrer-canada-senegal/', 'immigrate-from-senegal/')}
+SLUG = {  # un pays retiré d'ici n'a plus de page (dz mis en pause à la demande de Chafik le 24 déc. 2026)
+ 'tn': ('immigrer-canada-tunisie/', 'immigrate-from-tunisia/'), 'sn': ('immigrer-canada-senegal/', 'immigrate-from-senegal/')}
 path = lambda c, l: SLUG[c][0] if l == 'fr' else l + '/' + SLUG[c][1]
 NAME = {'fr': {'dz': 'Algérie', 'tn': 'Tunisie', 'sn': 'Sénégal', 'ma': 'Maroc'}, 'en': {'dz': 'Algeria', 'tn': 'Tunisia', 'sn': 'Senegal'}, 'ar': {'dz': 'الجزائر', 'tn': 'تونس', 'sn': 'السنغال'}}
 fees = open(R + 'honoraires/index.html', encoding='utf-8').read().replace('\u00a0', ' ')
@@ -184,7 +185,7 @@ for c in SLUG:
               + f'<section class="sp" id="faq"><div class="wrap"><h2>{ {"fr": "Questions fréquentes", "en": "Frequently asked questions", "ar": "أسئلة شائعة"}[l]}</h2><div class="faq-list">' + ''.join(f'<details class="faq-item"{" open" if k == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for k, (q, a) in enumerate(x['faq']))
               + f'</div></div></section>\n<section class="sp alt"><div class="wrap">\n<p class="note" style="margin-top:0">{x["upd"]}</p>\n<div class="related" style="display:flex;flex-wrap:wrap;gap:12px">' + ''.join(f'<a class="btn btn-outline" style="color:var(--ink);border-color:var(--ink)" href="{u}">{t}</a>' for t, u in others) + '</div></div></section>\n' + office + '\n')
         os.makedirs(R + path(c, l), exist_ok=True); open(R + path(c, l) + 'index.html', 'w', encoding='utf-8').write(head + m2 + foot)
-print('build_countries : 9 pages')
+print('build_countries :', 3 * len(SLUG), 'pages')
 
 # Liens vers ces pages : page Maroc et réponse « clients de tous les pays » de l'accueil (pieds de page : country_links.py)
 L = lambda l: [(NAME[l][c], '/' + path(c, l)) for c in SLUG]
