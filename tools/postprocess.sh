@@ -3,6 +3,7 @@
 cd "$(dirname "$0")/.." || exit 1
 python3 tools/build_privacy.py
 python3 tools/build_renewal.py
+python3 tools/build_countries.py
 python3 tools/contact_icons.py
 python3 tools/icons_v2.py
 python3 tools/contact_band.py
@@ -30,6 +31,7 @@ python3 tools/home_hero.py
 python3 tools/home_blocks.py
 python3 tools/price_cta.py
 python3 tools/seo_sections.py
+python3 tools/country_links.py
 python3 tools/header_nav.py
 python3 tools/price_faq.py
 python3 tools/ar_typo.py
