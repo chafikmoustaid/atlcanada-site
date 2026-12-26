@@ -313,8 +313,8 @@
     "date": "2026-10-19",
     "tag_fr": "Permis de travail",
     "title_fr": "Travailleurs temporaires : études de 6 mois ou moins sans permis d'études",
-    "summary_fr": "Mesure en vigueur : selon IRCC, depuis le 4 septembre 2026, les titulaires d'un permis de travail valide peuvent suivre un programme d'au plus 6 mois sans permis d'études. L'autorisation dure jusqu'à 6 mois ou jusqu'à l'expiration du permis de travail, selon la première éventualité. Elle ne s'applique pas si le permis expire pendant les études.",
-    "impact_fr": "Cette mesure concerne les personnes qui ont déjà un permis de travail valide au Canada, pas les candidats qui déposent une demande depuis le Maroc. L'expérience acquise pendant des études à temps plein ne compte pas pour l'Expérience canadienne ni pour les points d'expérience d'Entrée express. Chaque situation est différente : une évaluation personnalisée est recommandée.",
+    "summary_fr": "Depuis le 4 septembre 2026, les titulaires d'un permis de travail valide peuvent suivre un programme d'au plus 6 mois sans permis d'études. L'autorisation dure jusqu'à 6 mois ou jusqu'à l'expiration du permis de travail, selon la première éventualité. Elle ne s'applique pas si le permis expire pendant les études.",
+    "impact_fr": "Cette mesure concerne les personnes qui ont déjà un permis de travail valide au Canada, pas les candidats qui sont encore à l'étranger. L'expérience acquise pendant des études à temps plein ne compte pas pour l'Expérience canadienne ni pour les points d'expérience d'Entrée express. Chaque situation est différente : une évaluation personnalisée est recommandée.",
     "sources": [
       {
         "name": "IRCC : travailleurs et études sans permis d'études",
@@ -381,7 +381,7 @@
     "date": "2026-10-23",
     "tag_fr": "Parrainage",
     "title_fr": "Parrainage familial : fin de la politique pour les membres de la famille non déclarés",
-    "summary_fr": "Mesure en vigueur : selon IRCC, sa politique d'intérêt public pour les membres de la famille non déclarés a pris fin le 10 septembre 2026. Elle permettait, pour certains profils (par exemple des réfugiés réinstallés, des personnes protégées ou des personnes déjà parrainées dans la catégorie du regroupement familial), de parrainer un conjoint, un partenaire ou un enfant à charge qui n'avait pas été déclaré ni examiné lors de l'immigration du parrain. IRCC continue de l'appliquer aux demandes reçues entre le 31 mai 2019 et le 10 septembre 2026; la page officielle ne précise pas le traitement des demandes reçues après cette date.",
+    "summary_fr": "La politique d'intérêt public d'IRCC pour les membres de la famille non déclarés a pris fin le 10 septembre 2026. Elle permettait, pour certains profils (par exemple des réfugiés réinstallés, des personnes protégées ou des personnes déjà parrainées dans la catégorie du regroupement familial), de parrainer un conjoint, un partenaire ou un enfant à charge qui n'avait pas été déclaré ni examiné lors de l'immigration du parrain. IRCC continue de l'appliquer aux demandes reçues entre le 31 mai 2019 et le 10 septembre 2026; la page officielle ne précise pas le traitement des demandes reçues après cette date.",
     "impact_fr": "Lors d'une demande de résidence permanente, déclarez tous les membres de votre famille (conjoint, partenaire, enfants à charge), même s'ils ne viendront pas au Canada, afin de pouvoir les parrainer plus tard. Les proches déclarés doivent passer l'examen médical et les vérifications de sécurité. Chaque situation est différente : une évaluation personnalisée est recommandée avant de déposer.",
     "sources": [
       {
@@ -906,8 +906,8 @@
     "date": "2026-11-16",
     "tag_fr": "Fait divers",
     "title_fr": "Manitoba : un employeur accusé d'avoir exigé jusqu'à 30 000 $ de travailleurs étrangers en échange d'un emploi",
-    "summary_fr": "Selon la GRC (Gendarmerie royale du Canada), le 13 novembre 2026, un homme de 48 ans, directeur général d'une entreprise de la région de Dauphin (Manitoba), a été arrêté le 5 novembre après une enquête ouverte en octobre 2025. Il aurait exigé de travailleurs étrangers des paiements en espèces de 10 000 $ à 30 000 $ en échange d'un emploi, en leur demandant de cacher ces paiements, y compris aux autorités de l'immigration. Il fait face à trois chefs de fausses déclarations dans des demandes d'immigration et à trois chefs d'emploi non autorisé d'un étranger. Ces accusations n'ont pas été prouvées devant un tribunal : l'accusé est présumé innocent. Il a été remis en liberté sous conditions et l'enquête se poursuit.",
-    "impact_fr": "Ce que cela signifie pour vous : au Canada, un employeur n'a pas le droit de vous faire payer pour obtenir ou garder un emploi. Selon le gouvernement du Canada, le travailleur ne paie que son permis de travail, l'examen médical et la biométrie si elle est exigée. Si l'on vous demande de l'argent contre une offre d'emploi, depuis le Maroc ou au Canada, c'est un signal d'alarme : ne payez pas et vérifiez avant de vous engager. Ce texte est une information générale, sans promesse de résultat.",
+    "summary_fr": "La Gendarmerie royale du Canada (GRC) a annoncé le 13 novembre 2026 l'arrestation d'un homme de 48 ans, directeur général d'une entreprise de la région de Dauphin (Manitoba), le 5 novembre, après une enquête ouverte en octobre 2025. Il aurait exigé de travailleurs étrangers des paiements en espèces de 10 000 $ à 30 000 $ en échange d'un emploi, en leur demandant de cacher ces paiements, y compris aux autorités de l'immigration. Il fait face à trois chefs de fausses déclarations dans des demandes d'immigration et à trois chefs d'emploi non autorisé d'un étranger. Ces accusations n'ont pas été prouvées devant un tribunal : l'accusé est présumé innocent. Il a été remis en liberté sous conditions et l'enquête se poursuit.",
+    "impact_fr": "Au Canada, un employeur n'a pas le droit de vous faire payer pour obtenir ou garder un emploi. Selon le gouvernement du Canada, le travailleur ne paie que son permis de travail, l'examen médical et la biométrie si elle est exigée. Si l'on vous demande de l'argent contre une offre d'emploi, à l'étranger ou au Canada, c'est un signal d'alarme : ne payez pas et vérifiez avant de vous engager.",
     "sources": [
       {
         "name": "Gouvernement du Canada, droits des travailleurs étrangers temporaires",
@@ -961,7 +961,7 @@
     "date": "2026-11-19",
     "tag_fr": "Entrée express",
     "title_fr": "Entrée express : IRCC met à jour les règles pour les professeurs et chercheurs d'université",
-    "summary_fr": "Dans un avis publié le 18 novembre 2026, IRCC indique qu'il reconnaîtra l'expérience de travail canadienne et les offres d'emploi des professeurs et chargés de cours d'université (CNP 41200) payés par des entités canadiennes au moyen de bourses, de subventions ou de stipendes. Cette expérience pourra compter pour la catégorie de l'expérience canadienne et le Programme des travailleurs qualifiés (fédéral) et donner des points au Système de classement global. L'expérience en CNP 41201 (assistants d'enseignement et de recherche) n'est plus admissible à la catégorie des chercheurs. Il s'agit d'un avis officiel d'IRCC, pas d'une promesse ; l'avis ne précise pas de date d'entrée en vigueur distincte.",
+    "summary_fr": "Dans un avis publié le 18 novembre 2026, IRCC indique qu'il reconnaîtra l'expérience de travail canadienne et les offres d'emploi des professeurs et chargés de cours d'université (CNP 41200) payés par des entités canadiennes au moyen de bourses, de subventions ou de stipendes. Cette expérience pourra compter pour la catégorie de l'expérience canadienne et le Programme des travailleurs qualifiés (fédéral) et donner des points au Système de classement global. L'expérience en CNP 41201 (assistants d'enseignement et de recherche) n'est plus admissible à la catégorie des chercheurs. IRCC ne précise pas de date d'entrée en vigueur distincte.",
     "impact_fr": "La mesure concerne des profils précis, surtout des chercheurs et professeurs ayant déjà une expérience canadienne financée par bourse ou subvention. Elle ne garantit aucune invitation. Si c'est votre cas, mettre à jour votre profil Entrée express et faire vérifier votre admissibilité fait partie de l'évaluation du dossier.",
     "sources": [
       {
@@ -984,8 +984,8 @@
     "date": "2026-11-20",
     "tag_fr": "Travail",
     "title_fr": "Job Bank : mise à jour annuelle des salaires, échéance du 1er janvier 2027 pour les employeurs",
-    "summary_fr": "La mise à jour annuelle des salaires de Job Bank de l'automne 2026 a eu lieu le 18 novembre 2026. Ces salaires médians servent de référence pour le salaire prévalent dans les demandes d'EIMT : l'employeur doit offrir le plus élevé entre la médiane et le salaire versé à ses employés dans le même poste, et revoir ce salaire chaque année. Le Québec utilise ses propres tableaux (MIFI). Il s'agit d'une mise à jour en vigueur, pas d'une promesse.",
-    "impact_fr": "Ce que cela signifie pour vous : si vous visez un permis de travail avec une offre d'emploi qui exige une EIMT, le salaire proposé doit respecter le salaire prévalent du poste et de la région, et il peut être ajusté par l'employeur. Cette mise à jour ne crée aucune nouvelle voie et ne garantit aucun résultat ; faites vérifier votre offre dans le cadre de l'évaluation de votre dossier.",
+    "summary_fr": "La mise à jour annuelle des salaires de Job Bank de l'automne 2026 a eu lieu le 18 novembre 2026. Ces salaires médians servent de référence pour le salaire prévalent dans les demandes d'EIMT : l'employeur doit offrir le plus élevé entre la médiane et le salaire versé à ses employés dans le même poste, et revoir ce salaire chaque année. Le Québec utilise ses propres tableaux (MIFI).",
+    "impact_fr": "Si vous visez un permis de travail avec une offre d'emploi qui exige une EIMT, le salaire proposé doit respecter le salaire prévalent du poste et de la région, et il peut être ajusté par l'employeur. Cette mise à jour ne crée aucune nouvelle voie et ne garantit aucun résultat ; faites vérifier votre offre dans le cadre de l'évaluation de votre dossier.",
     "sources": [
       {
         "name": "EDSC : exigences pour les postes à bas salaire (page officielle)",
@@ -1331,7 +1331,7 @@
     "tag_fr": "Provinces",
     "title_fr": "Ontario : 2 972 invitations le 1er décembre dans le volet Priorités de main-d'œuvre",
     "summary_fr": "Le Programme ontarien des candidats à l'immigration (OINP) a envoyé 2 972 invitations le 1er décembre 2026, en cinq tirages du volet Priorités de main-d'œuvre : 1 798 en général (TEER 0 à 3, score minimal 97), 1 019 en santé (TEER 0 à 3, score 89), 96 pour les francophones (TEER 0 à 3, score 92), 50 en santé (TEER 4 et 5, score 83) et 9 pour les francophones (TEER 4 et 5, score 75). Ces tirages visaient des personnes déjà au Canada avec un permis de travail ou d'études valide.",
-    "impact_fr": "Ces tirages concernent des candidats qui sont déjà au Canada : ils ne s'adressent pas aux personnes qui vivent au Maroc. Ce sont des tirages passés, qui ne disent rien des prochains ; aucune invitation n'est garantie.",
+    "impact_fr": "Ces tirages concernent des candidats qui sont déjà au Canada : ils ne s'adressent pas aux personnes qui vivent à l'étranger. Ce sont des tirages passés, qui ne disent rien des prochains ; aucune invitation n'est garantie.",
     "sources": [
       {
         "name": "Gouvernement de l'Ontario (ontario.ca) : mises à jour 2026 du Programme ontarien des candidats à l'immigration",
@@ -1570,8 +1570,8 @@
     "date": "2026-12-15",
     "tag_fr": "Provinces",
     "title_fr": "Colombie-Britannique : tirages des 3 et 10 décembre 2026 du programme des candidats de la province",
-    "summary_fr": "Selon la page officielle WelcomeBC (mise à jour le 10 décembre), la Colombie-Britannique a tenu deux tirages « Skills Immigration » en décembre. Le 3 décembre : Care petite enfance (165 invitations, score minimal 90), Build métiers de la construction (147, score 90), Care santé (46, score 72) et Care soins vétérinaires (moins de 5, score 82). Le 10 décembre, volet Innovate : High Economic Impact, 395 invitations par points (score minimal 123) et 332 selon le critère de salaire (47 $/h et 92 000 $/an, CNP 0 à 3). Ce sont des tirages passés : ils ne disent rien des prochains.",
-    "impact_fr": "Ce que cela signifie pour vous : la Colombie-Britannique invite des profils précis selon le volet (petite enfance, construction, santé, salaires élevés). Une invitation exige d'être inscrit et admissible, et les scores ne se comparent pas à ceux d'Entrée express. Aucune invitation n'est garantie : vérifiez les critères de chaque volet sur le site officiel, ou faites évaluer votre profil avec nous.",
+    "summary_fr": "La Colombie-Britannique a tenu deux tirages « Skills Immigration » en décembre. Le 3 décembre : Care petite enfance (165 invitations, score minimal 90), Build métiers de la construction (147, score 90), Care santé (46, score 72) et Care soins vétérinaires (moins de 5, score 82). Le 10 décembre, volet Innovate : High Economic Impact, 395 invitations par points (score minimal 123) et 332 selon le critère de salaire (47 $/h et 92 000 $/an, CNP 0 à 3). Ce sont des tirages passés : ils ne disent rien des prochains.",
+    "impact_fr": "La Colombie-Britannique invite des profils précis selon le volet (petite enfance, construction, santé, salaires élevés). Une invitation exige d'être inscrit et admissible, et les scores ne se comparent pas à ceux d'Entrée express. Aucune invitation n'est garantie : vérifiez les critères de chaque volet sur le site officiel, ou faites évaluer votre profil avec nous.",
     "sources": [
       {
         "name": "WelcomeBC : BC PNP, invitations to apply",

@@ -121,8 +121,8 @@
   },
   "ontario-priorites-main-oeuvre-2972-invitations-1er-decembre-2026": {
     "tag": "Provinces",
-    "title": "Ontario: 2,972 invitations on December 1 in the Human Capital Priorities stream",
-    "summary": "The Ontario Immigrant Nominee Program (OINP) sent 2,972 invitations on December 1, 2026, in five Human Capital Priorities-type draws: 1,798 general (TEER 0 to 3, minimum score 97), 1,019 health (TEER 0 to 3, score 89), 96 for French speakers (TEER 0 to 3, score 92), 50 health (TEER 4 and 5, score 83) and 9 for French speakers (TEER 4 and 5, score 75). These draws targeted people already in Canada with a valid work or study permit.",
+    "title": "Ontario: 2,972 invitations on December 1 in the Workforce Priority stream",
+    "summary": "The Ontario Immigrant Nominee Program (OINP) sent 2,972 invitations on December 1, 2026, in five draws of the Ontario Workforce Priority stream: 1,798 general (TEER 0 to 3, minimum score 97), 1,019 health (TEER 0 to 3, score 89), 96 for French speakers (TEER 0 to 3, score 92), 50 health (TEER 4 and 5, score 83) and 9 for French speakers (TEER 4 and 5, score 75). These draws targeted people already in Canada with a valid work or study permit.",
     "impact": "These draws concern candidates who are already in Canada: they are not aimed at people living abroad. They are past draws and say nothing about the next ones; no invitation is guaranteed.",
     "vis": [
       {
@@ -344,8 +344,8 @@
   "travailleurs-etudes-six-mois-sans-permis-etudes": {
     "tag": "Work permit",
     "title": "Temporary workers: studies of 6 months or less without a study permit",
-    "summary": "Measure in force: according to IRCC, since September 4, 2026, holders of a valid work permit can take a program of up to 6 months without a study permit. The authorization lasts up to 6 months or until the work permit expires, whichever comes first. It does not apply if the permit expires during the studies.",
-    "impact": "This measure concerns people who already hold a valid work permit in Canada, not candidates applying from Morocco. Experience gained during full-time studies does not count toward the Canadian Experience Class or Express Entry experience points. Every situation is different: a personalized assessment is recommended."
+    "summary": "Since September 4, 2026, holders of a valid work permit can take a program of up to 6 months without a study permit. The authorization lasts up to 6 months or until the work permit expires, whichever comes first. It does not apply if the permit expires during the studies.",
+    "impact": "This measure concerns people who already hold a valid work permit in Canada, not candidates who are still abroad. Experience gained during full-time studies does not count toward the Canadian Experience Class or Express Entry experience points. Every situation is different: a personalized assessment is recommended."
   },
   "alberta-referendum-immigration-19-octobre-2026": {
     "tag": "Canadian politics",
@@ -368,7 +368,7 @@
   "parrainage-fin-politique-famille-non-declaree-2026": {
     "tag": "Sponsorship",
     "title": "Family sponsorship: end of the policy for undeclared family members",
-    "summary": "Measure in force: according to IRCC, its public policy for undeclared family members ended on September 10, 2026. For certain profiles (for example resettled refugees, protected persons or people already sponsored in the family class), it allowed sponsoring a spouse, partner or dependent child who had not been declared or examined when the sponsor immigrated. IRCC continues to apply it to applications received between May 31, 2019 and September 10, 2026; the official page does not specify how applications received after that date are handled.",
+    "summary": "The IRCC public policy for undeclared family members ended on September 10, 2026. For certain profiles (for example resettled refugees, protected persons or people already sponsored in the family class), it allowed sponsoring a spouse, partner or dependent child who had not been declared or examined when the sponsor immigrated. IRCC continues to apply it to applications received between May 31, 2019 and September 10, 2026; the official page does not specify how applications received after that date are handled.",
     "impact": "When you apply for permanent residence, declare all your family members (spouse, partner, dependent children), even if they will not come to Canada, so that you can sponsor them later. Declared relatives must pass the medical exam and security checks. Every situation is different: a personalized assessment is recommended before you file."
   },
   "entree-express-baremes-officiels-points-salaire-eleve-ircc": {
@@ -612,8 +612,8 @@
   "manitoba-employeur-accuse-paiements-travailleurs-etrangers-13-novembre-2026": {
     "tag": "News in brief",
     "title": "Manitoba: an employer accused of demanding up to $30,000 from foreign workers in exchange for a job",
-    "summary": "According to the RCMP, on November 13, 2026, a 48-year-old man, general manager of a company in the Dauphin region (Manitoba), was arrested on November 5 after an investigation opened in October 2025. He allegedly demanded cash payments of $10,000 to $30,000 from foreign workers in exchange for a job, asking them to hide these payments, including from immigration authorities. He faces three counts of misrepresentation in immigration applications and three counts of unauthorized employment of a foreign national. These charges have not been proven in court: the accused is presumed innocent. He was released on conditions and the investigation continues.",
-    "impact": "What this means for you: in Canada, an employer has no right to make you pay to get or keep a job. According to the Government of Canada, the worker only pays for their work permit, the medical exam and biometrics if required. If you are asked for money in exchange for a job offer, from Morocco or in Canada, it is a red flag: do not pay and check before committing. This text is general information, with no promise of a result."
+    "summary": "On November 13, 2026, the RCMP announced the arrest of a 48-year-old man, general manager of a company in the Dauphin region (Manitoba), on November 5, after an investigation opened in October 2025. He allegedly demanded cash payments of $10,000 to $30,000 from foreign workers in exchange for a job, asking them to hide these payments, including from immigration authorities. He faces three counts of misrepresentation in immigration applications and three counts of unauthorized employment of a foreign national. These charges have not been proven in court: the accused is presumed innocent. He was released on conditions and the investigation continues.",
+    "impact": "In Canada, an employer has no right to make you pay to get or keep a job. According to the Government of Canada, the worker only pays for their work permit, the medical exam and biometrics if required. If you are asked for money in exchange for a job offer, abroad or in Canada, it is a red flag: do not pay and check before committing."
   },
   "express-entree-recalcul-fin-deux-semaines-17-novembre-2026": {
     "tag": "Express Entry",
@@ -636,7 +636,7 @@
   "entree-express-chercheurs-professeurs-avis-18-novembre-2026": {
     "tag": "Express Entry",
     "title": "Express Entry: IRCC updates the rules for university professors and researchers",
-    "summary": "In a notice published on November 18, 2026, IRCC says it will recognize the Canadian work experience and job offers of university professors and lecturers (NOC 41200) paid by Canadian entities through scholarships, grants or stipends. This experience will be able to count toward the Canadian Experience Class and the Federal Skilled Worker Program and earn points in the Comprehensive Ranking System. Experience in NOC 41201 (teaching and research assistants) is no longer eligible for the researchers category. This is an official IRCC notice, not a promise; the notice does not specify a separate effective date.",
+    "summary": "In a notice published on November 18, 2026, IRCC says it will recognize the Canadian work experience and job offers of university professors and lecturers (NOC 41200) paid by Canadian entities through scholarships, grants or stipends. This experience will be able to count toward the Canadian Experience Class and the Federal Skilled Worker Program and earn points in the Comprehensive Ranking System. Experience in NOC 41201 (teaching and research assistants) is no longer eligible for the researchers category. IRCC does not specify a separate effective date.",
     "impact": "The measure concerns specific profiles, mainly researchers and professors who already have Canadian experience funded by a scholarship or grant. It guarantees no invitation. If this is your case, updating your Express Entry profile and having your eligibility checked is part of assessing the file.",
     "vis": [
       {
@@ -648,8 +648,8 @@
   "job-bank-salaires-mediane-mise-a-jour-18-novembre-2026": {
     "tag": "Work",
     "title": "Job Bank: annual wage update, January 1, 2027 deadline for employers",
-    "summary": "The annual Job Bank wage update for fall 2026 took place on November 18, 2026. These median wages serve as the reference for the prevailing wage in LMIA applications: the employer must offer the higher of the median and the wage paid to its employees in the same position, and review that wage every year. Quebec uses its own tables (MIFI). This is an update in force, not a promise.",
-    "impact": "What this means for you: if you are aiming for a work permit with a job offer that requires an LMIA, the proposed wage must respect the prevailing wage for the position and the region, and the employer may adjust it. This update creates no new route and guarantees no result; have your offer checked as part of the assessment of your file.",
+    "summary": "The annual Job Bank wage update for fall 2026 took place on November 18, 2026. These median wages serve as the reference for the prevailing wage in LMIA applications: the employer must offer the higher of the median and the wage paid to its employees in the same position, and review that wage every year. Quebec uses its own tables (MIFI).",
+    "impact": "If you are aiming for a work permit with a job offer that requires an LMIA, the proposed wage must respect the prevailing wage for the position and the region, and the employer may adjust it. This update creates no new route and guarantees no result; have your offer checked as part of the assessment of your file.",
     "vis": [
       {
         "alt": "Diagram: the prevailing wage of an LMIA-linked offer is the higher of the Job Bank median for the position and region and the wage already paid to employees in the same position.",
@@ -722,8 +722,8 @@
   "bc-pnp-tirages-decembre-2026": {
     "tag": "Provinces",
     "title": "British Columbia: December 3 and 10, 2026 draws of the provincial nominee program",
-    "summary": "According to the official WelcomeBC page (updated December 10), British Columbia held two \"Skills Immigration\" draws in December. On December 3: Care Childcare (165 invitations, minimum score 90), Build Construction Trades (147, score 90), Care Health (46, score 72) and Care Veterinary (fewer than 5, score 82). On December 10, Innovate: High Economic Impact, 395 invitations by points (minimum score 123) and 332 by wage (minimum $47/hour and $92,000/year, NOC 0 to 3). These are past draws: they say nothing about the next ones.",
-    "impact": "What this means for you: British Columbia invites specific profiles by stream (childcare, construction, health, high wages). An invitation requires being registered and eligible, and the scores cannot be compared with Express Entry scores. No invitation is guaranteed: check each stream's criteria on the official site, or have your profile assessed with us.",
+    "summary": "British Columbia held two \"Skills Immigration\" draws in December. On December 3: Care Childcare (165 invitations, minimum score 90), Build Construction Trades (147, score 90), Care Health (46, score 72) and Care Veterinary (fewer than 5, score 82). On December 10, Innovate: High Economic Impact, 395 invitations by points (minimum score 123) and 332 by wage (minimum $47/hour and $92,000/year, NOC 0 to 3). These are past draws: they say nothing about the next ones.",
+    "impact": "British Columbia invites specific profiles by stream (childcare, construction, health, high wages). An invitation requires being registered and eligible, and the scores cannot be compared with Express Entry scores. No invitation is guaranteed: check each stream's criteria on the official site, or have your profile assessed with us.",
     "vis": [
       {
         "alt": "Bar chart: British Columbia invitations in December 2026 by stream: Innovate points 395, Innovate wage 332, Childcare 165, Construction 147, Health 46, Veterinary fewer than 5.",

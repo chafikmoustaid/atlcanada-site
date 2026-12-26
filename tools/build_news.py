@@ -274,12 +274,24 @@ def article(it, p, lang, solo=False):
         imp = it['impact_' + lang]; imp = imp[:1].upper() + imp[1:]
         return (f'{body}{figs}<h2>{e(p["impact"].strip().rstrip(":").strip())}</h2>' + ''.join(f'<p>{e(x)}</p>' for x in [' '.join(phrases(imp)[k:k + 2]) for k in range(0, len(phrases(imp)), 2)])
                 + news_cta(it, lang) + go + (f'<p class="news-sources">{p["src"]}{"" if lang in ("en", "ar") else " "}: {srcs}</p>' if _s else ''))
-    return (f'<article class="news-item" id="{it["id"]}" data-theme="{" ".join(themes_of(it))}"><p class="news-meta"><span class="news-tag">{e(it["tag_"+lang])}</span>'
-            f'<time datetime="{it["date"]}">{fdate(it["date"], lang)}</time></p>'
-            f'<h2>{ttl}</h2><p>{e(it["summary_"+lang])}</p>{figs}'
-            f'<div class="news-impact"><strong>{p["impact"]}</strong>{e(it["impact_"+lang])}</div>'
-            f'{go}{news_cta(it, lang)}'
-            + (f'<p class="news-sources">{p["src"]}{'' if lang in ('en', 'ar') else ' '}: {srcs}</p>' if _s else '') + '</article>')
+    # Page Actualités : un résumé et un lien pour les nouvelles qui ont leur page ; les autres, courtes, se déplient sur place.
+    top = (f'<article class="news-item" id="{it["id"]}" data-theme="{" ".join(themes_of(it))}"><p class="news-meta"><span class="news-tag">{e(it["tag_"+lang])}</span>'
+           f'<time datetime="{it["date"]}">{fdate(it["date"], lang)}</time></p><h2>{ttl}</h2>')
+    pr = phrases(it['summary_' + lang]); k, short = 1, pr[0]
+    while k < len(pr) and len(short) + len(pr[k]) < 230: short += ' ' + pr[k]; k += 1
+    if it['id'] in PAGES:
+        v = it['visuels'][0] if it.get('visuels') else None
+        img = f'<a class="ni-img" href="{news_url(it["id"], lang)}" tabindex="-1" aria-hidden="true"><img src="{e(img_src(v["src"]))}" alt="" width="{v["width"]}" height="{v["height"]}" loading="lazy" decoding="async"></a>' if v else ''
+        return top.replace('class="news-item"', 'class="news-item ni-page"', 1) + f'<p>{e(short)}</p><p class="ni-more"><a href="{news_url(it["id"], lang)}">{LIST[lang][0]}</a></p>{img}</article>'
+    rest = ' '.join(pr[k:]); imp = it['impact_' + lang]; imp = re.sub(r'^(?:Ce que cela signifie pour vous[ \u00a0]?: |What this means for you: |(?:ما معنى ذلك بالنسبة لك|ما يعنيه ذلك لكم|ماذا يعني ذلك لك)[ \u00a0]?: )', '', imp); imp = imp[:1].upper() + imp[1:]
+    return (top + f'<p>{e(short)}</p><details class="ni-det"><summary>{LIST[lang][1]}</summary>' + (f'<p>{e(rest)}</p>' if rest else '') + figs
+            + f'<div class="news-impact"><strong>{p["impact"]}</strong>{e(imp)}</div>{go}'
+            + (f'<p class="news-sources">{p["src"]}{'' if lang in ('en', 'ar') else ' '}: {srcs}</p>' if _s else '') + '</details></article>')
+LIST = {'fr': ('Lire la suite →', 'Voir le détail'), 'en': ('Read more →', 'See details'), 'ar': ('اقرأ المزيد ←', 'عرض التفاصيل')}
+def list_cta(lang):
+    q, msg, wa, ev, url = NCTA[lang]
+    q = {'fr': 'Une de ces nouvelles vous concerne ?', 'en': 'Does one of these stories affect you?', 'ar': 'هل يعنيك أحد هذه الأخبار؟'}[lang]
+    return (f'<div class="news-cta list-cta"><strong>{q}</strong><span class="nc-btns"><a class="nc-wa" href="https://wa.me/15142956635?text={quote(msg)}" target="_blank" rel="noopener">{WAI}{wa}</a><a class="nc-ev" href="{url}">{ev}</a></span></div>')
 
 SHORT = json.load(open(R + 'data/actualites_titres.json', encoding='utf-8')) if os.path.exists(R + 'data/actualites_titres.json') else {}
 SOLO = {'fr': ('À lire aussi', 'Toutes les actualités'), 'en': ('Read next', 'All news'), 'ar': ('اقرأ أيضًا', 'كل الأخبار')}
@@ -336,10 +348,7 @@ for lang, p in T.items():
             {"@type": "ListItem", "position": 1, "name": p['home'], "item": SITE + {'ar': '/ar/', 'en': '/en/'}.get(lang, '/')},
             {"@type": "ListItem", "position": 2, "name": p['crumb'], "item": url}]},
         {"@type": "ItemList", "itemListElement": [
-            {"@type": "ListItem", "position": n + 1, "item": {"@type": "NewsArticle", "headline": it['title_'+lang], "datePublished": it['date'],
-              "inLanguage": p['lang'], "url": SITE + news_url(it["id"], lang), "description": it['summary_'+lang],
-              "author": {"@id": SITE + '/#organization'}, "publisher": {"@id": SITE + '/#organization'},
-              "citation": [s['url'] for s in it['sources'] if any(o in s['url'] for o in OFFICIAL)], "image": (SITE + it["visuels"][0]["src"]) if it.get("visuels") else OG}} for n, it in enumerate(L)]}]}
+            {"@type": "ListItem", "position": n + 1, "name": it['title_'+lang], "url": SITE + news_url(it["id"], lang)} for n, it in enumerate([x for x in L if x['id'] in PAGES])]}]}
     nav = ''.join(f'<a href="{h}">{t}</a>' for h, t in p['nav'])
     fonts = 'https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&family=Cairo:wght@400;600;700&display=swap'
     page = f'''<!doctype html>
@@ -396,6 +405,7 @@ for lang, p in T.items():
 {chr(10).join(article(i, p, lang) for i in L)}
 </div>
 <p class="news-more-wrap" hidden><button type="button" class="news-more-btn" id="news-more"></button></p>
+{list_cta(lang)}
 <p class="news-disclaimer">{p['note']}</p>
 </div></section>
 </main>

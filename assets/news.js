@@ -25,6 +25,7 @@
     var el = id && document.getElementById(id);
     if (!el || !el.classList.contains('news-item')) return;
     theme = 'all'; shown = items.length; render();
+    var det = el.querySelector('details'); if (det) det.open = true;
     setTimeout(function () { el.scrollIntoView(); }, 30);
   }
   bar.hidden = false;
