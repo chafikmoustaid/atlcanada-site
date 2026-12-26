@@ -1,4 +1,16 @@
 {
+  "quebec-peq-priorite-regions-eimt-montreal-laval-2027-25-decembre-2026": {
+    "tag": "Quebec",
+    "title": "Quebec: PEQ priority for the regions, LMIA freeze extended in Montreal and Laval",
+    "summary": "On December 23, the Quebec government published two orders that affect temporary workers. Under the Quebec Experience Program (PEQ), applications in the Temporary Foreign Workers stream from people who live outside the Montreal and Laval regions, and who have held a job in Quebec for at least two years, are now processed first. In Montreal, in Laval and in the Quebec Graduates stream, files already under review continue to be processed, and every application received will be reviewed. For employers, the suspension on accepting LMIA applications for jobs in Montreal and Laval paying less than $36 an hour is extended to December 31, 2027.",
+    "impact": "If you have already applied to the PEQ, nothing stops: keep your temporary status valid and renew your permit on time, because files from Montreal and Laval are not processed first. Employers in these two regions still cannot submit a low-wage LMIA until the end of 2027, except in agriculture, construction, food and beverage processing, primary and secondary education, and health and social services, including early childhood. Jobs paying $36 an hour or more are not affected. We can look at the best path for your file with you.",
+    "vis": [
+      {
+        "alt": "What changes in Quebec as of December 23, 2026. PEQ, Temporary Foreign Workers stream: processed first if you live outside Montreal and Laval and have worked in Quebec for at least 2 years; in Montreal, in Laval and in the Quebec Graduates stream, processing of files already under review continues. LMIAs for jobs in Montreal and Laval: applications suspended until December 31, 2027 under $36 an hour, jobs at $36 or more not affected. Exempt sectors: agriculture, construction, food and beverage processing, primary and secondary education, health and social services (including early childhood). Every PEQ application received will be reviewed.",
+        "caption": "PEQ priority for the regions and the low-wage LMIA freeze extended to December 31, 2027 in Montreal and Laval."
+      }
+    ]
+  },
   "quebec-travailleurs-pstq-mesure-prolongee-2027-24-decembre-2026": {
     "tag": "Quebec",
     "title": "Quebec: the measure for PSTQ workers is extended to the end of 2027",

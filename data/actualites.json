@@ -1,5 +1,33 @@
 [
   {
+    "id": "quebec-peq-priorite-regions-eimt-montreal-laval-2027-25-decembre-2026",
+    "date": "2026-12-25",
+    "tag_fr": "Québec",
+    "themes": [
+      "prov",
+      "rp",
+      "work"
+    ],
+    "title_fr": "Québec : priorité aux régions pour le PEQ, gel des EIMT prolongé à Montréal et Laval",
+    "summary_fr": "Le 23 décembre, le gouvernement du Québec a publié deux arrêtés qui touchent les travailleurs temporaires. Au Programme de l'expérience québécoise (PEQ), les demandes du volet Travailleurs étrangers temporaires des personnes qui habitent hors des régions de Montréal et de Laval, et qui occupent un emploi au Québec depuis au moins deux ans, passent maintenant en priorité. À Montréal, à Laval et dans le volet Diplômés du Québec, le traitement des dossiers déjà à l'étude se poursuit, et toutes les demandes reçues seront étudiées. Côté employeurs, la suspension de la réception des EIMT pour les postes de Montréal et de Laval payés moins de 36 $ de l'heure est prolongée jusqu'au 31 décembre 2027.",
+    "impact_fr": "Si votre demande au PEQ est déjà déposée, rien ne s'arrête : gardez votre statut temporaire valide et renouvelez votre permis à temps, car les dossiers de Montréal et de Laval ne passent pas en priorité. Pour les employeurs de ces deux régions, la réception des EIMT à bas salaire reste suspendue jusqu'à la fin de 2027, sauf en agriculture, en construction, en transformation des aliments et des boissons, en éducation primaire et secondaire, et en santé et services sociaux, y compris la petite enfance. Un poste payé 36 $ de l'heure ou plus n'est pas visé. Nous pouvons regarder avec vous la meilleure voie pour votre dossier.",
+    "sources": [
+      {
+        "name": "Gouvernement du Québec (quebec.ca) : avis du 23 décembre 2026 sur le PEQ et le PTET",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/peq-ptet-precisions-traitement-demandes-mesures-en-vigueur-73645"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/quebec-peq-priorite-regions-eimt-montreal-laval-2027-25-decembre-2026.png",
+        "width": 1600,
+        "height": 1224,
+        "alt_fr": "Ce qui change au Québec depuis le 23 décembre 2026. PEQ, volet Travailleurs étrangers temporaires : traitement en priorité si vous habitez hors de Montréal et de Laval et travaillez au Québec depuis au moins 2 ans ; à Montréal, à Laval et au volet Diplômés du Québec, le traitement des dossiers déjà à l'étude se poursuit. EIMT pour les postes à Montréal et à Laval : réception suspendue jusqu'au 31 décembre 2027 sous 36 $ de l'heure, postes à 36 $ ou plus non visés. Secteurs exemptés : agriculture, construction, transformation des aliments et des boissons, éducation primaire et secondaire, santé et services sociaux (y compris la petite enfance). Toutes les demandes PEQ reçues seront étudiées.",
+        "caption_fr": "Priorité aux régions pour le PEQ et gel des EIMT à bas salaire prolongé jusqu'au 31 décembre 2027 à Montréal et à Laval."
+      }
+    ]
+  },
+  {
     "id": "quebec-travailleurs-pstq-mesure-prolongee-2027-24-decembre-2026",
     "date": "2026-12-24",
     "tag_fr": "Québec",
