@@ -478,3 +478,12 @@ section.pg-hero .wrap{position:relative}
 main .btn-solid,section .btn-solid{background:#E1232B;border-color:#E1232B}
 main .btn-solid:hover,section .btn-solid:hover,section .btn-solid:focus-visible{background:#B5161E;border-color:#B5161E}
 @media (max-width:860px){section.pg-hero,[dir=rtl] section.pg-hero{background:radial-gradient(420px 260px at 90% 20%,rgba(225,35,43,.20),transparent 68%),linear-gradient(180deg,#0B1529,#1A2B4E)}}
+/* Bloc « Utile pour votre dossier » (tools/useful_links.py) */
+.utile-g{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.utile-c{display:flex;flex-direction:column;gap:8px;padding:24px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);text-decoration:none;transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}
+.utile-c:hover,.utile-c:focus-visible{transform:translateY(-3px);border-color:#E1232B;box-shadow:0 12px 26px rgba(22,35,61,.12)}
+.utile-c strong{font-family:'Lora',serif;font-weight:600;font-size:1.15rem;line-height:1.35}
+.utile-c span{color:var(--ink-soft);line-height:1.6;text-wrap:pretty}
+.utile-c em{margin-top:auto;padding-top:6px;font-style:normal;font-weight:700;font-size:.92rem;color:#C81D25}
+[dir=rtl] .utile-c strong{font-family:'Cairo',sans-serif}
+@media (max-width:860px){.utile-g{grid-template-columns:1fr}}

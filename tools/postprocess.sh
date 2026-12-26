@@ -32,6 +32,7 @@ python3 tools/home_blocks.py
 python3 tools/price_cta.py
 python3 tools/seo_sections.py
 python3 tools/country_links.py
+python3 tools/useful_links.py
 python3 tools/header_nav.py
 python3 tools/price_faq.py
 python3 tools/ar_typo.py

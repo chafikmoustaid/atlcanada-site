@@ -7,6 +7,7 @@ HERE=os.path.dirname(os.path.abspath(__file__))
 root=sys.argv[1] if len(sys.argv)>1 else os.path.dirname(HERE)
 M=json.load(open(sys.argv[2] if len(sys.argv)>2 else os.path.join(HERE,'seo_meta.json'),encoding='utf-8'))
 SITE='https://www.atlcanada.com'
+HOMES={'/','/en/','/ar/'}
 FR_GEN_CRUMB={'/candidats-provinces-canada/','/citoyennete-canadienne/','/entree-express-canada/','/gens-affaires-immigration-canada/','/immigration-quebec-canada/','/residence-permanente-canada/'}
 KEEP_MA={'/maroc/','/documents-maroc-immigration-canada/','/ar/','/ar/moroccan-documents/'}
 def url_of(f): return '/'+os.path.relpath(f,root).replace('index.html','')
@@ -29,12 +30,12 @@ for u,f in pages.items():
     for code,href in LINK.findall(s):
         v=href.replace(SITE,'')
         if code=='x-default': xdef[u]=v; continue
+        if '/maroc/' in (u,v) and (u in HOMES or v in HOMES): continue  # /maroc/ a ses propres traductions depuis le 25 déc. 2026
         union(u,v)
     find(u)
 clusters={}
 for u in pages: clusters.setdefault(find(u),set()).add(u)
 def code(u):
-    if u=='/maroc/': return 'fr-MA'
     if u.startswith('/en/'): return 'en'
     if u.startswith('/ar/'): return 'ar'
     return 'fr'
@@ -70,7 +71,7 @@ for u,f in sorted(pages.items()):
         s=s.replace('<p class="crumb"><a href="/">الرئيسية</a>','<p class="crumb"><a href="/ar/">الرئيسية</a>')
     def fixbc(mm):
         items=json.loads('['+mm.group(1)+']')
-        items=[i for i in items if not (i.get('item') in (SITE+'/maroc/',) and u in FR_GEN_CRUMB) and not (u.startswith('/ar/') and u!='/ar/' and i.get('name')=='الهجرة من المغرب')]
+        items=[i for i in items if not (i.get('item') in (SITE+'/maroc/',) and u in FR_GEN_CRUMB) and not (u.startswith('/ar/') and u!='/ar/' and i.get('name')=='الهجرة من المغرب' and 'immigrate-from-morocco' not in i.get('item',''))]
         for k,i in enumerate(items,1):
             i['position']=k
             if u.startswith('/ar/') and u!='/ar/' and i.get('name')=='الرئيسية': i['item']=SITE+'/ar/'

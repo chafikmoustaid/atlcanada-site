@@ -6,10 +6,11 @@ import re, os, json, html
 R = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')) + '/'
 SITE = 'https://www.atlcanada.com'; ISO = '2026-12-24'; e = lambda t: html.escape(t, quote=True)
 SRC = {'fr': 'permis-de-travail-canada/', 'en': 'en/work-permit/', 'ar': 'ar/work-permit/'}
-SLUG = {  # un pays retiré d'ici n'a plus de page (dz mis en pause à la demande de Chafik le 24 déc. 2026)
+SLUG = {
+ 'ma': ('maroc/', 'immigrate-from-morocco/'),  # la page française /maroc/ est écrite à la main : seules les versions EN et AR sont générées  # un pays retiré d'ici n'a plus de page (dz mis en pause à la demande de Chafik le 24 déc. 2026)
  'tn': ('immigrer-canada-tunisie/', 'immigrate-from-tunisia/'), 'sn': ('immigrer-canada-senegal/', 'immigrate-from-senegal/')}
 path = lambda c, l: SLUG[c][0] if l == 'fr' else l + '/' + SLUG[c][1]
-NAME = {'fr': {'dz': 'Algérie', 'tn': 'Tunisie', 'sn': 'Sénégal', 'ma': 'Maroc'}, 'en': {'dz': 'Algeria', 'tn': 'Tunisia', 'sn': 'Senegal'}, 'ar': {'dz': 'الجزائر', 'tn': 'تونس', 'sn': 'السنغال'}}
+NAME = {'fr': {'dz': 'Algérie', 'tn': 'Tunisie', 'sn': 'Sénégal', 'ma': 'Maroc'}, 'en': {'ma': 'Morocco', 'dz': 'Algeria', 'tn': 'Tunisia', 'sn': 'Senegal'}, 'ar': {'ma': 'المغرب', 'dz': 'الجزائر', 'tn': 'تونس', 'sn': 'السنغال'}}
 fees = open(R + 'honoraires/index.html', encoding='utf-8').read().replace('\u00a0', ' ')
 def fee(k):
     m = re.search(r'<td>' + re.escape(k) + r'</td><td[^>]*>\s*([\d ]+?) \$', fees)
@@ -75,7 +76,45 @@ D = {
    piege=('تأجيل طلب صحيفة السوابق', 'في السنغال، يُقدَّم الطلب حضوريًا في محكمة منطقتك. إذا كنت خارج البلد، فرتّب الأمر مبكرًا مع أحد أقاربك أو مع القنصلية.'),
    q=('هل يستفيد السنغاليون من المشروع التجريبي للطلبة الناطقين بالفرنسية؟', 'نعم. السنغال في قائمة البلدان المؤهلة. وعدد الطلبات المقبولة محدود كل سنة، ويجب أن تكون المؤسسة مشارِكة في المشروع.')) }}
 
+# Maroc : AVE possible, fiche anthropométrique, bureau à Casablanca (canada.ca, vérifié le 25 déc. 2026)
+D['fr']['ma'] = dict(de='du Maroc', dep='depuis le Maroc', hab='marocains', ville='Casablanca', h=0, he=0, police='', etu='', piege=('', ''), q=('', ''))
+D['en']['ma'] = dict(hab='Moroccan', ville='Casablanca', h=0, he=0,
+   police='For permanent residence, the document you need is the <strong>fiche anthropométrique</strong>, issued by the police. Bulletin No. 3 from the court is not accepted. <a href="/en/moroccan-documents/" style="text-decoration:underline">See our guide to Moroccan documents</a>.',
+   etu='Morocco is one of the 33 countries in the pilot for French-speaking students. It covers post-secondary studies of at least two years, given mainly in French, at a participating institution outside Quebec. You need level 5 in French (NCLC) and must live outside Canada when you apply.',
+   piege=('Sending Bulletin No. 3 instead of the fiche anthropométrique', 'This is a common mix-up in Moroccan files. The bulletin from the court covers only your city of residence, so it is refused.'),
+   q=('Can Moroccans use the pilot for French-speaking students?', 'Yes. Morocco is on the list of eligible countries. The number of applications accepted each year is limited, and the institution must take part in the pilot.'))
+D['ar']['ma'] = dict(hab='المغاربة', ville='الدار البيضاء', h=0, he=0,
+   police='الوثيقة المطلوبة للإقامة الدائمة هي <strong>البطاقة الأنتروبومترية</strong> (fiche anthropométrique) التي تسلمها الشرطة. أما السجل العدلي رقم 3 الصادر عن المحكمة فلا يُقبل. <a href="/ar/moroccan-documents/" style="text-decoration:underline">اطّلع على دليل الوثائق المغربية</a>.',
+   etu='المغرب من البلدان الـ33 في المشروع التجريبي للطلبة الناطقين بالفرنسية. ويخص الدراسات ما بعد الثانوية لمدة سنتين على الأقل، المقدَّمة أساسًا بالفرنسية، في مؤسسة مشارِكة خارج كيبيك. ويُشترط المستوى 5 في الفرنسية (NCLC) والإقامة خارج كندا عند تقديم الطلب.',
+   piege=('إرسال السجل العدلي رقم 3 بدل البطاقة الأنتروبومترية', 'خلط شائع في الملفات المغربية. فالسجل الصادر عن المحكمة لا يغطي إلا مدينة إقامتك، ولذلك يُرفض.'),
+   q=('هل يستفيد المغاربة من المشروع التجريبي للطلبة الناطقين بالفرنسية؟', 'نعم. المغرب في قائمة البلدان المؤهلة. وعدد الطلبات المقبولة محدود كل سنة، ويجب أن تكون المؤسسة مشارِكة في المشروع.'))
+MA = {
+ 'en': dict(desc='Study, work, permanent residence or a visit to Canada from Morocco: visa or eTA, fiche anthropométrique, biometrics, and our starting fees.',
+   eb='Morocco · Casablanca and Montréal', lede='Do you live in Morocco and have Canada in mind? ATL Canada prepares your project with you, remotely or at our Casablanca office by appointment, from the first call until the application is submitted.',
+   visa=('Visa or eTA, depending on your history', 'You generally need a visa to visit Canada. If you have held a Canadian visa in the last 10 years, or hold a valid U.S. non-immigrant visa, an electronic travel authorization (eTA) may be enough for a visit when you arrive by air.'),
+   bio=('Biometrics by appointment', 'VFS Global records your fingerprints and photo in Morocco. You book the appointment online.'),
+   how='How it works', step='You write to us on WhatsApp or book a consultation, by phone, by video or at our Casablanca office. We choose a time that suits you.',
+   faqv=('Do Moroccan citizens need a visa for Canada?', 'Generally, yes: a visitor visa, or a study or work permit, with biometrics in most cases. There is one exception for a visit by air: an eTA may be enough if you have held a Canadian visa in the last 10 years or hold a valid U.S. non-immigrant visa.'),
+   faqb=('Where do I give my fingerprints in Morocco?', 'At a VFS Global centre, by appointment booked online.'),
+   faqo=('Do I have to come to your office?', 'No. Everything can be done remotely, by phone, WhatsApp or video call, in French, English or Arabic. If you prefer to meet us, our Casablanca office receives you by appointment.')),
+ 'ar': dict(desc='الدراسة أو العمل أو الإقامة الدائمة أو الزيارة في كندا من المغرب: التأشيرة أو الإذن الإلكتروني، والبطاقة الأنتروبومترية، والبصمات، وأسعارنا الابتدائية.',
+   eb='المغرب · الدار البيضاء ومونتريال', lede='هل تعيش في المغرب وتفكر في كندا؟ يُعدّ ATL Canada مشروعك معك، عن بُعد أو في مكتبنا بالدار البيضاء بموعد مسبق، من أول مكالمة حتى تقديم الملف.',
+   visa=('التأشيرة أو الإذن الإلكتروني حسب وضعك', 'تحتاج عمومًا إلى تأشيرة لزيارة كندا. وإذا سبق أن حصلت على تأشيرة كندية خلال السنوات العشر الأخيرة، أو كانت لديك تأشيرة أمريكية سارية لغير المهاجرين، فقد يكفيك الإذن الإلكتروني للسفر (eTA) للزيارة عند الوصول جوًا.'),
+   bio=('البصمات بموعد مسبق', 'يسجّل مركز VFS Global بصماتك وصورتك في المغرب. ويُحجز الموعد عبر الإنترنت.'),
+   how='كيف نعمل معك', step='تراسلنا عبر واتساب أو تحجز موعدًا، بالهاتف أو بمكالمة فيديو أو في مكتبنا بالدار البيضاء. نختار وقتًا يناسبك.',
+   faqv=('هل يحتاج المغاربة إلى تأشيرة لكندا؟', 'عمومًا نعم: تأشيرة زيارة، أو تصريح دراسة أو عمل، مع البيانات البيومترية في معظم الحالات. وهناك استثناء للزيارة جوًا: قد يكفي الإذن الإلكتروني إذا سبق أن حصلت على تأشيرة كندية خلال السنوات العشر الأخيرة أو كانت لديك تأشيرة أمريكية سارية لغير المهاجرين.'),
+   faqb=('أين أقدّم بصماتي في المغرب؟', 'في مركز VFS Global، بموعد مسبق يُحجز عبر الإنترنت.'),
+   faqo=('هل يجب أن أحضر إلى مكتبكم؟', 'لا. يمكن إنجاز كل شيء عن بُعد، بالهاتف أو واتساب أو مكالمة فيديو، بالعربية أو الفرنسية أو الإنجليزية. وإذا فضّلت اللقاء، فمكتبنا بالدار البيضاء يستقبلك بموعد مسبق.'))}
 def content(c, l):
+    x = base(c, l)
+    if c != 'ma' or l == 'fr': return x
+    m, d = MA[l], D[l]['ma']; b = x['body']; x.update(desc=m['desc'], eb=m['eb'], lede=m['lede'], upd=x['upd'].replace('24', '25'))
+    b[1] = (b[1][0], info([m['visa'], m['bio'], ({'en': 'The police certificate', 'ar': 'شهادة الشرطة'}[l], d['police']), ({'en': 'Studying in French', 'ar': 'الدراسة بالفرنسية'}[l], d['etu'])]))
+    b[2] = (m['how'], re.sub(r'<li><span>.*?</span></li>', lambda k: f"<li><span>{m['step']}</span></li>", b[2][1], count=1))
+    x['faq'] = [m['faqv'], d['q'], m['faqb'], m['faqo'], x['faq'][4]]
+    return x
+
+def base(c, l):
     d, N = D[l][c], NAME[l][c]
     if l == 'fr': return dict(
       title=f"Immigrer au Canada {d['dep']} : études, travail, RP | ATL Canada", desc=f"Études, travail, résidence permanente ou visite au Canada {d['dep']} : les voies ouvertes, le casier judiciaire, la biométrie à {d['ville']} et nos prix de départ.",
@@ -164,6 +203,7 @@ def cta(l, c, s):
 HOME = {'fr': ('/', 'Accueil'), 'en': ('/en/', 'Home'), 'ar': ('/ar/', 'الرئيسية')}
 for c in SLUG:
     for l in SRC:
+        if c == 'ma' and l == 'fr': continue
         x = content(c, l); s = open(R + SRC[l] + 'index.html', encoding='utf-8').read(); dst = '/' + path(c, l); url = SITE + dst
         ot = re.search(r'<title>(.*?)</title>', s).group(1); od = re.search(r'<meta name="description" content="(.*?)"', s).group(1)
         i, j = s.index('<main>'), s.index('</main>'); head, main, foot = s[:i], s[i:j], s[j:]
@@ -179,20 +219,24 @@ for c in SLUG:
             {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': n + 1, 'name': a, 'item': SITE + b} for n, (a, b) in enumerate([(HOME[l][1], HOME[l][0]), (x['crumb'], dst)])]},
             {'@type': 'FAQPage', '@id': url + '#faq', 'inLanguage': l, 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in x['faq']]}]
         head = re.sub(r'(ld\+json">).*?(</script>)', lambda m: m.group(1) + json.dumps(g, ensure_ascii=False) + m.group(2), head, count=1, flags=re.S)
-        others = [(content(k, l)['crumb'], '/' + path(k, l)) for k in SLUG if k != c] + ([('Immigrer depuis le Maroc', '/maroc/')] if l == 'fr' else [])
+        others = [(content(k, l)['crumb'], '/' + path(k, l)) for k in SLUG if k != c]
         m2 = (f'<main>\n<section class="pg-hero"><div class="wrap">\n  <p class="crumb"><a href="{HOME[l][0]}">{HOME[l][1]}</a> › {x["crumb"]}</p>\n  <p class="eyebrow">{x["eb"]}</p>\n  <h1>{x["h1"]}</h1>\n  <p class="lede">{x["lede"]}</p>\n  {cta(l, c, s)}\n</div></section>\n'
               + ''.join(sec(k % 2 == 0, t, b) for k, (t, b) in enumerate(x['body'])) + trust.replace('class="sp"', 'class="sp alt"')
               + f'<section class="sp" id="faq"><div class="wrap"><h2>{ {"fr": "Questions fréquentes", "en": "Frequently asked questions", "ar": "أسئلة شائعة"}[l]}</h2><div class="faq-list">' + ''.join(f'<details class="faq-item"{" open" if k == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for k, (q, a) in enumerate(x['faq']))
               + f'</div></div></section>\n<section class="sp alt"><div class="wrap">\n<p class="note" style="margin-top:0">{x["upd"]}</p>\n<div class="related" style="display:flex;flex-wrap:wrap;gap:12px">' + ''.join(f'<a class="btn btn-outline" style="color:var(--ink);border-color:var(--ink)" href="{u}">{t}</a>' for t, u in others) + '</div></div></section>\n' + office + '\n')
         os.makedirs(R + path(c, l), exist_ok=True); open(R + path(c, l) + 'index.html', 'w', encoding='utf-8').write(head + m2 + foot)
-print('build_countries :', 3 * len(SLUG), 'pages')
+p = R + 'maroc/index.html'; s = o = open(p, encoding='utf-8').read()  # la page française déclare ses deux traductions
+s = re.sub(r'(?:<link rel="alternate" hreflang="[^"]+" href="[^"]+">\n)+', ''.join(f'<link rel="alternate" hreflang="{k}" href="{SITE}/{path("ma", v)}">\n' for k, v in (('fr', 'fr'), ('en', 'en'), ('ar', 'ar'), ('x-default', 'fr'))), s, count=1)
+if 'class="hero-cta"' not in s: s = re.sub(r'(<p class="lede">.*?</p>\n)', lambda m: m.group(1) + '  ' + cta('fr', 'ma', s) + '\n', s, count=1, flags=re.S)
+if s != o: open(p, 'w', encoding='utf-8').write(s)
+print('build_countries :', 3 * len(SLUG) - 1, 'pages')
 
 # Liens vers ces pages : page Maroc et réponse « clients de tous les pays » de l'accueil (pieds de page : country_links.py)
 L = lambda l: [(NAME[l][c], '/' + path(c, l)) for c in SLUG]
 TXT = {'fr': "Voir nos pages par pays : ", 'en': 'See our country pages: ', 'ar': 'اطّلع على صفحاتنا حسب البلد: '}
 for f, l in (('index.html', 'fr'), ('en/index.html', 'en'), ('ar/index.html', 'ar')):
     s = o = open(R + f, encoding='utf-8').read(); s = re.sub(r'<!-- PAYS -->.*?<!-- /PAYS -->', '', s, flags=re.S)
-    lk = ([('Maroc', '/maroc/')] if l == 'fr' else []) + L(l)
+    lk = L(l)
     add = '<!-- PAYS --><p>' + TXT[l] + ('، ' if l == 'ar' else ', ').join(f'<a href="{u}" style="text-decoration:underline">{t}</a>' for t, u in lk) + '.</p><!-- /PAYS -->'
     k = s.rindex('</details>', 0, s.index('</section>', s.index('id="faq"'))); s = s[:k] + add + s[k:]
     if s != o: open(R + f, 'w', encoding='utf-8').write(s)

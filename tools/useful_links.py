@@ -1,0 +1,59 @@
+#!/usr/bin/env python3
+"""Bloc « Utile pour votre dossier » sur les pages de service (coûts, refus, documents, délais, changements), trois langues,
+et particularités marocaines sur /maroc/. Idempotent. Lancé par postprocess.sh après country_links.py."""
+import re, os
+R = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')) + '/'
+T = {'fr': ('Utile pour votre dossier', 'Lire la page →'), 'en': ('Useful for your application', 'Read the page →'), 'ar': ('صفحات تفيدك في ملفك', 'اقرأ الصفحة ←')}
+P = {  # clé : {langue: (adresse, titre, texte)}
+ 'etu': {'fr': ('/cout-permis-etudes-canada/', "Le coût d'un permis d'études", 'Frais du gouvernement, biométrie et autres dépenses à prévoir.'),
+         'en': ('/en/study-permit-cost/', 'The cost of a study permit', 'Government fees, biometrics and other expenses to plan for.'),
+         'ar': ('/ar/study-permit-cost/', 'تكلفة تصريح الدراسة', 'الرسوم الحكومية والبصمات والمصاريف الأخرى التي يجب توقعها.')},
+ 'vis': {'fr': ('/cout-visa-visiteur-canada/', "Le coût d'un visa de visiteur", 'Visa de visiteur ou super visa : ce que vous payez, et à qui.'),
+         'en': ('/en/visitor-visa-cost/', 'The cost of a visitor visa', 'Visitor visa or super visa: what you pay, and to whom.'),
+         'ar': ('/ar/visitor-visa-cost/', 'تكلفة تأشيرة الزيارة', 'تأشيرة الزيارة أو التأشيرة الممتازة: ما الذي تدفعه، ولمن.')},
+ 'ref': {'fr': ('/demande-refusee-immigration-canada/', 'Demande refusée : que faire ?', 'Les premières étapes à suivre et ce que nous pouvons faire.'),
+         'en': ('/en/refused-application/', 'Refused application: what to do', 'The first steps to take and what we can do.'),
+         'ar': ('/ar/refused-application/', 'رُفض طلبك: ماذا تفعل؟', 'الخطوات الأولى وما يمكننا القيام به.')},
+ 'doc': {'fr': ('/documents-a-preparer-immigration-canada/', 'Les documents à préparer', 'Ce que vous pouvez déjà réunir avant la consultation.'),
+         'en': ('/en/documents-checklist/', 'Documents to prepare', 'What you can already gather before the consultation.'),
+         'ar': ('/ar/documents-checklist/', 'الوثائق التي تجهّزها', 'ما يمكنك جمعه من الآن قبل الاستشارة.')},
+ 'att': {'fr': ('/dossiers-en-attente-ircc/', 'Dossiers en attente chez IRCC', "Le graphique des demandes en cours, programme par programme."),
+         'en': ('/en/pending-applications/', 'Applications pending at IRCC', 'The chart of applications in progress, program by program.')},
+ 'chg': {'fr': ('/ce-qui-change-immigration-canada/', 'Ce qui change en immigration', 'Les nouveautés et les frais à connaître avant de déposer.'),
+         'en': ('/en/whats-changing/', "What's changing in immigration", 'New rules and fees to know before you apply.'),
+         'ar': ('/ar/whats-changing/', 'مستجدات الهجرة إلى كندا', 'التغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.')}}
+G = [  # (pages FR, EN, AR), blocs
+ (('permis-etudes-canada-maroc', 'en/study-permit', 'ar/study-permit-morocco'), 'etu doc ref'),
+ (('visa-visiteur-super-visa-canada', 'en/visitor-visa', 'ar/visitor-visa-super-visa'), 'vis doc ref'),
+ (('permis-de-travail-canada', 'en/work-permit', 'ar/work-permit'), 'doc ref chg'),
+ (('renouvellement-permis-travail-canada', 'en/work-permit-renewal', 'ar/work-permit-renewal'), 'doc ref chg'),
+ (('residence-permanente-canada', 'en/permanent-residence', 'ar/permanent-residence'), 'doc att chg'),
+ (('entree-express-canada', 'en/express-entry', 'ar/express-entry'), 'doc att chg'),
+ (('entree-express-francophone-maroc', 'en/express-entry-french', 'ar/express-entry-french'), 'doc att chg'),
+ (('candidats-provinces-canada', 'en/provincial-nominee', 'ar/provincial-nominee'), 'doc att chg'),
+ (('immigration-quebec-canada', 'en/immigrate-to-quebec', 'ar/immigrate-to-quebec'), 'doc att chg'),
+ (('parrainage-familial-canada', 'en/family-sponsorship', 'ar/family-sponsorship'), 'doc att ref'),
+ (('citoyennete-canadienne', 'en/citizenship', 'ar/canadian-citizenship'), 'doc att chg'),
+ (('gens-affaires-immigration-canada', 'en/business-immigration', 'ar/business-immigration'), 'doc ref chg'),
+ (('frais-officiels-immigration-canada', 'en/official-fees', 'ar/official-fees'), 'etu vis chg'),
+ (('maroc', 'en/immigrate-from-morocco', 'ar/immigrate-from-morocco'), 'etu vis ref'),
+ (('immigrer-canada-tunisie', 'en/immigrate-from-tunisia', 'ar/immigrate-from-tunisia'), 'etu vis ref'),
+ (('immigrer-canada-senegal', 'en/immigrate-from-senegal', 'ar/immigrate-from-senegal'), 'etu vis ref')]
+U = 'style="text-decoration:underline"'
+MA = '''<!-- MA --><section class="sp alt"><div class="wrap"><h2>Ce qui est propre aux candidats marocains</h2>
+<div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))"><div class="card"><h3>Visa ou AVE, selon votre parcours</h3><p>Il faut en général un visa pour visiter le Canada. Si vous avez eu un visa canadien dans les 10 dernières années, ou si vous avez un visa américain de non-immigrant valide, une AVE peut suffire pour une visite en avion.</p></div><div class="card"><h3>La biométrie sur rendez-vous</h3><p>Le centre VFS Global prend vos empreintes et votre photo au Maroc. Le rendez-vous se réserve en ligne.</p></div><div class="card"><h3>La fiche anthropométrique</h3><p>C'est le certificat de police demandé pour la résidence permanente. Le bulletin n° 3 du tribunal est refusé. <a href="/documents-maroc-immigration-canada/" ''' + U + '''>Voir le guide des documents marocains</a>.</p></div><div class="card"><h3>Les études en français</h3><p>Le Maroc fait partie des 33 pays du projet pilote pour étudiants francophones : études d'au moins deux ans, hors Québec, dans un établissement participant, avec un niveau 5 en français (NCLC).</p></div></div>
+</div></section><!-- /MA -->
+'''
+n = 0
+for pages, keys in G:
+    for l, d in zip(('fr', 'en', 'ar'), pages):
+        f = f'{R}{d}/index.html'; s = o = open(f, encoding='utf-8').read()
+        s = re.sub(r'<!-- UTILE -->.*?<!-- /UTILE -->\n?', '', s, flags=re.S); s = re.sub(r'<!-- MA -->.*?<!-- /MA -->\n?', '', s, flags=re.S)
+        ks = [k for k in keys.split() if l in P[k]]
+        if len(ks) < 3: ks.append('ref')   # pas de page « dossiers en attente » en arabe
+        b = f'<!-- UTILE --><section class="sp utile"><div class="wrap"><h2>{T[l][0]}</h2><div class="utile-g">' + ''.join(f'<a class="utile-c" href="{P[k][l][0]}"><strong>{P[k][l][1]}</strong><span>{P[k][l][2]}</span><em>{T[l][1]}</em></a>' for k in ks) + '</div></div></section><!-- /UTILE -->\n'
+        j = s.index('</section>', s.index('id="faq"')) + len('</section>'); j += s[j:j + 1] == '\n'
+        s = s[:j] + b + s[j:]
+        if d == 'maroc': j = re.search(r'<section class="sp(?: alt)?"><div class="wrap"><h2>Comment[ \u00a0]ça', s).start(); s = s[:j] + MA.replace('sp alt', 'sp') + re.sub(r'<section class="sp(?: alt)?">', '<section class="sp alt">', s[j:], count=1)
+        if s != o: open(f, 'w', encoding='utf-8').write(s); n += 1
+print('useful_links :', n, 'fichiers')

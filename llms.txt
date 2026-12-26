@@ -16,7 +16,6 @@ Texte intégral du site (français, anglais, arabe) : https://www.atlcanada.com/
 
 ## Pages
 - [Accueil](https://www.atlcanada.com/): présentation des services et FAQ
-- [Immigrer au Canada depuis le Maroc (français)](https://www.atlcanada.com/maroc/): démarches, FAQ pour candidats marocains
 - [الهجرة إلى كندا من المغرب (العربية)](https://www.atlcanada.com/ar/): نفس المحتوى بالعربية
 - [Actualités de l'immigration (français)](https://www.atlcanada.com/actualites/): nouvelles de l'immigration expliquées simplement, la plus récente en premier
 - [Permis d'études au Canada](https://www.atlcanada.com/permis-etudes-canada-maroc/): demande de l'étranger ou depuis le Canada, lettre d'attestation, preuves de fonds, prolongation
@@ -29,6 +28,7 @@ Texte intégral du site (français, anglais, arabe) : https://www.atlcanada.com/
 - [Parrainage familial au Canada](https://www.atlcanada.com/parrainage-familial-canada/): qui peut être parrainé, relation authentique, déclaration de la famille
 - [Permis de travail pour le Canada](https://www.atlcanada.com/permis-de-travail-canada/): permis lié à un employeur, EIMT, permis ouvert
 - [Renouvellement du permis de travail](https://www.atlcanada.com/renouvellement-permis-travail-canada/): quand déposer, coût (155 $), statut maintenu, permis expiré · [English](https://www.atlcanada.com/en/work-permit-renewal/) · [العربية](https://www.atlcanada.com/ar/work-permit-renewal/)
+- [Immigrer au Canada depuis le Maroc](https://www.atlcanada.com/maroc/): visa ou AVE, fiche anthropométrique, biométrie, bureau à Casablanca · [English](https://www.atlcanada.com/en/immigrate-from-morocco/) · [العربية](https://www.atlcanada.com/ar/immigrate-from-morocco/)
 - [Immigrer depuis la Tunisie](https://www.atlcanada.com/immigrer-canada-tunisie/): voies ouvertes, casier judiciaire, biométrie, études en français · [English](https://www.atlcanada.com/en/immigrate-from-tunisia/) · [العربية](https://www.atlcanada.com/ar/immigrate-from-tunisia/)
 - [Immigrer depuis le Sénégal](https://www.atlcanada.com/immigrer-canada-senegal/): voies ouvertes, casier judiciaire, biométrie, études en français · [English](https://www.atlcanada.com/en/immigrate-from-senegal/) · [العربية](https://www.atlcanada.com/ar/immigrate-from-senegal/)
 - [Immigrer au Québec](https://www.atlcanada.com/immigration-quebec-canada/): sélection par le Québec, CSQ, PSTQ, état du PEQ
