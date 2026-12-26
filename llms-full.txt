@@ -689,32 +689,88 @@ Les informations de cette page sont générales et ne remplacent pas une évalua
 
 ---
 
-# Demande d'immigration refusée : que faire ? | ATL Canada
+# Demande d'immigration refusée : délais et recours | ATL Canada
 URL : https://www.atlcanada.com/demande-refusee-immigration-canada/
 
 [Accueil](https://www.atlcanada.com/) › Demande refusée
 
-Refus · lettre d'équité procédurale
+Refus · délais · recours
 
 ## Votre demande a été refusée : que faire ?
 
-Un refus n'est pas toujours la fin du chemin, mais les premiers jours comptent. Voici les premières étapes, sans promesse.
+Un refus n'est pas toujours la fin du chemin, mais certains délais sont de 15 ou 30 jours. Voici comment lire votre lettre, ce que veulent dire les motifs et ce que vous pouvez faire.
+
+[Envoyer ma situation sur WhatsApp](https://wa.me/15142956635?text=Bonjour%20ATL%20Canada%2C%20ma%20demande%20a%20%C3%A9t%C3%A9%20refus%C3%A9e.%20Type%20de%20demande%20%3A%20.%20Date%20de%20la%20lettre%20%3A%20.)[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
+
+### Qu'avez-vous reçu exactement ?
+
+#### Une lettre de refus
+
+La décision est prise. La lettre donne les motifs. Pour un visa de visiteur, un permis d'études ou un permis de travail, les notes de l'agent sont souvent jointes : lisez-les, elles sont plus précises.
+
+#### Une lettre d'équité procédurale
+
+Ce n'est pas un refus. L'agent a un doute et vous laisse répondre avant de décider. Le délai est écrit dans la lettre : c'est le moment le plus important du dossier.
+
+#### Une demande renvoyée
+
+Il manquait une pièce, une signature ou un paiement. La demande n'a pas été étudiée. Si vous êtes au Canada, vérifiez tout de suite la date de fin de votre statut.
 
 ### Les premières étapes
 
-- Lisez la lettre en entier Elle indique les motifs du refus et, parfois, un délai pour réagir.
-- Repérez les dates Une lettre d'équité procédurale fixe un délai pour répondre : ne le laissez pas passer.
-- Ne redéposez pas trop vite Une nouvelle demande identique, avec les mêmes faiblesses, risque d'être refusée à nouveau.
-- Faites analyser le dossier Nous comparons les motifs du refus avec votre situation et vos pièces.
-- Choisissez la suite Répondre à la lettre, redéposer une demande mieux préparée, ou examiner d'autres voies.
+- Notez la date de réception. Les délais de recours partent de ce jour-là.
+- Rassemblez tout. La lettre, les notes de l'agent et une copie complète de ce que vous aviez envoyé.
+- Ne redéposez pas la même demande. Sans élément nouveau, le résultat risque fort d'être le même, et les frais ne sont pas remboursés.
+- Si vous êtes au Canada, vérifiez votre statut. Après le refus d'une prolongation, vous devez cesser de travailler ou d'étudier, sauf si un autre permis vous le permet.
+- Faites lire la lettre avant de choisir. Nouvelle demande, réexamen, appel ou Cour fédérale : le bon choix dépend du motif.
 
-### Ce que nous pouvons faire, et ce que nous ne promettons pas
+### Les motifs courants, et ce qu'ils veulent dire
 
-En consultation, nous lisons la lettre, nous identifions ce qui a pu poser problème et nous vous disons honnêtement quelles options sont réalistes. Dans certains cas, un recours devant la Cour fédérale existe, avec des délais très courts : un avocat est alors nécessaire, et nous vous le disons.
+#### « Je ne suis pas convaincu que vous quitterez le Canada »
 
-Nous ne garantissons pas qu'une nouvelle demande sera acceptée : la décision appartient uniquement à IRCC et aux autorités du Québec.
+Le motif le plus fréquent pour un visa de visiteur. L'agent n'a pas vu assez de liens avec votre pays : emploi, famille, biens, voyages passés. Il faut des preuves, pas des promesses.
 
-[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/) [Évaluer mon dossier](https://www.atlcanada.com/evaluer-mon-dossier/)
+#### Les moyens financiers
+
+Le montant ne suffit pas toujours. Un dépôt récent sans explication ou des relevés incomplets inquiètent. Il faut montrer d'où vient l'argent.
+
+#### Le but du séjour ou le projet d'études
+
+Le programme ne suit pas votre parcours, ou l'invitation est vague. Une lettre d'explication claire, appuyée par des pièces, change la lecture du dossier.
+
+#### Un document manquant ou la biométrie
+
+Une pièce demandée n'est pas arrivée, ou les empreintes n'ont pas été données à temps. C'est souvent le motif le plus simple à corriger.
+
+#### Une fausse déclaration
+
+C'est le plus grave : l'interdiction d'entrer au Canada dure au moins cinq ans. Vous répondez de tout ce que contient votre demande, même si quelqu'un d'autre l'a remplie.
+
+#### Un casier judiciaire ou un motif médical
+
+Une infraction, même ancienne ou mineure, peut bloquer un dossier. Des solutions existent selon le cas, comme la réadaptation.
+
+### Vos options et leurs délais
+
+Option Pour qui Délai
+
+Déposer une nouvelle demande Vous avez des éléments nouveaux qui répondent au motif du refus. Impossible pendant une interdiction pour fausse déclaration. Délai Aucun délai imposé
+
+Demander un réexamen L'agent a manqué ou mal lu une pièce. IRCC n'est pas obligé de rouvrir le dossier et le fait dans des cas exceptionnels. Délai Aucun délai fixé, le plus tôt possible
+
+Faire appel d'un parrainage refusé Le visa de résident permanent d'un proche parrainé a été refusé. C'est le répondant qui fait appel, devant la Section d'appel de l'immigration. Certains cas graves sont exclus. Délai 30 jours
+
+Rétablir votre statut Vous êtes au Canada, et votre statut a pris fin, par exemple après le refus d'une prolongation. Délai 90 jours
+
+Demander un contrôle judiciaire La décision vous semble déraisonnable ou injuste. La Cour fédérale ne donne pas le visa : elle peut renvoyer le dossier à un autre agent. Il faut un avocat. Délai 15 jours si l'affaire a eu lieu au Canada, 60 jours si elle a eu lieu à l'étranger
+
+Une demande de réexamen n'arrête pas le délai de la Cour fédérale. Si vous hésitez entre les deux, parlez-en à un avocat dès les premiers jours.
+
+### Ce que nous faisons pour vous
+
+Nous lisons la lettre et votre ancien dossier, nous repérons ce qui a posé problème et nous vous disons franchement si une nouvelle demande a du sens. Si oui, nous la préparons autour du motif du refus. Si un recours en cour est la bonne voie, nous vous le disons tout de suite pour que vous voyiez un avocat à temps.
+
+La consultation initiale de 30 minutes coûte 50 $, déduits du prix si vous retenez nos services. Nous ne promettons jamais un résultat : la décision appartient aux autorités.
 
 ### Un consultant réglementé, pas un intermédiaire
 
@@ -722,23 +778,31 @@ ATL Canada est dirigé par un consultant réglementé en immigration canadienne 
 
 ### Questions fréquentes
 
+### Peut-on faire appel d'un refus de visa de visiteur, d'études ou de travail ?
+
+Non, il n'y a pas d'appel pour ces demandes. Vous pouvez déposer une nouvelle demande, demander un réexamen ou, avec un avocat, demander un contrôle judiciaire à la Cour fédérale.
+
+### Quand puis-je redéposer une demande ?
+
+Dès que vous avez de quoi répondre au motif du refus. Il n'y a pas de délai d'attente, sauf en cas d'interdiction pour fausse déclaration, qui dure au moins cinq ans.
+
+### Où trouver les vraies raisons de l'agent ?
+
+Dans les notes de l'agent, souvent jointes à la lettre pour les visas de visiteur, les permis d'études et les permis de travail. Si vous ne les avez pas, on peut les demander par une demande d'accès à l'information.
+
+### Dois-je déclarer un ancien refus dans une nouvelle demande ?
+
+Oui, toujours, même si le refus vient d'un autre pays. Le cacher peut être traité comme une fausse déclaration.
+
 ### Qu'est-ce qu'une lettre d'équité procédurale ?
 
-C'est une lettre qui vous informe d'une préoccupation de l'agent et vous donne la possibilité de répondre avant la décision. Elle contient un délai.
+Une lettre qui vous fait part d'un doute de l'agent et vous laisse répondre avant la décision. Le délai de réponse est écrit dans la lettre.
 
-### Combien de temps ai-je pour réagir ?
+### Un refus va-t-il nuire à mes prochaines demandes ?
 
-Cela dépend de la lettre et de la décision. Les délais sont indiqués dans la lettre ou les instructions qui l'accompagnent, et peuvent être courts.
+Il reste au dossier, mais il n'interdit pas une acceptation. Ce qui compte, c'est que la nouvelle demande réponde clairement au motif du refus.
 
-### Puis-je redéposer ma demande ?
-
-Souvent oui, mais il faut corriger ce qui a causé le refus. C'est ce que nous analysons avec vous.
-
-### Un recours en justice est-il possible ?
-
-Dans certains cas, devant la Cour fédérale, avec des délais très courts. Ce recours relève d'un avocat.
-
-Dernière mise à jour : 24 novembre 2026.
+Dernière mise à jour : 25 décembre 2026.
 
 ### Nos bureaux
 
@@ -1644,7 +1708,7 @@ Non. Aucun consultant sérieux ne peut garantir une décision : elle appartient 
 
 ### Utile pour votre dossier
 
-[Les documents à préparerCe que vous pouvez déjà réunir avant la consultation.Lire la page →](https://www.atlcanada.com/documents-a-preparer-immigration-canada/)[Demande refusée : que faire ?Les premières étapes à suivre et ce que nous pouvons faire.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)[Ce qui change en immigrationLes nouveautés et les frais à connaître avant de déposer.Lire la page →](https://www.atlcanada.com/ce-qui-change-immigration-canada/)
+[Les documents à préparerCe que vous pouvez déjà réunir avant la consultation.Lire la page →](https://www.atlcanada.com/documents-a-preparer-immigration-canada/)[Demande refusée : que faire ?Ce que veulent dire les motifs, vos options et leurs délais.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)[Ce qui change en immigrationLes nouveautés et les frais à connaître avant de déposer.Lire la page →](https://www.atlcanada.com/ce-qui-change-immigration-canada/)
 
 Dernière mise à jour : 5 novembre 2026.
 
@@ -2012,7 +2076,7 @@ Non. La décision appartient uniquement aux autorités canadiennes. Notre rôle 
 
 ### Utile pour votre dossier
 
-[Le coût d'un permis d'étudesFrais du gouvernement, biométrie et autres dépenses à prévoir.Lire la page →](https://www.atlcanada.com/cout-permis-etudes-canada/)[Le coût d'un visa de visiteurVisa de visiteur ou super visa : ce que vous payez, et à qui.Lire la page →](https://www.atlcanada.com/cout-visa-visiteur-canada/)[Demande refusée : que faire ?Les premières étapes à suivre et ce que nous pouvons faire.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)
+[Le coût d'un permis d'étudesFrais du gouvernement, biométrie et autres dépenses à prévoir.Lire la page →](https://www.atlcanada.com/cout-permis-etudes-canada/)[Le coût d'un visa de visiteurVisa de visiteur ou super visa : ce que vous payez, et à qui.Lire la page →](https://www.atlcanada.com/cout-visa-visiteur-canada/)[Demande refusée : que faire ?Ce que veulent dire les motifs, vos options et leurs délais.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)
 
 Dernière mise à jour : 24 décembre 2026.
 
@@ -2150,7 +2214,7 @@ Non. La décision appartient uniquement aux autorités canadiennes. Notre rôle 
 
 ### Utile pour votre dossier
 
-[Le coût d'un permis d'étudesFrais du gouvernement, biométrie et autres dépenses à prévoir.Lire la page →](https://www.atlcanada.com/cout-permis-etudes-canada/)[Le coût d'un visa de visiteurVisa de visiteur ou super visa : ce que vous payez, et à qui.Lire la page →](https://www.atlcanada.com/cout-visa-visiteur-canada/)[Demande refusée : que faire ?Les premières étapes à suivre et ce que nous pouvons faire.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)
+[Le coût d'un permis d'étudesFrais du gouvernement, biométrie et autres dépenses à prévoir.Lire la page →](https://www.atlcanada.com/cout-permis-etudes-canada/)[Le coût d'un visa de visiteurVisa de visiteur ou super visa : ce que vous payez, et à qui.Lire la page →](https://www.atlcanada.com/cout-visa-visiteur-canada/)[Demande refusée : que faire ?Ce que veulent dire les motifs, vos options et leurs délais.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)
 
 Dernière mise à jour : 24 décembre 2026.
 
@@ -2514,7 +2578,7 @@ Appelez le [+1 514 295 6635](tel:+15142956635) , ou écrivez à contact@atlcanad
 
 ### Utile pour votre dossier
 
-[Le coût d'un permis d'étudesFrais du gouvernement, biométrie et autres dépenses à prévoir.Lire la page →](https://www.atlcanada.com/cout-permis-etudes-canada/)[Le coût d'un visa de visiteurVisa de visiteur ou super visa : ce que vous payez, et à qui.Lire la page →](https://www.atlcanada.com/cout-visa-visiteur-canada/)[Demande refusée : que faire ?Les premières étapes à suivre et ce que nous pouvons faire.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)
+[Le coût d'un permis d'étudesFrais du gouvernement, biométrie et autres dépenses à prévoir.Lire la page →](https://www.atlcanada.com/cout-permis-etudes-canada/)[Le coût d'un visa de visiteurVisa de visiteur ou super visa : ce que vous payez, et à qui.Lire la page →](https://www.atlcanada.com/cout-visa-visiteur-canada/)[Demande refusée : que faire ?Ce que veulent dire les motifs, vos options et leurs délais.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)
 
 ### Vous venez d'un autre pays ?
 
@@ -2660,7 +2724,7 @@ Non. Aucun consultant sérieux ne peut garantir une décision : elle appartient 
 
 ### Utile pour votre dossier
 
-[Les documents à préparerCe que vous pouvez déjà réunir avant la consultation.Lire la page →](https://www.atlcanada.com/documents-a-preparer-immigration-canada/)[Dossiers en attente chez IRCCLe graphique des demandes en cours, programme par programme.Lire la page →](https://www.atlcanada.com/dossiers-en-attente-ircc/)[Demande refusée : que faire ?Les premières étapes à suivre et ce que nous pouvons faire.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)
+[Les documents à préparerCe que vous pouvez déjà réunir avant la consultation.Lire la page →](https://www.atlcanada.com/documents-a-preparer-immigration-canada/)[Dossiers en attente chez IRCCLe graphique des demandes en cours, programme par programme.Lire la page →](https://www.atlcanada.com/dossiers-en-attente-ircc/)[Demande refusée : que faire ?Ce que veulent dire les motifs, vos options et leurs délais.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)
 
 Dernière mise à jour : 5 novembre 2026.
 
@@ -2818,7 +2882,7 @@ Non. Aucun consultant sérieux ne peut garantir une décision : elle appartient 
 
 ### Utile pour votre dossier
 
-[Les documents à préparerCe que vous pouvez déjà réunir avant la consultation.Lire la page →](https://www.atlcanada.com/documents-a-preparer-immigration-canada/)[Demande refusée : que faire ?Les premières étapes à suivre et ce que nous pouvons faire.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)[Ce qui change en immigrationLes nouveautés et les frais à connaître avant de déposer.Lire la page →](https://www.atlcanada.com/ce-qui-change-immigration-canada/)
+[Les documents à préparerCe que vous pouvez déjà réunir avant la consultation.Lire la page →](https://www.atlcanada.com/documents-a-preparer-immigration-canada/)[Demande refusée : que faire ?Ce que veulent dire les motifs, vos options et leurs délais.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)[Ce qui change en immigrationLes nouveautés et les frais à connaître avant de déposer.Lire la page →](https://www.atlcanada.com/ce-qui-change-immigration-canada/)
 
 Dernière mise à jour : 5 novembre 2026.
 
@@ -2960,7 +3024,7 @@ Non. Aucun consultant sérieux ne peut garantir une décision : elle appartient 
 
 ### Utile pour votre dossier
 
-[Le coût d'un permis d'étudesFrais du gouvernement, biométrie et autres dépenses à prévoir.Lire la page →](https://www.atlcanada.com/cout-permis-etudes-canada/)[Les documents à préparerCe que vous pouvez déjà réunir avant la consultation.Lire la page →](https://www.atlcanada.com/documents-a-preparer-immigration-canada/)[Demande refusée : que faire ?Les premières étapes à suivre et ce que nous pouvons faire.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)
+[Le coût d'un permis d'étudesFrais du gouvernement, biométrie et autres dépenses à prévoir.Lire la page →](https://www.atlcanada.com/cout-permis-etudes-canada/)[Les documents à préparerCe que vous pouvez déjà réunir avant la consultation.Lire la page →](https://www.atlcanada.com/documents-a-preparer-immigration-canada/)[Demande refusée : que faire ?Ce que veulent dire les motifs, vos options et leurs délais.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)
 
 Dernière mise à jour : 5 novembre 2026.
 
@@ -3182,7 +3246,7 @@ Non. La décision appartient uniquement à IRCC. Notre rôle est de déposer une
 
 ### Utile pour votre dossier
 
-[Les documents à préparerCe que vous pouvez déjà réunir avant la consultation.Lire la page →](https://www.atlcanada.com/documents-a-preparer-immigration-canada/)[Demande refusée : que faire ?Les premières étapes à suivre et ce que nous pouvons faire.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)[Ce qui change en immigrationLes nouveautés et les frais à connaître avant de déposer.Lire la page →](https://www.atlcanada.com/ce-qui-change-immigration-canada/)
+[Les documents à préparerCe que vous pouvez déjà réunir avant la consultation.Lire la page →](https://www.atlcanada.com/documents-a-preparer-immigration-canada/)[Demande refusée : que faire ?Ce que veulent dire les motifs, vos options et leurs délais.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)[Ce qui change en immigrationLes nouveautés et les frais à connaître avant de déposer.Lire la page →](https://www.atlcanada.com/ce-qui-change-immigration-canada/)
 
 Dernière mise à jour : 22 décembre 2026.
 
@@ -3484,7 +3548,7 @@ Non. Aucun consultant sérieux ne peut garantir une décision : elle appartient 
 
 ### Utile pour votre dossier
 
-[Le coût d'un visa de visiteurVisa de visiteur ou super visa : ce que vous payez, et à qui.Lire la page →](https://www.atlcanada.com/cout-visa-visiteur-canada/)[Les documents à préparerCe que vous pouvez déjà réunir avant la consultation.Lire la page →](https://www.atlcanada.com/documents-a-preparer-immigration-canada/)[Demande refusée : que faire ?Les premières étapes à suivre et ce que nous pouvons faire.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)
+[Le coût d'un visa de visiteurVisa de visiteur ou super visa : ce que vous payez, et à qui.Lire la page →](https://www.atlcanada.com/cout-visa-visiteur-canada/)[Les documents à préparerCe que vous pouvez déjà réunir avant la consultation.Lire la page →](https://www.atlcanada.com/documents-a-preparer-immigration-canada/)[Demande refusée : que faire ?Ce que veulent dire les motifs, vos options et leurs délais.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)
 
 Dernière mise à jour : 5 novembre 2026.
 
@@ -3775,7 +3839,7 @@ No. No serious consultant can guarantee a decision: it belongs solely to the Can
 
 ### Useful for your application
 
-[Documents to prepareWhat you can already gather before the consultation.Read the page →](https://www.atlcanada.com/en/documents-checklist/)[Refused application: what to doThe first steps to take and what we can do.Read the page →](https://www.atlcanada.com/en/refused-application/)[What's changing in immigrationNew rules and fees to know before you apply.Read the page →](https://www.atlcanada.com/en/whats-changing/)
+[Documents to prepareWhat you can already gather before the consultation.Read the page →](https://www.atlcanada.com/en/documents-checklist/)[Refused application: what to doWhat the reasons mean, your options and their deadlines.Read the page →](https://www.atlcanada.com/en/refused-application/)[What's changing in immigrationNew rules and fees to know before you apply.Read the page →](https://www.atlcanada.com/en/whats-changing/)
 
 Last updated: November 24, 2026.
 
@@ -4601,7 +4665,7 @@ No. No serious consultant can guarantee a decision: it belongs solely to the Can
 
 ### Useful for your application
 
-[Documents to prepareWhat you can already gather before the consultation.Read the page →](https://www.atlcanada.com/en/documents-checklist/)[Applications pending at IRCCThe chart of applications in progress, program by program.Read the page →](https://www.atlcanada.com/en/pending-applications/)[Refused application: what to doThe first steps to take and what we can do.Read the page →](https://www.atlcanada.com/en/refused-application/)
+[Documents to prepareWhat you can already gather before the consultation.Read the page →](https://www.atlcanada.com/en/documents-checklist/)[Applications pending at IRCCThe chart of applications in progress, program by program.Read the page →](https://www.atlcanada.com/en/pending-applications/)[Refused application: what to doWhat the reasons mean, your options and their deadlines.Read the page →](https://www.atlcanada.com/en/refused-application/)
 
 Last updated: November 24, 2026.
 
@@ -4867,7 +4931,7 @@ No. The decision belongs to the Canadian authorities alone. Our role is to prese
 
 ### Useful for your application
 
-[The cost of a study permitGovernment fees, biometrics and other expenses to plan for.Read the page →](https://www.atlcanada.com/en/study-permit-cost/)[The cost of a visitor visaVisitor visa or super visa: what you pay, and to whom.Read the page →](https://www.atlcanada.com/en/visitor-visa-cost/)[Refused application: what to doThe first steps to take and what we can do.Read the page →](https://www.atlcanada.com/en/refused-application/)
+[The cost of a study permitGovernment fees, biometrics and other expenses to plan for.Read the page →](https://www.atlcanada.com/en/study-permit-cost/)[The cost of a visitor visaVisitor visa or super visa: what you pay, and to whom.Read the page →](https://www.atlcanada.com/en/visitor-visa-cost/)[Refused application: what to doWhat the reasons mean, your options and their deadlines.Read the page →](https://www.atlcanada.com/en/refused-application/)
 
 Last updated: December 25, 2026.
 
@@ -5005,7 +5069,7 @@ No. The decision belongs to the Canadian authorities alone. Our role is to prese
 
 ### Useful for your application
 
-[The cost of a study permitGovernment fees, biometrics and other expenses to plan for.Read the page →](https://www.atlcanada.com/en/study-permit-cost/)[The cost of a visitor visaVisitor visa or super visa: what you pay, and to whom.Read the page →](https://www.atlcanada.com/en/visitor-visa-cost/)[Refused application: what to doThe first steps to take and what we can do.Read the page →](https://www.atlcanada.com/en/refused-application/)
+[The cost of a study permitGovernment fees, biometrics and other expenses to plan for.Read the page →](https://www.atlcanada.com/en/study-permit-cost/)[The cost of a visitor visaVisitor visa or super visa: what you pay, and to whom.Read the page →](https://www.atlcanada.com/en/visitor-visa-cost/)[Refused application: what to doWhat the reasons mean, your options and their deadlines.Read the page →](https://www.atlcanada.com/en/refused-application/)
 
 Last updated: December 24, 2026.
 
@@ -5143,7 +5207,7 @@ No. The decision belongs to the Canadian authorities alone. Our role is to prese
 
 ### Useful for your application
 
-[The cost of a study permitGovernment fees, biometrics and other expenses to plan for.Read the page →](https://www.atlcanada.com/en/study-permit-cost/)[The cost of a visitor visaVisitor visa or super visa: what you pay, and to whom.Read the page →](https://www.atlcanada.com/en/visitor-visa-cost/)[Refused application: what to doThe first steps to take and what we can do.Read the page →](https://www.atlcanada.com/en/refused-application/)
+[The cost of a study permitGovernment fees, biometrics and other expenses to plan for.Read the page →](https://www.atlcanada.com/en/study-permit-cost/)[The cost of a visitor visaVisitor visa or super visa: what you pay, and to whom.Read the page →](https://www.atlcanada.com/en/visitor-visa-cost/)[Refused application: what to doWhat the reasons mean, your options and their deadlines.Read the page →](https://www.atlcanada.com/en/refused-application/)
 
 Last updated: December 24, 2026.
 
@@ -6107,32 +6171,88 @@ The information on this page is general and does not replace a personal assessme
 
 ---
 
-# Canadian immigration application refused: what to do | ATL Canada
+# Canada visa or permit refused: options and deadlines | ATL Canada
 URL : https://www.atlcanada.com/en/refused-application/
 
 [Home](https://www.atlcanada.com/en/) › Refused application
 
-Refusal · procedural fairness letter
+Refusal · deadlines · options
 
-## Your application was refused: what to do
+## Your application was refused: what can you do?
 
-A refusal is not always the end of the road, but the first days matter. Here are the first steps, with no promises.
+A refusal is not always the end of the road, but some deadlines are only 15 or 30 days. Here is how to read your letter, what the reasons mean and what you can do.
+
+[Send my situation on WhatsApp](https://wa.me/15142956635?text=Hello%20ATL%20Canada%2C%20my%20application%20was%20refused.%20Type%20of%20application%3A%20.%20Date%20of%20the%20letter%3A%20.)[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
+
+### What exactly did you receive?
+
+#### A refusal letter
+
+The decision is made. The letter gives the reasons. For a visitor visa, study permit or work permit, the officer's notes are often attached: read them, they say more.
+
+#### A procedural fairness letter
+
+This is not a refusal. The officer has a concern and lets you answer before deciding. The deadline is written in the letter: this is the most important moment of the file.
+
+#### A returned application
+
+A document, signature or payment was missing. The application was not reviewed. If you are in Canada, check right away when your status ends.
 
 ### The first steps
 
-- Read the whole letter. It gives the reasons for the refusal and sometimes a deadline to respond.
-- Note the dates. A procedural fairness letter sets a deadline to answer: do not let it pass.
-- Do not refile too fast. An identical new application with the same weaknesses may be refused again.
-- Have the file analyzed. We compare the reasons for the refusal with your situation and documents.
-- Choose what comes next. Respond to the letter, refile a better-prepared application, or look at other routes.
+- Write down the date you received it. Deadlines run from that day.
+- Gather everything. The letter, the officer's notes and a full copy of what you had sent.
+- Do not submit the same application again. Without anything new, the result is likely to be the same, and fees are not refunded.
+- If you are in Canada, check your status. After an extension is refused, you must stop working or studying unless another permit allows it.
+- Have the letter read before you choose. New application, reconsideration, appeal or Federal Court: the right choice depends on the reason.
 
-### What we can do, and what we do not promise
+### Common reasons, and what they mean
 
-At the consultation, we read the letter, identify what may have caused the problem and tell you honestly which options are realistic. In some cases a Federal Court challenge exists, with very short deadlines: a lawyer is then needed, and we tell you so.
+#### “I am not satisfied that you will leave Canada”
 
-We do not guarantee that a new application will be accepted: the decision belongs solely to IRCC and the Quebec authorities.
+The most frequent reason for a visitor visa. The officer did not see enough ties to your country: job, family, property, past travel. Evidence is needed, not promises.
 
-[Book a consultation](https://www.atlcanada.com/en/book-consultation/) [Assess my case](https://www.atlcanada.com/en/evaluate-my-case/)
+#### Financial means
+
+The amount is not always enough. A recent unexplained deposit or incomplete statements raise doubts. You need to show where the money comes from.
+
+#### Purpose of the visit or study plan
+
+The program does not follow from your background, or the invitation is vague. A clear explanation letter backed by documents changes how the file is read.
+
+#### A missing document or biometrics
+
+A requested document did not arrive, or fingerprints were not given in time. This is often the easiest reason to fix.
+
+#### Misrepresentation
+
+The most serious one: the ban on entering Canada lasts at least five years. You are responsible for everything in your application, even if someone else filled it in.
+
+#### A criminal record or a medical reason
+
+An offence, even old or minor, can block a file. Solutions exist depending on the case, such as rehabilitation.
+
+### Your options and their deadlines
+
+Option Who it is for Deadline
+
+Submit a new application You have something new that answers the reason for refusal. Not possible during a misrepresentation ban. Deadline No set deadline
+
+Ask for reconsideration The officer missed or misread a document. IRCC does not have to reopen the file and does so in exceptional cases. Deadline No set deadline, as soon as possible
+
+Appeal a refused sponsorship The permanent resident visa of a relative you sponsored was refused. The sponsor files the appeal, with the Immigration Appeal Division. Some serious cases are excluded. Deadline 30 days
+
+Restore your status You are in Canada and your status has ended, for example after an extension was refused. Deadline 90 days
+
+Apply for judicial review The decision seems unreasonable or unfair. The Federal Court does not grant the visa: it can send the file back to another officer. You need a lawyer. Deadline 15 days if the matter arose in Canada, 60 days if it arose abroad
+
+A reconsideration request does not stop the Federal Court deadline. If you are hesitating between the two, speak to a lawyer in the first few days.
+
+### What we do for you
+
+We read the letter and your previous file, find what caused the problem and tell you frankly whether a new application makes sense. If it does, we build it around the reason for refusal. If going to court is the right path, we tell you right away so that you can see a lawyer in time.
+
+The initial 30-minute consultation costs $50, deducted from the price if you retain our services. We never promise a result: the decision belongs to the authorities.
 
 ### A regulated consultant, not an intermediary
 
@@ -6140,23 +6260,31 @@ ATL Canada is led by a regulated Canadian immigration consultant (RCIC), a membe
 
 ### Frequently asked questions
 
+### Can I appeal a refused visitor visa, study permit or work permit?
+
+No, there is no appeal for these applications. You can submit a new application, ask for reconsideration or, with a lawyer, apply to the Federal Court for judicial review.
+
+### When can I apply again?
+
+As soon as you can answer the reason for refusal. There is no waiting period, except for a misrepresentation ban, which lasts at least five years.
+
+### Where can I find the officer's real reasons?
+
+In the officer's notes, often attached to the letter for visitor visas, study permits and work permits. If you do not have them, they can be requested through an access to information request.
+
+### Do I have to declare a past refusal in a new application?
+
+Yes, always, even if the refusal came from another country. Hiding it can be treated as misrepresentation.
+
 ### What is a procedural fairness letter?
 
-It is a letter informing you of a concern of the officer and giving you the chance to respond before the decision. It contains a deadline.
+A letter that tells you about an officer's concern and lets you answer before the decision. The deadline to respond is written in the letter.
 
-### How long do I have to react?
+### Will a refusal hurt my next applications?
 
-It depends on the letter and the decision. Deadlines are stated in the letter or the instructions that come with it, and they can be short.
+It stays on file, but it does not rule out an approval. What matters is that the new application clearly answers the reason for refusal.
 
-### Can I file my application again?
-
-Often yes, but what caused the refusal must be corrected. That is what we analyze with you.
-
-### Is a court challenge possible?
-
-In some cases, before the Federal Court, with very short deadlines. That remedy is a matter for a lawyer.
-
-Last updated: November 24, 2026.
+Last updated: December 25, 2026.
 
 ### Our offices
 
@@ -6372,7 +6500,7 @@ No. No serious consultant can guarantee a decision: it belongs solely to the Can
 
 ### Useful for your application
 
-[The cost of a study permitGovernment fees, biometrics and other expenses to plan for.Read the page →](https://www.atlcanada.com/en/study-permit-cost/)[Documents to prepareWhat you can already gather before the consultation.Read the page →](https://www.atlcanada.com/en/documents-checklist/)[Refused application: what to doThe first steps to take and what we can do.Read the page →](https://www.atlcanada.com/en/refused-application/)
+[The cost of a study permitGovernment fees, biometrics and other expenses to plan for.Read the page →](https://www.atlcanada.com/en/study-permit-cost/)[Documents to prepareWhat you can already gather before the consultation.Read the page →](https://www.atlcanada.com/en/documents-checklist/)[Refused application: what to doWhat the reasons mean, your options and their deadlines.Read the page →](https://www.atlcanada.com/en/refused-application/)
 
 Last updated: November 24, 2026.
 
@@ -6632,7 +6760,7 @@ No. No serious consultant can guarantee a decision: it belongs solely to the Can
 
 ### Useful for your application
 
-[The cost of a visitor visaVisitor visa or super visa: what you pay, and to whom.Read the page →](https://www.atlcanada.com/en/visitor-visa-cost/)[Documents to prepareWhat you can already gather before the consultation.Read the page →](https://www.atlcanada.com/en/documents-checklist/)[Refused application: what to doThe first steps to take and what we can do.Read the page →](https://www.atlcanada.com/en/refused-application/)
+[The cost of a visitor visaVisitor visa or super visa: what you pay, and to whom.Read the page →](https://www.atlcanada.com/en/visitor-visa-cost/)[Documents to prepareWhat you can already gather before the consultation.Read the page →](https://www.atlcanada.com/en/documents-checklist/)[Refused application: what to doWhat the reasons mean, your options and their deadlines.Read the page →](https://www.atlcanada.com/en/refused-application/)
 
 Last updated: November 24, 2026.
 
@@ -6852,7 +6980,7 @@ No. The decision belongs to IRCC alone. Our role is to submit a complete applica
 
 ### Useful for your application
 
-[Documents to prepareWhat you can already gather before the consultation.Read the page →](https://www.atlcanada.com/en/documents-checklist/)[Refused application: what to doThe first steps to take and what we can do.Read the page →](https://www.atlcanada.com/en/refused-application/)[What's changing in immigrationNew rules and fees to know before you apply.Read the page →](https://www.atlcanada.com/en/whats-changing/)
+[Documents to prepareWhat you can already gather before the consultation.Read the page →](https://www.atlcanada.com/en/documents-checklist/)[Refused application: what to doWhat the reasons mean, your options and their deadlines.Read the page →](https://www.atlcanada.com/en/refused-application/)[What's changing in immigrationNew rules and fees to know before you apply.Read the page →](https://www.atlcanada.com/en/whats-changing/)
 
 Last updated: December 22, 2026.
 
@@ -7010,7 +7138,7 @@ No. No serious consultant can guarantee a decision: it belongs solely to the Can
 
 ### Useful for your application
 
-[Documents to prepareWhat you can already gather before the consultation.Read the page →](https://www.atlcanada.com/en/documents-checklist/)[Refused application: what to doThe first steps to take and what we can do.Read the page →](https://www.atlcanada.com/en/refused-application/)[What's changing in immigrationNew rules and fees to know before you apply.Read the page →](https://www.atlcanada.com/en/whats-changing/)
+[Documents to prepareWhat you can already gather before the consultation.Read the page →](https://www.atlcanada.com/en/documents-checklist/)[Refused application: what to doWhat the reasons mean, your options and their deadlines.Read the page →](https://www.atlcanada.com/en/refused-application/)[What's changing in immigrationNew rules and fees to know before you apply.Read the page →](https://www.atlcanada.com/en/whats-changing/)
 
 Last updated: November 24, 2026.
 
@@ -7299,7 +7427,7 @@ URL : https://www.atlcanada.com/ar/business-immigration/
 
 ### صفحات تفيدك في ملفك
 
-[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[رُفض طلبك: ماذا تفعل؟الخطوات الأولى وما يمكننا القيام به.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)
+[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)
 
 آخر تحديث: 5 نوفمبر 2026.
 
@@ -7399,7 +7527,7 @@ URL : https://www.atlcanada.com/ar/canadian-citizenship/
 
 ### صفحات تفيدك في ملفك
 
-[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)[رُفض طلبك: ماذا تفعل؟الخطوات الأولى وما يمكننا القيام به.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
+[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
 
 آخر تحديث: 5 نوفمبر 2026.
 
@@ -7837,7 +7965,7 @@ NCLC 7 فأكثر في المهارات الأربع CLB 5 فأكثر في ال�
 
 ### صفحات تفيدك في ملفك
 
-[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)[رُفض طلبك: ماذا تفعل؟الخطوات الأولى وما يمكننا القيام به.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
+[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
 
 آخر تحديث: 26 أكتوبر 2026.
 
@@ -7975,7 +8103,7 @@ URL : https://www.atlcanada.com/ar/express-entry/
 
 ### صفحات تفيدك في ملفك
 
-[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)[رُفض طلبك: ماذا تفعل؟الخطوات الأولى وما يمكننا القيام به.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
+[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
 
 آخر تحديث: 5 نوفمبر 2026.
 
@@ -8121,7 +8249,7 @@ URL : https://www.atlcanada.com/ar/family-sponsorship/
 
 ### صفحات تفيدك في ملفك
 
-[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[رُفض طلبك: ماذا تفعل؟الخطوات الأولى وما يمكننا القيام به.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)[رُفض طلبك: ماذا تفعل؟الخطوات الأولى وما يمكننا القيام به.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
+[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
 
 آخر تحديث: 5 نوفمبر 2026.
 
@@ -8391,7 +8519,7 @@ URL : https://www.atlcanada.com/ar/immigrate-from-morocco/
 
 ### صفحات تفيدك في ملفك
 
-[تكلفة تصريح الدراسةالرسوم الحكومية والبصمات والمصاريف الأخرى التي يجب توقعها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/study-permit-cost/)[تكلفة تأشيرة الزيارةتأشيرة الزيارة أو التأشيرة الممتازة: ما الذي تدفعه، ولمن.اقرأ الصفحة ←](https://www.atlcanada.com/ar/visitor-visa-cost/)[رُفض طلبك: ماذا تفعل؟الخطوات الأولى وما يمكننا القيام به.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
+[تكلفة تصريح الدراسةالرسوم الحكومية والبصمات والمصاريف الأخرى التي يجب توقعها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/study-permit-cost/)[تكلفة تأشيرة الزيارةتأشيرة الزيارة أو التأشيرة الممتازة: ما الذي تدفعه، ولمن.اقرأ الصفحة ←](https://www.atlcanada.com/ar/visitor-visa-cost/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
 
 آخر تحديث: 25 ديسمبر 2026.
 
@@ -8529,7 +8657,7 @@ URL : https://www.atlcanada.com/ar/immigrate-from-senegal/
 
 ### صفحات تفيدك في ملفك
 
-[تكلفة تصريح الدراسةالرسوم الحكومية والبصمات والمصاريف الأخرى التي يجب توقعها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/study-permit-cost/)[تكلفة تأشيرة الزيارةتأشيرة الزيارة أو التأشيرة الممتازة: ما الذي تدفعه، ولمن.اقرأ الصفحة ←](https://www.atlcanada.com/ar/visitor-visa-cost/)[رُفض طلبك: ماذا تفعل؟الخطوات الأولى وما يمكننا القيام به.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
+[تكلفة تصريح الدراسةالرسوم الحكومية والبصمات والمصاريف الأخرى التي يجب توقعها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/study-permit-cost/)[تكلفة تأشيرة الزيارةتأشيرة الزيارة أو التأشيرة الممتازة: ما الذي تدفعه، ولمن.اقرأ الصفحة ←](https://www.atlcanada.com/ar/visitor-visa-cost/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
 
 آخر تحديث: 24 ديسمبر 2026.
 
@@ -8667,7 +8795,7 @@ URL : https://www.atlcanada.com/ar/immigrate-from-tunisia/
 
 ### صفحات تفيدك في ملفك
 
-[تكلفة تصريح الدراسةالرسوم الحكومية والبصمات والمصاريف الأخرى التي يجب توقعها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/study-permit-cost/)[تكلفة تأشيرة الزيارةتأشيرة الزيارة أو التأشيرة الممتازة: ما الذي تدفعه، ولمن.اقرأ الصفحة ←](https://www.atlcanada.com/ar/visitor-visa-cost/)[رُفض طلبك: ماذا تفعل؟الخطوات الأولى وما يمكننا القيام به.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
+[تكلفة تصريح الدراسةالرسوم الحكومية والبصمات والمصاريف الأخرى التي يجب توقعها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/study-permit-cost/)[تكلفة تأشيرة الزيارةتأشيرة الزيارة أو التأشيرة الممتازة: ما الذي تدفعه، ولمن.اقرأ الصفحة ←](https://www.atlcanada.com/ar/visitor-visa-cost/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
 
 آخر تحديث: 24 ديسمبر 2026.
 
@@ -8765,7 +8893,7 @@ CSQ هو الاختيار الذي تجريه كيبيك. أما الإقامة 
 
 ### صفحات تفيدك في ملفك
 
-[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)[رُفض طلبك: ماذا تفعل؟الخطوات الأولى وما يمكننا القيام به.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
+[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
 
 آخر تحديث: 5 نوفمبر 2026.
 
@@ -9360,7 +9488,7 @@ URL : https://www.atlcanada.com/ar/permanent-residence/
 
 ### صفحات تفيدك في ملفك
 
-[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)[رُفض طلبك: ماذا تفعل؟الخطوات الأولى وما يمكننا القيام به.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
+[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
 
 آخر تحديث: 5 نوفمبر 2026.
 
@@ -9522,7 +9650,7 @@ URL : https://www.atlcanada.com/ar/provincial-nominee/
 
 ### صفحات تفيدك في ملفك
 
-[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)[رُفض طلبك: ماذا تفعل؟الخطوات الأولى وما يمكننا القيام به.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
+[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
 
 آخر تحديث: 5 نوفمبر 2026.
 
@@ -9541,32 +9669,88 @@ URL : https://www.atlcanada.com/ar/provincial-nominee/
 
 ---
 
-# رُفض طلب الهجرة إلى كندا: ماذا أفعل؟ | ATL Canada
+# رُفض طلب الهجرة إلى كندا: الخيارات والمهل | ATL Canada
 URL : https://www.atlcanada.com/ar/refused-application/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › طلب مرفوض
 
-رفض · رسالة الإنصاف الإجرائي
+رفض · مهل · خيارات
 
-## رُفض طلبكم: ماذا تفعلون؟
+## رُفض طلبك: ماذا يمكنك أن تفعل؟
 
-الرفض ليس دائمًا نهاية الطريق، لكن الأيام الأولى مهمة. إليكم الخطوات الأولى من دون وعود.
+الرفض ليس دائمًا نهاية الطريق، لكن بعض المهل لا تتجاوز 15 أو 30 يومًا. إليك كيف تقرأ رسالتك، وماذا تعني أسباب الرفض، وما الذي يمكنك فعله.
+
+[أرسل وضعي عبر واتساب](https://wa.me/15142956635?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20ATL%20Canada%D8%8C%20%D8%B1%D9%8F%D9%81%D8%B6%20%D8%B7%D9%84%D8%A8%D9%8A.%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8%3A%20.%20%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D8%B1%D8%B3%D8%A7%D9%84%D8%A9%3A%20.)[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
+
+### ما الذي وصلك بالضبط؟
+
+#### رسالة رفض
+
+صدر القرار، والرسالة تذكر الأسباب. وفي طلبات تأشيرة الزيارة وتصريح الدراسة وتصريح العمل، تُرفق غالبًا ملاحظات الموظف: اقرأها، فهي أدق.
+
+#### رسالة الإنصاف الإجرائي
+
+ليست رفضًا. لدى الموظف شك ويمنحك فرصة للرد قبل القرار. المهلة مكتوبة في الرسالة، وهذه أهم لحظة في الملف.
+
+#### طلب أُعيد إليك
+
+كانت تنقصه وثيقة أو توقيع أو دفعة، ولم تتم دراسته. إذا كنت في كندا، فتحقق فورًا من تاريخ انتهاء وضعك.
 
 ### الخطوات الأولى
 
-- اقرأوا الرسالة كاملة فيها أسباب الرفض، وأحيانًا مهلة للرد.
-- انتبهوا للتواريخ رسالة الإنصاف الإجرائي تحدد مهلة للرد: لا تدعوها تنقضي.
-- لا تعيدوا التقديم بسرعة طلب جديد مماثل بالنقاط الضعيفة نفسها قد يُرفض مجددًا.
-- اطلبوا تحليل الملف نقارن أسباب الرفض بوضعكم ووثائقكم.
-- اختاروا الخطوة التالية الرد على الرسالة، أو تقديم طلب جديد أفضل إعدادًا، أو دراسة مسارات أخرى.
+- سجّل تاريخ استلام الرسالة. تبدأ مهل الطعن من ذلك اليوم.
+- اجمع كل شيء. الرسالة، وملاحظات الموظف، ونسخة كاملة مما أرسلته.
+- لا تُعد تقديم الطلب نفسه. دون عنصر جديد، ستكون النتيجة على الأرجح نفسها، ولا تُسترد الرسوم.
+- إذا كنت في كندا، فتحقق من وضعك. بعد رفض التمديد، يجب أن تتوقف عن العمل أو الدراسة، إلا إذا كان لديك تصريح آخر يسمح بذلك.
+- اعرض الرسالة على مختص قبل أن تختار. طلب جديد أو إعادة نظر أو استئناف أو المحكمة الفدرالية: الخيار الصحيح يتوقف على سبب الرفض.
 
-### ما نستطيع فعله وما لا نعد به
+### أسباب شائعة وماذا تعني
 
-في الاستشارة نقرأ الرسالة ونحدد ما قد يكون سبّب المشكلة ونقول لكم بصراحة ما الخيارات الواقعية. وفي بعض الحالات يوجد طعن أمام المحكمة الفدرالية بمهل قصيرة جدًا: يلزم عندئذ محامٍ، ونخبركم بذلك.
+#### «لست مقتنعًا بأنك ستغادر كندا»
 
-لا نضمن قبول طلب جديد: القرار يعود حصريًا إلى IRCC وسلطات كيبيك.
+السبب الأكثر شيوعًا في تأشيرة الزيارة. لم يجد الموظف روابط كافية مع بلدك: عمل، عائلة، ممتلكات، أسفار سابقة. المطلوب أدلة لا وعود.
 
-[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/) [قيّم ملفك](https://www.atlcanada.com/ar/evaluate-my-case/)
+#### الموارد المالية
+
+المبلغ وحده لا يكفي دائمًا. إيداع حديث دون تفسير أو كشوف ناقصة تثير الشك. يجب إثبات مصدر المال.
+
+#### الغرض من الزيارة أو مشروع الدراسة
+
+البرنامج لا ينسجم مع مسارك، أو الدعوة غامضة. رسالة توضيح جيدة مدعومة بوثائق تغيّر قراءة الملف.
+
+#### وثيقة ناقصة أو بصمات لم تُقدَّم
+
+لم تصل وثيقة مطلوبة، أو لم تُقدَّم البصمات في الوقت المحدد. وهو غالبًا أسهل سبب يمكن تصحيحه.
+
+#### تصريح كاذب
+
+هو الأخطر: يدوم منع الدخول إلى كندا خمس سنوات على الأقل. أنت مسؤول عن كل ما في طلبك، حتى لو ملأه شخص آخر.
+
+#### سوابق قضائية أو سبب طبي
+
+قد توقف مخالفة قديمة أو بسيطة الملف. وتوجد حلول حسب الحالة، مثل طلب رد الاعتبار.
+
+### خياراتك ومهلها
+
+الخيار لمن؟ المهلة
+
+تقديم طلب جديد لديك عناصر جديدة تجيب عن سبب الرفض. وهذا غير ممكن خلال فترة المنع بسبب تصريح كاذب. المهلة لا مهلة محددة
+
+طلب إعادة النظر أغفل الموظف وثيقة أو أساء قراءتها. IRCC غير ملزمة بإعادة فتح الملف، وتفعل ذلك في حالات استثنائية. المهلة لا مهلة محددة، في أقرب وقت
+
+استئناف رفض الكفالة رُفضت تأشيرة الإقامة الدائمة لقريب كفلته. الكفيل هو من يقدّم الاستئناف أمام شعبة استئناف الهجرة. وتُستثنى بعض الحالات الخطيرة. المهلة 30 يومًا
+
+استعادة وضعك أنت في كندا وانتهى وضعك، مثلًا بعد رفض التمديد. المهلة 90 يومًا
+
+طلب مراجعة قضائية يبدو لك القرار غير معقول أو غير عادل. لا تمنح المحكمة الفدرالية التأشيرة، لكنها قد تعيد الملف إلى موظف آخر. ويلزم محامٍ. المهلة 15 يومًا إذا نشأت القضية في كندا، و60 يومًا إذا نشأت خارجها
+
+طلب إعادة النظر لا يوقف مهلة المحكمة الفدرالية. إذا كنت مترددًا بين الاثنين، فاستشر محاميًا منذ الأيام الأولى.
+
+### ما نقوم به من أجلك
+
+نقرأ الرسالة وملفك السابق، ونحدد ما سبّب المشكلة، ونخبرك بصراحة هل لطلب جديد معنى. إذا كان الجواب نعم، نُعدّه انطلاقًا من سبب الرفض. وإذا كان اللجوء إلى المحكمة هو الطريق الصحيح، نخبرك فورًا حتى تستشير محاميًا في الوقت المناسب.
+
+تكلفة الاستشارة الأولى (30 دقيقة) 50 $ ، تُخصم من السعر إذا اخترت خدماتنا. ولا نعد أبدًا بنتيجة: القرار يعود إلى السلطات.
 
 ### مستشار هجرة مرخَّص، وليس وسيطًا
 
@@ -9574,23 +9758,31 @@ URL : https://www.atlcanada.com/ar/refused-application/
 
 ### أسئلة شائعة
 
+### هل يمكن استئناف رفض تأشيرة زيارة أو تصريح دراسة أو عمل؟
+
+لا، لا يوجد استئناف لهذه الطلبات. يمكنك تقديم طلب جديد، أو طلب إعادة النظر، أو طلب مراجعة قضائية أمام المحكمة الفدرالية بمساعدة محامٍ.
+
+### متى يمكنني التقديم من جديد؟
+
+بمجرد أن يكون لديك ما يجيب عن سبب الرفض. لا توجد فترة انتظار، إلا في حالة المنع بسبب تصريح كاذب، ومدته خمس سنوات على الأقل.
+
+### أين أجد الأسباب الحقيقية للموظف؟
+
+في ملاحظات الموظف التي تُرفق غالبًا بالرسالة في طلبات تأشيرة الزيارة وتصريح الدراسة وتصريح العمل. وإذا لم تكن لديك، فيمكن الحصول عليها عبر طلب الاطلاع على المعلومات.
+
+### هل يجب أن أصرّح برفض سابق في طلب جديد؟
+
+نعم، دائمًا، حتى لو كان الرفض من بلد آخر. وقد يُعامل إخفاؤه كتصريح كاذب.
+
 ### ما هي رسالة الإنصاف الإجرائي؟
 
-رسالة تُعلمكم بمخاوف لدى الموظف وتتيح لكم الرد قبل صدور القرار. وفيها مهلة.
+رسالة تُعلمك بشك لدى الموظف وتتيح لك الرد قبل القرار. ومهلة الرد مكتوبة في الرسالة.
 
-### كم من الوقت أملك للتصرف؟
+### هل يضر الرفض بطلباتي المقبلة؟
 
-يتوقف ذلك على الرسالة والقرار. المهل مذكورة في الرسالة أو في التعليمات المرفقة وقد تكون قصيرة.
+يبقى مسجّلًا في ملفك، لكنه لا يمنع القبول. المهم أن يجيب الطلب الجديد بوضوح عن سبب الرفض.
 
-### هل يمكنني إعادة تقديم الطلب؟
-
-غالبًا نعم، لكن يجب تصحيح سبب الرفض. وهذا ما نحلله معكم.
-
-### هل الطعن القضائي ممكن؟
-
-في بعض الحالات، أمام المحكمة الفدرالية وبمهل قصيرة جدًا. ويتولاه محامٍ.
-
-آخر تحديث: 24 نوفمبر 2026.
+آخر تحديث: 25 ديسمبر 2026.
 
 ### مكاتبنا
 
@@ -9800,7 +9992,7 @@ URL : https://www.atlcanada.com/ar/study-permit-morocco/
 
 ### صفحات تفيدك في ملفك
 
-[تكلفة تصريح الدراسةالرسوم الحكومية والبصمات والمصاريف الأخرى التي يجب توقعها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/study-permit-cost/)[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[رُفض طلبك: ماذا تفعل؟الخطوات الأولى وما يمكننا القيام به.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
+[تكلفة تصريح الدراسةالرسوم الحكومية والبصمات والمصاريف الأخرى التي يجب توقعها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/study-permit-cost/)[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
 
 آخر تحديث: 5 نوفمبر 2026.
 
@@ -10058,7 +10250,7 @@ URL : https://www.atlcanada.com/ar/visitor-visa-super-visa/
 
 ### صفحات تفيدك في ملفك
 
-[تكلفة تأشيرة الزيارةتأشيرة الزيارة أو التأشيرة الممتازة: ما الذي تدفعه، ولمن.اقرأ الصفحة ←](https://www.atlcanada.com/ar/visitor-visa-cost/)[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[رُفض طلبك: ماذا تفعل؟الخطوات الأولى وما يمكننا القيام به.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
+[تكلفة تأشيرة الزيارةتأشيرة الزيارة أو التأشيرة الممتازة: ما الذي تدفعه، ولمن.اقرأ الصفحة ←](https://www.atlcanada.com/ar/visitor-visa-cost/)[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
 
 آخر تحديث: 5 نوفمبر 2026.
 
@@ -10278,7 +10470,7 @@ URL : https://www.atlcanada.com/ar/work-permit-renewal/
 
 ### صفحات تفيدك في ملفك
 
-[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[رُفض طلبك: ماذا تفعل؟الخطوات الأولى وما يمكننا القيام به.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)
+[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)
 
 آخر تحديث: 22 ديسمبر 2026.
 
@@ -10436,7 +10628,7 @@ URL : https://www.atlcanada.com/ar/work-permit/
 
 ### صفحات تفيدك في ملفك
 
-[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[رُفض طلبك: ماذا تفعل؟الخطوات الأولى وما يمكننا القيام به.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)
+[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)
 
 آخر تحديث: 5 نوفمبر 2026.
 

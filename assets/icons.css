@@ -489,3 +489,11 @@ main .btn-solid:hover,section .btn-solid:hover,section .btn-solid:focus-visible{
 .utile-c em{margin-top:auto;padding-top:6px;font-style:normal;font-weight:700;font-size:.92rem;color:#C81D25}
 [dir=rtl] .utile-c strong{font-family:'Cairo',sans-serif}
 @media (max-width:860px){.utile-g{grid-template-columns:1fr}}
+/* Page « Demande refusée » : options et délais (tools/build_refusal.py) */
+.rf-t{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.rf-r{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) minmax(0,1fr);gap:26px;padding:20px 26px;border-top:1px solid var(--line);color:var(--ink-soft);line-height:1.6}
+.rf-r:first-child{border-top:0}.rf-r span{text-wrap:pretty}
+.rf-r strong{color:var(--ink);font-size:1.05rem}.rf-h{background:#16233D;color:#fff;font-weight:700;padding-block:14px}
+.rf-d{color:#C2161E;font-weight:700}.rf-d i{display:none}
+.rf-n{margin:20px 0 0;padding:16px 20px;border-inline-start:4px solid #E1232B;background:#fff;color:var(--ink);max-width:none}
+@media (max-width:760px){.rf-h{display:none}.rf-r{grid-template-columns:1fr;gap:8px;padding:18px 20px}.rf-r:nth-child(2){border-top:0}.rf-d i{display:inline;font-style:normal;font-weight:600;color:var(--ink)}.rf-d i::after{content:" : "}}

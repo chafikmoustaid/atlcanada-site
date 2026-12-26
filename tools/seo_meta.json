@@ -21,8 +21,8 @@
   "d": "Un visa de visiteur pour le Canada coûte 100 $ par personne, plus 85 $ de biométrie, soit 185 $. Maximum de 500 $ de visa par famille. Prix du super visa inclus."
  },
  "/demande-refusee-immigration-canada/": {
-  "t": "Demande d'immigration refusée : que faire ? | ATL Canada",
-  "d": "Demande refusée ou lettre d'équité procédurale ? Les premières choses à faire, les délais à surveiller et comment un consultant peut vous aider."
+  "t": "Demande d'immigration refusée : délais et recours | ATL Canada",
+  "d": "Visa, permis ou parrainage refusé ? Ce que veulent dire les motifs, vos options et leurs délais : 15, 30, 60 ou 90 jours. Un consultant réglementé lit votre lettre."
  },
  "/deroulement-dossier-immigration/": {
   "t": "Déroulement d'un dossier d'immigration | ATL Canada",
@@ -182,5 +182,13 @@
  "/ar/study-permit-cost/": {
   "t": "رسوم تصريح الدراسة في كندا: 150 $ + 85 $ | ATL Canada",
   "d": "يكلف تصريح الدراسة في كندا 150 $، تُضاف إليها 85 $ للبيانات البيومترية، أي 235 $ رسومًا حكومية. واطّلع على التكاليف الإضافية وعلى أتعابنا."
+ },
+ "/en/refused-application/": {
+  "t": "Canada visa or permit refused: options and deadlines | ATL Canada",
+  "d": "Visa, permit or sponsorship refused? What the reasons mean, your options and their deadlines: 15, 30, 60 or 90 days. A regulated consultant reads your letter."
+ },
+ "/ar/refused-application/": {
+  "t": "رُفض طلب الهجرة إلى كندا: الخيارات والمهل | ATL Canada",
+  "d": "رُفضت تأشيرتك أو تصريحك أو كفالتك؟ ماذا تعني الأسباب، وما خياراتك ومهلها: 15 أو 30 أو 60 أو 90 يومًا. مستشار مرخَّص يقرأ رسالتك."
  }
 }

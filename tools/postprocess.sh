@@ -4,6 +4,7 @@ cd "$(dirname "$0")/.." || exit 1
 python3 tools/build_privacy.py
 python3 tools/build_renewal.py
 python3 tools/build_countries.py
+python3 tools/build_refusal.py
 python3 tools/contact_icons.py
 python3 tools/icons_v2.py
 python3 tools/contact_band.py
