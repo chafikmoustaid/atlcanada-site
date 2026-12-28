@@ -530,3 +530,4 @@ main .btn-solid:hover,section .btn-solid:hover,section .btn-solid:focus-visible{
 .px-h{margin-top:34px}
 @media (max-width:800px){.px{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.px div{padding:13px 14px}.px strong{font-size:1.35rem}}
 @media (max-width:600px){.px-t th:nth-child(3),.px-t td:nth-child(3){display:none}}
+.cx-t th.num,.cx-t td.num,.px-t th:not(:first-child),.px-t td:not(:first-child){text-align:end}

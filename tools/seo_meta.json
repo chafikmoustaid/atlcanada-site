@@ -7,8 +7,8 @@
   "d": "Estimez le budget de votre dossier : honoraires de départ, frais du gouvernement et biométrie, selon le service et la taille de la famille."
  },
  "/calculateur-entree-express/": {
-  "t": "Calculateur Entrée express : vos points SCG | ATL Canada",
-  "d": "Calculez gratuitement vos points Entrée express (score SCG ou CRS) avec la grille d'IRCC en vigueur depuis le 3 novembre 2026. Sans inscription, en 2 minutes."
+  "t": "Calculateur de points Entrée express Canada | ATL Canada",
+  "d": "Calculez gratuitement vos points Entrée express (score SCG ou CRS), puis comparez avec des exemples de profils et les derniers scores demandés. Sans inscription."
  },
  "/candidats-provinces-canada/": {
   "t": "Programme des candidats des provinces | ATL Canada"
@@ -103,8 +103,8 @@
   "t": "Documents to prepare to immigrate to Canada | ATL Canada"
  },
  "/en/express-entry-calculator/": {
-  "t": "Express Entry Calculator: free CRS points estimate | ATL Canada",
-  "d": "Free Express Entry points calculator for Canada: estimate your CRS score with the IRCC grid in force since November 3, 2026. No sign-up, 2 minutes."
+  "t": "Express Entry Points Calculator: free CRS score | ATL Canada",
+  "d": "Free Express Entry points calculator for Canada: get your CRS score in 2 minutes, compare it with sample profiles and the latest draw cut-offs. No sign-up."
  },
  "/en/express-entry-french/": {
   "t": "Express Entry for French speakers | ATL Canada"
@@ -190,5 +190,9 @@
  "/ar/refused-application/": {
   "t": "رُفض طلب الهجرة إلى كندا: الخيارات والمهل | ATL Canada",
   "d": "رُفضت تأشيرتك أو تصريحك أو كفالتك؟ ماذا تعني الأسباب، وما خياراتك ومهلها: 15 أو 30 أو 60 أو 90 يومًا. مستشار مرخَّص يقرأ رسالتك."
+ },
+ "/ar/express-entry-calculator/": {
+  "t": "حاسبة نقاط الدخول السريع إلى كندا مجانًا | ATL Canada",
+  "d": "احسب نقاطك في الدخول السريع إلى كندا مجانًا في دقيقتين، وقارن درجتك بأمثلة وبآخر الدرجات المطلوبة في السحوبات. بدون تسجيل."
  }
 }
