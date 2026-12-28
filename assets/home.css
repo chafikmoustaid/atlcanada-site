@@ -169,3 +169,29 @@ main~footer,footer{border-top:1px solid rgba(255,255,255,.14);background:#0E1930
 section.hero{background:radial-gradient(760px 480px at 72% 34%,rgba(225,35,43,.20),transparent 66%),linear-gradient(180deg,#0B1529,#14223F)}
 section.trust{background:#14223F}
 @media (max-width:860px){section.contact{background:radial-gradient(420px 320px at 14% 96%,rgba(225,35,43,.20),transparent 68%),var(--nuit)}}
+/* Notre cabinet : portrait et engagements */
+section.cabinet .cb-card{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);border-radius:14px;overflow:hidden;color:#fff;background:radial-gradient(620px 420px at 96% 100%,rgba(225,35,43,.24),transparent 68%),linear-gradient(150deg,#14223F,#1A2B4E);box-shadow:0 10px 30px rgba(11,20,40,.14)}
+.cb-ph{position:relative;margin:0;min-height:480px}
+.cb-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.cb-ph figcaption{position:absolute;inset:auto 0 0;padding:90px 28px 24px;background:linear-gradient(180deg,rgba(14,25,48,0),rgba(14,25,48,.92) 62%);display:flex;flex-direction:column;gap:2px;font-size:1rem;color:#DDE4F1}
+.cb-ph figcaption strong{font-family:'Lora',serif;font-size:1.35rem;font-weight:600;color:#fff}
+[dir=rtl] .cb-ph figcaption strong{font-family:inherit}
+.cb-copy{padding:44px 48px;display:flex;flex-direction:column;justify-content:center}
+.cabinet .cb-copy .eyebrow{color:#FF6A70;font-size:.92rem;font-weight:700;letter-spacing:.04em;text-transform:none}
+.cb-copy h2{color:#fff;font-size:clamp(1.6rem,2.7vw,2.25rem);font-weight:600;line-height:1.2;margin:0 0 10px;text-wrap:balance}
+.cb-copy .cb-lead{margin:0;color:#D3DBEA;font-size:1.08rem;line-height:1.6;text-wrap:balance}
+.cb-l{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:18px}
+.cb-l li{display:flex;gap:16px;align-items:center;margin:0}
+.cb-l strong{display:block;font-size:1.08rem;color:#fff}.cb-l div>span{color:#C6D0E2;line-height:1.5;text-wrap:balance}
+.cb-ico{flex:none;width:46px;height:46px;border-radius:12px;background:#E1232B;display:flex;align-items:center;justify-content:center}
+.cb-ico svg{width:23px;height:23px;fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.cb-copy .cab-btns{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 0}
+.cb-copy .cab-btns .btn:not(.btn-solid){color:#fff;border-color:rgba(255,255,255,.6);background:transparent}
+.cb-copy .cab-btns .btn:not(.btn-solid):hover{background:#fff;color:#16233D}
+@media (max-width:860px){section.cabinet .cb-card{grid-template-columns:1fr}.cb-ph{min-height:0;aspect-ratio:1/1}.cb-ph figcaption{padding:70px 22px 18px}.cb-copy{padding:28px 22px}}
+.cb-ph figcaption a{color:#fff;font-weight:600;text-underline-offset:3px}
+@media (max-width:860px){.cb-ph{aspect-ratio:4/5}}
+main .trust .tr-main .tr-lic a.tr-num{display:inline-block;margin:0 0 0 4px;padding:3px 10px;border:0;border-radius:5px;background:#E1232B;color:#fff;font-size:.95em;font-weight:700;letter-spacing:.04em;line-height:1.3;text-decoration:none}
+[dir=rtl] main .trust .tr-main .tr-lic a.tr-num{margin:0 4px 0 0}
+main .trust .tr-main .tr-lic a.tr-num:hover,main .trust .tr-main .tr-lic a.tr-num:focus-visible{background:#fff;color:#B5161E}
+@media (max-width:620px){main .trust .tr-main .tr-lic a.tr-num,[dir=rtl] main .trust .tr-main .tr-lic a.tr-num{display:table;margin:5px 0 0}}

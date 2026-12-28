@@ -53,7 +53,7 @@ for p, t in T.items():
     f = R + p + 'index.html'; s = o = open(f, encoding='utf-8').read()
     trust = (f'<section class="trust"><div class="wrap"><div class="tr-panel">'
              f'<div class="tr-it tr-main"><img src="/assets/ccic-logo-180.webp" alt="{t["alt"]}" width="60" height="60"><div><strong>{t["role"]}</strong>'
-             f'<span class="tr-lic">{t["mem"]} <b dir="ltr">R705645</b></span><a href="{REG}" target="_blank" rel="noopener">{t["ver"]} <span aria-hidden="true">{t["ar"]}</span></a></div></div>'
+             f'<span class="tr-lic">{t["mem"]} <a class="tr-num" dir="ltr" href="{REG}" target="_blank" rel="noopener" aria-label="R705645 · {t["ver"]}">R705645</a></span></div></div>'
              f'<div class="tr-it"><span class="tr-ico">{GLOBE}</span><div><strong>{t["w1"]}</strong><span>{t["w2"]}</span></div></div>'
              f'<div class="tr-it"><span class="tr-ico">{CHAT}</span><div><strong>{t["l1"]}</strong><span>{t["l2"]}</span></div></div>'
              f'</div></div></section>\n')

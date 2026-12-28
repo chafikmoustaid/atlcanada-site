@@ -38,6 +38,7 @@ python3 tools/linkedin_links.py
 python3 tools/worldwide.py
 python3 tools/home_hero.py
 python3 tools/home_blocks.py
+python3 tools/home_cabinet.py
 python3 tools/price_cta.py
 python3 tools/seo_sections.py
 python3 tools/calc_examples.py
