@@ -52,7 +52,7 @@ X = {
    ("Faut-il un test de langue ?", "Cela dépend de l'école et du programme. Pour le projet pilote francophone, il faut un niveau 5 en français (NCLC). Un test sert aussi plus tard, pour le permis postdiplôme."),
    ("Mon conjoint et mes enfants peuvent-ils venir avec moi ?", "Parfois. Le permis de travail du conjoint dépend de votre programme, et le montant à prouver augmente pour chaque personne. Nous le vérifions avec vous avant le dépôt."),
    ("Mon permis a été refusé l'an dernier. Puis-je recommencer ?", "Oui, si la nouvelle demande répond au motif du refus. Déposer le même dossier donne en général la même réponse.")],
-  rel=[('/consultant-immigration-casablanca/', 'Bureau de Casablanca'), ('/maroc/', 'Immigrer depuis le Maroc'), ('/permis-etudes-canada-maroc/', "Permis d'études"), ('/demande-refusee-immigration-canada/', 'Demande refusée')], upd='Dernière mise à jour : 28 décembre 2026.'),
+  rel=[('/consultant-immigration-casablanca/', 'Consultant pour le Maroc'), ('/maroc/', 'Immigrer depuis le Maroc'), ('/permis-etudes-canada-maroc/', "Permis d'études"), ('/demande-refusee-immigration-canada/', 'Demande refusée')], upd='Dernière mise à jour : 28 décembre 2026.'),
 'en': dict(home=('/en/', 'Home'), crumb='Study in Canada from Morocco', title='Study in Canada from Morocco: September 2027 | ATL Canada',
   desc='September 2027 intake: the steps, a month-by-month calendar, the funds to prove and the mistakes to avoid to study in Canada from Morocco.',
   eb='Morocco · September 2027 intake', h1='Study in Canada from Morocco: steps and 2027 calendar',
@@ -89,7 +89,7 @@ X = {
    ('Do I need a language test?', 'It depends on the school and the program. The French-speaking student pilot requires level 5 in French (NCLC). A test is also useful later for the post-graduation work permit.'),
    ('Can my spouse and children come with me?', "Sometimes. The spouse's work permit depends on your program, and the amount to prove goes up for each person. We check this with you before applying."),
    ('My permit was refused last year. Can I try again?', 'Yes, if the new application answers the reason for refusal. Submitting the same file usually gets the same answer.')],
-  rel=[('/en/immigration-consultant-casablanca/', 'Casablanca office'), ('/en/immigrate-from-morocco/', 'Immigrate from Morocco'), ('/en/study-permit/', 'Study permit'), ('/en/refused-application/', 'Refused application')], upd='Last updated: December 28, 2026.'),
+  rel=[('/en/immigration-consultant-casablanca/', 'Consultant for Morocco'), ('/en/immigrate-from-morocco/', 'Immigrate from Morocco'), ('/en/study-permit/', 'Study permit'), ('/en/refused-application/', 'Refused application')], upd='Last updated: December 28, 2026.'),
 'ar': dict(home=('/ar/', 'الرئيسية'), crumb='الدراسة في كندا من المغرب', title='الدراسة في كندا من المغرب: دخول سبتمبر 2027 | ATL Canada',
   desc='دخول سبتمبر 2027: الخطوات، والجدول الزمني شهرًا بشهر، والمبلغ المطلوب إثباته، والأخطاء التي يجب تجنبها للدراسة في كندا من المغرب.',
   eb='المغرب · دخول سبتمبر 2027', h1='الدراسة في كندا من المغرب: الخطوات والجدول الزمني 2027',
@@ -126,7 +126,7 @@ X = {
    ('هل يلزم اختبار لغة؟', 'يتوقف ذلك على المؤسسة والبرنامج. ويشترط المشروع التجريبي للناطقين بالفرنسية المستوى 5 في الفرنسية (NCLC). ويفيد الاختبار لاحقًا لتصريح العمل بعد التخرج.'),
    ('هل يمكن أن يرافقني زوجي أو زوجتي وأطفالي؟', 'أحيانًا. يتوقف تصريح عمل الزوج أو الزوجة على برنامجك، ويرتفع المبلغ المطلوب مع كل فرد. نتحقق من ذلك معك قبل التقديم.'),
    ('رُفض طلبي في السنة الماضية. هل يمكنني المحاولة من جديد؟', 'نعم، إذا أجاب الطلب الجديد عن سبب الرفض. أما تقديم الملف نفسه فيعطي عادةً النتيجة نفسها.')],
-  rel=[('/ar/immigration-consultant-casablanca/', 'مكتب الدار البيضاء'), ('/ar/immigrate-from-morocco/', 'الهجرة من المغرب'), ('/ar/study-permit-morocco/', 'تصريح الدراسة'), ('/ar/refused-application/', 'طلب مرفوض')], upd='آخر تحديث: 28 ديسمبر 2026.')}
+  rel=[('/ar/immigration-consultant-casablanca/', 'مستشار للمغرب'), ('/ar/immigrate-from-morocco/', 'الهجرة من المغرب'), ('/ar/study-permit-morocco/', 'تصريح الدراسة'), ('/ar/refused-application/', 'طلب مرفوض')], upd='آخر تحديث: 28 ديسمبر 2026.')}
 def gen(X, DST, ISO):  # gabarit commun, aussi utilisé par build_lottery.py
     for l, x in X.items():
         s = open(R + SRC[l] + 'index.html', encoding='utf-8').read(); dst = '/' + DST[l]; url = SITE + dst

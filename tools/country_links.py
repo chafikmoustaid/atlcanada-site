@@ -44,7 +44,7 @@ for f in glob.glob(R + '**/index.html', recursive=True):
     if a + z != o: open(f, 'w', encoding='utf-8').write(a + z); n += 1
 p = R + 'llms.txt'; ll = open(p, encoding='utf-8').read()
 if S['en'][0][0] not in ll:
-    a = f"- [Immigrer au Canada depuis le Maroc](https://www.atlcanada.com/maroc/): visa ou AVE, fiche anthropométrique, biométrie, bureau à Casablanca · [English](https://www.atlcanada.com{S['en'][0][0]}) · [العربية](https://www.atlcanada.com{S['ar'][0][0]})\n"
+    a = f"- [Immigrer au Canada depuis le Maroc](https://www.atlcanada.com/maroc/): visa ou AVE, fiche anthropométrique, biométrie, consultation à distance · [English](https://www.atlcanada.com{S['en'][0][0]}) · [العربية](https://www.atlcanada.com{S['ar'][0][0]})\n"
     ll = re.sub(r'- \[[^\]]*\]\(https://www\.atlcanada\.com/maroc/\)[^\n]*\n', '', ll)
     ll, k = re.subn(r'(- \[Immigrer depuis la Tunisie\][^\n]*\n)', lambda m: a + m.group(1), ll, count=1)
     if not k: raise SystemExit('country_links.py : repère absent dans llms.txt')

@@ -90,21 +90,21 @@ D['ar']['ma'] = dict(hab='المغاربة', ville='الدار البيضاء', 
    q=('هل يستفيد المغاربة من المشروع التجريبي للطلبة الناطقين بالفرنسية؟', 'نعم. المغرب في قائمة البلدان المؤهلة. وعدد الطلبات المقبولة محدود كل سنة، ويجب أن تكون المؤسسة مشارِكة في المشروع.'))
 MA = {
  'en': dict(desc='Study, work, permanent residence or a visit to Canada from Morocco: visa or eTA, fiche anthropométrique, biometrics, and our starting fees.',
-   eb='Morocco · Casablanca and Montréal', lede='Do you live in Morocco and have Canada in mind? ATL Canada prepares your project with you, remotely or at our Casablanca office by appointment, from the first call until the application is submitted.',
+   eb='Morocco · Casablanca and Montréal', lede='Do you live in Morocco and have Canada in mind? ATL Canada prepares your project with you, remotely and in your language, from the first call until the application is submitted.',
    visa=('Visa or eTA, depending on your history', 'You generally need a visa to visit Canada. If you have held a Canadian visa in the last 10 years, or hold a valid U.S. non-immigrant visa, an electronic travel authorization (eTA) may be enough for a visit when you arrive by air.'),
    bio=('Biometrics by appointment', 'VFS Global records your fingerprints and photo in Morocco. You book the appointment online.'),
-   how='How it works', step='You write to us on WhatsApp or book a consultation, by phone, by video or at our Casablanca office. We choose a time that suits you.',
+   how='How it works', step='You write to us on WhatsApp or book a consultation, by phone or by video. We choose a time that suits you.',
    faqv=('Do Moroccan citizens need a visa for Canada?', 'Generally, yes: a visitor visa, or a study or work permit, with biometrics in most cases. There is one exception for a visit by air: an eTA may be enough if you have held a Canadian visa in the last 10 years or hold a valid U.S. non-immigrant visa.'),
    faqb=('Where do I give my fingerprints in Morocco?', 'At a VFS Global centre, by appointment booked online.'),
-   faqo=('Do I have to come to your office?', 'No. Everything can be done remotely, by phone, WhatsApp or video call, in French, English or Arabic. If you prefer to meet us, our Casablanca office receives you by appointment.')),
+   faqo=('Do I have to come to your office?', 'No. Everything can be done remotely, by phone, WhatsApp or video call, in French, English or Arabic.')),
  'ar': dict(desc='الدراسة أو العمل أو الإقامة الدائمة أو الزيارة في كندا من المغرب: التأشيرة أو الإذن الإلكتروني، والبطاقة الأنتروبومترية، والبصمات، وأسعارنا الابتدائية.',
-   eb='المغرب · الدار البيضاء ومونتريال', lede='هل تعيش في المغرب وتفكر في كندا؟ يُعدّ ATL Canada مشروعك معك، عن بُعد أو في مكتبنا بالدار البيضاء بموعد مسبق، من أول مكالمة حتى تقديم الملف.',
+   eb='المغرب · الدار البيضاء ومونتريال', lede='هل تعيش في المغرب وتفكر في كندا؟ يُعدّ ATL Canada مشروعك معك، عن بُعد وبلغتك، من أول مكالمة حتى تقديم الملف.',
    visa=('التأشيرة أو الإذن الإلكتروني حسب وضعك', 'تحتاج عمومًا إلى تأشيرة لزيارة كندا. وإذا سبق أن حصلت على تأشيرة كندية خلال السنوات العشر الأخيرة، أو كانت لديك تأشيرة أمريكية سارية لغير المهاجرين، فقد يكفيك الإذن الإلكتروني للسفر (eTA) للزيارة عند الوصول جوًا.'),
    bio=('البصمات بموعد مسبق', 'يسجّل مركز VFS Global بصماتك وصورتك في المغرب. ويُحجز الموعد عبر الإنترنت.'),
-   how='كيف نعمل معك', step='تراسلنا عبر واتساب أو تحجز موعدًا، بالهاتف أو بمكالمة فيديو أو في مكتبنا بالدار البيضاء. نختار وقتًا يناسبك.',
+   how='كيف نعمل معك', step='تراسلنا عبر واتساب أو تحجز موعدًا، بالهاتف أو بمكالمة فيديو. نختار وقتًا يناسبك.',
    faqv=('هل يحتاج المغاربة إلى تأشيرة لكندا؟', 'عمومًا نعم: تأشيرة زيارة، أو تصريح دراسة أو عمل، مع البيانات البيومترية في معظم الحالات. وهناك استثناء للزيارة جوًا: قد يكفي الإذن الإلكتروني إذا سبق أن حصلت على تأشيرة كندية خلال السنوات العشر الأخيرة أو كانت لديك تأشيرة أمريكية سارية لغير المهاجرين.'),
    faqb=('أين أقدّم بصماتي في المغرب؟', 'في مركز VFS Global، بموعد مسبق يُحجز عبر الإنترنت.'),
-   faqo=('هل يجب أن أحضر إلى مكتبكم؟', 'لا. يمكن إنجاز كل شيء عن بُعد، بالهاتف أو واتساب أو مكالمة فيديو، بالعربية أو الفرنسية أو الإنجليزية. وإذا فضّلت اللقاء، فمكتبنا بالدار البيضاء يستقبلك بموعد مسبق.'))}
+   faqo=('هل يجب أن أحضر إلى مكتبكم؟', 'لا. يمكن إنجاز كل شيء عن بُعد، بالهاتف أو واتساب أو مكالمة فيديو، بالعربية أو الفرنسية أو الإنجليزية.'))}
 def content(c, l):
     x = base(c, l)
     if c != 'ma' or l == 'fr': return x

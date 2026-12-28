@@ -81,18 +81,17 @@ gen(X, RP, '2026-12-28')
 llms(RP['fr'], f"- [Frais de résidence permanente au Canada]({SITE}/{RP['fr']}): montants par personne, totaux par famille, remboursement · [English]({SITE}/{RP['en']}) · [العربية]({SITE}/{RP['ar']})\n")
 
 CA = {'fr': 'consultant-immigration-casablanca/', 'en': 'en/immigration-consultant-casablanca/', 'ar': 'ar/immigration-consultant-casablanca/'}
-MAPS = 'https://www.google.com/maps/search/?api=1&query=325+Emile+Zola+Casablanca'
 reg = 'https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629'
 ext = lambda u, t: f'<a href="{u}" target="_blank" rel="noopener" style="text-decoration:underline">{t}</a>'
 Y = {
-'fr': dict(home=('/', 'Accueil'), crumb='Consultant en immigration à Casablanca', title='Bureau immigration Canada à Casablanca | ATL Canada',
-  desc="Bureau d'immigration Canada à Casablanca, dirigé par un consultant réglementé (CCIC R705645). Rendez-vous sur place, par téléphone ou en vidéo. Dès 50 $.",
-  eb='Maroc · Casablanca et à distance', h1="Bureau d'immigration pour le Canada à Casablanca",
-  lede="ATL Canada vous reçoit sur rendez-vous au 325 Emile Zola, à Casablanca. Vous préférez rester chez vous ? Tout peut se faire par téléphone, en vidéo et sur WhatsApp, partout au Maroc.",
-  wa=('Demander un rendez-vous', 'Bonjour ATL Canada, je suis au Maroc et je voudrais un rendez-vous. Mon projet : . Ma ville : .'), rdv=('/rendez-vous/', 'Voir les disponibilités'),
-  body=[('Notre bureau en pratique', info([
-     ('Adresse', '325 Emile Zola, Casablanca.<br>' + ext(MAPS, "Voir l'itinéraire")),
-     ('Sur rendez-vous seulement', "Écrivez-nous avant de vous déplacer. Nous confirmons l'heure et la façon de se rencontrer : au bureau, par téléphone ou en vidéo."),
+'fr': dict(home=('/', 'Accueil'), crumb='Consultant en immigration à Casablanca', title='Consultant immigration Canada à Casablanca | ATL Canada',
+  desc="Consultant réglementé (CCIC R705645) pour Casablanca et tout le Maroc. Consultation à distance par téléphone, WhatsApp ou vidéo, dès 50 $. Paiement au Maroc.",
+  eb='Casablanca et tout le Maroc · à distance', h1="Consultant en immigration au Canada, pour Casablanca et tout le Maroc",
+  lede="Vous parlez directement avec un consultant réglementé, sans vous déplacer. Tout se fait par téléphone, en vidéo et sur WhatsApp, de Casablanca ou d'ailleurs.",
+  wa=('Écrire sur WhatsApp', 'Bonjour ATL Canada, je suis au Maroc et je voudrais un rendez-vous. Mon projet : . Ma ville : .'), rdv=('/rendez-vous/', 'Prendre rendez-vous'),
+  body=[('Comment ça marche depuis le Maroc', info([
+     ('Tout à distance', "Téléphone, WhatsApp ou vidéo. Vous envoyez vos documents en ligne et nous fixons l'heure selon l'heure du Maroc."),
+     ('Paiement au Maroc', 'Vous payez par virement instantané, depuis votre banque marocaine.'),
      ('Trois langues', 'Nous travaillons en français, en arabe et en anglais. Vous choisissez.'),
      ('Un seul numéro', 'Appel ou WhatsApp : <bdi dir="ltr">+1 514 295 6635</bdi>. Écrivez sur WhatsApp : c\'est gratuit depuis le Maroc avec une connexion Internet.')])),
    ('Comment choisir un bureau d\'immigration au Maroc ?', info([
@@ -109,20 +108,21 @@ Y = {
      ('Après un refus', 'Comprendre le motif et décider de la suite. ' + a_('/demande-refusee-immigration-canada/', 'Que faire ?'))])),
    ('Combien ça coûte ?', '<div class="prose"><p>' + f"La consultation de 30 minutes coûte {D('50')} canadiens, déduits du prix si vous retenez nos services. Nos honoraires commencent à {D('450')} pour un visa de visiteur, {D('900')} pour un permis d'études et {D('2_150')} pour Entrée express. Les frais du gouvernement sont à part." + '</p><p>' + a_('/honoraires/', 'Voir tous les honoraires') + '</p></div>')],
   fh='Questions fréquentes', faq=[
-   ("Où se trouve votre bureau d'immigration à Casablanca ?", "Au 325 Emile Zola, à Casablanca. Nous recevons sur rendez-vous seulement : écrivez-nous d'abord sur WhatsApp au +1 514 295 6635."),
+   ("Peut-on vous rencontrer à Casablanca ?", "Les consultations se font à distance, par téléphone, WhatsApp ou vidéo. Ne vous déplacez pas sans avoir convenu d'un rendez-vous avec nous."),
+   ('Comment payer depuis le Maroc ?', "Par virement instantané, depuis votre banque marocaine. Nous vous donnons les coordonnées après avoir confirmé le rendez-vous."),
    ("Je n'habite pas à Casablanca. Pouvez-vous m'aider ?", "Oui. Rabat, Marrakech, Fès, Tanger, Agadir ou ailleurs : la consultation se fait par téléphone ou en vidéo, et les documents s'envoient en ligne."),
    ('Comment savoir si un bureau est sérieux ?', "Demandez le nom et le numéro de permis du consultant, puis cherchez-les dans le registre public du CCIC. Demandez aussi une entente écrite avant de payer."),
    ('Êtes-vous le bureau des visas du Canada ?', "Non. Nous sommes un cabinet privé. Les décisions sont prises par IRCC, et les empreintes se donnent au centre VFS Global."),
    ('Garantissez-vous le visa ?', "Non, et personne ne peut le faire. Nous vérifions votre admissibilité et préparons un dossier complet et honnête.")],
   rel=[('/maroc/', 'Immigrer depuis le Maroc'), ('/documents-maroc-immigration-canada/', 'Documents marocains'), ('/a-propos/', 'Qui sommes-nous ?')], upd='Dernière mise à jour : 28 décembre 2026.'),
-'en': dict(home=('/en/', 'Home'), crumb='Immigration consultant in Casablanca', title='Canada immigration office in Casablanca | ATL Canada',
-  desc='Canada immigration office in Casablanca led by a regulated consultant (CICC R705645). Meet in person by appointment, by phone or on video. From $50.',
-  eb='Morocco · Casablanca and remote', h1='Canada immigration office in Casablanca',
-  lede='ATL Canada welcomes you by appointment at 325 Emile Zola, Casablanca. Prefer to stay home? Everything can be done by phone, video and WhatsApp, anywhere in Morocco.',
-  wa=('Request an appointment', 'Hello ATL Canada, I am in Morocco and would like an appointment. My project: . My city: .'), rdv=('/en/book-consultation/', 'See availability'),
-  body=[('Our office in practice', info([
-     ('Address', '325 Emile Zola, Casablanca.<br>' + ext(MAPS, 'Get directions')),
-     ('By appointment only', 'Write to us before coming. We confirm the time and how to meet: at the office, by phone or on video.'),
+'en': dict(home=('/en/', 'Home'), crumb='Immigration consultant in Casablanca', title='Canada immigration consultant in Casablanca | ATL Canada',
+  desc='Regulated consultant (CICC R705645) for Casablanca and all of Morocco. Remote consultation by phone, WhatsApp or video, from $50. Payment in Morocco.',
+  eb='Casablanca and all of Morocco · remote', h1='Canada immigration consultant for Casablanca and all of Morocco',
+  lede='You speak directly with a regulated consultant, without travelling. Everything is done by phone, video and WhatsApp, from Casablanca or anywhere else.',
+  wa=('Write on WhatsApp', 'Hello ATL Canada, I am in Morocco and would like an appointment. My project: . My city: .'), rdv=('/en/book-consultation/', 'Book a consultation'),
+  body=[('How it works from Morocco', info([
+     ('Everything remote', 'Phone, WhatsApp or video. You send your documents online and we set the time in Moroccan time.'),
+     ('Payment in Morocco', 'You pay by instant bank transfer, from your Moroccan bank.'),
      ('Three languages', 'We work in French, Arabic and English. You choose.'),
      ('One number', 'Call or WhatsApp: <bdi dir="ltr">+1 514 295 6635</bdi>. WhatsApp messages are free from Morocco with an Internet connection.')])),
    ('How do you choose an immigration office in Morocco?', info([
@@ -139,20 +139,21 @@ Y = {
      ('After a refusal', 'Understand the reason and decide what to do next. ' + a_('/en/refused-application/', 'What to do'))])),
    ('How much does it cost?', '<div class="prose"><p>The 30-minute consultation costs 50 Canadian dollars, deducted from the price if you retain our services. Our fees start at $450 for a visitor visa, $900 for a study permit and $2,150 for Express Entry. Government fees are separate.</p><p>' + a_('/en/fees/', 'See all our fees') + '</p></div>')],
   fh='Frequently asked questions', faq=[
-   ('Where is your immigration office in Casablanca?', 'At 325 Emile Zola, Casablanca. We meet by appointment only: write to us first on WhatsApp at +1 514 295 6635.'),
+   ('Can we meet in Casablanca?', 'Consultations are held remotely, by phone, WhatsApp or video. Please do not travel without an appointment agreed with us.'),
+   ('How do I pay from Morocco?', 'By instant transfer, from your Moroccan bank. We give you the details after confirming the appointment.'),
    ('I do not live in Casablanca. Can you help me?', 'Yes. Rabat, Marrakech, Fez, Tangier, Agadir or elsewhere: the consultation takes place by phone or video, and documents are sent online.'),
    ('How do I know if an office is serious?', "Ask for the consultant's name and licence number, then look them up in the CICC public register. Also ask for a written agreement before paying."),
    ('Are you the Canadian visa office?', 'No. We are a private firm. Decisions are made by IRCC, and fingerprints are given at the VFS Global centre.'),
    ('Do you guarantee the visa?', 'No, and no one can. We check your eligibility and prepare a complete and honest application.')],
   rel=[('/en/immigrate-from-morocco/', 'Immigrate from Morocco'), ('/en/moroccan-documents/', 'Moroccan documents'), ('/en/about/', 'About us')], upd='Last updated: December 28, 2026.'),
-'ar': dict(home=('/ar/', 'الرئيسية'), crumb='مكتب الهجرة في الدار البيضاء', title='مكتب الهجرة إلى كندا في الدار البيضاء | ATL Canada',
-  desc='مكتب الهجرة إلى كندا في الدار البيضاء، يديره مستشار مرخَّص (CCIC R705645). استقبال بموعد مسبق، أو استشارة بالهاتف أو الفيديو من أي مدينة في المغرب.',
-  eb='المغرب · الدار البيضاء وعن بُعد', h1='مكتب الهجرة إلى كندا في الدار البيضاء',
-  lede='يستقبلك ATL Canada بموعد مسبق في 325 إميل زولا بالدار البيضاء. تفضّل البقاء في بيتك؟ يمكن إنجاز كل شيء بالهاتف أو الفيديو أو واتساب من أي مدينة في المغرب.',
-  wa=('اطلب موعدًا', 'مرحبا ATL Canada، أنا في المغرب وأريد موعدًا. مشروعي: . مدينتي: .'), rdv=('/ar/book-consultation/', 'المواعيد المتاحة'),
-  body=[('مكتبنا عمليًا', info([
-     ('العنوان', '<bdi dir="ltr">325 Emile Zola, Casablanca</bdi><br>' + ext(MAPS, 'اعرض الطريق')),
-     ('بموعد مسبق فقط', 'راسلنا قبل أن تتنقل. نؤكد لك الوقت وطريقة اللقاء: في المكتب أو بالهاتف أو بالفيديو.'),
+'ar': dict(home=('/ar/', 'الرئيسية'), crumb='مستشار الهجرة للمغرب', title='مستشار الهجرة إلى كندا في الدار البيضاء | ATL Canada',
+  desc='مستشار مرخَّص (CCIC R705645) للدار البيضاء وكل المغرب. استشارة عن بُعد بالهاتف أو واتساب أو الفيديو من أي مدينة، مع الدفع في المغرب.',
+  eb='الدار البيضاء وكل المغرب · عن بُعد', h1='مستشار الهجرة إلى كندا للدار البيضاء وكل المغرب',
+  lede='تتحدث مباشرة مع مستشار مرخَّص دون أن تتنقل. يتم كل شيء بالهاتف أو الفيديو أو واتساب، من الدار البيضاء أو من أي مدينة أخرى.',
+  wa=('راسلنا عبر واتساب', 'مرحبا ATL Canada، أنا في المغرب وأريد موعدًا. مشروعي: . مدينتي: .'), rdv=('/ar/book-consultation/', 'احجز موعدًا'),
+  body=[('كيف نعمل معك من المغرب', info([
+     ('كل شيء عن بُعد', 'بالهاتف أو واتساب أو الفيديو. ترسل وثائقك عبر الإنترنت، ونحدد الموعد بتوقيت المغرب.'),
+     ('الدفع في المغرب', 'تدفع بتحويل فوري من بنكك المغربي.'),
      ('ثلاث لغات', 'نعمل بالعربية والفرنسية والإنجليزية، والاختيار لك.'),
      ('رقم واحد', 'اتصال أو واتساب: <bdi dir="ltr">+1 514 295 6635</bdi>. رسائل واتساب مجانية من المغرب مع اتصال بالإنترنت.')])),
    ('كيف تختار مكتب هجرة في المغرب؟', info([
@@ -169,12 +170,13 @@ Y = {
      ('بعد الرفض', 'فهم سبب الرفض وتحديد الخطوة التالية. ' + a_('/ar/refused-application/', 'ما العمل؟'))])),
    ('كم يكلف ذلك؟', '<div class="prose"><p>' + f"تكلف الاستشارة لمدة 30 دقيقة {ar('50')} كنديًا، تُخصم من السعر إذا اخترت خدماتنا. وتبدأ أتعابنا من {ar('450')} لتأشيرة الزيارة، و{ar('900')} لتصريح الدراسة، و{ar('2_150')} للدخول السريع. والرسوم الحكومية منفصلة." + '</p><p>' + a_('/ar/fees/', 'كل الأتعاب') + '</p></div>')],
   fh='أسئلة شائعة', faq=[
-   ('أين يقع مكتبكم للهجرة في الدار البيضاء؟', 'في 325 إميل زولا بالدار البيضاء. نستقبل بموعد مسبق فقط، فراسلنا أولًا عبر واتساب.'),
+   ('هل يمكن أن نلتقي في الدار البيضاء؟', 'تتم الاستشارات عن بُعد، بالهاتف أو واتساب أو الفيديو. لا تتنقل قبل الاتفاق معنا على موعد.'),
+   ('كيف أدفع من المغرب؟', 'بتحويل فوري من بنكك المغربي. نرسل لك المعلومات بعد تأكيد الموعد.'),
    ('لا أسكن في الدار البيضاء. هل يمكنكم مساعدتي؟', 'نعم. الرباط أو مراكش أو فاس أو طنجة أو أكادير أو غيرها: تتم الاستشارة بالهاتف أو الفيديو، وتُرسل الوثائق عبر الإنترنت.'),
    ('ما أفضل مكتب للهجرة إلى كندا في المغرب؟', 'هو المكتب الذي يمكنك التحقق منه: مستشار مرخَّص يظهر اسمه ورقمه في السجل العمومي للهيئة CCIC، وسعر مكتوب، ولا وعود بنتيجة مضمونة.'),
    ('هل أنتم مكتب التأشيرات الكندي؟', 'لا. نحن مكتب خاص. تتخذ IRCC القرارات، وتُؤخذ البصمات في مركز VFS Global.'),
    ('هل تضمنون التأشيرة؟', 'لا، ولا يمكن لأحد ذلك. نتحقق من أهليتك ونُعدّ ملفًا كاملًا وصادقًا.')],
   rel=[('/ar/immigrate-from-morocco/', 'الهجرة من المغرب'), ('/ar/moroccan-documents/', 'الوثائق المغربية'), ('/ar/about/', 'من نحن')], upd='آخر تحديث: 28 ديسمبر 2026.')}
 gen(Y, CA, '2026-12-28')
-llms(CA['fr'], f"- [Consultant en immigration à Casablanca]({SITE}/{CA['fr']}): bureau sur rendez-vous, consultation à distance partout au Maroc · [English]({SITE}/{CA['en']}) · [العربية]({SITE}/{CA['ar']})\n")
+llms(CA['fr'], f"- [Consultant en immigration à Casablanca]({SITE}/{CA['fr']}): consultation à distance partout au Maroc, paiement au Maroc · [English]({SITE}/{CA['en']}) · [العربية]({SITE}/{CA['ar']})\n")
 print('build_local_fees : 6 pages')

@@ -21,7 +21,7 @@ X = {
       ('Votre demande a été refusée', '/demande-refusee-immigration-canada/', 'Que faire après un refus')])),
     ('Et après le questionnaire ?', cal([
       ('Étape 1', 'Vous nous écrivez', 'Envoyez vos réponses sur WhatsApp, avec une question précise si vous en avez une.'),
-      ('Étape 2', 'Nous parlons de votre cas', f"La consultation dure 30 minutes et coûte {a_('/honoraires/', '50 $')}, déduits du prix si vous nous confiez le dossier. Elle se fait à distance ou au bureau, sur rendez-vous."),
+      ('Étape 2', 'Nous parlons de votre cas', f"La consultation dure 30 minutes et coûte {a_('/honoraires/', '50 $')}, déduits du prix si vous nous confiez le dossier. Elle se fait à distance, où que vous viviez."),
       ('Étape 3', 'Vous décidez', 'Vous connaissez les voies réalistes, les documents à réunir et le prix, par écrit. Rien ne commence sans votre accord.')])),
     ('Ce qui rend la consultation plus utile', ul(['La date de fin de votre passeport et, si vous êtes au Canada, de votre permis.', 'Votre dernier diplôme et vos emplois des dix dernières années.', 'Vos résultats de test de langue, si vous en avez.', 'Toute lettre de refus, même ancienne ou venant d\'un autre pays.']))],
   faq=[('Comment savoir si je suis admissible au Canada ?', "Cela dépend de votre âge, de vos études, de votre expérience, de votre niveau de langue et de votre situation familiale. Le questionnaire vous montre par où commencer. La consultation permet ensuite de vérifier les conditions exactes."),
@@ -37,7 +37,7 @@ X = {
       ('Your application was refused', '/en/refused-application/', 'What to do after a refusal')])),
     ('What happens after the questionnaire?', cal([
       ('Step 1', 'You write to us', 'Send your answers on WhatsApp, with a specific question if you have one.'),
-      ('Step 2', 'We discuss your case', f"The consultation lasts 30 minutes and costs {a_('/en/fees/', '$50')}, deducted from the price if you hire us. It takes place remotely or at the office, by appointment."),
+      ('Step 2', 'We discuss your case', f"The consultation lasts 30 minutes and costs {a_('/en/fees/', '$50')}, deducted from the price if you hire us. It takes place remotely, wherever you live."),
       ('Step 3', 'You decide', 'You know the realistic routes, the documents to gather and the price, in writing. Nothing starts without your agreement.')])),
     ('What makes the consultation more useful', ul(['The expiry date of your passport and, if you are in Canada, of your permit.', 'Your latest diploma and your jobs over the last ten years.', 'Your language test results, if you have any.', 'Any refusal letter, even an old one or one from another country.']))],
   faq=[('How do I know if I am eligible for Canada?', 'It depends on your age, education, experience, language level and family situation. The questionnaire shows you where to start. The consultation then checks the exact requirements.'),
@@ -53,7 +53,7 @@ X = {
       ('رُفض طلبك', '/ar/refused-application/', 'ماذا تفعل بعد الرفض')])),
     ('ماذا بعد الاستبيان؟', cal([
       ('الخطوة 1', 'تكتب إلينا', 'أرسل إجاباتك عبر واتساب، مع سؤال محدد إن كان لديك.'),
-      ('الخطوة 2', 'نتحدث عن حالتك', f"تدوم الاستشارة 30 دقيقة وتكلف {a_('/ar/fees/', '<bdi dir=' + chr(34) + 'ltr' + chr(34) + '>50 $</bdi>')}، تُخصم من السعر إذا كلّفتنا بملفك. وتتم عن بُعد أو في المكتب بموعد مسبق."),
+      ('الخطوة 2', 'نتحدث عن حالتك', f"تدوم الاستشارة 30 دقيقة وتكلف {a_('/ar/fees/', '<bdi dir=' + chr(34) + 'ltr' + chr(34) + '>50 $</bdi>')}، تُخصم من السعر إذا كلّفتنا بملفك. وتتم عن بُعد أينما كنت."),
       ('الخطوة 3', 'أنت تقرر', 'تعرف الطرق الواقعية والوثائق المطلوبة والسعر كتابةً. ولا يبدأ أي شيء دون موافقتك.')])),
     ('ما يجعل الاستشارة أكثر فائدة', ul(['تاريخ انتهاء جواز سفرك، وتاريخ انتهاء تصريحك إن كنت في كندا.', 'آخر شهادة حصلت عليها ووظائفك خلال السنوات العشر الأخيرة.', 'نتائج اختبار اللغة إن وُجدت.', 'أي رسالة رفض، حتى لو كانت قديمة أو من بلد آخر.']))],
   faq=[('كيف أعرف إن كنت مؤهلًا للهجرة إلى كندا؟', 'يتوقف ذلك على عمرك ودراستك وخبرتك ومستواك اللغوي ووضعك العائلي. يبيّن لك الاستبيان من أين تبدأ، ثم تتيح الاستشارة التحقق من الشروط الدقيقة.'),

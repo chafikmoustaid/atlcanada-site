@@ -18,5 +18,5 @@
 .rdv-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:760px;margin:0 auto 18px;padding:0;list-style:none}
 .rdv-facts li{background:#EEF3FA;border-radius:12px;padding:14px 16px;color:var(--ink-soft);font-size:.95rem}.rdv-facts strong{display:block;color:#16233D;font-size:1.15rem}
 @media (max-width:640px){.rdv-go .btn{width:100%}.rdv-facts{grid-template-columns:1fr;gap:8px}.rdv-facts li{padding:11px 16px}}
-.rdv-form>*,.rdv-row>*{min-width:0}.rdv-status:empty{display:none}.rdv-lh{margin:7px 0 0;font-weight:600;color:#16233D;font-size:.97rem}.rdv-lh:empty{display:none}
+.rdv-form>*,.rdv-row>*{min-width:0}.rdv-status:empty{display:none}
 @media (max-width:640px){.rdv-form .btn{white-space:normal;padding-inline:12px}}
