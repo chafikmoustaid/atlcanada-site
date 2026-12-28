@@ -6,7 +6,7 @@ var WA='<svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="c
 var SE={
  fn:'First name',ln:'Last name',ph:'Phone or WhatsApp (with country code)',em:'Email (optional)',co:'Country where you live',co_o:['Canada','Morocco','France','Tunisia','Senegal','Ivory Coast','Cameroon','Lebanon','Egypt','United Arab Emirates','Belgium','Mexico'],top:'Consultation topic',
  top_o:['General review of my situation','Studying in Canada','Working in Canada','Permanent residence (Express Entry, provinces)','Immigrating to Quebec','Family sponsorship','Visit or super visa','Citizenship','Other'],
- mode:'Consultation format',mode_o:['Phone call','WhatsApp','Video call (Teams)','Montréal office'],
+ mode:'Consultation format',mode_o:['Phone call','WhatsApp','Video call (Teams)'],
  day:'Preferred day',day_h:'Choose a day',nm:'Name',wa:'Send by WhatsApp instead',done:'Request received',again:'We will contact you at the number you gave us. For a quick answer, write to us on WhatsApp.',wam:'Hello ATL Canada, I would like to book a consultation.',
  msg:'Anything useful for us to know (optional)',mp:'Your plans, and the time that suits you where you live',cons:'I have read the <a href="/en/privacy/" target="_blank">privacy policy</a> and agree that my information is used to answer my request.',
  send:'Send my appointment request',sending:'Sending…',ok:'Thank you! We have your request and will contact you shortly to confirm the time.',
@@ -16,7 +16,7 @@ var SE={
 var S=EN?SE:AR?{
  fn:'الاسم الشخصي',ln:'الاسم العائلي',ph:'رقم الهاتف أو واتساب (مع رمز البلد)',em:'البريد الإلكتروني (اختياري)',co:'البلد الذي تعيش فيه',co_o:['كندا','المغرب','فرنسا','تونس','السنغال','مصر','لبنان','الإمارات العربية المتحدة','المملكة العربية السعودية','قطر','بلجيكا','إسبانيا'],top:'موضوع الاستشارة',
  top_o:['تقييم عام لملفي','الدراسة في كندا','العمل في كندا','الإقامة الدائمة (الدخول السريع، المقاطعات)','الهجرة إلى كيبيك','كفالة فرد من العائلة','زيارة أو تأشيرة ممتازة','الجنسية','موضوع آخر'],
- mode:'طريقة الاستشارة',mode_o:['مكالمة هاتفية','واتساب','فيديو (Teams)','في مكتب مونتريال'],
+ mode:'طريقة الاستشارة',mode_o:['مكالمة هاتفية','واتساب','فيديو (Teams)'],
  day:'اليوم المفضل',day_h:'اختر يومًا',nm:'الاسم',wa:'أرسل عبر واتساب بدلًا من ذلك',done:'وصلنا طلبك',again:'سنتصل بك على الرقم الذي أدخلته. وللحصول على رد سريع، راسلنا عبر واتساب.',wam:'مرحبا ATL Canada، أريد حجز استشارة.',
  msg:'ما يهمنا أن نعرفه عن وضعك (اختياري)',mp:'مشروعك، والوقت الذي يناسبك في بلدك',cons:'قرأت <a href="/ar/privacy/" target="_blank">سياسة الخصوصية</a> وأوافق على استخدام معلوماتي للرد على طلبي.',
  send:'أرسل طلب الموعد',sending:'جارٍ الإرسال…',ok:'شكرًا! وصلنا طلبك. سنتصل بك لتأكيد الموعد في أقرب وقت.',
@@ -25,7 +25,7 @@ var S=EN?SE:AR?{
 }:{
  fn:'Prénom',ln:'Nom',ph:'Téléphone ou WhatsApp (avec l\'indicatif du pays)',em:'Courriel (facultatif)',co:'Pays où vous vivez',co_o:['Canada','Maroc','France','Tunisie','Sénégal',"Côte d'Ivoire",'Cameroun','Liban','Belgique','Suisse','Émirats arabes unis','Mexique'],top:'Sujet de la consultation',
  top_o:['Évaluation générale de mon dossier','Études au Canada','Travail au Canada','Résidence permanente (Entrée express, provinces)','Immigration au Québec','Parrainage familial','Visite ou super visa','Citoyenneté','Autre sujet'],
- mode:'Mode de consultation',mode_o:['Appel téléphonique','WhatsApp','Visioconférence (Teams)','Bureau de Montréal'],
+ mode:'Mode de consultation',mode_o:['Appel téléphonique','WhatsApp','Visioconférence (Teams)'],
  day:'Jour souhaité',day_h:'Choisissez un jour',nm:'Nom',wa:'Envoyer plutôt par WhatsApp',done:'Demande bien reçue',again:'Nous vous contacterons au numéro que vous avez donné. Pour une réponse rapide, écrivez-nous sur WhatsApp.',wam:'Bonjour ATL Canada, je voudrais réserver une consultation.',
  msg:'Ce qu\'il est utile que nous sachions (facultatif)',mp:'Votre projet, et l\'heure qui vous arrange chez vous',cons:'J\'ai lu la <a href="/confidentialite/" target="_blank">politique de confidentialité</a> et j\'accepte que mes renseignements servent à répondre à ma demande.',
  send:'Envoyer ma demande',sending:'Envoi en cours…',ok:'Merci ! Votre demande est bien reçue. Nous vous contacterons rapidement pour confirmer l\'heure.',
