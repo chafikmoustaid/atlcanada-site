@@ -25,6 +25,7 @@ python3 tools/build_residence.py
 python3 tools/build_provinces.py
 python3 tools/build_citizenship.py
 python3 tools/build_business.py
+python3 tools/build_quebec.py
 python3 tools/quebec_neutral.py
 python3 tools/contact_icons.py
 python3 tools/icons_v2.py

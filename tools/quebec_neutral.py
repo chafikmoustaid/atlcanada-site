@@ -3,19 +3,7 @@
 Ne jamais écrire que nous conseillons ou représentons pour le CSQ, le PSTQ, le PEQ ou le CAQ. La résidence permanente (IRCC) après le CSQ, elle, est notre service. Idempotent."""
 import re, os
 R = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')) + '/'
-S = {
- 'immigration-quebec-canada': [
-  ("En consultation, nous regardons avec vous si votre profil correspond à un parcours de sélection par le Québec ou à une voie fédérale comme Entrée express, quels documents préparer et dans quel ordre agir.", "Une fois le CSQ obtenu, nous préparons avec vous la demande de résidence permanente auprès d'IRCC. Nous regardons aussi si une voie fédérale, comme Entrée express, convient à votre profil."),
-  ("Avant toute décision, vérifiez avec nous leur situation à jour.", "Avant toute décision, vérifiez leur situation à jour."),
-  ("Nous regardons avec vous ce qui s'applique à votre profil lors de la consultation.", "Prévoyez tôt un test de français reconnu.")],
- 'en/immigrate-to-quebec': [
-  ("At the consultation, we look with you at whether your profile fits a Quebec selection path or a federal route such as Express Entry, which documents to prepare and in what order to act.", "Once you have the CSQ, we prepare the permanent residence application to IRCC with you. We also look at whether a federal route, such as Express Entry, suits your profile."),
-  ("Before any decision, check their current status with us.", "Before any decision, check their current status."),
-  ("We look with you at what applies to your profile at the consultation.", "Plan a recognized French test early.")],
- 'ar/immigrate-to-quebec': [
-  ("خلال الاستشارة، ننظر معك فيما إذا كان ملفك يناسب مسار الاختيار من طرف كيبيك أو مسارًا فدراليًا مثل الدخول السريع، وما الوثائق التي ينبغي إعدادها وبأي ترتيب.", "بعد حصولك على CSQ، نُعدّ معك طلب الإقامة الدائمة لدى IRCC. وننظر أيضًا فيما إذا كان مسار فدرالي، مثل الدخول السريع، يناسب ملفك."),
-  ("قبل أي قرار، تحقق معنا من وضعها المحدَّث.", "قبل أي قرار، تحقق من وضعها المحدَّث."),
-  ("وننظر معك خلال الاستشارة فيما ينطبق على ملفك.", "لذلك خطط مبكرًا لاختبار فرنسية معترف به.")]}
+S = {}  # pages Québec : textes neutres écrits dans build_quebec.py et build_csq.py
 W = lambda t: r'[\s\u00a0\u202f]+'.join(re.escape(x) for x in re.split(r'\s+', re.sub(r' (?=[:;?!])', ' ', t))).replace("'", "(?:'|&\\#x27;|’)")
 n = 0
 for d, L in S.items():
