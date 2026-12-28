@@ -99,17 +99,17 @@
   ],
   "redirects": [
     {
-      "source": "/immigrer-canada-algerie/:p*",
+      "source": "/immigrer-canada-algerie(/?)",
       "destination": "/",
       "permanent": false
     },
     {
-      "source": "/en/immigrate-from-algeria/:p*",
+      "source": "/en/immigrate-from-algeria(/?)",
       "destination": "/en/",
       "permanent": false
     },
     {
-      "source": "/ar/immigrate-from-algeria/:p*",
+      "source": "/ar/immigrate-from-algeria(/?)",
       "destination": "/ar/",
       "permanent": false
     }
