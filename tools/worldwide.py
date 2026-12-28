@@ -104,10 +104,6 @@ P = {  # page FR : (EN, AR, {langue: (pour qui, l'essentiel)}) ; faits repris du
   'fr': ("Les travailleurs qualifiés qui veulent s'établir au Québec.", 'Deux temps : la sélection par le Québec (CSQ), puis la résidence permanente auprès d\'IRCC.'),
   'en': ('Skilled workers who want to settle in Quebec.', 'Two stages: selection by Quebec (CSQ), then permanent residence with IRCC.'),
   'ar': ('للعمال المهرة الراغبين في الاستقرار في كيبيك.', 'مرحلتان: الاختيار من طرف كيبيك (CSQ)، ثم الإقامة الدائمة لدى IRCC.')}),
- 'gens-affaires-immigration-canada': ('business-immigration', 'business-immigration', {
-  'fr': ('Les entrepreneurs, investisseurs et travailleurs autonomes.', "Les programmes fédéraux n'acceptent plus de nouvelles demandes pour le moment. D'autres voies existent : permis de travail, Entrée express, provinces."),
-  'en': ('Entrepreneurs, investors and self-employed people.', 'The federal programs are not taking new applications for now. Other routes exist: work permit, Express Entry, provinces.'),
-  'ar': ('لرواد الأعمال والمستثمرين والعمال المستقلين.', 'لا تستقبل البرامج الفدرالية طلبات جديدة حاليًا. وتوجد مسارات أخرى: تصريح العمل والدخول السريع والمقاطعات.')}),
 }
 BRIEF = {}
 for fr, (en, ar, t) in P.items():
