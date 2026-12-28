@@ -36,8 +36,8 @@
   "d": "Délais actuels, nombre de dossiers en attente chez IRCC, comment suivre votre demande et quoi faire quand le délai est dépassé."
  },
  "/entree-express-canada/": {
-  "t": "Entrée express : programmes, points et changements | ATL Canada",
-  "d": "Les trois programmes d'Entrée express, les conditions, le classement par points (SRG) et les changements officiels du 3 novembre 2026."
+  "t": "Entrée express 2027 : conditions, points, prix | ATL Canada",
+  "d": "Entrée express : à quel programme avez-vous droit, quel score viser, comment gagner des points, argent à prouver, prix, délais et étapes."
  },
  "/evaluer-mon-dossier/": {
   "t": "Évaluer mon dossier d'immigration gratuitement | ATL Canada",
@@ -111,7 +111,7 @@
   "d": "French Express Entry draws in 2026: 14 draws, 69,500 invitations, cut-offs from 382 to 435. See the score for your French level and the conditions to meet."
  },
  "/en/express-entry/": {
-  "t": "Express Entry: programs, points, 2026 changes | ATL Canada"
+  "t": "Express Entry 2027: requirements, points, cost | ATL Canada"
  },
  "/en/family-sponsorship/": {
   "t": "Sponsor a child, spouse or parent to Canada | ATL Canada",
@@ -140,7 +140,7 @@
   "d": "Work permit for Canada, from abroad or from inside Canada: employer-specific or open permit, LMIA, extension, maintained status, post-graduation permit."
  },
  "/ar/express-entry/": {
-  "t": "الدخول السريع: البرامج والنقاط وتغييرات 2026 | ATL Canada"
+  "t": "الدخول السريع 2027: الشروط والنقاط والسعر | ATL Canada"
  },
  "/ar/immigrate-to-quebec/": {
   "t": "الهجرة إلى كيبيك: اختيار كيبيك، PSTQ، CSQ | ATL Canada",
