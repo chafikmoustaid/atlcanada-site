@@ -14,7 +14,7 @@ var S=[
  {id:"ee",h:2150,g:1590,b:1,t:'pr',fr:'Entrée express (profil + résidence permanente)',en:'Express Entry (profile + permanent residence)',ar:'الدخول السريع (الملف + الإقامة الدائمة)'},
  {id:'pnp',h:3000,g:1590,b:1,t:'pr',fr:'Candidat des provinces (hors Entrée express)',en:'Provincial nominee (outside Express Entry)',ar:'برامج المقاطعات (خارج الدخول السريع)'},
  {id:'spouse',h:2200,g:1260,b:1,t:'single',fr:"Parrainage d'un époux ou conjoint",en:'Spousal or partner sponsorship',ar:'كفالة الزوج أو الزوجة'},
- {id:'parent',h:2500,g:1260,b:1,t:'single',fr:'Parrainage de parents ou grands-parents',en:'Parent or grandparent sponsorship',ar:'كفالة الوالدين أو الأجداد'},
+ {id:'parent',h:2500,g:1260,b:1,t:'single',fr:'Parrainage de parents ou grands-parents (en pause)',en:'Parent or grandparent sponsorship (paused)',ar:'كفالة الوالدين أو الأجداد (متوقفة مؤقتًا)'},
  {id:'cit',h:500,g:653,t:'single',fr:'Citoyenneté canadienne (adulte)',en:'Canadian citizenship (adult)',ar:'الجنسية الكندية (بالغ)'},
  {id:'card',h:600,g:50,t:'single',fr:'Renouvellement de la carte de résident permanent',en:'Permanent resident card renewal',ar:'تجديد بطاقة الإقامة الدائمة'}
 ];

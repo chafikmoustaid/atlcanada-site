@@ -5,7 +5,7 @@
 Texte intégral du site (français, anglais, arabe) : https://www.atlcanada.com/llms-full.txt
 
 ## Faits clés
-- Services : résidence permanente (Entrée express, programmes des candidats des provinces, parrainage familial), permis de travail (dont la mobilité francophone), permis d'études, visa de visiteur et super visa, immigration des gens d'affaires et investisseurs, citoyenneté. Les programmes du Québec sont aussi couverts.
+- Services : résidence permanente (Entrée express, programmes des candidats des provinces, parrainage familial), permis de travail (dont la mobilité francophone), permis d'études, visa de visiteur et super visa, immigration des gens d'affaires et investisseurs, citoyenneté. Le site explique aussi comment fonctionne l'immigration au Québec.
 - Public : candidats de toutes nationalités, dans tous les pays ou déjà au Canada (prolongation de permis, changement de statut, résidence permanente).
 - Bureau Casablanca : 325 Emile Zola, Casablanca, Maroc (adresse à titre indicatif, consultations à distance).
 - Bureau Montréal : 8405, boulevard Viau, Montréal (QC) H1R 2T6, Canada. Téléphone : +1 514 295 6635.
@@ -67,7 +67,7 @@ Texte intégral du site (français, anglais, arabe) : https://www.atlcanada.com/
 - [Immigration des gens d'affaires](https://www.atlcanada.com/gens-affaires-immigration-canada/): état des programmes fédéraux et du Québec, autres voies
 - [Évaluer mon dossier](https://www.atlcanada.com/evaluer-mon-dossier/): questionnaire de 5 questions qui oriente vers la voie d'immigration à regarder en premier
 - [أخبار الهجرة إلى كندا (بالعربية)](https://www.atlcanada.com/ar/actualites/): مختارات من أحدث الأخبار مشروحة ببساطة
-- [Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/): demande de consultation (appel, WhatsApp, Teams ou bureau)
+- [Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/): demande de consultation (téléphone, WhatsApp ou Teams)
 - [Déroulement d'un dossier](https://www.atlcanada.com/deroulement-dossier-immigration/): étapes de l'accompagnement et ce qu'un consultant ne peut pas promettre
 - [Honoraires](https://www.atlcanada.com/honoraires/): prix de départ des services, devis final après consultation
 - [Frais officiels](https://www.atlcanada.com/frais-officiels-immigration-canada/): frais du gouvernement canadien en vigueur

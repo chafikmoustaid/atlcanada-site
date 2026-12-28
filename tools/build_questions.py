@@ -15,7 +15,7 @@ C = [  # clé, titres, pages françaises (les autres langues sont trouvées par 
  ('dossier', ('Documents, délais et refus', 'Documents, timelines and refusals', 'الوثائق والآجال والرفض'), 'documents-a-preparer-immigration-canada documents-maroc-immigration-canada dossiers-en-attente-ircc demande-refusee-immigration-canada'),
  ('citoyennete', ('Citoyenneté et affaires', 'Citizenship and business', 'الجنسية والأعمال'), 'citoyennete-canadienne gens-affaires-immigration-canada'),
  ('consultant', ('Choisir un consultant', 'Choosing a consultant', 'اختيار مستشار'), 'consultant-immigration-canada honoraires rendez-vous consultant-immigration-casablanca a-propos deroulement-dossier-immigration')]
-NON = re.compile(r"Ce montant est-il|Is this amount|هل هذا المبلغ|garanti|guarantee|تضمن|ضمان|Mes réponses|my answers|إجاباتي|calculateur est-il|calculator official|الحاسبة رسمية|questionnaire|الاستبيان|venir à votre bureau|come to your office|إلى مكتبكم|honoraires sont-ils inclus|your fees included|أتعابكم|s'ajoutent-ils|on top of your fees|renseignements sont-ils|my information|معلوماتي|confirme-t-elle|confirm the app|« à partir|\"from\"|«ابتداءً|si requise|if required|عند الطلب|حظوظي في القبول|chances d'être accepté|chances of being", re.I)
+NON = re.compile(r"Et si mon score est|What if my score is|^وإذا كانت درجتي|يؤكد الطلب|«إن طُلبت|as “if required|Ce montant est-il|Is this amount|هل هذا المبلغ|garanti|guarantee|تضمن|ضمان|Mes réponses|my answers|إجاباتي|calculateur est-il|calculator official|الحاسبة رسمية|questionnaire|الاستبيان|venir à votre bureau|come to your office|إلى مكتبكم|honoraires sont-ils inclus|your fees included|أتعابكم|s'ajoutent-ils|on top of your fees|renseignements sont-ils|my information|معلوماتي|confirme-t-elle|confirm the app|« à partir|\"from\"|«ابتداءً|si requise|if required|عند الطلب|حظوظي في القبول|chances d'être accepté|chances of being", re.I)
 T = {
  'fr': dict(home=('/', 'Accueil'), crumb='Questions et réponses', title='Immigration au Canada : # questions et réponses | ATL Canada', desc="# réponses courtes sur l'immigration au Canada : Entrée express, études, travail, parrainage, frais, délais, refus. Par un consultant réglementé.",
   eb='Réponses courtes et claires', h1="Vos questions sur l'immigration au Canada", lede='# réponses courtes, classées par thème. Tapez un mot pour trouver la vôtre.', wa=('Poser ma question', "Bonjour ATL Canada, je n'ai pas trouvé la réponse à ma question : "), rdv=('/rendez-vous/', 'Prendre rendez-vous'),
@@ -35,7 +35,9 @@ def faq(p):
         for n in json.loads(m).get('@graph', []):
             if n.get('@type') == 'FAQPage': return [(q['name'], q['acceptedAnswer']['text']) for q in n['mainEntity']]
     raise SystemExit('build_questions.py : FAQ absente, ' + p)
-def crumb(p):  # nom court de la page, pris dans son fil d'Ariane
+def crumb(p):  # deux pages arabes ont le même nom court
+    if p == 'ar/express-entry-french/': return 'الدخول السريع للناطقين بالفرنسية'
+    # nom court de la page, pris dans son fil d'Ariane
     c = re.search(r'<p class="crumb">(.*?)</p>', open(R + p + 'index.html', encoding='utf-8').read(), re.S).group(1)
     return re.sub('<[^>]+>', '', c).split('›')[-1].strip()
 X, ALLQ = {}, {}

@@ -16,6 +16,8 @@ for l, a, b in (('', "Conjoint, conjoint de fait, enfants à charge, parents ou 
     for d in os.listdir(R + l):
         f = l + d + '/index.html'
         if os.path.isfile(R + f) and rx(a).search(open(R + f, encoding='utf-8').read()): T.setdefault(f, []).append((a, b))
+T.update({'honoraires/index.html': [('Parrainage de parents ou de grands-parents</td>', 'Parrainage de parents ou de grands-parents (programme en pause)</td>')], 'en/fees/index.html': [('Sponsorship of parents or grandparents</td>', 'Sponsorship of parents or grandparents (program paused)</td>')],
+ 'ar/fees/index.html': [('كفالة الوالدين أو الأجداد</td>', 'كفالة الوالدين أو الأجداد (البرنامج متوقف مؤقتًا)</td>')]})
 n = 0
 for f, reps in T.items():
     s = o = open(R + f, encoding='utf-8').read()

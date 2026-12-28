@@ -498,7 +498,7 @@ if '/ar/actualites/' not in ll:
     ll = ll.replace('\n## Liens', f"- [أخبار الهجرة إلى كندا (بالعربية)]({SITE}/ar/actualites/): مختارات من أحدث الأخبار مشروحة ببساطة\n\n## Liens", 1)
     open(R + 'llms.txt', 'w', encoding='utf-8').write(ll)
 if '/rendez-vous/' not in ll:
-    ll = ll.replace('\n## Liens', f"- [Prendre rendez-vous]({SITE}/rendez-vous/): demande de consultation (appel, WhatsApp, Teams ou bureau)\n\n## Liens", 1)
+    ll = ll.replace('\n## Liens', f"- [Prendre rendez-vous]({SITE}/rendez-vous/): demande de consultation (téléphone, WhatsApp ou Teams)\n\n## Liens", 1)
     open(R + 'llms.txt', 'w', encoding='utf-8').write(ll)
 if '/honoraires/' not in ll:
     ll = ll.replace('\n## Liens', f"- [Honoraires]({SITE}/honoraires/): prix de départ des services, devis final après consultation\n- [Frais officiels]({SITE}/frais-officiels-immigration-canada/): frais du gouvernement canadien en vigueur\n\n## Liens", 1)

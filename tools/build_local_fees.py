@@ -13,9 +13,9 @@ X = {
   eb='Budget · à jour au 22 décembre 2026', h1='Frais de résidence permanente au Canada : combien prévoir ?',
   lede=f"Avec Entrée express ou un programme des provinces, comptez {D('1_590')} par adulte et {D('270')} par enfant, plus la biométrie. Pour le parrainage d'un conjoint, comptez {D('1_260')}.",
   wa=('Estimer mon budget', "Bonjour ATL Canada, j'aimerais connaître le budget pour ma résidence permanente. Programme visé : . Nombre de personnes : ."), rdv=('/budget-immigration-canada/', 'Calculer mon budget'),
-  body=[('Les frais du gouvernement, par personne', tb(('Demande', 'Frais'), [('Entrée express ou candidat des provinces, demandeur principal', D('1_590')), ('Conjoint qui accompagne', D('1_590')), ('Enfant à charge', D('270')), ('Parrainage d\'un époux ou conjoint', D('1_260')), ('Parrainage d\'un parent ou grand-parent, par personne', D('1_260')), ('Parrainage d\'un enfant à charge', D('180')), ('Gens d\'affaires, demandeur principal', D('2_495')), ('Biométrie, une personne', D('85')), ('Biométrie, famille de deux personnes ou plus', D('170'))])
+  body=[('Les frais du gouvernement, par personne', tb(('Demande', 'Frais'), [('Entrée express ou candidat des provinces, demandeur principal', D('1_590')), ('Conjoint qui accompagne', D('1_590')), ('Enfant à charge', D('270')), ('Parrainage d\'un époux ou conjoint', D('1_260')), ('Parent ou grand-parent, par personne (en pause)', D('1_260')), ('Parrainage d\'un enfant à charge', D('180')), ('Gens d\'affaires, demandeur principal', D('2_495')), ('Biométrie, une personne', D('85')), ('Biométrie, famille de deux personnes ou plus', D('170'))])
      + note("Les montants pour adultes comprennent les 600 $ du droit de résidence permanente. Les enfants à charge ne paient pas ce droit.")),
-   ('Le total pour votre famille', tb(('Votre situation', 'Total', 'Calcul'), [('Entrée express, une personne', D('1_675'), '1590 + 85'), ('Entrée express, couple', D('3_350'), '2 × 1590 + 170'), ('Entrée express, couple et un enfant', D('3_620'), '2 × 1590 + 270 + 170'), ('Entrée express, couple et deux enfants', D('3_890'), '2 × 1590 + 2 × 270 + 170'), ('Conjoint parrainé', D('1_345'), '1260 + 85'), ('Deux parents parrainés ensemble', D('2_690'), '2 × 1260 + 170')])
+   ('Le total pour votre famille', tb(('Votre situation', 'Total', 'Calcul'), [('Entrée express, une personne', D('1_675'), '1590 + 85'), ('Entrée express, couple', D('3_350'), '2 × 1590 + 170'), ('Entrée express, couple et un enfant', D('3_620'), '2 × 1590 + 270 + 170'), ('Entrée express, couple et deux enfants', D('3_890'), '2 × 1590 + 2 × 270 + 170'), ('Conjoint parrainé', D('1_345'), '1260 + 85'), ('Deux parents ensemble (en pause)', D('2_690'), '2 × 1260 + 170')])
      + note('Frais du gouvernement fédéral seulement, biométrie comprise. Le total est plus bas si la biométrie n\'est pas exigée.')),
    ('Quand payer, et que peut-on récupérer ?', info([
      ('Au dépôt', "Les frais de traitement se paient en ligne quand vous envoyez la demande. Sans eux, le dossier n'est pas traité."),
@@ -36,9 +36,9 @@ X = {
   eb='Budget · up to date as of December 22, 2026', h1='Canada permanent residence fees: how much should you plan?',
   lede='With Express Entry or a provincial program, plan $1,590 per adult and $270 per child, plus biometrics. To sponsor a spouse, plan $1,260.',
   wa=('Estimate my budget', 'Hello ATL Canada, I would like to know the budget for my permanent residence. Program: . Number of people: .'), rdv=('/en/budget-calculator/', 'Calculate my budget'),
-  body=[('Government fees, per person', tb(('Application', 'Fee'), [('Express Entry or provincial nominee, principal applicant', '$1,590'), ('Accompanying spouse or partner', '$1,590'), ('Dependent child', '$270'), ('Sponsored spouse or partner', '$1,260'), ('Sponsored parent or grandparent, per person', '$1,260'), ('Sponsored dependent child', '$180'), ('Business immigration, principal applicant', '$2,495'), ('Biometrics, one person', '$85'), ('Biometrics, family of two or more', '$170')])
+  body=[('Government fees, per person', tb(('Application', 'Fee'), [('Express Entry or provincial nominee, principal applicant', '$1,590'), ('Accompanying spouse or partner', '$1,590'), ('Dependent child', '$270'), ('Sponsored spouse or partner', '$1,260'), ('Parent or grandparent, per person (paused)', '$1,260'), ('Sponsored dependent child', '$180'), ('Business immigration, principal applicant', '$2,495'), ('Biometrics, one person', '$85'), ('Biometrics, family of two or more', '$170')])
      + note('Adult amounts include the $600 right of permanent residence fee. Dependent children do not pay it.')),
-   ('The total for your family', tb(('Your situation', 'Total', 'Calculation'), [('Express Entry, one person', '$1,675', '1,590 + 85'), ('Express Entry, couple', '$3,350', '2 × 1,590 + 170'), ('Express Entry, couple with one child', '$3,620', '2 × 1,590 + 270 + 170'), ('Express Entry, couple with two children', '$3,890', '2 × 1,590 + 2 × 270 + 170'), ('Sponsored spouse', '$1,345', '1,260 + 85'), ('Two parents sponsored together', '$2,690', '2 × 1,260 + 170')])
+   ('The total for your family', tb(('Your situation', 'Total', 'Calculation'), [('Express Entry, one person', '$1,675', '1,590 + 85'), ('Express Entry, couple', '$3,350', '2 × 1,590 + 170'), ('Express Entry, couple with one child', '$3,620', '2 × 1,590 + 270 + 170'), ('Express Entry, couple with two children', '$3,890', '2 × 1,590 + 2 × 270 + 170'), ('Sponsored spouse', '$1,345', '1,260 + 85'), ('Two parents together (paused)', '$2,690', '2 × 1,260 + 170')])
      + note('Federal government fees only, biometrics included. The total is lower if biometrics are not required.')),
    ('When do you pay, and what is refunded?', info([
      ('When you apply', 'Processing fees are paid online when you submit the application. Without them, the file is not processed.'),
@@ -59,9 +59,9 @@ X = {
   eb='الميزانية · محدّثة في 22 ديسمبر 2026', h1='رسوم الإقامة الدائمة في كندا: كم يجب أن تجهّز؟',
   lede=f"مع الدخول السريع أو برامج المقاطعات، احسب {ar('1_590')} لكل بالغ و{ar('270')} لكل طفل، إضافة إلى البيانات البيومترية. ولكفالة الزوج أو الزوجة، احسب {ar('1_260')}.",
   wa=('قدّر ميزانيتي', 'مرحبا ATL Canada، أريد معرفة ميزانية الإقامة الدائمة. البرنامج: . عدد الأشخاص: .'), rdv=('/ar/budget-calculator/', 'احسب ميزانيتي'),
-  body=[('الرسوم الحكومية للشخص الواحد', tb(('الطلب', 'الرسوم'), [('الدخول السريع أو مرشح مقاطعة، صاحب الطلب', D('1_590')), ('الزوج أو الزوجة المرافق', D('1_590')), ('طفل معال', D('270')), ('كفالة زوج أو زوجة', D('1_260')), ('كفالة أحد الوالدين أو الأجداد، للشخص', D('1_260')), ('كفالة طفل معال', D('180')), ('هجرة الأعمال، صاحب الطلب', D('2_495')), ('البيانات البيومترية، شخص واحد', D('85')), ('البيانات البيومترية، عائلة من شخصين فأكثر', D('170'))])
+  body=[('الرسوم الحكومية للشخص الواحد', tb(('الطلب', 'الرسوم'), [('الدخول السريع أو مرشح مقاطعة، صاحب الطلب', D('1_590')), ('الزوج أو الزوجة المرافق', D('1_590')), ('طفل معال', D('270')), ('كفالة زوج أو زوجة', D('1_260')), ('أحد الوالدين أو الأجداد، للشخص (متوقف مؤقتًا)', D('1_260')), ('كفالة طفل معال', D('180')), ('هجرة الأعمال، صاحب الطلب', D('2_495')), ('البيانات البيومترية، شخص واحد', D('85')), ('البيانات البيومترية، عائلة من شخصين فأكثر', D('170'))])
      + note(f"مبالغ البالغين تشمل رسم حق الإقامة الدائمة وقدره {ar('600')}. ولا يدفعه الأطفال المعالون.")),
-   ('المجموع لعائلتك', tb(('وضعك', 'المجموع', 'الحساب'), [('الدخول السريع، شخص واحد', D('1_675'), '1590 + 85'), ('الدخول السريع، زوجان', D('3_350'), '2 × 1590 + 170'), ('الدخول السريع، زوجان وطفل', D('3_620'), '2 × 1590 + 270 + 170'), ('الدخول السريع، زوجان وطفلان', D('3_890'), '2 × 1590 + 2 × 270 + 170'), ('كفالة زوج أو زوجة', D('1_345'), '1260 + 85'), ('كفالة الوالدين معًا', D('2_690'), '2 × 1260 + 170')])
+   ('المجموع لعائلتك', tb(('وضعك', 'المجموع', 'الحساب'), [('الدخول السريع، شخص واحد', D('1_675'), '1590 + 85'), ('الدخول السريع، زوجان', D('3_350'), '2 × 1590 + 170'), ('الدخول السريع، زوجان وطفل', D('3_620'), '2 × 1590 + 270 + 170'), ('الدخول السريع، زوجان وطفلان', D('3_890'), '2 × 1590 + 2 × 270 + 170'), ('كفالة زوج أو زوجة', D('1_345'), '1260 + 85'), ('الوالدان معًا (متوقف مؤقتًا)', D('2_690'), '2 × 1260 + 170')])
      + note('رسوم الحكومة الفيدرالية فقط، مع البيانات البيومترية. ويقل المجموع إذا لم تكن البيانات البيومترية مطلوبة.')),
    ('متى تدفع، وما الذي يُسترد؟', info([
      ('عند تقديم الطلب', 'تُدفع رسوم المعالجة عبر الإنترنت عند إرسال الطلب. وبدونها لا يُعالَج الملف.'),
@@ -103,7 +103,7 @@ Y = {
      ('Études', 'Permis d\'études, attestation, lettre d\'explication. ' + a_('/etudier-au-canada-depuis-le-maroc/', 'Calendrier 2027')),
      ('Travail', 'Permis de travail avec une vraie offre d\'emploi. ' + a_('/permis-de-travail-canada/', 'En savoir plus')),
      ('Résidence permanente', 'Entrée express, avec un atout pour ceux qui parlent français. ' + a_('/entree-express-francophone-maroc/', 'Tirages francophones')),
-     ('Famille', 'Parrainage d\'un conjoint, d\'un enfant ou d\'un parent. ' + a_('/parrainage-familial-canada/', 'En savoir plus')),
+     ('Famille', 'Parrainage d\'un conjoint ou d\'un enfant. ' + a_('/parrainage-familial-canada/', 'En savoir plus')),
      ('Visite', 'Visa de visiteur et super visa. ' + a_('/cout-visa-visiteur-canada/', 'Voir le prix')),
      ('Après un refus', 'Comprendre le motif et décider de la suite. ' + a_('/demande-refusee-immigration-canada/', 'Que faire ?'))])),
    ('Combien ça coûte ?', '<div class="prose"><p>' + f"La consultation de 30 minutes coûte {D('50')} canadiens, déduits du prix si vous retenez nos services. Nos honoraires commencent à {D('450')} pour un visa de visiteur, {D('900')} pour un permis d'études et {D('2_150')} pour Entrée express. Les frais du gouvernement sont à part." + '</p><p>' + a_('/honoraires/', 'Voir tous les honoraires') + '</p></div>')],
@@ -134,7 +134,7 @@ Y = {
      ('Study', 'Study permit, attestation, explanation letter. ' + a_('/en/study-in-canada-from-morocco/', '2027 calendar')),
      ('Work', 'Work permits with a real job offer. ' + a_('/en/work-permit/', 'Learn more')),
      ('Permanent residence', 'Express Entry, with an advantage for French speakers. ' + a_('/en/express-entry-french/', 'French-language draws')),
-     ('Family', 'Sponsorship of a spouse, child or parent. ' + a_('/en/family-sponsorship/', 'Learn more')),
+     ('Family', 'Sponsorship of a spouse or child. ' + a_('/en/family-sponsorship/', 'Learn more')),
      ('Visit', 'Visitor visa and super visa. ' + a_('/en/visitor-visa-cost/', 'See the cost')),
      ('After a refusal', 'Understand the reason and decide what to do next. ' + a_('/en/refused-application/', 'What to do'))])),
    ('How much does it cost?', '<div class="prose"><p>The 30-minute consultation costs 50 Canadian dollars, deducted from the price if you retain our services. Our fees start at $450 for a visitor visa, $900 for a study permit and $2,150 for Express Entry. Government fees are separate.</p><p>' + a_('/en/fees/', 'See all our fees') + '</p></div>')],
@@ -165,7 +165,7 @@ Y = {
      ('الدراسة', 'تصريح الدراسة ورسالة التصديق ورسالة التوضيح. ' + a_('/ar/study-in-canada-from-morocco/', 'جدول 2027')),
      ('العمل', 'تصريح العمل مع عرض عمل حقيقي. ' + a_('/ar/work-permit/', 'اعرف المزيد')),
      ('الإقامة الدائمة', 'الدخول السريع، مع ميزة لمن يتحدث الفرنسية. ' + a_('/ar/express-entry-french/', 'سحوبات الناطقين بالفرنسية')),
-     ('التجمع العائلي', 'كفالة الزوج أو الزوجة أو الابن أو الوالدين. ' + a_('/ar/family-sponsorship/', 'اعرف المزيد')),
+     ('التجمع العائلي', 'كفالة الزوج أو الزوجة أو الابن. ' + a_('/ar/family-sponsorship/', 'اعرف المزيد')),
      ('الزيارة', 'تأشيرة الزيارة والسوبر فيزا. ' + a_('/ar/visitor-visa-cost/', 'اطّلع على السعر')),
      ('بعد الرفض', 'فهم سبب الرفض وتحديد الخطوة التالية. ' + a_('/ar/refused-application/', 'ما العمل؟'))])),
    ('كم يكلف ذلك؟', '<div class="prose"><p>' + f"تكلف الاستشارة لمدة 30 دقيقة {ar('50')} كنديًا، تُخصم من السعر إذا اخترت خدماتنا. وتبدأ أتعابنا من {ar('450')} لتأشيرة الزيارة، و{ar('900')} لتصريح الدراسة، و{ar('2_150')} للدخول السريع. والرسوم الحكومية منفصلة." + '</p><p>' + a_('/ar/fees/', 'كل الأتعاب') + '</p></div>')],

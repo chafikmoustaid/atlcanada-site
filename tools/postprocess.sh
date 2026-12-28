@@ -67,6 +67,7 @@ python3 tools/budget_page.py
 python3 tools/eval_page.py
 python3 tools/rdv_page.py
 python3 tools/pgp_pause.py
+python3 tools/clear_answers.py
 python3 tools/build_questions.py
 python3 tools/ar_typo.py
 python3 tools/fr_en_typo.py
