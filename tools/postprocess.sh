@@ -47,6 +47,7 @@ python3 tools/header_nav.py
 python3 tools/price_pages.py
 python3 tools/price_faq.py
 python3 tools/budget_page.py
+python3 tools/eval_page.py
 python3 tools/ar_typo.py
 python3 tools/fr_en_typo.py
 python3 tools/swap_offices.py
