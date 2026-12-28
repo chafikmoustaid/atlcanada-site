@@ -134,7 +134,7 @@ for l, c in C.items():
     s = open(R + SRC[l] + 'index.html', encoding='utf-8').read(); src, dst = '/' + SRC[l], '/' + DST[l]; url = SITE + dst
     ot = re.search(r'<title>(.*?)</title>', s).group(1); od = re.search(r'<meta name="description" content="(.*?)"', s).group(1)
     i, j = s.index('<main>'), s.index('</main>'); head, main, foot = s[:i], s[i:j], s[j:]
-    pick = lambda k: re.search(r'<section class="sp(?: alt)?"[^>]*><div class="wrap"><div class="' + k + r'">.*?</section>\n?', main, re.S).group(0)
+    BL = json.load(open(R + 'tools/blocs_modele.json', encoding='utf-8'))[l]; pick = lambda k: BL[k]  # blocs repris de l'ancienne page Permis de travail
     office = re.search(r'<section class="sp" id="bureaux">.*?</section>', main, re.S).group(0)
     fees = pick('fee-box').replace(html.escape(SITE + src), url).replace(('https%3A//www.atlcanada.com' + src), 'https%3A//www.atlcanada.com' + dst)
     head = head.replace(f'content="{ot}"', f'content="{e(c["title"])}"').replace(f'<title>{ot}</title>', f'<title>{e(c["title"])}</title>').replace(f'content="{od}"', f'content="{e(c["desc"])}"')

@@ -116,10 +116,6 @@ P = {  # page FR : (EN, AR, {langue: (pour qui, l'essentiel)}) ; faits repris du
   'fr': ("Les travailleurs qualifiés qui veulent s'établir au Québec.", 'Deux temps : la sélection par le Québec (CSQ), puis la résidence permanente auprès d\'IRCC.'),
   'en': ('Skilled workers who want to settle in Quebec.', 'Two stages: selection by Quebec (CSQ), then permanent residence with IRCC.'),
   'ar': ('للعمال المهرة الراغبين في الاستقرار في كيبيك.', 'مرحلتان: الاختيار من طرف كيبيك (CSQ)، ثم الإقامة الدائمة لدى IRCC.')}),
- 'parrainage-familial-canada': ('family-sponsorship', 'family-sponsorship', {
-  'fr': ('Les citoyens et résidents permanents qui veulent faire venir un conjoint, un enfant à charge, un parent ou un grand-parent.', 'Prouver une relation authentique et déclarer tous les membres de la famille.'),
-  'en': ('Citizens and permanent residents who want to bring a spouse or partner, a dependent child, a parent or a grandparent.', 'Prove a genuine relationship and declare every family member.'),
-  'ar': ('للمواطنين والمقيمين الدائمين الراغبين في استقدام الزوج أو الابن المعال أو الوالدين أو الأجداد.', 'إثبات علاقة حقيقية والتصريح بجميع أفراد الأسرة.')}),
  'visa-visiteur-super-visa-canada': ('visitor-visa', 'visitor-visa-super-visa', {
   'fr': ('Les touristes, les proches et les voyageurs d\'affaires. Le super visa est réservé aux parents et grands-parents.', 'Le visa de visiteur convient aux séjours de 6 mois ou moins. Le super visa permet des séjours plus longs, avec une assurance médicale.'),
   'en': ('Tourists, relatives and business travellers. The super visa is for parents and grandparents only.', 'The visitor visa suits stays of 6 months or less. The super visa allows longer stays, with medical insurance.'),

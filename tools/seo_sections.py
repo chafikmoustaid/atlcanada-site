@@ -7,29 +7,7 @@ SITE = 'https://www.atlcanada.com'; REN = {'fr': '/renouvellement-permis-travail
 info = lambda items: '<div class="info-grid">' + ''.join(f'<div class="info"><h3>{a}</h3><p>{b}</p></div>' for a, b in items) + '</div>'
 ld = lambda x: '<bdi dir="ltr">' + x.replace(' ', '\u00a0') + '</bdi>'
 def table(h, rows): return f'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>{h[0]}</th><th class="num">{h[1]}</th></tr></thead><tbody>' + ''.join(f'<tr><td>{a}</td><td class="num">{b}</td></tr>' for a, b in rows) + '</tbody></table></div>'
-CHILD = {
- 'parrainage-familial-canada/': ('Parrainer son enfant', info([
-   ('Moins de 22 ans', "Votre enfant est à charge s'il a moins de 22 ans et n'a ni époux ni conjoint de fait. Cela vaut aussi pour l'enfant de votre conjoint et l'enfant adopté."),
-   ('22 ans ou plus', "Le parrainage reste possible s'il dépend de vous financièrement depuis avant ses 22 ans et ne peut pas subvenir à ses besoins en raison d'un état physique ou mental."),
-   ('Votre engagement', "Hors Québec, vous vous engagez en général pour 10 ans ou jusqu'aux 25 ans de l'enfant, selon la première échéance. Le Québec a ses propres règles."),
-   ('Le coût', "180 $ par enfant en frais du gouvernement, plus 85 $ de biométrie à partir de 14 ans.")]),
-   [("Combien coûte le parrainage d'un enfant au Canada ?", "180 $ par enfant en frais du gouvernement, plus 85 $ de biométrie à partir de 14 ans. Nos honoraires s'ajoutent et sont confirmés par un devis après la consultation."),
-    ("Jusqu'à quel âge peut-on parrainer son enfant ?", "Jusqu'à 21 ans inclus, s'il n'a ni époux ni conjoint de fait. À partir de 22 ans, c'est possible seulement s'il dépend de vous en raison d'un état physique ou mental.")]),
- 'en/family-sponsorship/': ('Sponsoring your child', info([
-   ('Under 22', "Your child is a dependant if they are under 22 and have no spouse or common-law partner. This also covers your partner's child and an adopted child."),
-   ('22 or older', 'Sponsorship is still possible if they have depended on you financially since before age 22 and cannot support themselves because of a physical or mental condition.'),
-   ('Your undertaking', 'Outside Quebec, you generally commit for 10 years or until the child turns 25, whichever comes first. Quebec has its own rules.'),
-   ('The cost', '$180 per child in government fees, plus $85 for biometrics from age 14.')]),
-   [('How much does it cost to sponsor a child to Canada?', '$180 per child in government fees, plus $85 for biometrics from age 14. Our own fees are extra and confirmed by a quote after the consultation.'),
-    ('Up to what age can I sponsor my child?', 'Up to and including age 21, if they have no spouse or common-law partner. From age 22, only if they depend on you because of a physical or mental condition.')]),
- 'ar/family-sponsorship/': ('كفالة ابنك أو ابنتك', info([
-   ('أقل من 22 سنة', 'يُعتبر الابن معالًا إذا كان عمره أقل من 22 سنة وليس له زوج أو شريك. ويشمل ذلك ابن شريكك والابن المتبنّى.'),
-   ('22 سنة فأكثر', 'تبقى الكفالة ممكنة إذا كان يعتمد عليك ماليًا منذ ما قبل سن 22 ولا يستطيع إعالة نفسه بسبب حالة جسدية أو ذهنية.'),
-   ('التزامك', 'خارج كيبيك، تلتزم عمومًا لمدة 10 سنوات أو حتى يبلغ الابن 25 سنة، أيهما أقرب. ولكيبيك قواعدها الخاصة.'),
-   ('التكلفة', ld('180 $') + ' لكل طفل رسومًا حكومية، تُضاف إليها ' + ld('85 $') + ' للبيانات البيومترية ابتداءً من سن 14.')]),
-   [('كم تكلفة كفالة طفل إلى كندا؟', '180 $ لكل طفل رسومًا حكومية، تُضاف إليها 85 $ للبيانات البيومترية ابتداءً من سن 14. وتُضاف أتعابنا وتُؤكَّد بعرض سعر بعد الاستشارة.'),
-    ('حتى أي سن يمكن كفالة الابن؟', 'حتى سن 21 سنة، إذا لم يكن له زوج أو شريك. وابتداءً من 22 سنة، فقط إذا كان يعتمد عليك بسبب حالة جسدية أو ذهنية.')])}
-def pts(l): return (lambda n: ld(n) if l == 'ar' else n)
+CHILD = {}  # repris dans build_family.py
 CALC = {
  'calculateur-entree-express/': ('Comment les points Entrée express sont calculés', '<div class="prose"><p>Le score SCG (CRS en anglais) additionne quatre blocs. Voici le maximum de chacun selon la grille en vigueur depuis le 3 novembre 2026.</p></div>'
    + table(('Bloc', 'Maximum'), [('Âge, études, langues et expérience canadienne, sans conjoint', '570'), ('Les mêmes facteurs, avec un conjoint', '530'), ('Études, langue et expérience du conjoint', '40'), ('Combinaisons de compétences', '100'), ('Points additionnels, dont 600 pour une désignation provinciale', '600')]),

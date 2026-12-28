@@ -207,7 +207,7 @@ for c in SLUG:
         x = content(c, l); s = open(R + SRC[l] + 'index.html', encoding='utf-8').read(); dst = '/' + path(c, l); url = SITE + dst
         ot = re.search(r'<title>(.*?)</title>', s).group(1); od = re.search(r'<meta name="description" content="(.*?)"', s).group(1)
         i, j = s.index('<main>'), s.index('</main>'); head, main, foot = s[:i], s[i:j], s[j:]
-        trust = re.search(r'<section class="sp(?: alt)?"[^>]*><div class="wrap"><div class="trustbox">.*?</section>\n?', main, re.S).group(0)
+        trust = json.load(open(R + 'tools/blocs_modele.json', encoding='utf-8'))[l]['trustbox']  # bloc repris de l'ancienne page Permis de travail
         office = re.search(r'<section class="sp" id="bureaux">.*?</section>', main, re.S).group(0)
         head = head.replace(f'content="{ot}"', f'content="{e(x["title"])}"').replace(f'<title>{ot}</title>', f'<title>{e(x["title"])}</title>').replace(f'content="{od}"', f'content="{e(x["desc"])}"')
         for k in SRC:

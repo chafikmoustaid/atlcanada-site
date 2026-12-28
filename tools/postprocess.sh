@@ -18,6 +18,7 @@ python3 tools/build_pending.py
 python3 tools/build_choose.py
 python3 tools/build_studypermit.py
 python3 tools/build_workpermit.py
+python3 tools/build_family.py
 python3 tools/quebec_neutral.py
 python3 tools/contact_icons.py
 python3 tools/icons_v2.py
@@ -58,6 +59,7 @@ python3 tools/price_faq.py
 python3 tools/budget_page.py
 python3 tools/eval_page.py
 python3 tools/rdv_page.py
+python3 tools/pgp_pause.py
 python3 tools/build_questions.py
 python3 tools/ar_typo.py
 python3 tools/fr_en_typo.py
