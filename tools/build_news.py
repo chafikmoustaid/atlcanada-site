@@ -74,7 +74,7 @@ for _it in items:
     if _t:
         _m = dict(_it); _m.update(tag_en=_t['tag'], title_en=_t['title'], summary_en=_t['summary'], impact_en=_t['impact'], visuels=_vis(_it, 'en', _t.get('vis')))
         items_en.append(_m)
-OFFICIAL = ('canada.ca', 'gc.ca', 'alberta.ca', 'gov.bc.ca', 'welcomebc.ca', 'quebec.ca', 'college-ic.ca', 'atlcanada.com', 'gnb.ca', 'ontario.ca', 'ourcommons.ca')
+OFFICIAL = ('canada.ca', 'gc.ca', 'alberta.ca', 'gov.bc.ca', 'welcomebc.ca', 'quebec.ca', 'college-ic.ca', 'atlcanada.com', 'gnb.ca', 'saskatchewan.ca', 'ontario.ca', 'ourcommons.ca')
 
 def fdate(iso, lang):
     d = date.fromisoformat(iso)

@@ -1,5 +1,32 @@
 [
   {
+    "id": "saskatchewan-sinp-secteurs-plafonnes-janvier-2027-28-decembre-2026",
+    "date": "2026-12-28",
+    "tag_fr": "Provinces",
+    "themes": [
+      "prov",
+      "work"
+    ],
+    "title_fr": "Saskatchewan : les employeurs des secteurs plafonnés pourront déposer les 12 et 13 janvier",
+    "summary_fr": "Le Programme des candidats immigrants de la Saskatchewan (SINP) a annoncé sa première période de dépôt de 2027 pour les secteurs plafonnés. Les employeurs du camionnage et du commerce de détail pourront présenter leurs demandes d'évaluation de poste (EPA) le 12 janvier à 9 h 30, ceux de l'hébergement le 12 janvier à 13 h 30 et ceux de la restauration le 13 janvier à 13 h 30. D'autres périodes sont prévues en mai et en septembre 2027. Dans ces secteurs, la province ne reçoit les demandes que pendant ces fenêtres, avec au plus trois candidats par demande. Le candidat doit déjà travailler pour l'employeur, et son permis de travail doit expirer dans six mois ou moins.",
+    "impact_fr": "Si vous travaillez en Saskatchewan comme chauffeur de camion, dans un commerce, un hôtel ou un restaurant, et que votre permis expire dans les six prochains mois, parlez-en dès maintenant à votre employeur : il doit avoir un certificat d'enregistrement valide et préparer sa demande avant le 12 janvier. Le poste doit être permanent, à temps plein (30 heures ou plus par semaine) et payé au salaire du marché. En 2026, ces secteurs étaient limités à 25 % des nominations de la province. Nous pouvons vérifier avec vous si votre dossier est prêt pour cette période.",
+    "sources": [
+      {
+        "name": "Gouvernement de la Saskatchewan (saskatchewan.ca) : SINP, embauche de travailleurs pour des emplois permanents",
+        "url": "https://www.saskatchewan.ca/residents/moving-to-saskatchewan/hire-a-foreign-worker/recruit-and-hire-workers-with-sinp/hiring-workers-for-permanent-jobs"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/saskatchewan-sinp-secteurs-plafonnes-janvier-2027-28-decembre-2026.png",
+        "width": 1600,
+        "height": 1430,
+        "alt_fr": "Périodes de dépôt 2027 des secteurs plafonnés du SINP en Saskatchewan. Première période : 12 janvier à 9 h 30 pour le camionnage et le commerce de détail, 12 janvier à 13 h 30 pour l'hébergement, 13 janvier à 13 h 30 pour la restauration. Autres périodes prévues en mai et en septembre 2027. Conditions : le candidat travaille déjà pour l'employeur et son permis de travail expire dans 6 mois ou moins ; au plus 3 candidats par demande, dans le même poste et au même endroit ; l'employeur doit avoir un certificat d'enregistrement valide. Poste permanent, à temps plein (30 heures ou plus par semaine), au salaire du marché.",
+        "caption_fr": "Les fenêtres de dépôt de janvier 2027 pour le camionnage, le commerce de détail, l'hébergement et la restauration en Saskatchewan."
+      }
+    ]
+  },
+  {
     "id": "quebec-peq-priorite-regions-eimt-montreal-laval-2027-25-decembre-2026",
     "date": "2026-12-25",
     "tag_fr": "Québec",
