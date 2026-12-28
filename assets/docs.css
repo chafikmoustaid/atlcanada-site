@@ -1,0 +1,21 @@
+/* Documents à préparer */
+.dc-tabs,.dc-top,.dc-go{display:none}.js .dc-tabs,.js .dc-go{display:flex}.js .dc-top{display:block}
+.dc-tabs{flex-wrap:wrap;gap:10px;margin:0 0 22px}
+.dc-tab{padding:11px 18px;border:1px solid #D5DCE8;border-radius:99px;background:#fff;color:#16233D;font:inherit;font-weight:600;cursor:pointer}
+.dc-tab:hover{border-color:#E1232B}.dc-tab.on{background:#16233D;border-color:#16233D;color:#fff}
+.dc-tab:focus-visible,.dc-clear:focus-visible{outline:3px solid #E1232B;outline-offset:2px}
+.dc-top{margin:0 0 22px;padding:16px 20px;border-radius:12px;background:#EEF3FA}
+.dc-top p{display:flex;justify-content:space-between;gap:16px;margin:0 0 10px;color:#16233D}
+.dc-bar{height:8px;border-radius:8px;background:#D5DCE8;overflow:hidden}.dc-bar i{display:block;height:100%;width:0;border-radius:8px;background:#E1232B;transition:width .25s}
+.dc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 26px;padding:0;list-style:none}
+.dc-grid li{margin:0;display:flex}.dc-grid label{flex:1}
+.dc-grid small{display:block;margin-top:3px;color:#4A566E;font-size:.93rem;line-height:1.5}
+.dc-go{flex-wrap:wrap;align-items:center;gap:12px;margin-top:6px}
+.dc-go .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;font:inherit;font-weight:700;cursor:pointer}
+.dc-wa{background:#25D366;border:1px solid #25D366;color:#0B2A18}.dc-wa svg{width:20px;height:20px}
+.dc-print{background:#fff;border:1px solid #16233D;color:#16233D}
+.dc-clear{background:none;border:0;padding:8px 0;color:#16233D;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+@media (max-width:760px){.dc-grid{grid-template-columns:1fr;gap:10px}.dc-tabs{gap:8px}.dc-tab{padding:10px 15px}.dc-go .btn{width:100%}}
+@media print{body:has(#docs-app) header,body:has(#docs-app) footer,body:has(#docs-app) .hero-cta,body:has(#docs-app) main>section:not(.pg-hero):not(:has(#docs-app)),.dc-tabs,.dc-go,.dc-bar,.fab,.fab-wa,.fab-tel{display:none!important}.dc-grid{grid-template-columns:1fr;gap:2px}.dc-grid label{border:0;padding:4px 0}.pg-hero{padding:0!important;background:none!important;color:#000!important}.pg-hero *{color:#000!important}}
+.dc-grid label>span{color:#16233D;font-size:1.05rem;font-weight:600;line-height:1.4}.dc-grid small{font-weight:400}
+.dc-grid li:has(input:checked) label>span{text-decoration:none}.dc-grid li:has(input:checked) label{opacity:1;background:#EEF3FA;border-color:#B9C6DC}

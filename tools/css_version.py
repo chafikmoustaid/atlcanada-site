@@ -5,7 +5,7 @@ import re, glob, os, hashlib
 R = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')) + '/'
 v = hashlib.sha1(open(R + 'assets/icons.css', 'rb').read()).hexdigest()[:8]
 v2 = hashlib.sha1(open(R + 'assets/news.css', 'rb').read()).hexdigest()[:8]
-V = {a: hashlib.sha1(open(R + 'assets/' + a, 'rb').read()).hexdigest()[:8] for a in ('site.css', 'nav.js', 'news.js', 'crs.js', 'crs.css', 'budget.js', 'budget.css', 'eval.js', 'eval.css', 'rdv.js', 'rdv.css')}
+V = {a: hashlib.sha1(open(R + 'assets/' + a, 'rb').read()).hexdigest()[:8] for a in ('site.css', 'nav.js', 'news.js', 'crs.js', 'crs.css', 'budget.js', 'budget.css', 'eval.js', 'eval.css', 'docs.js', 'docs.css', 'rdv.js', 'rdv.css')}
 n = 0
 for f in glob.glob(R + '**/index.html', recursive=True):
     if '/tools/' in f or '/social/' in f: continue
