@@ -71,22 +71,106 @@ Les informations de cette page sont générales et ne remplacent pas une évalua
 
 ---
 
-# Calculateur de budget d'immigration au Canada | ATL Canada
+# Budget pour immigrer au Canada en 2027 | ATL Canada
 URL : https://www.atlcanada.com/budget-immigration-canada/
 
 [Accueil](https://www.atlcanada.com/) › Calculateur de budget
 
-Outil gratuit · estimation en 30 secondes
+Outil gratuit · tarifs 2027
 
-## Calculateur de budget
+## Budget pour immigrer au Canada en 2027
 
-Choisissez votre service pour estimer ce que coûte votre dossier : nos honoraires, les frais du gouvernement et la biométrie. Rien n'est envoyé ni enregistré.
+Calculez le coût de votre dossier, puis comparez les totaux pour une personne, un couple et une famille. Rien n'est envoyé ni enregistré.
 
 [Poser ma question sur WhatsApp](https://wa.me/15142956635?text=Bonjour%20ATL%20Canada%2C%20j%27ai%20une%20question%20sur%20le%20budget%20%C3%A0%20pr%C3%A9voir.%20Mon%20projet%20%3A%20)[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
 
 -
 
 Ce calculateur demande JavaScript. Consultez plutôt nos [honoraires](https://www.atlcanada.com/honoraires/) et les [frais officiels](https://www.atlcanada.com/frais-officiels-immigration-canada/).
+
+### Entrée express : le total pour votre famille
+
+Seul Couple Famille de 4
+
+Frais officiels 1 675 $ 3 350 $ 3 890 $
+
+Nos honoraires, à partir de 2 150 $ 2 550 $ 3 350 $
+
+Total de départ 3 825 $ 5 900 $ 7 240 $
+
+Frais du gouvernement Nos honoraires
+
+Une personne 3 825 $
+
+Couple 5 900 $
+
+Couple et deux enfants 7 240 $
+
+Biométrie comprise. Les taxes sur les honoraires, le test de langue, les diplômes, l'examen médical et les traductions s'ajoutent.
+
+### Québec : les frais des deux gouvernements
+
+Seul Couple Famille de 4
+
+Frais du Québec 970 $ 1 177 $ 1 591 $
+
+Frais du Canada 1 675 $ 3 350 $ 3 890 $
+
+Total 2 645 $ 4 527 $ 5 481 $
+
+Travailleur qualifié (PSTQ), tarif du Québec dès le 1er janvier 2027. Le premier paiement sert à obtenir le [CSQ](https://www.atlcanada.com/csq-certificat-selection-quebec/), le second à demander la résidence permanente. Nos honoraires sont fixés par écrit après la consultation.
+
+### L'argent à prouver n'est pas une dépense
+
+Pour certains programmes, vous devez montrer que vous pouvez vivre au Canada en arrivant. Cet argent reste à vous.
+
+Seul Couple Famille de 4
+
+Entrée express 15 263 $ 19 001 $ 28 362 $
+
+Québec, barème 2026 3 957 $ 5 803 $ 7 016 $
+
+Le barème du Québec augmente de 3,15 % en 2027. Pour Entrée express, cette preuve n'est pas demandée aux candidats de l'Expérience canadienne, ni à ceux qui peuvent déjà travailler au Canada et ont une offre d'emploi valide.
+
+### Études et visite : combien prévoir ?
+
+#### Étudiant seul, hors Québec
+
+1 135 $ au départ : 900 $ d'honoraires, 150 $ de permis et 85 $ de biométrie. Il faut aussi prouver 23 448 $ pour vivre un an, en plus des droits de scolarité.
+
+#### Étudiant seul, au Québec
+
+1 274 $ au départ, avec le CAQ à 139 $ . L'argent à prouver était de 24 617 $ en 2026 et augmente de 3,15 % en 2027.
+
+#### Visiteur seul
+
+635 $ au départ : 450 $ d'honoraires, 100 $ de visa et 85 $ de biométrie.
+
+### Quand allez-vous payer ?
+
+- Avant le dépôt
+
+#### Tests et diplômes
+
+Le test de langue et l'évaluation des diplômes viennent en premier. Créer un profil Entrée express est gratuit.
+
+- Au dépôt
+
+#### Frais du gouvernement et biométrie
+
+Ils se paient en ligne quand vous envoyez la demande.
+
+- Pendant le traitement
+
+#### Examen médical et pièces
+
+Certaines pièces sont demandées au dépôt, d'autres en cours de route. Gardez une petite réserve.
+
+- Avant la réponse finale
+
+#### Droit de résidence permanente
+
+Il est de 600 $ par adulte, déjà compris dans nos totaux. Vous pouvez le payer dès le départ ou attendre qu'on vous le demande.
 
 ### Un consultant réglementé, pas un intermédiaire
 
@@ -97,6 +181,18 @@ ATL Canada est dirigé par un consultant réglementé en immigration canadienne 
 [Évaluer mon dossier5 questions pour savoir quelle voie regarder en premier.→](https://www.atlcanada.com/evaluer-mon-dossier/)[Calculer mon score Entrée expressUne estimation gratuite, avec la grille d'IRCC en vigueur.→](https://www.atlcanada.com/calculateur-entree-express/)
 
 ### Questions fréquentes
+
+### Combien coûte l'immigration au Canada en 2027 ?
+
+Avec Entrée express, comptez à partir de 3 825 $ pour une personne, 5 900 $ pour un couple et 7 240 $ pour un couple avec deux enfants. Ces totaux comprennent les frais du gouvernement et nos honoraires de départ, avant taxes.
+
+### Combien d'argent faut-il avoir pour Entrée express ?
+
+15 263 $ pour une personne, 19 001 $ pour un couple et 28 362 $ pour une famille de quatre. Cet argent doit être disponible, mais vous ne le dépensez pas pour la demande.
+
+### Peut-on emprunter l'argent à prouver ?
+
+Non. Pour Entrée express, l'argent ne peut pas être emprunté à une autre personne. Vous devez pouvoir l'utiliser librement pour votre installation.
 
 ### Ce montant est-il définitif ?
 
@@ -110,7 +206,7 @@ Non. Les taxes applicables s'ajoutent à nos honoraires.
 
 Elle n'est pas demandée à tout le monde : une personne qui l'a déjà donnée récemment peut en être dispensée. Nous vérifions cela avec vous.
 
-Dernière mise à jour : 24 novembre 2026.
+Dernière mise à jour : 28 décembre 2026.
 
 ### Nos bureaux
 
@@ -5012,22 +5108,106 @@ The information on this page is general and does not replace a personal assessme
 
 ---
 
-# Canada immigration budget calculator | ATL Canada
+# Cost to immigrate to Canada in 2027 | ATL Canada
 URL : https://www.atlcanada.com/en/budget-calculator/
 
 [Home](https://www.atlcanada.com/en/) › Budget calculator
 
-Free tool · estimate in 30 seconds
+Free tool · 2027 rates
 
-## Budget calculator
+## Your budget to immigrate to Canada in 2027
 
-Choose your service to estimate the cost of your case: our fees, government fees and biometrics. Nothing is sent or saved.
+Calculate the cost of your case, then compare the totals for one person, a couple and a family. Nothing is sent or saved.
 
 [Ask my question on WhatsApp](https://wa.me/15142956635?text=Hello%20ATL%20Canada%2C%20I%20have%20a%20question%20about%20the%20budget%20I%20need.%20My%20plans%3A%20)[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
 
 -
 
 This calculator needs JavaScript. See our [fees](https://www.atlcanada.com/en/fees/) and the [official fees](https://www.atlcanada.com/en/official-fees/) instead.
+
+### Express Entry: the total for your family
+
+Single Couple Family of 4
+
+Government fees $1,675 $3,350 $3,890
+
+Our fees, starting from $2,150 $2,550 $3,350
+
+Starting total $3,825 $5,900 $7,240
+
+Government fees Our fees
+
+One person $3,825
+
+Couple $5,900
+
+Couple with two children $7,240
+
+Biometrics included. Taxes on our fees, the language test, diploma assessment, medical exam and translations are extra.
+
+### Quebec: fees for both governments
+
+Single Couple Family of 4
+
+Quebec fees $970 $1,177 $1,591
+
+Canada fees $1,675 $3,350 $3,890
+
+Total $2,645 $4,527 $5,481
+
+Skilled worker (PSTQ), Quebec rate from January 1, 2027. The first payment is for the [CSQ](https://www.atlcanada.com/en/csq-quebec-selection-certificate/), the second for permanent residence. Our fees are set in writing after the consultation.
+
+### Proof of funds is not an expense
+
+For some programs, you must show that you can support yourself when you arrive in Canada. This money remains yours.
+
+Single Couple Family of 4
+
+Express Entry $15,263 $19,001 $28,362
+
+Quebec, 2026 scale $3,957 $5,803 $7,016
+
+The Quebec scale goes up by 3.15% in 2027. For Express Entry, this proof is not required from Canadian Experience Class candidates, or from people who can already work in Canada and have a valid job offer.
+
+### Studying or visiting: how much to plan?
+
+#### One student, outside Quebec
+
+$1,135 to start: $900 for our fees, $150 for the permit and $85 for biometrics. You must also prove $23,448 to live for one year, on top of tuition.
+
+#### One student, in Quebec
+
+$1,274 to start, including the CAQ at $139. The proof of funds was $24,617 in 2026 and goes up by 3.15% in 2027.
+
+#### One visitor
+
+$635 to start: $450 for our fees, $100 for the visa and $85 for biometrics.
+
+### When will you pay?
+
+- Before applying
+
+#### Tests and diplomas
+
+The language test and diploma assessment come first. Creating an Express Entry profile is free.
+
+- When you apply
+
+#### Government fees and biometrics
+
+They are paid online when you submit the application.
+
+- During processing
+
+#### Medical exam and documents
+
+Some documents are required when you apply, others along the way. Keep a small reserve.
+
+- Before the final answer
+
+#### Right of permanent residence fee
+
+It is $600 per adult, already included in our totals. You can pay it at the start or wait until you are asked.
 
 ### A regulated consultant, not an intermediary
 
@@ -5038,6 +5218,18 @@ ATL Canada is led by a regulated Canadian immigration consultant (RCIC), a membe
 [Assess my case5 questions to see which route to look at first.→](https://www.atlcanada.com/en/evaluate-my-case/)[Calculate my Express Entry scoreA free estimate with the current IRCC grid.→](https://www.atlcanada.com/en/express-entry-calculator/)
 
 ### Frequently asked questions
+
+### How much does it cost to immigrate to Canada in 2027?
+
+With Express Entry, plan from $3,825 for one person, $5,900 for a couple and $7,240 for a couple with two children. These totals include government fees and our starting fees, before taxes.
+
+### How much money do I need for Express Entry?
+
+$15,263 for one person, $19,001 for a couple and $28,362 for a family of four. This money must be available, but you do not spend it on the application.
+
+### Can I borrow the money for proof of funds?
+
+No. For Express Entry, the money cannot be borrowed from another person. You must be free to use it to settle in Canada.
 
 ### Is this amount final?
 
@@ -5051,7 +5243,7 @@ No. Applicable taxes are added to our fees.
 
 It is not required of everyone: a person who gave biometrics recently may be exempt. We check this with you.
 
-Last updated: November 24, 2026.
+Last updated: December 28, 2026.
 
 ### Our offices
 
@@ -9922,22 +10114,106 @@ URL : https://www.atlcanada.com/ar/book-consultation/
 
 ---
 
-# حاسبة ميزانية الهجرة إلى كندا | ATL Canada
+# تكلفة الهجرة إلى كندا 2027 وحاسبة الميزانية | ATL Canada
 URL : https://www.atlcanada.com/ar/budget-calculator/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › حاسبة الميزانية
 
-أداة مجانية · تقدير في 30 ثانية
+أداة مجانية · تعرفة 2027
 
-## حاسبة الميزانية
+## ميزانية الهجرة إلى كندا في 2027
 
-اختر خدمتك لتقدّر تكلفة ملفك: أتعابنا ورسوم الحكومة والبيانات البيومترية. لا يُرسَل شيء ولا يُحفَظ.
+احسب تكلفة ملفك، ثم قارن المجموع لشخص واحد أو لزوجين أو لعائلة. لا يُرسَل شيء ولا يُحفَظ.
 
 [اطرح سؤالك عبر واتساب](https://wa.me/15142956635?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20ATL%20Canada%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%AD%D9%88%D9%84%20%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D9%84%D8%A7%D8%B2%D9%85%D8%A9.%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A%3A%20)[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
 
 -
 
 تحتاج هذه الحاسبة إلى جافاسكريبت. اطّلع بدلًا من ذلك على [الأتعاب](https://www.atlcanada.com/ar/fees/) و[الرسوم الرسمية](https://www.atlcanada.com/ar/official-fees/).
+
+### الدخول السريع: المجموع حسب عائلتك
+
+فرد زوجان عائلة من 4
+
+رسوم الحكومة 1 675 $ 3 350 $ 3 890 $
+
+أتعابنا الابتدائية 2 150 $ 2 550 $ 3 350 $
+
+المجموع الأولي 3 825 $ 5 900 $ 7 240 $
+
+رسوم الحكومة أتعابنا
+
+شخص واحد 3 825 $
+
+زوجان 5 900 $
+
+زوجان وطفلان 7 240 $
+
+تشمل البيانات البيومترية. وتُضاف الضرائب على الأتعاب واختبار اللغة وتقييم الشهادات والفحص الطبي والترجمة.
+
+### كيبيك: رسوم الحكومتين
+
+فرد زوجان عائلة من 4
+
+رسوم كيبيك 970 $ 1 177 $ 1 591 $
+
+رسوم كندا 1 675 $ 3 350 $ 3 890 $
+
+المجموع 2 645 $ 4 527 $ 5 481 $
+
+العامل المؤهل (PSTQ)، تعرفة كيبيك ابتداءً من 1 يناير 2027. الدفعة الأولى للحصول على [شهادة CSQ](https://www.atlcanada.com/ar/csq-quebec-selection-certificate/)، والثانية لطلب الإقامة الدائمة. وتُحدَّد أتعابنا كتابةً بعد الاستشارة.
+
+### المال الذي تثبته ليس مصروفًا
+
+في بعض البرامج، يجب أن تُظهر أنك قادر على العيش في كندا عند وصولك. يبقى هذا المال ملكًا لك.
+
+فرد زوجان عائلة من 4
+
+الدخول السريع 15 263 $ 19 001 $ 28 362 $
+
+كيبيك، جدول 2026 3 957 $ 5 803 $ 7 016 $
+
+يرتفع جدول كيبيك بنسبة 3,15 % في 2027. وفي الدخول السريع، لا يُطلب هذا الإثبات من مرشحي فئة الخبرة الكندية، ولا ممن يحق لهم العمل في كندا ولديهم عرض عمل صالح.
+
+### الدراسة والزيارة: كم تجهّز؟
+
+#### طالب واحد خارج كيبيك
+
+1 135 $ في البداية: 900 $ للأتعاب و 150 $ للتصريح و 85 $ للبيانات البيومترية. ويجب أيضًا إثبات 23 448 $ لمصاريف العيش لسنة، إضافةً إلى رسوم الدراسة.
+
+#### طالب واحد في كيبيك
+
+1 274 $ في البداية، مع شهادة CAQ بمبلغ 139 $ . وكان المال المطلوب إثباته 24 617 $ في 2026، ويرتفع بنسبة 3,15 % في 2027.
+
+#### زائر واحد
+
+635 $ في البداية: 450 $ للأتعاب و 100 $ للتأشيرة و 85 $ للبيانات البيومترية.
+
+### متى تدفع؟
+
+- قبل التقديم
+
+#### الاختبارات والشهادات
+
+يأتي اختبار اللغة وتقييم الشهادات أولًا. وإنشاء ملف في الدخول السريع مجاني.
+
+- عند التقديم
+
+#### رسوم الحكومة والبيانات البيومترية
+
+تُدفع عبر الإنترنت عند إرسال الطلب.
+
+- أثناء معالجة الطلب
+
+#### الفحص الطبي والوثائق
+
+تُطلب بعض الوثائق عند التقديم وأخرى لاحقًا. احتفظ بمبلغ احتياطي.
+
+- قبل الجواب النهائي
+
+#### رسم حق الإقامة الدائمة
+
+يبلغ 600 $ لكل بالغ، وهو محسوب في مجموعنا. يمكنك دفعه من البداية أو انتظار طلبه منك.
 
 ### مستشار هجرة مرخَّص، وليس وسيطًا
 
@@ -9948,6 +10224,18 @@ URL : https://www.atlcanada.com/ar/budget-calculator/
 [قيّم ملفك5 أسئلة لمعرفة المسار الأنسب للبدء به.←](https://www.atlcanada.com/ar/evaluate-my-case/)[احسب درجتك في الدخول السريعتقدير مجاني وفق جدول IRCC المعمول به.←](https://www.atlcanada.com/ar/express-entry-calculator/)
 
 ### أسئلة شائعة
+
+### كم تكلف الهجرة إلى كندا في 2027؟
+
+مع الدخول السريع، ابتداءً من 3 825 $ لشخص واحد و 5 900 $ لزوجين و 7 240 $ لزوجين وطفلين. يشمل المجموع رسوم الحكومة وأتعابنا الابتدائية، قبل الضرائب.
+
+### كم من المال يلزم للدخول السريع؟
+
+15 263 $ لشخص واحد و 19 001 $ لزوجين و 28 362 $ لعائلة من أربعة أفراد. يجب أن يكون هذا المال متوفرًا، لكنك لا تنفقه على الطلب.
+
+### هل يمكن اقتراض المال المطلوب إثباته؟
+
+لا. في الدخول السريع، لا يمكن اقتراض هذا المال من شخص آخر. ويجب أن تستطيع استعماله بحرية للاستقرار في كندا.
 
 ### هل هذا المبلغ نهائي؟
 
@@ -9961,7 +10249,7 @@ URL : https://www.atlcanada.com/ar/budget-calculator/
 
 لا تُطلب من الجميع: من قدّمها حديثًا قد يُعفى منها. نتحقق من ذلك معك.
 
-آخر تحديث: 24 نوفمبر 2026.
+آخر تحديث: 28 ديسمبر 2026.
 
 ### مكاتبنا
 

@@ -44,5 +44,6 @@ function calc(){
  out.innerHTML=t;
 }
 [s,sp,ch].forEach(function(e){e.addEventListener('input',calc);e.addEventListener('change',calc);});
+S.forEach(function(x,i){if(x.id==='ee') s.value=i;}); /* exemple affiché au départ : Entrée express */
 calc();
 })();
