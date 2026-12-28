@@ -1,5 +1,32 @@
 [
   {
+    "id": "quebec-frais-mii-hausse-1er-janvier-2027-28-decembre-2026",
+    "date": "2026-12-28",
+    "tag_fr": "Québec",
+    "title_fr": "Québec : les frais d'immigration augmentent le 1er janvier 2027",
+    "summary_fr": "Le ministère de l'Immigration et de l'Intégration (MII) indexe tous ses tarifs de 3,15 % au 1er janvier 2027. La demande de sélection permanente d'un travailleur qualifié passe de 940 $ à 970 $, et chaque membre de la famille qui l'accompagne de 201 $ à 207 $. Le CAQ pour études passe de 135 $ à 139 $, le CAQ pour travailler et la demande d'EIMT de l'employeur de 233 $ à 240 $, et l'engagement de parrainage familial de 335 $ à 346 $. La plus forte hausse touche l'évaluation comparative des études faites hors Québec, qui passe de 141 $ à 192 $. Les montants à prouver pour la capacité financière dans les programmes augmentent eux aussi de 3,15 %.",
+    "impact_fr": "Les tarifs actuels s'appliquent jusqu'au 31 décembre. Si vous préparez une demande d'évaluation comparative, de CSQ ou de CAQ, prévoyez les nouveaux montants dans votre budget, et vérifiez aussi la capacité financière exigée pour votre famille, puisqu'elle augmente elle aussi. Nous pouvons faire le calcul avec vous.",
+    "sources": [
+      {
+        "name": "Gouvernement du Québec (quebec.ca) : avis du 21 décembre 2026 sur la majoration des tarifs du MII",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/majoration-droits-exigibles-services-ministere-immigration-integration-mii-73625"
+      },
+      {
+        "name": "Gouvernement du Québec (quebec.ca) : tableau des frais exigés en 2027",
+        "url": "https://cdn-contenu.quebec.ca/cdn-contenu/immigration/publications/fr/TAB_frais_2027.pdf"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/quebec-frais-mii-hausse-1er-janvier-2027-28-decembre-2026.png",
+        "width": 1600,
+        "height": 1188,
+        "alt_fr": "Frais du ministère de l'Immigration et de l'Intégration du Québec, 2026 puis 2027. Sélection permanente, travailleur qualifié : 940 $ puis 970 $. Chaque membre de la famille qui l'accompagne : 201 $ puis 207 $. Entrepreneur ou travailleur autonome : 1 272 $ puis 1 312 $. Parrainage familial, première personne : 335 $ puis 346 $ ; chaque autre personne : 135 $ puis 139 $. CAQ pour travailler : 233 $ puis 240 $. CAQ pour étudier : 135 $ puis 139 $. Employeur, EIMT ou offre d'emploi permanent : 233 $ puis 240 $. Hausse d'environ 3 % pour toutes ces demandes. Évaluation comparative des études faites hors Québec : 141 $ puis 192 $, soit 36 % de plus. Les montants à prouver pour la capacité financière augmentent aussi de 3,15 %.",
+        "caption_fr": "Les principaux frais du MII en 2026 et à partir du 1er janvier 2027."
+      }
+    ]
+  },
+  {
     "id": "saskatchewan-sinp-secteurs-plafonnes-janvier-2027-28-decembre-2026",
     "date": "2026-12-28",
     "tag_fr": "Provinces",
