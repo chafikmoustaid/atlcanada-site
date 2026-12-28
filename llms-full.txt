@@ -1405,16 +1405,16 @@ Les informations de cette page sont générales et ne remplacent pas une évalua
 
 ---
 
-# Entrée express francophone : le français, un atout | ATL Canada
+# Entrée express francophone : tirages 2026 et score | ATL Canada
 URL : https://www.atlcanada.com/entree-express-francophone-maroc/
 
 [Accueil](https://www.atlcanada.com/) › Entrée express francophone
 
 Résidence permanente · Clients du monde entier
 
-## Entrée express : le français, un atout pour les candidats
+## Entrée express francophone : tirages 2026 et score à viser
 
-Un bon niveau de français peut rapporter jusqu'à 50 points supplémentaires dans Entrée express et donne accès à des tirages réservés aux francophones. Voici comment cela fonctionne et ce qu'il faut préparer.
+En 2026, le Canada a envoyé 69 500 invitations à des candidats francophones, à partir de 382 points. Aux tirages de l'Expérience canadienne, il en fallait plus de 500. Voici comment en profiter.
 
 ### En bref
 
@@ -1435,6 +1435,61 @@ Outil gratuit · 2 minutes
 Estimez-le avec la grille d'IRCC en vigueur depuis le 3 novembre 2026. Vos réponses restent dans votre navigateur.
 
 [Évaluer mon dossier en 5 questions](https://www.atlcanada.com/evaluer-mon-dossier/) [Calculer mon score →](https://www.atlcanada.com/calculateur-entree-express/)
+
+### Les tirages francophones de 2026
+
+Chaque barre montre le nombre d'invitations. Le chiffre rouge est le score le plus bas invité.
+
+- 6 février 8 500 400 points
+- 4 mars 5 500 397 points
+- 18 mars 4 000 393 points
+- 15 avril 4 000 419 points
+- 29 avril 4 000 400 points
+- 28 mai 4 500 409 points
+- 9 juillet 5 000 420 points
+- 22 juillet 5 000 399 points
+- 6 août 5 000 391 points
+- 19 août 5 000 382 points
+- 16 octobre 5 000 435 points
+- 27 octobre 5 000 407 points
+- 25 novembre 6 000 401 points
+- 16 décembre 3 000 424 points
+
+14 tirages, 69 500 invitations, un score entre 382 et 435. Les règles et les scores peuvent changer en 2027.
+
+### Votre niveau de français change tout
+
+Prenons une personne de 30 ans, avec un baccalauréat (bac + 3 ou plus) et 3 ans d'expérience hors du Canada. Seules ses langues changent.
+
+Niveaux de langue Score Tirages 2026 à sa portée
+
+Français 7, anglais 5 385 1 sur 14
+
+Français 8, anglais 5 409 10 sur 14
+
+Français 9, anglais 5 478 14 sur 14
+
+Français 9, anglais 7 486 14 sur 14
+
+Attention au niveau 7 : il ouvre la catégorie francophone, mais ce profil n'aurait alors que 64 points sur 100 à la grille d'admissibilité, et il en faut 67. Avec le niveau 8, il en a 68. Une maîtrise, un conjoint francophone ou un proche au Canada peuvent aussi aider.
+
+### Les conditions à remplir d'abord
+
+#### Le français
+
+Au moins le niveau 7 dans les quatre compétences, avec un test TEF Canada ou TCF Canada de moins de deux ans.
+
+#### L'expérience
+
+Au moins un an de travail qualifié et payé, sans interruption, au cours des 10 dernières années. Il peut être fait au Maroc.
+
+#### L'admissibilité
+
+67 points sur 100 selon l'âge, les études, l'expérience et les langues. Cette grille est différente du score de classement.
+
+#### L'argent et le lieu
+
+Une preuve de fonds, sauf exception, et l'intention de vivre hors du Québec. Le Québec choisit ses candidats lui-même.
 
 ### Comment le français compte dans votre score
 
@@ -1490,6 +1545,18 @@ Les deux sont distincts : les frais du gouvernement ne sont pas inclus dans nos 
 
 ### Questions fréquentes
 
+### Combien y a-t-il eu de tirages francophones en 2026 ?
+
+14 tirages, pour 69 500 invitations. Le score le plus bas a été de 382 points le 19 août et le plus élevé de 435 points le 16 octobre.
+
+### Le NCLC 7 en français suffit-il depuis le Maroc ?
+
+Souvent non. Il ouvre la catégorie francophone, mais beaucoup de profils sans expérience au Canada doivent viser 8 ou 9 pour atteindre les 67 points d'admissibilité et un bon score.
+
+### Faut-il aussi passer un test d'anglais ?
+
+Ce n'est pas obligatoire, mais c'est rentable : un niveau 5 en anglais dans les quatre compétences fait passer le bonus du français de 25 à 50 points.
+
 ### Quel niveau de français faut-il ?
 
 Le niveau NCLC 7 dans les quatre compétences ouvre droit aux points supplémentaires et à la catégorie francophone. Un test approuvé par IRCC (TEF Canada ou TCF Canada) est nécessaire.
@@ -1514,7 +1581,7 @@ Non. Les décisions appartiennent uniquement à IRCC. Notre rôle est de choisir
 
 [Les documents à préparerCe que vous pouvez déjà réunir avant la consultation.Lire la page →](https://www.atlcanada.com/documents-a-preparer-immigration-canada/)[Dossiers en attente chez IRCCLe graphique des demandes en cours, programme par programme.Lire la page →](https://www.atlcanada.com/dossiers-en-attente-ircc/)[Ce qui change en immigrationLes nouveautés et les frais à connaître avant de déposer.Lire la page →](https://www.atlcanada.com/ce-qui-change-immigration-canada/)
 
-Dernière mise à jour : 26 octobre 2026.
+Dernière mise à jour : 28 décembre 2026.
 
 ### Nos bureaux
 
@@ -4900,16 +4967,16 @@ The information on this page is general and does not replace a personal assessme
 
 ---
 
-# Express Entry for French speakers | ATL Canada
+# Express Entry French draws 2026: scores needed | ATL Canada
 URL : https://www.atlcanada.com/en/express-entry-french/
 
 [Home](https://www.atlcanada.com/en/) › Express Entry for French speakers
 
 Permanent residence · Clients worldwide
 
-## Express Entry: French is an asset for candidates
+## Express Entry for French speakers: 2026 draws and target score
 
-A good level of French can earn up to 50 additional points in Express Entry and gives access to draws reserved for French speakers. Here is how it works and what to prepare.
+In 2026, Canada sent 69,500 invitations to French-speaking candidates, from 382 points. Canadian Experience Class draws required more than 500. Here is how to benefit.
 
 ### At a glance
 
@@ -4930,6 +4997,61 @@ Free tool · 2 minutes
 Estimate it with the IRCC grid in force since November 3, 2026. Your answers stay in your browser.
 
 [Assess my case in 5 questions](https://www.atlcanada.com/en/evaluate-my-case/) [Calculate my score →](https://www.atlcanada.com/en/express-entry-calculator/)
+
+### French-language draws in 2026
+
+Each bar shows the number of invitations. The red figure is the lowest score invited.
+
+- February 6 8,500 400 points
+- March 4 5,500 397 points
+- March 18 4,000 393 points
+- April 15 4,000 419 points
+- April 29 4,000 400 points
+- May 28 4,500 409 points
+- July 9 5,000 420 points
+- July 22 5,000 399 points
+- August 6 5,000 391 points
+- August 19 5,000 382 points
+- October 16 5,000 435 points
+- October 27 5,000 407 points
+- November 25 6,000 401 points
+- December 16 3,000 424 points
+
+14 draws, 69,500 invitations, a score between 382 and 435. Rules and scores may change in 2027.
+
+### Your French level changes everything
+
+Take a 30-year-old with a bachelor's degree and 3 years of experience outside Canada. Only the language levels change.
+
+Language levels Score 2026 draws within reach
+
+French 7, English 5 385 1 of 14
+
+French 8, English 5 409 10 of 14
+
+French 9, English 5 478 14 of 14
+
+French 9, English 7 486 14 of 14
+
+Be careful with level 7: it opens the French category, but this profile would have only 64 points out of 100 on the eligibility grid, and 67 are required. With level 8, it has 68. A master's degree, a French-speaking spouse or a relative in Canada can also help.
+
+### The conditions to meet first
+
+#### French
+
+At least level 7 in all four skills, with a TEF Canada or TCF Canada test less than two years old.
+
+#### Experience
+
+At least one year of skilled, paid and continuous work in the last 10 years. It can be done in your own country.
+
+#### Eligibility
+
+67 points out of 100 for age, education, experience and languages. This grid is different from the ranking score.
+
+#### Money and place
+
+Proof of funds, with some exceptions, and a plan to live outside Quebec. Quebec selects its own candidates.
 
 ### How French counts in your score
 
@@ -4985,6 +5107,18 @@ The two are separate: government fees are not included in our fees. [See our fee
 
 ### Frequently asked questions
 
+### How many French-language draws were there in 2026?
+
+14 draws, for 69,500 invitations. The lowest score was 382 points on August 19 and the highest was 435 points on October 16.
+
+### Is NCLC 7 in French enough?
+
+Often not. It opens the French category, but many profiles without Canadian experience need level 8 or 9 to reach the 67 eligibility points and a good score.
+
+### Do I also need an English test?
+
+It is not mandatory, but it pays off: level 5 in English in all four skills raises the French bonus from 25 to 50 points.
+
 ### What French level is needed?
 
 CLB 7 in all four skills gives access to the additional points and to the French-language category. A test approved by IRCC (TEF Canada or TCF Canada) is required.
@@ -5009,7 +5143,7 @@ No. Decisions belong solely to IRCC. Our role is to choose the right strategy an
 
 [Documents to prepareWhat you can already gather before the consultation.Read the page →](https://www.atlcanada.com/en/documents-checklist/)[Applications pending at IRCCThe chart of applications in progress, program by program.Read the page →](https://www.atlcanada.com/en/pending-applications/)[What's changing in immigrationNew rules and fees to know before you apply.Read the page →](https://www.atlcanada.com/en/whats-changing/)
 
-Last updated: November 24, 2026.
+Last updated: December 28, 2026.
 
 ### Our offices
 
@@ -8932,16 +9066,16 @@ URL : https://www.atlcanada.com/ar/express-entry-calculator/
 
 ---
 
-# الدخول السريع للناطقين بالفرنسية: الفرنسية ميزة | ATL Canada
+# سحوبات الناطقين بالفرنسية 2026 والدرجة المطلوبة | ATL Canada
 URL : https://www.atlcanada.com/ar/express-entry-french/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › الدخول السريع
 
 الإقامة الدائمة · زبناء من كل أنحاء العالم
 
-## الدخول السريع: الفرنسية ميزة للمرشحين
+## الدخول السريع للناطقين بالفرنسية: سحوبات 2026 والدرجة المطلوبة
 
-قد يمنحك مستوى جيد في الفرنسية حتى 50 نقطة إضافية في نظام الدخول السريع (Express Entry)، ويفتح لك سحوبات مخصصة للناطقين بالفرنسية. إليك كيف يعمل ذلك وما ينبغي إعداده.
+في 2026، أرسلت كندا 69 500 دعوة إلى مرشحين ناطقين بالفرنسية، ابتداءً من 382 نقطة. أما سحوبات الخبرة الكندية فتطلبت أكثر من 500. إليك كيف تستفيد من ذلك.
 
 ### باختصار
 
@@ -8962,6 +9096,61 @@ URL : https://www.atlcanada.com/ar/express-entry-french/
 قدّرها وفق جدول IRCC المعمول به منذ 3 نوفمبر 2026. تبقى إجاباتك داخل متصفحك.
 
 [قيّم ملفك في 5 أسئلة](https://www.atlcanada.com/ar/evaluate-my-case/) [احسب درجتي ←](https://www.atlcanada.com/ar/express-entry-calculator/)
+
+### سحوبات الناطقين بالفرنسية في 2026
+
+يبيّن كل شريط عدد الدعوات. والرقم الأحمر هو أدنى درجة تلقّت دعوة.
+
+- 6 فبراير 8 500 400 نقطة
+- 4 مارس 5 500 397 نقطة
+- 18 مارس 4 000 393 نقطة
+- 15 أبريل 4 000 419 نقطة
+- 29 أبريل 4 000 400 نقطة
+- 28 مايو 4 500 409 نقطة
+- 9 يوليو 5 000 420 نقطة
+- 22 يوليو 5 000 399 نقطة
+- 6 أغسطس 5 000 391 نقطة
+- 19 أغسطس 5 000 382 نقطة
+- 16 أكتوبر 5 000 435 نقطة
+- 27 أكتوبر 5 000 407 نقطة
+- 25 نوفمبر 6 000 401 نقطة
+- 16 ديسمبر 3 000 424 نقطة
+
+14 سحبًا و69 500 دعوة بدرجات بين 382 و435. وقد تتغير القواعد والدرجات في 2027.
+
+### مستواك في الفرنسية يغيّر كل شيء
+
+لنأخذ شخصًا عمره 30 سنة، حاصلًا على بكالوريوس (إجازة)، وله خبرة 3 سنوات خارج كندا. لا يتغير سوى مستوى اللغات.
+
+مستوى اللغات الدرجة سحوبات 2026
+
+الفرنسية 7، الإنجليزية 5 385 1 / 14
+
+الفرنسية 8، الإنجليزية 5 409 10 / 14
+
+الفرنسية 9، الإنجليزية 5 478 14 / 14
+
+الفرنسية 9، الإنجليزية 7 486 14 / 14
+
+يبيّن العمود الأخير عدد السحوبات التي كانت فيها هذه الدرجة كافية. وانتبه إلى المستوى 7: فهو يفتح فئة الناطقين بالفرنسية، لكن هذا الملف لن يجمع سوى 64 نقطة من 100 في جدول الأهلية، والمطلوب 67. ومع المستوى 8 يجمع 68. ويمكن أن يساعد أيضًا الماجستير أو زوج يتحدث الفرنسية أو قريب في كندا.
+
+### الشروط التي يجب استيفاؤها أولًا
+
+#### الفرنسية
+
+المستوى 7 على الأقل في المهارات الأربع، باختبار TEF Canada أو TCF Canada لم يمر عليه سنتان.
+
+#### الخبرة
+
+سنة واحدة على الأقل من العمل المؤهل والمدفوع الأجر دون انقطاع خلال السنوات العشر الأخيرة. ويمكن أن تكون في المغرب.
+
+#### الأهلية
+
+67 نقطة من 100 حسب السن والدراسة والخبرة واللغات. وهذا الجدول مختلف عن درجة الترتيب.
+
+#### المال ومكان الإقامة
+
+إثبات الموارد المالية، مع بعض الاستثناءات، ونية العيش خارج كيبيك. فكيبيك تختار مرشحيها بنفسها.
 
 ### كيف تُحتسب الفرنسية في نتيجتك
 
@@ -9017,6 +9206,18 @@ NCLC 7 فأكثر في المهارات الأربع CLB 5 فأكثر في ال�
 
 ### أسئلة شائعة
 
+### كم عدد سحوبات الناطقين بالفرنسية في 2026؟
+
+14 سحبًا و69 500 دعوة. كانت أدنى درجة 382 نقطة يوم 19 أغسطس، وأعلاها 435 نقطة يوم 16 أكتوبر.
+
+### هل يكفي المستوى 7 في الفرنسية من المغرب؟
+
+غالبًا لا. فهو يفتح فئة الناطقين بالفرنسية، لكن ملفات كثيرة بدون خبرة كندية تحتاج إلى المستوى 8 أو 9 لبلوغ 67 نقطة في الأهلية ودرجة جيدة.
+
+### هل يلزم أيضًا اختبار في الإنجليزية؟
+
+ليس إلزاميًا لكنه مفيد: فالمستوى 5 في الإنجليزية في المهارات الأربع يرفع نقاط الفرنسية الإضافية من 25 إلى 50.
+
 ### ما مستوى الفرنسية المطلوب؟
 
 المستوى NCLC 7 في المهارات الأربع يمنحك النقاط الإضافية ويتيح لك الفئة المخصصة للناطقين بالفرنسية. ويلزم اختبار معتمد لدى IRCC (TEF Canada أو TCF Canada).
@@ -9041,7 +9242,7 @@ NCLC 7 فأكثر في المهارات الأربع CLB 5 فأكثر في ال�
 
 [الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
 
-آخر تحديث: 26 أكتوبر 2026.
+آخر تحديث: 28 ديسمبر 2026.
 
 ### مكاتبنا
 

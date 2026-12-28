@@ -531,3 +531,14 @@ main .btn-solid:hover,section .btn-solid:hover,section .btn-solid:focus-visible{
 @media (max-width:800px){.px{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.px div{padding:13px 14px}.px strong{font-size:1.35rem}}
 @media (max-width:600px){.px-t th:nth-child(3),.px-t td:nth-child(3){display:none}}
 .cx-t th.num,.cx-t td.num,.px-t th:not(:first-child),.px-t td:not(:first-child){text-align:end}
+/* Tirages francophones (tools/french_ee.py) */
+.fx{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:9px}
+.fx li{display:grid;grid-template-columns:120px minmax(0,1fr) 110px;gap:16px;align-items:center}
+.fx-d{color:#16233D;font-weight:600}
+.fx-b{display:flex;align-items:center;gap:10px}
+.fx-b i{display:block;flex:0 1 auto;height:20px;border-radius:0 5px 5px 0;background:#2F4A7A}
+[dir=rtl] .fx-b i{border-radius:5px 0 0 5px}
+.fx-b em{flex:none;font-style:normal;color:var(--ink-soft);font-size:.95rem}
+.fx strong{color:#C2161E;font-size:1.15rem;text-align:end;white-space:nowrap}
+.fx small{font-size:.8rem;font-weight:400;color:var(--ink-soft)}
+@media (max-width:600px){.fx li{grid-template-columns:92px minmax(0,1fr) 46px;gap:8px}.fx small{display:none}.fx-d{font-size:.92rem}.fx-b{gap:6px}}
