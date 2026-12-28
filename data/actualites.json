@@ -1,33 +1,5 @@
 [
   {
-    "id": "nouveau-brunswick-tirages-pcnb-16-18-decembre-2026-28-decembre-2026",
-    "date": "2026-12-28",
-    "tag_fr": "Provinces",
-    "themes": [
-      "tirages",
-      "prov",
-      "express"
-    ],
-    "title_fr": "Nouveau-Brunswick : 627 invitations en trois tirages, du 16 au 18 décembre",
-    "summary_fr": "Le Programme des candidats du Nouveau-Brunswick a envoyé 627 invitations à présenter une demande de nomination. Le 18 décembre, 308 sont allées au volet Entrée express, voie Emploi au Nouveau-Brunswick, et 196 au volet Travailleurs qualifiés, voies Diplômés du Nouveau-Brunswick et Expérience au Nouveau-Brunswick. Le 16 décembre, l'initiative stratégique a invité 123 francophones des voies Priorités francophones et Travailleurs francophones. Les trois tirages couvrent la construction, la santé, la fabrication, l'éducation et les services sociaux et communautaires, les autres métiers, les professionnels et les TI, ainsi que la vente et les services.",
-    "impact_fr": "Ces tirages visent des personnes qui ont déjà un lien solide avec la province : un emploi, un diplôme ou plusieurs mois de résidence au Nouveau-Brunswick. Depuis le 1er décembre, par exemple, la voie Travailleurs francophones demande 12 mois de résidence. Si vous vivez au Nouveau-Brunswick avec un permis de travail ou d'études, nous pouvons vérifier avec vous si votre déclaration d'intérêt est prête pour les prochains tirages.",
-    "sources": [
-      {
-        "name": "Gouvernement du Nouveau-Brunswick (gnb.ca) : rondes d'invitation et de sélection",
-        "url": "https://www.gnb.ca/en/topic/family-home-community/immigration/invitation-selection-rounds.html"
-      }
-    ],
-    "visuels": [
-      {
-        "src": "/assets/actu/nouveau-brunswick-tirages-pcnb-16-18-decembre-2026-28-decembre-2026.png",
-        "width": 1600,
-        "height": 1447,
-        "alt_fr": "Tirages du Programme des candidats du Nouveau-Brunswick, du 16 au 18 décembre 2026 : 627 invitations. Entrée express, voie Emploi au Nouveau-Brunswick : 308 invitations le 18 décembre, déclarations reçues jusqu'au 7 décembre. Travailleurs qualifiés, voies Diplômés et Expérience au Nouveau-Brunswick : 196 invitations le 18 décembre, déclarations reçues jusqu'au 15 décembre. Initiative stratégique, voies Priorités francophones et Travailleurs francophones : 123 invitations le 16 décembre, déclarations reçues jusqu'au 6 décembre. Secteurs : construction, santé, fabrication, éducation et services sociaux, autres métiers, professionnels et TI, vente et services.",
-        "caption_fr": "Les trois tirages du Nouveau-Brunswick de décembre 2026, volet par volet."
-      }
-    ]
-  },
-  {
     "id": "quebec-frais-mii-hausse-1er-janvier-2027-28-decembre-2026",
     "date": "2026-12-28",
     "tag_fr": "Québec",
@@ -78,6 +50,34 @@
         "height": 1430,
         "alt_fr": "Périodes de dépôt 2027 des secteurs plafonnés du SINP en Saskatchewan. Première période : 12 janvier à 9 h 30 pour le camionnage et le commerce de détail, 12 janvier à 13 h 30 pour l'hébergement, 13 janvier à 13 h 30 pour la restauration. Autres périodes prévues en mai et en septembre 2027. Conditions : le candidat travaille déjà pour l'employeur et son permis de travail expire dans 6 mois ou moins ; au plus 3 candidats par demande, dans le même poste et au même endroit ; l'employeur doit avoir un certificat d'enregistrement valide. Poste permanent, à temps plein (30 heures ou plus par semaine), au salaire du marché.",
         "caption_fr": "Les fenêtres de dépôt de janvier 2027 pour le camionnage, le commerce de détail, l'hébergement et la restauration en Saskatchewan."
+      }
+    ]
+  },
+  {
+    "id": "nouveau-brunswick-tirages-pcnb-16-18-decembre-2026-28-decembre-2026",
+    "date": "2026-12-28",
+    "tag_fr": "Provinces",
+    "themes": [
+      "tirages",
+      "prov",
+      "express"
+    ],
+    "title_fr": "Nouveau-Brunswick : 627 invitations en trois tirages, du 16 au 18 décembre",
+    "summary_fr": "Le Programme des candidats du Nouveau-Brunswick a envoyé 627 invitations à présenter une demande de nomination. Le 18 décembre, 308 sont allées au volet Entrée express, voie Emploi au Nouveau-Brunswick, et 196 au volet Travailleurs qualifiés, voies Diplômés du Nouveau-Brunswick et Expérience au Nouveau-Brunswick. Le 16 décembre, l'initiative stratégique a invité 123 francophones des voies Priorités francophones et Travailleurs francophones. Les trois tirages couvrent la construction, la santé, la fabrication, l'éducation et les services sociaux et communautaires, les autres métiers, les professionnels et les TI, ainsi que la vente et les services.",
+    "impact_fr": "Ces tirages visent des personnes qui ont déjà un lien solide avec la province : un emploi, un diplôme ou plusieurs mois de résidence au Nouveau-Brunswick. Depuis le 1er décembre, par exemple, la voie Travailleurs francophones demande 12 mois de résidence. Si vous vivez au Nouveau-Brunswick avec un permis de travail ou d'études, nous pouvons vérifier avec vous si votre déclaration d'intérêt est prête pour les prochains tirages.",
+    "sources": [
+      {
+        "name": "Gouvernement du Nouveau-Brunswick (gnb.ca) : rondes d'invitation et de sélection",
+        "url": "https://www.gnb.ca/en/topic/family-home-community/immigration/invitation-selection-rounds.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/nouveau-brunswick-tirages-pcnb-16-18-decembre-2026-28-decembre-2026.png",
+        "width": 1600,
+        "height": 1447,
+        "alt_fr": "Tirages du Programme des candidats du Nouveau-Brunswick, du 16 au 18 décembre 2026 : 627 invitations. Entrée express, voie Emploi au Nouveau-Brunswick : 308 invitations le 18 décembre, déclarations reçues jusqu'au 7 décembre. Travailleurs qualifiés, voies Diplômés et Expérience au Nouveau-Brunswick : 196 invitations le 18 décembre, déclarations reçues jusqu'au 15 décembre. Initiative stratégique, voies Priorités francophones et Travailleurs francophones : 123 invitations le 16 décembre, déclarations reçues jusqu'au 6 décembre. Secteurs : construction, santé, fabrication, éducation et services sociaux, autres métiers, professionnels et TI, vente et services.",
+        "caption_fr": "Les trois tirages du Nouveau-Brunswick de décembre 2026, volet par volet."
       }
     ]
   },
