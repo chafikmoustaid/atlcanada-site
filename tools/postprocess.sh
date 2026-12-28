@@ -5,6 +5,7 @@ python3 tools/build_privacy.py
 python3 tools/build_renewal.py
 python3 tools/build_countries.py
 python3 tools/build_refusal.py
+python3 tools/build_study.py
 python3 tools/contact_icons.py
 python3 tools/icons_v2.py
 python3 tools/contact_band.py
@@ -43,5 +44,6 @@ python3 tools/swap_offices.py
 python3 tools/sitemap_dates.py
 python3 tools/service_schema.py
 python3 tools/build_llms_full.py
+python3 tools/fonts_local.py
 python3 tools/css_version.py
 python3 tools/og_lang.py

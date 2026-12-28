@@ -117,7 +117,7 @@ def content(c, l):
 def base(c, l):
     d, N = D[l][c], NAME[l][c]
     if l == 'fr': return dict(
-      title=f"Immigrer au Canada {d['dep']} : études, travail, RP | ATL Canada", desc=f"Études, travail, résidence permanente ou visite au Canada {d['dep']} : les voies ouvertes, le casier judiciaire, la biométrie à {d['ville']} et nos prix de départ.",
+      title=f"Immigrer au Canada {d['dep']} | ATL Canada", desc=f"Études, travail, résidence permanente ou visite au Canada {d['dep']} : les voies ouvertes, le casier judiciaire, la biométrie à {d['ville']} et nos prix de départ.",
       crumb=f"Immigrer {d['dep']}", eb=f'{N} · Consultation à distance', h1=f"Immigrer au Canada {d['dep']}, avec un consultant réglementé",
       lede=f"Vous vivez en {N} et vous pensez au Canada ? ATL Canada prépare votre projet à distance, du premier appel jusqu'au dépôt du dossier." if c != 'sn' else "Vous vivez au Sénégal et vous pensez au Canada ? ATL Canada prépare votre projet à distance, du premier appel jusqu'au dépôt du dossier.",
       upd='Dernière mise à jour : 24 décembre 2026.',

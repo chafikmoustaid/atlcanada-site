@@ -426,7 +426,7 @@ urls = [('/', '1.0', last), ('/maroc/', '0.9', '2026-10-09'), ('/ar/', '0.9', '2
         ('/parrainage-familial-canada/', '0.8', '2026-11-05'),
         ('/permis-de-travail-canada/', '0.8', '2026-11-05'),
         ('/renouvellement-permis-travail-canada/', '0.8', '2026-12-22'), ('/en/work-permit-renewal/', '0.8', '2026-12-22'), ('/ar/work-permit-renewal/', '0.8', '2026-12-22'),
-        ('/en/immigrate-from-morocco/', '0.9', '2026-12-25'), ('/ar/immigrate-from-morocco/', '0.9', '2026-12-25'), ('/immigrer-canada-tunisie/', '0.8', '2026-12-24'), ('/immigrer-canada-senegal/', '0.8', '2026-12-24'), ('/en/immigrate-from-tunisia/', '0.8', '2026-12-24'), ('/en/immigrate-from-senegal/', '0.8', '2026-12-24'), ('/ar/immigrate-from-tunisia/', '0.8', '2026-12-24'), ('/ar/immigrate-from-senegal/', '0.8', '2026-12-24'),
+        ('/etudier-au-canada-depuis-le-maroc/', '0.9', '2026-12-28'), ('/en/study-in-canada-from-morocco/', '0.9', '2026-12-28'), ('/ar/study-in-canada-from-morocco/', '0.9', '2026-12-28'), ('/en/immigrate-from-morocco/', '0.9', '2026-12-25'), ('/ar/immigrate-from-morocco/', '0.9', '2026-12-25'), ('/immigrer-canada-tunisie/', '0.8', '2026-12-24'), ('/immigrer-canada-senegal/', '0.8', '2026-12-24'), ('/en/immigrate-from-tunisia/', '0.8', '2026-12-24'), ('/en/immigrate-from-senegal/', '0.8', '2026-12-24'), ('/ar/immigrate-from-tunisia/', '0.8', '2026-12-24'), ('/ar/immigrate-from-senegal/', '0.8', '2026-12-24'),
         ('/immigration-quebec-canada/', '0.8', '2026-11-05'),
         ('/ar/visitor-visa-super-visa/', '0.8', '2026-11-05'), ('/ar/family-sponsorship/', '0.8', '2026-11-05'),
         ('/ar/work-permit/', '0.8', '2026-11-05'), ('/ar/immigrate-to-quebec/', '0.8', '2026-11-05'),

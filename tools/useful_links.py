@@ -8,6 +8,9 @@ P = {  # clé : {langue: (adresse, titre, texte)}
  'etu': {'fr': ('/cout-permis-etudes-canada/', "Le coût d'un permis d'études", 'Frais du gouvernement, biométrie et autres dépenses à prévoir.'),
          'en': ('/en/study-permit-cost/', 'The cost of a study permit', 'Government fees, biometrics and other expenses to plan for.'),
          'ar': ('/ar/study-permit-cost/', 'تكلفة تصريح الدراسة', 'الرسوم الحكومية والبصمات والمصاريف الأخرى التي يجب توقعها.')},
+ 'e27': {'fr': ('/etudier-au-canada-depuis-le-maroc/', 'Étudier depuis le Maroc : calendrier 2027', 'Les étapes mois par mois pour la rentrée de septembre.'),
+         'en': ('/en/study-in-canada-from-morocco/', 'Study from Morocco: 2027 calendar', 'The steps month by month for the September intake.'),
+         'ar': ('/ar/study-in-canada-from-morocco/', 'الدراسة من المغرب: جدول 2027', 'الخطوات شهرًا بشهر لدخول سبتمبر.')},
  'vis': {'fr': ('/cout-visa-visiteur-canada/', "Le coût d'un visa de visiteur", 'Visa de visiteur ou super visa : ce que vous payez, et à qui.'),
          'en': ('/en/visitor-visa-cost/', 'The cost of a visitor visa', 'Visitor visa or super visa: what you pay, and to whom.'),
          'ar': ('/ar/visitor-visa-cost/', 'تكلفة تأشيرة الزيارة', 'تأشيرة الزيارة أو التأشيرة الممتازة: ما الذي تدفعه، ولمن.')},
@@ -23,7 +26,8 @@ P = {  # clé : {langue: (adresse, titre, texte)}
          'en': ('/en/whats-changing/', "What's changing in immigration", 'New rules and fees to know before you apply.'),
          'ar': ('/ar/whats-changing/', 'مستجدات الهجرة إلى كندا', 'التغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.')}}
 G = [  # (pages FR, EN, AR), blocs
- (('permis-etudes-canada-maroc', 'en/study-permit', 'ar/study-permit-morocco'), 'etu doc ref'),
+ (('cout-permis-etudes-canada', 'en/study-permit-cost', 'ar/study-permit-cost'), 'e27 doc ref'),
+ (('permis-etudes-canada-maroc', 'en/study-permit', 'ar/study-permit-morocco'), 'e27 etu ref'),
  (('visa-visiteur-super-visa-canada', 'en/visitor-visa', 'ar/visitor-visa-super-visa'), 'vis doc ref'),
  (('permis-de-travail-canada', 'en/work-permit', 'ar/work-permit'), 'doc ref chg'),
  (('renouvellement-permis-travail-canada', 'en/work-permit-renewal', 'ar/work-permit-renewal'), 'doc ref chg'),
@@ -36,7 +40,7 @@ G = [  # (pages FR, EN, AR), blocs
  (('citoyennete-canadienne', 'en/citizenship', 'ar/canadian-citizenship'), 'doc att chg'),
  (('gens-affaires-immigration-canada', 'en/business-immigration', 'ar/business-immigration'), 'doc ref chg'),
  (('frais-officiels-immigration-canada', 'en/official-fees', 'ar/official-fees'), 'etu vis chg'),
- (('maroc', 'en/immigrate-from-morocco', 'ar/immigrate-from-morocco'), 'etu vis ref'),
+ (('maroc', 'en/immigrate-from-morocco', 'ar/immigrate-from-morocco'), 'e27 vis ref'),
  (('immigrer-canada-tunisie', 'en/immigrate-from-tunisia', 'ar/immigrate-from-tunisia'), 'etu vis ref'),
  (('immigrer-canada-senegal', 'en/immigrate-from-senegal', 'ar/immigrate-from-senegal'), 'etu vis ref')]
 U = 'style="text-decoration:underline"'
