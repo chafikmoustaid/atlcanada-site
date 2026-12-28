@@ -93,5 +93,6 @@ X = {
 X['fr']['body'][1] = ('Les erreurs qui retardent un dossier', X['fr']['body'][1][1])
 for x in X.values(): x['body'].insert(0, (x['sec1'], app(x)))
 DST = {'fr': 'documents-a-preparer-immigration-canada/', 'en': 'en/documents-checklist/', 'ar': 'ar/documents-checklist/'}
-gen(X, DST, '2026-12-28')
-print('build_docs : 3 pages')
+if __name__ == '__main__':
+    gen(X, DST, '2026-12-28')
+    print('build_docs : 3 pages')
