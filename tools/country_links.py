@@ -12,7 +12,7 @@ AFTER = {'fr': '/renouvellement-permis-travail-canada/', 'en': '/en/work-permit-
 AFTER_U = {'fr': '/deroulement-dossier-immigration/', 'en': '/en/case-process/', 'ar': '/ar/case-process/'}
 N = {'fr': [('/permis-etudes-canada-maroc/', "Permis d'études"), ('/permis-de-travail-canada/', 'Permis de travail'), ('/entree-express-canada/', 'Entrée express'), ('/parrainage-familial-canada/', 'Parrainage familial'), ('/visa-visiteur-super-visa-canada/', 'Visiteur et super visa')],
      'en': [('/en/study-permit/', 'Study permit'), ('/en/work-permit/', 'Work permit'), ('/en/express-entry/', 'Express Entry'), ('/en/family-sponsorship/', 'Family sponsorship'), ('/en/visitor-visa/', 'Visitor and super visa')],
-     'ar': [('/ar/study-permit-morocco/', 'تصريح الدراسة'), ('/ar/work-permit/', 'تصريح العمل'), ('/ar/express-entry/', 'الدخول السريع'), ('/ar/family-sponsorship/', 'كفالة العائلة'), ('/ar/visitor-visa-super-visa/', 'الزيارة والتأشيرة الممتازة')]}
+     'ar': [('/ar/study-permit-morocco/', 'تصريح الدراسة'), ('/ar/work-permit/', 'تصريح العمل'), ('/ar/express-entry/', 'الدخول السريع'), ('/ar/family-sponsorship/', 'كفالة العائلة'), ('/ar/visitor-visa-super-visa/', 'الزيارة والتأشيرة الفائقة')]}
 H = {'fr': ('/honoraires/', 'Honoraires'), 'en': ('/en/fees/', 'Fees'), 'ar': ('/ar/fees/', 'الأتعاب')}
 def place(z, links, w):
     """Retire puis remet les liens juste après le lien w, en liste (<li>) ou en ligne (séparés par ·)."""

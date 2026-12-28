@@ -37,7 +37,7 @@ P = {  # clé : {langue: (adresse, titre, texte)}
          'ar': ('/ar/immigration-consultant-casablanca/', 'مستشار للمغرب', 'استشارة عن بُعد والدفع في المغرب والأسعار.')},
  'vis': {'fr': ('/cout-visa-visiteur-canada/', "Le coût d'un visa de visiteur", 'Visa de visiteur ou super visa : ce que vous payez, et à qui.'),
          'en': ('/en/visitor-visa-cost/', 'The cost of a visitor visa', 'Visitor visa or super visa: what you pay, and to whom.'),
-         'ar': ('/ar/visitor-visa-cost/', 'تكلفة تأشيرة الزيارة', 'تأشيرة الزيارة أو التأشيرة الممتازة: ما الذي تدفعه، ولمن.')},
+         'ar': ('/ar/visitor-visa-cost/', 'تكلفة تأشيرة الزيارة', 'تأشيرة الزيارة أو التأشيرة الفائقة: ما الذي تدفعه، ولمن.')},
  'ref': {'fr': ('/demande-refusee-immigration-canada/', 'Demande refusée : que faire ?', 'Ce que veulent dire les motifs, vos options et leurs délais.'),
          'en': ('/en/refused-application/', 'Refused application: what to do', 'What the reasons mean, your options and their deadlines.'),
          'ar': ('/ar/refused-application/', 'رُفض طلبك: ماذا تفعل؟', 'معنى أسباب الرفض وخياراتك ومهلها.')},
