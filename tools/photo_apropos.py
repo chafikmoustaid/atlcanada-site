@@ -14,6 +14,7 @@ for d, (alt, n, r, p) in T.items():
     fig = (f'<figure class="qui-ph"><img src="/assets/chafik-moustaid.webp" alt="{alt}" width="{W}" height="{H}" decoding="async">'
            f'<figcaption><strong>{n}</strong><span>{r}</span><span>{p}</span></figcaption></figure>')
     s = s[:i] + '<div class="qui"><!-- PHOTO -->' + fig + '<!-- /PHOTO -->' + s[i:j] + '<!-- /QUI --></div>' + s[j:]
+    s = re.sub(r'<section class="sp(?: alt)?"[^>]*><div class="wrap"><div class="trustbox">.*?</section>\n?', '', s, flags=re.S)  # doublon de « Qui nous sommes », retiré à sa demande le 28 déc. 2026
     if s != o: open(f, 'w', encoding='utf-8').write(s)
 k = 0
 for f in glob.glob(R + '**/index.html', recursive=True):
