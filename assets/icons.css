@@ -543,3 +543,5 @@ main .btn-solid:hover,section .btn-solid:hover,section .btn-solid:focus-visible{
 .fx small{font-size:.8rem;font-weight:400;color:var(--ink-soft)}
 @media (max-width:600px){.fx li{grid-template-columns:92px minmax(0,1fr) 46px;gap:8px}.fx small{display:none}.fx-d{font-size:.92rem}.fx-b{gap:6px}}
 .info bdi,.prose bdi,.faq-item bdi{white-space:nowrap}
+.dr-m{margin-top:16px}.dr-m summary{cursor:pointer;font-weight:700;color:#C2161E;padding:10px 0}
+@media (max-width:600px){.dr-t th,.dr-t td{padding-inline:12px}.dr-t th:nth-child(4),.dr-t td:nth-child(4){display:none}}
