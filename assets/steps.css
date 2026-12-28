@@ -22,3 +22,4 @@
 @media (max-width:900px){.ab-f{grid-template-columns:1fr;gap:10px}.ab-f li{display:flex;align-items:center;gap:16px;padding:14px 18px}.ab-f strong{min-width:92px;font-size:1.3rem}}
 .qui:has(>.ab-f){grid-template-rows:auto auto 1fr}.qui:has(>.ab-f)>.qui-ph{grid-row:1/span 3}.qui>.ab-f{align-self:start}
 main h2,main summary{text-wrap:balance}
+.ch-n{margin-top:24px}

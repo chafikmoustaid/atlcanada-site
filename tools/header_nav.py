@@ -5,13 +5,13 @@ import re, glob, os
 R = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')) + '/'
 T = {
  'fr': dict(b='/', news=('/actualites/', 'Actualités'), calc=('/calculateur-entree-express/', 'Calculateur'), ev=('/evaluer-mon-dossier/', 'Évaluer mon dossier'),
-            fees=('/honoraires/', 'Honoraires'), serv='Nos services', cab='Notre cabinet', about=('/a-propos/', 'À propos'), why='Pourquoi le Canada', faq='Questions fréquentes', con='Contact',
+            fees=('/honoraires/', 'Honoraires'), serv='Nos services', cab='Notre cabinet', about=('/a-propos/', 'À propos'), cho=('/consultant-immigration-canada/', 'Choisir un consultant'), why='Pourquoi le Canada', faq='Questions fréquentes', con='Contact',
             rdv=('/rendez-vous/', 'Prendre rendez-vous'), nav='Navigation principale', mob='Navigation mobile', op='Ouvrir le menu'),
  'en': dict(b='/en/', news=('/en/news/', 'News'), calc=('/en/express-entry-calculator/', 'Calculator'), ev=('/en/evaluate-my-case/', 'Assess my case'),
-            fees=('/en/fees/', 'Fees'), serv='Our services', cab='Our firm', about=('/en/about/', 'About'), why='Why Canada', faq='FAQ', con='Contact',
+            fees=('/en/fees/', 'Fees'), serv='Our services', cab='Our firm', about=('/en/about/', 'About'), cho=('/en/canadian-immigration-consultant/', 'Choosing a consultant'), why='Why Canada', faq='FAQ', con='Contact',
             rdv=('/en/book-consultation/', 'Book a consultation'), nav='Main navigation', mob='Mobile navigation', op='Open the menu'),
  'ar': dict(b='/ar/', news=('/ar/actualites/', 'الأخبار'), calc=('/ar/express-entry-calculator/', 'الحاسبة'), ev=('/ar/evaluate-my-case/', 'قيّم ملفك'),
-            fees=('/ar/fees/', 'الأتعاب'), serv='خدماتنا', cab='مكتبنا', about=('/ar/about/', 'من نحن'), why='لماذا كندا', faq='الأسئلة الشائعة', con='اتصل بنا',
+            fees=('/ar/fees/', 'الأتعاب'), serv='خدماتنا', cab='مكتبنا', about=('/ar/about/', 'من نحن'), cho=('/ar/immigration-consultant-canada/', 'كيف تختار مستشارًا'), why='لماذا كندا', faq='الأسئلة الشائعة', con='اتصل بنا',
             rdv=('/ar/book-consultation/', 'احجز موعدًا'), nav='التنقل الرئيسي', mob='التنقل في الهاتف', op='فتح القائمة'),
 }
 DOT = '<span class="live-dot" aria-hidden="true"></span>'
@@ -28,7 +28,7 @@ for f in glob.glob(R + '**/index.html', recursive=True):
     k = '' if home else t['b']
     A = lambda u, x, c='': f'<a{" class=" + chr(34) + c + chr(34) if c else ""} href="{u}">{x}</a>'
     main = [A(t['news'][0], DOT + t['news'][1], 'nav-news'), A(*t['calc'], 'nav-calc'), A(*t['fees'], 'nav-fees'), A(k + '#services', t['serv'])]
-    sub = [A(*t['about']), A(k + '#pourquoi', t['why']), A(k + '#faq', t['faq'])]
+    sub = [A(*t['about']), A(*t['cho']), A(k + '#pourquoi', t['why']), A(k + '#faq', t['faq'])]
     desk = '\n      '.join(main + [f'<span class="nav-sub">{A(k + "#cabinet", t["cab"])}<span class="nav-drop">{"".join(sub)}</span></span>', A(k + '#contact', t['con'])])
     mob = '\n    '.join(main[:2] + [A(*t['ev'], 'nav-eval')] + main[2:] + [A(k + '#cabinet', t['cab'])] + sub + [A(k + '#contact', t['con'])])
     head = f'''<header class="site{' site-home' if home else ''}">

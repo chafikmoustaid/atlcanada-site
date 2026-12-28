@@ -1,0 +1,23 @@
+name: Prévenir les moteurs (IndexNow)
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Attendre la mise en ligne
+        run: sleep 90
+      - name: Signaler les pages modifiées
+        env:
+          AVANT: ${{ github.event.before }}
+          APRES: ${{ github.sha }}
+          EVENEMENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENEMENT" = "workflow_dispatch" ]; then python3 tools/indexnow.py --tout; else python3 tools/indexnow.py "$AVANT" "$APRES"; fi

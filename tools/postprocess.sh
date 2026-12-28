@@ -15,6 +15,8 @@ python3 tools/build_docs.py
 python3 tools/build_process.py
 python3 tools/build_about.py
 python3 tools/build_pending.py
+python3 tools/build_choose.py
+python3 tools/quebec_neutral.py
 python3 tools/contact_icons.py
 python3 tools/icons_v2.py
 python3 tools/contact_band.py
@@ -59,6 +61,7 @@ python3 tools/fr_en_typo.py
 python3 tools/swap_offices.py
 python3 tools/sitemap_dates.py
 python3 tools/service_schema.py
+python3 tools/ai_facts.py
 python3 tools/build_llms_full.py
 python3 tools/fonts_local.py
 python3 tools/css_version.py
