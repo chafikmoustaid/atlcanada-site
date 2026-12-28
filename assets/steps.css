@@ -14,3 +14,11 @@
 .st-t{margin-bottom:24px}
 @media (max-width:760px){.st-t .tbl th,.st-t .tbl td{padding:11px 9px;font-size:.92rem}}
 @media (max-width:480px){.st-t .tbl th,.st-t .tbl td{padding:11px 6px;font-size:.86rem;letter-spacing:0}}
+/* À propos : repères */
+.ab-f{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ab-f li{margin:0;padding:18px 20px;border:1px solid #D5DCE8;border-top:3px solid #E1232B;border-radius:12px;background:#fff}
+.ab-f strong{display:block;font-size:1.5rem;line-height:1.25;color:#16233D}.ab-f span{color:#4A566E;line-height:1.45}
+.qui>.prose,.qui>.ab-f{grid-column:2}
+@media (max-width:900px){.ab-f{grid-template-columns:1fr;gap:10px}.ab-f li{display:flex;align-items:center;gap:16px;padding:14px 18px}.ab-f strong{min-width:92px;font-size:1.3rem}}
+.qui:has(>.ab-f){grid-template-rows:auto auto 1fr}.qui:has(>.ab-f)>.qui-ph{grid-row:1/span 3}.qui>.ab-f{align-self:start}
+main h2,main summary{text-wrap:balance}
