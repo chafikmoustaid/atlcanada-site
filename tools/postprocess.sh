@@ -6,6 +6,7 @@ python3 tools/build_renewal.py
 python3 tools/build_countries.py
 python3 tools/build_refusal.py
 python3 tools/build_study.py
+python3 tools/build_lottery.py
 python3 tools/contact_icons.py
 python3 tools/icons_v2.py
 python3 tools/contact_band.py

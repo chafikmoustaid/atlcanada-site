@@ -127,32 +127,36 @@ X = {
    ('هل يمكن أن يرافقني زوجي أو زوجتي وأطفالي؟', 'أحيانًا. يتوقف تصريح عمل الزوج أو الزوجة على برنامجك، ويرتفع المبلغ المطلوب مع كل فرد. نتحقق من ذلك معك قبل التقديم.'),
    ('رُفض طلبي في السنة الماضية. هل يمكنني المحاولة من جديد؟', 'نعم، إذا أجاب الطلب الجديد عن سبب الرفض. أما تقديم الملف نفسه فيعطي عادةً النتيجة نفسها.')],
   rel=[('/ar/immigrate-from-morocco/', 'الهجرة من المغرب'), ('/ar/study-permit-morocco/', 'تصريح الدراسة'), ('/ar/refused-application/', 'طلب مرفوض')], upd='آخر تحديث: 28 ديسمبر 2026.')}
-for l, x in X.items():
-    s = open(R + SRC[l] + 'index.html', encoding='utf-8').read(); dst = '/' + DST[l]; url = SITE + dst
-    ot = re.search(r'<title>(.*?)</title>', s).group(1); od = re.search(r'<meta name="description" content="(.*?)"', s).group(1)
-    i, j = s.index('<main>'), s.index('</main>'); head, main, foot = s[:i], s[i:j], s[j:]
-    office = re.search(r'<section class="sp" id="bureaux">.*?</section>', main, re.S).group(0)
-    head = head.replace(f'content="{ot}"', f'content="{e(x["title"])}"').replace(f'<title>{ot}</title>', f'<title>{e(x["title"])}</title>').replace(f'content="{od}"', f'content="{e(x["desc"])}"')
-    for k in SRC:
-        head = head.replace(f'href="{SITE}/{SRC[k]}"', f'href="{SITE}/{DST[k]}"').replace(f'content="{SITE}/{SRC[k]}"', f'content="{SITE}/{DST[k]}"')
-        head = re.sub(r'(<a (?=[^>]*lang=")[^>]*href=")/' + re.escape(SRC[k]) + '"', lambda q: q.group(1) + '/' + DST[k] + '"', head)
-    g = json.loads(re.search(r'ld\+json">(.*?)</script>', head, re.S).group(1)); plain = lambda t: re.sub('<[^>]+>', '', t)
-    g['@graph'] = [n for n in g['@graph'] if n['@type'] in ('ProfessionalService', 'WebSite')] + [
-        {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': x['title'], 'description': x['desc'], 'inLanguage': l, 'dateModified': ISO, 'isPartOf': {'@id': SITE + '/#website'}, 'about': {'@id': SITE + '/#organization'}},
-        {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': n + 1, 'name': a, 'item': SITE + b} for n, (a, b) in enumerate([(x['home'][1], x['home'][0]), (x['crumb'], dst)])]},
-        {'@type': 'FAQPage', '@id': url + '#faq', 'inLanguage': l, 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': plain(a)}} for q, a in x['faq']]}]
-    head = re.sub(r'(ld\+json">).*?(</script>)', lambda q: q.group(1) + json.dumps(g, ensure_ascii=False) + q.group(2), head, count=1, flags=re.S)
-    svg = re.search(r'class="fab-wa"[^>]*>(<svg.*?</svg>)', s, re.S).group(1); svg = svg if 'wa-ico' in svg else svg.replace('<svg ', '<svg class="wa-ico" ', 1)
-    cta = f'<div class="hero-cta"><a class="btn hc-wa" href="https://wa.me/15142956635?text={quote(x["wa"][1])}" target="_blank" rel="noopener">{svg}{x["wa"][0]}</a><a class="btn hc-rdv" href="{x["rdv"][0]}">{x["rdv"][1]}</a></div>'
-    new = (f'<main>\n<section class="pg-hero"><div class="wrap">\n  <p class="crumb"><a href="{x["home"][0]}">{x["home"][1]}</a> › {x["crumb"]}</p>\n  <p class="eyebrow">{x["eb"]}</p>\n  <h1>{x["h1"]}</h1>\n  <p class="lede">{x["lede"]}</p>\n  {cta}\n</div></section>\n'
-        + ''.join(sec(k % 2, t, b) for k, (t, b) in enumerate(x['body']))
-        + f'<section class="sp alt" id="faq"><div class="wrap"><h2>{x["fh"]}</h2><div class="faq-list">' + ''.join(f'<details class="faq-item"{" open" if k == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for k, (q, a) in enumerate(x['faq'])) + '</div></div></section>\n'
-        + f'<section class="sp"><div class="wrap">\n<p class="note" style="margin-top:0">{x["upd"]}</p>\n<div class="related" style="display:flex;flex-wrap:wrap;gap:12px">' + ''.join(f'<a class="btn btn-outline" style="color:var(--ink);border-color:var(--ink)" href="{u}">{t}</a>' for u, t in x['rel']) + '</div></div></section>\n' + office + '\n')
-    os.makedirs(R + DST[l], exist_ok=True); open(R + DST[l] + 'index.html', 'w', encoding='utf-8').write(head + new + foot)
-p = R + 'llms.txt'; ll = open(p, encoding='utf-8').read()
-if DST['fr'] not in ll:
-    a = f"- [Étudier au Canada depuis le Maroc]({SITE}/{DST['fr']}): étapes et calendrier pour la rentrée de septembre 2027 · [English]({SITE}/{DST['en']}) · [العربية]({SITE}/{DST['ar']})\n"
-    ll, k = re.subn(r'(- \[Immigrer depuis la Tunisie\])', lambda q: a + q.group(1), ll, count=1)
-    if not k: raise SystemExit('build_study.py : repère absent dans llms.txt')
+def gen(X, DST, ISO):  # gabarit commun, aussi utilisé par build_lottery.py
+    for l, x in X.items():
+        s = open(R + SRC[l] + 'index.html', encoding='utf-8').read(); dst = '/' + DST[l]; url = SITE + dst
+        ot = re.search(r'<title>(.*?)</title>', s).group(1); od = re.search(r'<meta name="description" content="(.*?)"', s).group(1)
+        i, j = s.index('<main>'), s.index('</main>'); head, main, foot = s[:i], s[i:j], s[j:]
+        office = re.search(r'<section class="sp" id="bureaux">.*?</section>', main, re.S).group(0)
+        head = head.replace(f'content="{ot}"', f'content="{e(x["title"])}"').replace(f'<title>{ot}</title>', f'<title>{e(x["title"])}</title>').replace(f'content="{od}"', f'content="{e(x["desc"])}"')
+        for k in SRC:
+            head = head.replace(f'href="{SITE}/{SRC[k]}"', f'href="{SITE}/{DST[k]}"').replace(f'content="{SITE}/{SRC[k]}"', f'content="{SITE}/{DST[k]}"')
+            head = re.sub(r'(<a (?=[^>]*lang=")[^>]*href=")/' + re.escape(SRC[k]) + '"', lambda q: q.group(1) + '/' + DST[k] + '"', head)
+        g = json.loads(re.search(r'ld\+json">(.*?)</script>', head, re.S).group(1)); plain = lambda t: re.sub('<[^>]+>', '', t)
+        g['@graph'] = [n for n in g['@graph'] if n['@type'] in ('ProfessionalService', 'WebSite')] + [
+            {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': x['title'], 'description': x['desc'], 'inLanguage': l, 'dateModified': ISO, 'isPartOf': {'@id': SITE + '/#website'}, 'about': {'@id': SITE + '/#organization'}},
+            {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': n + 1, 'name': a, 'item': SITE + b} for n, (a, b) in enumerate([(x['home'][1], x['home'][0]), (x['crumb'], dst)])]},
+            {'@type': 'FAQPage', '@id': url + '#faq', 'inLanguage': l, 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': plain(a)}} for q, a in x['faq']]}]
+        head = re.sub(r'(ld\+json">).*?(</script>)', lambda q: q.group(1) + json.dumps(g, ensure_ascii=False) + q.group(2), head, count=1, flags=re.S)
+        svg = re.search(r'class="fab-wa"[^>]*>(<svg.*?</svg>)', s, re.S).group(1); svg = svg if 'wa-ico' in svg else svg.replace('<svg ', '<svg class="wa-ico" ', 1)
+        cta = f'<div class="hero-cta"><a class="btn hc-wa" href="https://wa.me/15142956635?text={quote(x["wa"][1])}" target="_blank" rel="noopener">{svg}{x["wa"][0]}</a><a class="btn hc-rdv" href="{x["rdv"][0]}">{x["rdv"][1]}</a></div>'
+        new = (f'<main>\n<section class="pg-hero"><div class="wrap">\n  <p class="crumb"><a href="{x["home"][0]}">{x["home"][1]}</a> › {x["crumb"]}</p>\n  <p class="eyebrow">{x["eb"]}</p>\n  <h1>{x["h1"]}</h1>\n  <p class="lede">{x["lede"]}</p>\n  {cta}\n</div></section>\n'
+            + ''.join(sec(k % 2, t, b) for k, (t, b) in enumerate(x['body']))
+            + f'<section class="sp{" alt" if len(x["body"]) % 2 else ""}" id="faq"><div class="wrap"><h2>{x["fh"]}</h2><div class="faq-list">' + ''.join(f'<details class="faq-item"{" open" if k == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for k, (q, a) in enumerate(x['faq'])) + '</div></div></section>\n'
+            + f'<section class="sp{"" if len(x["body"]) % 2 else " alt"}"><div class="wrap">\n<p class="note" style="margin-top:0">{x["upd"]}</p>\n<div class="related" style="display:flex;flex-wrap:wrap;gap:12px">' + ''.join(f'<a class="btn btn-outline" style="color:var(--ink);border-color:var(--ink)" href="{u}">{t}</a>' for u, t in x['rel']) + '</div></div></section>\n' + office + '\n')
+        os.makedirs(R + DST[l], exist_ok=True); open(R + DST[l] + 'index.html', 'w', encoding='utf-8').write(head + new + foot)
+def llms(mark, line):
+    p = R + 'llms.txt'; ll = open(p, encoding='utf-8').read()
+    if mark in ll: return
+    ll, k = re.subn(r'(- \[Immigrer depuis la Tunisie\])', lambda q: line + q.group(1), ll, count=1)
+    if not k: raise SystemExit('repère absent dans llms.txt')
     open(p, 'w', encoding='utf-8').write(ll)
-print('build_study : 3 pages')
+if __name__ == '__main__':
+    gen(X, DST, ISO)
+    llms(DST['fr'], f"- [Étudier au Canada depuis le Maroc]({SITE}/{DST['fr']}): étapes et calendrier pour la rentrée de septembre 2027 · [English]({SITE}/{DST['en']}) · [العربية]({SITE}/{DST['ar']})\n")
+    print('build_study : 3 pages')

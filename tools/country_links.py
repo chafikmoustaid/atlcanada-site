@@ -5,9 +5,9 @@ R = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '.
 S = {'fr': [('/maroc/', 'Immigrer depuis le Maroc'), ('/immigrer-canada-tunisie/', 'Immigrer depuis la Tunisie'), ('/immigrer-canada-senegal/', 'Immigrer depuis le Sénégal')],
      'en': [('/en/immigrate-from-morocco/', 'From Morocco'), ('/en/immigrate-from-tunisia/', 'From Tunisia'), ('/en/immigrate-from-senegal/', 'From Senegal')],
      'ar': [('/ar/immigrate-from-morocco/', 'الهجرة من المغرب'), ('/ar/immigrate-from-tunisia/', 'الهجرة من تونس'), ('/ar/immigrate-from-senegal/', 'الهجرة من السنغال')]}
-U = {'fr': [('/etudier-au-canada-depuis-le-maroc/', 'Étudier depuis le Maroc'), ('/documents-a-preparer-immigration-canada/', 'Documents à préparer'), ('/demande-refusee-immigration-canada/', 'Demande refusée')],
-     'en': [('/en/study-in-canada-from-morocco/', 'Study from Morocco'), ('/en/documents-checklist/', 'Documents to prepare'), ('/en/refused-application/', 'Refused application')],
-     'ar': [('/ar/study-in-canada-from-morocco/', 'الدراسة من المغرب'), ('/ar/documents-checklist/', 'الوثائق المطلوبة'), ('/ar/refused-application/', 'طلب مرفوض')]}
+U = {'fr': [('/etudier-au-canada-depuis-le-maroc/', 'Étudier depuis le Maroc'), ('/loterie-immigration-canada/', 'Loterie Canada : vrai ou faux ?'), ('/documents-a-preparer-immigration-canada/', 'Documents à préparer'), ('/demande-refusee-immigration-canada/', 'Demande refusée')],
+     'en': [('/en/study-in-canada-from-morocco/', 'Study from Morocco'), ('/en/canada-visa-lottery/', 'Canada lottery: true or false?'), ('/en/documents-checklist/', 'Documents to prepare'), ('/en/refused-application/', 'Refused application')],
+     'ar': [('/ar/study-in-canada-from-morocco/', 'الدراسة من المغرب'), ('/ar/canada-visa-lottery/', 'قرعة كندا: صحيح أم خطأ؟'), ('/ar/documents-checklist/', 'الوثائق المطلوبة'), ('/ar/refused-application/', 'طلب مرفوض')]}
 AFTER = {'fr': '/renouvellement-permis-travail-canada/', 'en': '/en/work-permit-renewal/', 'ar': '/ar/work-permit-renewal/'}
 AFTER_U = {'fr': '/deroulement-dossier-immigration/', 'en': '/en/case-process/', 'ar': '/ar/case-process/'}
 N = {'fr': [('/permis-etudes-canada-maroc/', "Permis d'études"), ('/permis-de-travail-canada/', 'Permis de travail'), ('/entree-express-canada/', 'Entrée express'), ('/parrainage-familial-canada/', 'Parrainage familial'), ('/visa-visiteur-super-visa-canada/', 'Visiteur et super visa')],
