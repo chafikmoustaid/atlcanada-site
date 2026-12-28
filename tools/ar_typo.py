@@ -9,6 +9,22 @@ SHORT2 = re.compile(r'(?<![\w])(و[A-Za-z0-9][^\s<>]*|[\u0600-\u06FF]{1,3}[؟?!:
 NUM = re.compile(r'(?<=\d)[ \u202f](?=\d{3}(?!\d))')
 SKIP = re.compile(r'(<script.*?</script>|<style.*?</style>|<svg.*?</svg>|<!--.*?-->)', re.S)
 TAG = re.compile(r'(<[^>]+>)')
+# Nombre placé AVANT des mots latins (« 325 Emile Zola ») : sans isolation, l'arabe l'affiche de l'autre côté du nom. Demandé par Chafik le 28 déc. 2026.
+LAT = r"[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ'’.\-]*"
+LEAD = re.compile(r"(?<![\w+$.,])(\d[\d\u00a0\u202f]*,?[ \u00a0]" + LAT + r"(?:,?[ \u00a0](?:[A-Z]\d[A-Z]|\d[A-Z]\d|" + LAT + r"))*)")
+def isole(s):  # seulement hors des blocs déjà en sens latin
+    out, pile = [], []
+    for part in SKIP.split(s):
+        if SKIP.fullmatch(part): out.append(part); continue
+        for t in TAG.split(part):
+            if t.startswith('<'):
+                m = re.match(r'<(/?)([a-z0-9]+)', t)
+                if m and m.group(2) in ('bdi', 'p', 'span', 'a', 'b', 'strong', 'td', 'div', 'summary'):
+                    if m.group(1): pile and pile.pop()
+                    else: pile.append(m.group(2) == 'bdi' or 'dir="ltr"' in t)
+                out.append(t)
+            else: out.append(t if any(pile) or not re.search('[\u0600-\u06FF]', t) else LEAD.sub(r'<bdi dir="ltr">\1</bdi>', t))
+    return ''.join(out)
 def fix(s):
     out = []
     for part in SKIP.split(s):
@@ -17,6 +33,6 @@ def fix(s):
     return ''.join(out)
 n = 0
 for f in glob.glob(R + 'ar/**/*.html', recursive=True):
-    s = open(f, encoding='utf-8').read(); t = fix(s)
+    s = open(f, encoding='utf-8').read(); t = fix(s); i = t.find('<main'); j = t.find('</main>'); t = t[:i] + isole(t[i:j]) + t[j:] if i > 0 else t
     if t != s: open(f, 'w', encoding='utf-8').write(t); n += 1
 print('ar_typo : modifié', n, 'fichiers')
