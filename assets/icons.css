@@ -542,3 +542,4 @@ main .btn-solid:hover,section .btn-solid:hover,section .btn-solid:focus-visible{
 .fx strong{color:#C2161E;font-size:1.15rem;text-align:end;white-space:nowrap}
 .fx small{font-size:.8rem;font-weight:400;color:var(--ink-soft)}
 @media (max-width:600px){.fx li{grid-template-columns:92px minmax(0,1fr) 46px;gap:8px}.fx small{display:none}.fx-d{font-size:.92rem}.fx-b{gap:6px}}
+.info bdi,.prose bdi,.faq-item bdi{white-space:nowrap}

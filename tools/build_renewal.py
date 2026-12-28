@@ -3,7 +3,7 @@
 encadré des prix). Lancé en premier par postprocess.sh ; idempotent. Règles et frais vérifiés sur le site d'IRCC le 22 déc. 2026."""
 import re, os, json, html
 R = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')) + '/'
-SITE = 'https://www.atlcanada.com'; ISO = '2026-12-22'; e = lambda t: html.escape(t, quote=True)
+SITE = 'https://www.atlcanada.com'; ISO = '2026-12-28'; e = lambda t: html.escape(t, quote=True)
 SRC = {'fr': 'permis-de-travail-canada/', 'en': 'en/work-permit/', 'ar': 'ar/work-permit/'}
 DST = {'fr': 'renouvellement-permis-travail-canada/', 'en': 'en/work-permit-renewal/', 'ar': 'ar/work-permit-renewal/'}
 info = lambda items: '<div class="info-grid">' + ''.join(f'<div class="info"><h3>{a}</h3><p>{b}</p></div>' for a, b in items) + '</div>'
@@ -16,7 +16,7 @@ C = {
 'fr': dict(title='Renouvellement de permis de travail au Canada | ATL Canada', desc="Quand renouveler votre permis de travail, combien ça coûte (155 $), si vous pouvez travailler pendant le traitement et quoi faire s'il est déjà expiré.",
   crumb='Renouvellement du permis de travail', eb='Travail · Déjà au Canada', h1='Renouvellement du permis de travail : délais, coût et statut maintenu',
   lede="Votre permis de travail expire bientôt ? Déposez votre demande au moins 30 jours avant la date d'expiration. Si vous le faites à temps, vous pouvez rester au Canada et, en général, continuer à travailler en attendant la décision.",
-  upd='Dernière mise à jour : 22 décembre 2026.', back='Permis de travail : tout savoir',
+  upd='Dernière mise à jour : 28 décembre 2026.', back='Permis de travail : tout savoir',
   body=[('Quand déposer votre demande ?', info([
      ('Au moins 30 jours avant', "C'est le délai conseillé par IRCC. Le plus tôt est le mieux, surtout si votre employeur doit d'abord obtenir un document."),
      ('Jamais après la date limite', "Une demande en ligne doit partir avant minuit, temps universel, le jour de l'expiration : à Montréal, cela correspond à 19 h en hiver et à 20 h en été."),
@@ -46,7 +46,7 @@ C = {
 'en': dict(title='Work permit renewal in Canada: timing and cost | ATL Canada', desc='When to renew your Canadian work permit, how much it costs ($155), whether you can keep working while you wait, and what to do if it has already expired.',
   crumb='Work permit renewal', eb='Work · Already in Canada', h1='Work permit renewal in Canada: timing, cost and maintained status',
   lede='Is your work permit about to expire? Apply at least 30 days before the expiry date. If you apply on time, you can stay in Canada and, in general, keep working while you wait for the decision.',
-  upd='Last updated: December 22, 2026.', back='Work permits: the full guide',
+  upd='Last updated: December 28, 2026.', back='Work permits: the full guide',
   body=[('When should you apply?', info([
      ('At least 30 days before', 'This is the timing IRCC recommends. Earlier is better, especially if your employer must first obtain a document.'),
      ('Never after the deadline', 'An online application must be sent before midnight, Coordinated Universal Time, on the expiry date: in Montréal, that is 7 p.m. in winter and 8 p.m. in summer.'),
@@ -76,7 +76,7 @@ C = {
 'ar': dict(title='تجديد تصريح العمل في كندا: المواعيد والتكلفة | ATL Canada', desc='متى تجدد تصريح العمل في كندا، وكم يكلف (155 $)، وهل يمكنك مواصلة العمل أثناء المعالجة، وما العمل إذا انتهت صلاحيته.',
   crumb='تجديد تصريح العمل', eb='العمل · داخل كندا', h1='تجديد تصريح العمل في كندا: المواعيد والتكلفة ومواصلة العمل',
   lede='هل اقترب انتهاء تصريح عملك؟ قدّم طلبك قبل 30 يومًا على الأقل من تاريخ الانتهاء. إذا قدّمته في الوقت المناسب، يمكنك البقاء في كندا ومواصلة العمل عمومًا في انتظار القرار.',
-  upd='آخر تحديث: 22 ديسمبر 2026.', back='كل ما يخص تصريح العمل',
+  upd='آخر تحديث: 28 ديسمبر 2026.', back='كل ما يخص تصريح العمل',
   body=[('متى تقدّم طلبك؟', info([
      ('قبل 30 يومًا على الأقل', 'هذه هي المدة التي تنصح بها IRCC. وكلما بكّرت كان أفضل، خصوصًا إذا كان على صاحب العمل الحصول على وثيقة أولًا.'),
      ('ليس بعد الموعد النهائي أبدًا', 'يجب إرسال الطلب الإلكتروني قبل منتصف الليل بالتوقيت العالمي يوم انتهاء التصريح، أي الساعة 19:00 شتاءً و20:00 صيفًا بتوقيت مونتريال.'),
@@ -103,6 +103,32 @@ C = {
    ('انتهى تصريحي منذ أقل من 90 يومًا، فما العمل؟', 'يمكنك طلب استعادة وضعك القانوني مع تصريح جديد مقابل 405,50 $. ولا يمكنك العمل قبل تسلّم التصريح الجديد.'),
    ('هل يمكن تجديد تصريح العمل بعد التخرج؟', 'عمومًا لا. والاستثناء الأكثر شيوعًا هو تصريح قُصّرت مدته بسبب قرب انتهاء جواز السفر: يمكن حينها طلب المدة المتبقية.'),
    ('هل تضمنون التجديد؟', 'لا. القرار يعود إلى IRCC وحدها. ودورنا هو تقديم طلب كامل في الوقت المناسب.')])}
+# Ajout du 28 déc. 2026 (Search Console : « renouvellement permis de travail en ligne », « délai de traitement ») : délais publiés par IRCC en oct.-nov. 2026 (108 à 119 jours), lettre WP-EXT de 365 jours depuis avril 2026.
+A = {
+'fr': ('Combien de temps prend le renouvellement en ligne ?', info([
+    ('Trois à quatre mois', "À l'automne 2026, IRCC annonçait de 108 à 119 jours pour une demande faite au Canada. Ce délai change souvent."),
+    ('Notre conseil : quatre mois avant', "Les 30 jours d'IRCC sont un minimum. En vous y prenant quatre mois avant, vous avez le temps de corriger un document."),
+    ('Une lettre pour votre employeur', "Après un dépôt en ligne à temps, une lettre d'IRCC confirme que vous pouvez continuer à travailler. Elle porte une date de 365 jours après la réception de la demande.")]),
+  [('Combien de temps faut-il pour renouveler un permis de travail ?', "De 108 à 119 jours selon les délais annoncés par IRCC à l'automne 2026. Si vous avez déposé avant l'expiration, vous pouvez en général continuer à travailler pendant ce temps."),
+   ('Comment renouveler son permis de travail en ligne ?', "Avec un compte sur le site du gouvernement du Canada : vous remplissez le formulaire, joignez vos documents, payez les frais et envoyez la demande avant l'expiration. Nous pouvons la préparer et la déposer pour vous."),
+   ("Comment prouver à mon employeur que je peux travailler ?", "Montrez la lettre d'IRCC reçue dans votre compte après le dépôt, avec votre ancien permis. Elle confirme votre droit de travailler pendant le traitement.")]),
+'en': ('How long does an online renewal take?', info([
+    ('Three to four months', 'In the fall of 2026, IRCC announced 108 to 119 days for an application made in Canada. This time changes often.'),
+    ('Our advice: four months before', "IRCC's 30 days are a minimum. Starting four months before leaves you time to correct a document."),
+    ('A letter for your employer', 'After an online application made on time, a letter from IRCC confirms that you can keep working. It carries a date 365 days after the application is received.')]),
+  [('How long does it take to renew a work permit?', 'From 108 to 119 days, based on the times announced by IRCC in the fall of 2026. If you applied before the expiry date, you can generally keep working during that time.'),
+   ('How do I renew my work permit online?', 'With an account on the Government of Canada website: you fill in the form, attach your documents, pay the fees and submit before the expiry date. We can prepare and submit it for you.'),
+   ('How do I prove to my employer that I can work?', 'Show the IRCC letter received in your account after you applied, with your old permit. It confirms your right to work during processing.')]),
+'ar': ('كم يستغرق التجديد عبر الإنترنت؟', info([
+    ('من ثلاثة إلى أربعة أشهر', 'في خريف 2026، أعلنت IRCC مدة بين 108 و119 يومًا للطلبات المقدَّمة من داخل كندا. وتتغير هذه المدة كثيرًا.'),
+    ('نصيحتنا: قبل أربعة أشهر', 'مدة 30 يومًا التي تذكرها IRCC هي الحد الأدنى. والبدء قبل أربعة أشهر يمنحك الوقت لتصحيح أي وثيقة.'),
+    ('رسالة لصاحب العمل', 'بعد تقديم الطلب عبر الإنترنت في الوقت المناسب، تؤكد رسالة من IRCC أنه يمكنك مواصلة العمل. وتحمل تاريخًا بعد 365 يومًا من استلام الطلب.')]),
+  [('كم من الوقت يستغرق تجديد تصريح العمل؟', 'بين 108 و119 يومًا حسب المدد التي أعلنتها IRCC في خريف 2026. وإذا قدّمت الطلب قبل انتهاء التصريح، فيمكنك عمومًا مواصلة العمل خلال هذه المدة.'),
+   ('كيف أجدد تصريح العمل عبر الإنترنت؟', 'بحساب على موقع حكومة كندا: تملأ الاستمارة وترفق وثائقك وتدفع الرسوم وترسل الطلب قبل تاريخ الانتهاء. ويمكننا إعداده وتقديمه نيابة عنك.'),
+   ('كيف أثبت لصاحب العمل أنه يمكنني العمل؟', 'قدّم رسالة IRCC التي تصلك في حسابك بعد تقديم الطلب، مع تصريحك القديم. فهي تؤكد حقك في العمل خلال المعالجة.')])}
+for l, (t, b, q) in A.items(): C[l]['body'].insert(1, (t, b)); C[l]['faq'] = q + C[l]['faq']
+C['fr'].update(title='Renouvellement permis de travail : délai et coût | ATL Canada', desc="Renouveler son permis de travail en ligne : délai de 108 à 119 jours, coût de 155 $, quand déposer et comment continuer à travailler pendant le traitement.", h1='Renouvellement du permis de travail au Canada : délai, coût, étapes')
+C['en'].update(title='Work permit renewal Canada: time and cost | ATL Canada', desc='Renew a Canadian work permit online: 108 to 119 days, $155, when to apply and how to keep working while IRCC processes your application.')
 TB = '<style>.tbl .num{text-align:end;white-space:nowrap}</style>'
 for l, c in C.items():
     s = open(R + SRC[l] + 'index.html', encoding='utf-8').read(); src, dst = '/' + SRC[l], '/' + DST[l]; url = SITE + dst
