@@ -72,7 +72,7 @@ W = {'permis-de-travail-canada/': ('fr', 'Votre permis expire bientôt ?', 'Dél
      'en/work-permit/': ('en', 'Is your permit about to expire?', 'Timing, cost, working while you wait and expired permits: everything is explained here.', 'Renew my work permit', '→'),
      'ar/work-permit/': ('ar', 'هل اقترب انتهاء تصريحك؟', 'المواعيد والتكلفة والعمل أثناء المعالجة والتصريح المنتهي: كل شيء مشروح هنا.', 'جدّد تصريح عملك', '←')}
 for p, (l, q, d, b, ar) in W.items():
-    s = re.sub(r'<!-- RENEW -->.*?<!-- /RENEW -->\n', '', RD(p), flags=re.S); i = s.index('<!-- /BREF -->') + len('<!-- /BREF -->\n')
+    s = re.sub(r'<!-- RENEW -->.*?<!-- /RENEW -->\n', '', RD(p), flags=re.S); i = s.index('</section>\n', s.index('class="pg-hero"')) + len('</section>\n')
     WR(p, s[:i] + f'<!-- RENEW --><section class="renew"><div class="wrap"><div><strong>{q}</strong><span>{d}</span></div><a class="btn btn-solid" href="{REN[l]}">{b} <span aria-hidden="true">{ar}</span></a></div></section><!-- /RENEW -->\n' + s[i:])
 # pieds de page
 F = {'fr': ('/permis-de-travail-canada/', 'Renouvellement du permis de travail'), 'en': ('/en/work-permit/', 'Work permit renewal'), 'ar': ('/ar/work-permit/', 'تجديد تصريح العمل')}; n = 0

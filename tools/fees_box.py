@@ -4,7 +4,6 @@ import os, re
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..') + '/'
 # page FR : (page AR, libellé honoraires FR/AR, honoraires, frais gouvernement FR/AR)
 D = {
- 'permis-de-travail-canada/': ('ar/work-permit/', 'Prolongation ou permis postdiplôme', 'التمديد أو تصريح ما بعد التخرج', '650', '155', True),
  'visa-visiteur-super-visa-canada/': ('ar/visitor-visa-super-visa/', 'Visa de visiteur', 'تأشيرة الزيارة', '450', '100', True),
  'entree-express-canada/': ('ar/express-entry/', 'Profil et demande de résidence permanente', 'الملف وطلب الإقامة الدائمة', '2 150', '1 590', True),
  'entree-express-francophone-maroc/': ('ar/express-entry-french/', 'Profil et demande de résidence permanente', 'الملف وطلب الإقامة الدائمة', '2 150', '1 590', True),
