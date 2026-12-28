@@ -552,3 +552,4 @@ main .trust .tr-panel .tr-it{grid-column:auto;border:1px solid rgba(255,255,255,
 @media (max-width:960px){main .trust .tr-panel{grid-template-columns:1fr;grid-auto-rows:1fr}}
 @media (max-width:620px){main .trust .tr-panel{gap:10px}}
 .office .of-n{margin:6px 0 0;color:#4A566E;font-size:.95rem}
+.of-s{display:inline-block;white-space:nowrap}.office .of-n{text-wrap:balance}
