@@ -10,6 +10,7 @@ python3 tools/build_lottery.py
 python3 tools/build_local_fees.py
 python3 tools/build_draws.py
 python3 tools/build_csq.py
+python3 tools/build_changes.py
 python3 tools/contact_icons.py
 python3 tools/icons_v2.py
 python3 tools/contact_band.py
@@ -54,3 +55,4 @@ python3 tools/build_llms_full.py
 python3 tools/fonts_local.py
 python3 tools/css_version.py
 python3 tools/og_lang.py
+python3 tools/fr_punct.py
