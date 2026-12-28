@@ -6,7 +6,6 @@ R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..') + '/'
 D = {
  'entree-express-francophone-maroc/': ('ar/express-entry-french/', 'Profil et demande de résidence permanente', 'الملف وطلب الإقامة الدائمة', '2 150', '1 590', True),
  'candidats-provinces-canada/': ('ar/provincial-nominee/', 'Candidats des provinces', 'برامج المقاطعات', '3 000', '1 590', True),
- 'residence-permanente-canada/': ('ar/permanent-residence/', 'Demande de résidence permanente', 'طلب الإقامة الدائمة', '2 150', '1 590', True),
  'citoyennete-canadienne/': ('ar/canadian-citizenship/', 'Citoyenneté canadienne', 'الجنسية الكندية', '500', '653', False),
 }
 def box(ar, lab, hon, gov, bio):

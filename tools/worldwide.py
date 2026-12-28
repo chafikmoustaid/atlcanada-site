@@ -96,10 +96,6 @@ P = {  # page FR : (EN, AR, {langue: (pour qui, l'essentiel)}) ; faits repris du
   'fr': ("Les travailleurs déjà au Canada dont le permis expire bientôt, ou a expiré depuis moins de 90 jours.", "Déposer au moins 30 jours avant l'expiration, et jamais après, pour garder votre statut."),
   'en': ('Workers already in Canada whose permit expires soon, or expired less than 90 days ago.', 'Apply at least 30 days before expiry, and never after, to keep your status.'),
   'ar': ('للعمال الموجودين في كندا الذين اقترب انتهاء تصريحهم أو انتهى منذ أقل من 90 يومًا.', 'قدّم الطلب قبل 30 يومًا على الأقل من تاريخ الانتهاء، وليس بعده أبدًا، للحفاظ على وضعك القانوني.')}),
- 'residence-permanente-canada': ('permanent-residence', 'permanent-residence', {
-  'fr': ("Les personnes qui veulent s'établir au Canada : travailleurs qualifiés, diplômés, familles.", 'Plusieurs voies : Entrée express, provinces, Québec, parrainage familial et Atlantique. Le bon choix dépend de votre profil.'),
-  'en': ('People who want to settle in Canada: skilled workers, graduates, families.', 'Several routes: Express Entry, provinces, Quebec, family sponsorship and Atlantic. The right one depends on your profile.'),
-  'ar': ('للراغبين في الاستقرار في كندا: العمال المهرة والخريجون والأسر.', 'عدة مسارات: الدخول السريع والمقاطعات وكيبيك والكفالة الأسرية والأطلسي. والاختيار المناسب يتوقف على ملفك.')}),
  'entree-express-francophone-maroc': ('express-entry-french', 'express-entry-french', {
   'fr': ("Les candidats de tous les pays qui parlent bien français, même si ce n'est pas leur langue maternelle.", "Le niveau NCLC 7 dans les quatre compétences donne jusqu'à 50 points de plus et l'accès aux tirages francophones."),
   'en': ('Candidates from any country who speak French well, even as a second language.', 'NCLC 7 in all four skills gives up to 50 extra points and access to French-language draws.'),

@@ -9,7 +9,6 @@ T = {
  'en/index.html': [('Spouse, common-law partner, parents or grandparents: we check', 'Spouse, common-law partner or children: we check')],
  'ar/index.html': [('الزوج أو الزوجة، الشريك، الوالدان أو الأجداد: نتحقق', 'الزوج أو الزوجة أو الشريك أو الأبناء: نتحقق')],
  'maroc/index.html': [('Conjoint, enfants, parents et grands-parents : dépôt', 'Conjoint et enfants à charge : dépôt')],
- 'residence-permanente-canada/index.html': [('conjoint, enfants à charge, parents et grands-parents.', 'conjoint et enfants à charge. Pour les parents, le programme est en pause.')],
 }
 for l, a, b in (('', "Conjoint, conjoint de fait, enfants à charge, parents ou grands-parents.", 'Conjoint, conjoint de fait et enfants à charge.'),
                 ('en/', 'Spouse, common-law partner, dependent children, parents or grandparents.', 'Spouse, common-law partner and dependent children.'),
