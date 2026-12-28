@@ -14,6 +14,7 @@ python3 tools/build_changes.py
 python3 tools/build_docs.py
 python3 tools/build_process.py
 python3 tools/build_about.py
+python3 tools/build_pending.py
 python3 tools/contact_icons.py
 python3 tools/icons_v2.py
 python3 tools/contact_band.py

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """« À propos » (FR/EN/AR), aux adresses existantes. Gabarit : build_study.gen ; portrait ajouté ensuite par photo_apropos.py. Idempotent.
-Faits donnés par Chafik le 28 déc. 2026 : immigré au Canada en 2001, consultant depuis 2019, aime aider les gens. Ne rien ajouter sans lui demander."""
+Faits donnés par Chafik le 28 déc. 2026 : immigré au Canada en 2001, consultant depuis 2019 (il a refusé la phrase « J'aime aider les gens », trop simple). Ne rien ajouter sans lui demander."""
 import re, json
 from build_study import R, info, a_, gen
 prose = lambda *p: '<div class="prose">' + ''.join(f'<p>{x}</p>' for x in p) + '</div>'
@@ -12,7 +12,7 @@ X = {
   eb='Clients du monde entier', h1="À propos d'ATL Canada", lede='Un cabinet dirigé par un consultant réglementé qui a lui-même immigré au Canada.',
   wa=('Écrire à Chafik', 'Bonjour, j\'aimerais parler de mon projet au Canada. Mon projet : .'), rdv=('/rendez-vous/', 'Prendre rendez-vous'),
   body=[('J\'ai fait ce chemin avant vous', prose("Je m'appelle Chafik Moustaid. J'ai immigré au Canada en 2001. Je sais ce que c'est que de tout quitter pour recommencer dans un nouveau pays.",
-      "J'aime aider les gens. C'est pour cela que je suis consultant en immigration depuis 2019, auprès d'étudiants, de travailleurs et de familles du monde entier.",
+      "Depuis 2019, comme consultant en immigration, je mets cette expérience au service d'étudiants, de travailleurs et de familles du monde entier.",
       f'Je suis consultant réglementé (CRIC), membre du Collège des consultants en immigration et en citoyenneté (CCIC). Mon permis R705645 se vérifie dans le <a href="{REG}" target="_blank" rel="noopener">registre public</a>.')
       + facts([('2001', 'Arrivée au Canada'), ('2019', 'Début comme consultant'), ('3 langues', 'Français, anglais, arabe')])),
    ('Qui nous accompagnons', info([('Étudiants', 'Permis d\'études, prolongation et permis de travail après le diplôme.'), ('Travailleurs', 'Premier permis de travail, renouvellement et changement d\'employeur.'), ('Familles', 'Parrainage d\'un conjoint, d\'un enfant ou de parents, et super visa.'), ('Futurs résidents permanents', 'Entrée express, programmes des provinces et du Québec.'), ('Visiteurs', 'Vacances, visite à des proches ou voyage d\'affaires.'), ('Personnes déjà au Canada', 'Prolonger, changer ou rétablir un statut avant qu\'il soit trop tard.')])),
@@ -29,7 +29,7 @@ X = {
   eb='Clients worldwide', h1='About ATL Canada', lede='A firm led by a regulated consultant who immigrated to Canada himself.',
   wa=('Write to Chafik', 'Hello, I would like to talk about my plans for Canada. My project: .'), rdv=('/en/book-consultation/', 'Book a consultation'),
   body=[('I took this road before you', prose('My name is Chafik Moustaid. I immigrated to Canada in 2001. I know what it is like to leave everything and start again in a new country.',
-      'I like helping people. That is why I have been an immigration consultant since 2019, working with students, workers and families from around the world.',
+      'Since 2019, as an immigration consultant, I have put that experience to work for students, workers and families around the world.',
       f'I am a Regulated Canadian Immigration Consultant (RCIC) and a member of the College of Immigration and Citizenship Consultants (CICC). My licence R705645 can be checked in the <a href="{REG}" target="_blank" rel="noopener">public register</a>.')
       + facts([('2001', 'Arrived in Canada'), ('2019', 'Started as a consultant'), ('3 languages', 'English, French, Arabic')])),
    ('Who we support', info([('Students', 'Study permits, extensions and work permits after graduation.'), ('Workers', 'First work permit, renewal and change of employer.'), ('Families', 'Sponsoring a spouse, a child or parents, and the super visa.'), ('Future permanent residents', 'Express Entry, provincial and Quebec programs.'), ('Visitors', 'Holidays, visiting relatives or business trips.'), ('People already in Canada', 'Extending, changing or restoring status before it is too late.')])),
@@ -46,7 +46,7 @@ X = {
   eb='زبناء من كل أنحاء العالم', h1='من نحن', lede='مكتب يديره مستشار مرخَّص هاجر هو نفسه إلى كندا.',
   wa=('راسل شفيق', 'مرحبا، أود التحدث عن مشروعي في كندا. مشروعي: .'), rdv=('/ar/book-consultation/', 'احجز موعدًا'),
   body=[('سلكتُ هذا الطريق قبلك', prose('اسمي شفيق مستعد. هاجرت إلى كندا سنة 2001، وأعرف معنى أن تترك كل شيء لتبدأ من جديد في بلد آخر.',
-      'أحب مساعدة الناس، ولهذا أعمل مستشارًا في الهجرة منذ 2019 مع طلاب وعمال وعائلات من كل أنحاء العالم.',
+      'ومنذ 2019، أضع هذه التجربة، بصفتي مستشارًا في الهجرة، في خدمة الطلاب والعمال والعائلات من كل أنحاء العالم.',
       f'أنا مستشار هجرة كندي مرخَّص (CRIC)، وعضو في الهيئة الكندية لمستشاري الهجرة والمواطنة (CICC/CCIC). يمكنك التحقق من ترخيصي رقم R705645 في <a href="{REG}" target="_blank" rel="noopener">السجل العمومي</a>.')
       + facts([('2001', 'الوصول إلى كندا'), ('2019', 'بداية العمل مستشارًا'), ('3 لغات', 'العربية والفرنسية والإنجليزية')])),
    ('من نرافق؟', info([('الطلاب', 'تصريح الدراسة وتمديده وتصريح العمل بعد التخرج.'), ('العمال', 'أول تصريح عمل وتجديده وتغيير صاحب العمل.'), ('العائلات', 'كفالة الزوج أو الأبناء أو الوالدين، والتأشيرة الممتازة.'), ('الراغبون في الإقامة الدائمة', 'الدخول السريع وبرامج المقاطعات وكيبيك.'), ('الزوار', 'عطلة أو زيارة الأقارب أو رحلة عمل.'), ('المقيمون في كندا', 'تمديد الوضع أو تغييره أو استعادته قبل فوات الأوان.')])),

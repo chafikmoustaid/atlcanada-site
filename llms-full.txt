@@ -27,7 +27,7 @@ Chafik Moustaid Consultant réglementé (CRIC) Permis R705645
 
 Je m'appelle Chafik Moustaid. J'ai immigré au Canada en 2001. Je sais ce que c'est que de tout quitter pour recommencer dans un nouveau pays.
 
-J'aime aider les gens. C'est pour cela que je suis consultant en immigration depuis 2019, auprès d'étudiants, de travailleurs et de familles du monde entier.
+Depuis 2019, comme consultant en immigration, je mets cette expérience au service d'étudiants, de travailleurs et de familles du monde entier.
 
 Je suis consultant réglementé (CRIC), membre du Collège des consultants en immigration et en citoyenneté (CCIC). Mon permis [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629) se vérifie dans le [registre public](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629).
 
@@ -814,7 +814,7 @@ Non. Aucun consultant sérieux ne peut garantir une décision : elle appartient 
 
 ### Utile pour votre dossier
 
-[Les documents à préparerCe que vous pouvez déjà réunir avant la consultation.Lire la page →](https://www.atlcanada.com/documents-a-preparer-immigration-canada/)[Dossiers en attente chez IRCCLe graphique des demandes en cours, programme par programme.Lire la page →](https://www.atlcanada.com/dossiers-en-attente-ircc/)[Ce qui change en immigrationLes nouveautés et les frais à connaître avant de déposer.Lire la page →](https://www.atlcanada.com/ce-qui-change-immigration-canada/)
+[Les documents à préparerCe que vous pouvez déjà réunir avant la consultation.Lire la page →](https://www.atlcanada.com/documents-a-preparer-immigration-canada/)[Dossiers en attente chez IRCCLes délais du moment, et quoi faire si l'attente dure.Lire la page →](https://www.atlcanada.com/dossiers-en-attente-ircc/)[Ce qui change en immigrationLes nouveautés et les frais à connaître avant de déposer.Lire la page →](https://www.atlcanada.com/ce-qui-change-immigration-canada/)
 
 Dernière mise à jour : 5 novembre 2026.
 
@@ -1961,62 +1961,153 @@ Les informations de cette page sont générales et ne remplacent pas une évalua
 
 ---
 
-# Dossiers en attente chez IRCC : graphique interactif | ATL Canada
+# Demande en attente chez IRCC : délais et quoi faire | ATL Canada
 URL : https://www.atlcanada.com/dossiers-en-attente-ircc/
 
-[Accueil](https://www.atlcanada.com/) › [Actualités](https://www.atlcanada.com/actualites/) › Dossiers en attente chez IRCC
+[Accueil](https://www.atlcanada.com/) › Dossiers en attente
 
-Données officielles · IRCC
+Chiffres de décembre 2026
 
-## Dossiers en attente chez IRCC : le graphique
+## Votre demande est en attente chez IRCC
 
-Environ 1,5 million de demandes n'étaient pas encore finalisées au 30 septembre 2026 (page d'IRCC mise à jour le 17 novembre 2026). Choisissez un groupe, touchez une barre pour voir le détail.
+Combien de dossiers attendent, combien de temps ça prend et ce que vous pouvez faire en attendant.
 
-1 508 675 demandes non finalisées, toutes catégories
+[Parler de mon dossier](https://wa.me/15142956635?text=Bonjour%20ATL%20Canada%2C%20ma%20demande%20est%20en%20attente.%20Programme%20%3A%20.%20Date%20de%20d%C3%A9p%C3%B4t%20%3A%20.)[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
 
-Répartition du total
+### Combien de dossiers attendent ?
+
+-
+- 1 492 135 demandes non finalisées, toutes catégories
 
 Séjours temporaires Résidence permanente Citoyenneté
 
-Touchez une barre Le détail de la catégorie s'affiche ici.
+Touchez une barre Le détail s'affiche ici.
 
-Le graphique demande JavaScript. Le tableau de données ci-dessous contient les mêmes chiffres.
+Demandes non finalisées au 31 octobre 2026. C'est 16 540 de moins qu'un mois plus tôt. Ce total compte aussi les dossiers qui sont dans les délais normaux.
 
-Chiffres d'IRCC arrondis à 5 près, sujets à changement. Les totaux affichés (1 508 675 au total ; 347 935, 707 405 et 453 335 par groupe) sont ceux de la page d'IRCC ; comme chaque ligne est arrondie séparément, la somme des barres d'un groupe peut différer de 5.
+### Voir tous les chiffres
 
-### Comment lire ces chiffres
+Catégorie Demandes
 
-#### « Non finalisé » n'est pas « en retard »
+Citoyenneté : demandes 322 860
 
-Ces totaux comptent toutes les demandes encore en cours, y compris celles qui sont dans les délais normaux. Ils ne donnent pas la durée de traitement d'un dossier.
+Visas de visiteur 287 450
 
-#### Un instantané, pas une tendance
+RP : protection 286 025
 
-Ce graphique montre une seule date, le 30 septembre 2026. Nous n'affichons pas d'évolution tant que nous n'avons pas les séries officielles.
+RP : économie 236 955
 
-#### Les délais se vérifient sur canada.ca
+RP : famille 166 980
 
-Pour connaître le délai d'un type de demande, utilisez l'outil officiel de délais de traitement d'IRCC. Il varie selon le programme et la situation de chacun.
+Citoyenneté : preuves 139 175
 
-#### Ce que vous pouvez contrôler
+Permis d'études 26 990
 
-Un dossier complet et cohérent dès le dépôt, des documents lisibles et traduits au besoin, et un représentant autorisé. Aucun résultat n'est garanti.
+Permis de travail 25 700
 
-### Données
+Total 1 492 135
 
-Demandes non finalisées au 30 septembre 2026 (IRCC, arrondi à 5 près). Catégorie Groupe Dossiers
+### Combien de temps faut-il attendre ?
 
-### Une question sur votre dossier ?
+Programme Délai affiché
 
-ATL Canada est un consultant réglementé en immigration (CCIC, permis [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629)). Nous pouvons évaluer votre situation et vous orienter vers la voie qui vous convient, sans promesse de résultat.
+Catégorie de l'expérience canadienne 6 mois
 
-Tél. et WhatsApp : [+1 514 295 6635](tel:+15142956635)
+Travailleurs qualifiés (fédéral) 9 mois
 
-### Sources
+Candidats des provinces, Entrée express 7 mois
 
-- [IRCC : Key numbers on Canadian immigration, applications not yet finalized](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/stronger-immigration-system.html) (canada.ca), mise à jour le 17 novembre 2026
+Candidats des provinces, hors Entrée express 13 mois
 
-Dernière mise à jour : 18 novembre 2026. Information générale, sans promesse de résultat.
+Travailleurs qualifiés du Québec 11 mois
+
+Conjoint à l'étranger, hors Québec 18 mois
+
+Conjoint à l'étranger, Québec 34 mois
+
+Délais affichés au 7 décembre 2026. Ce sont des estimations : votre dossier peut aller plus vite ou plus lentement.
+
+Pour un visa, un permis d'études ou un permis de travail, le délai change selon votre pays. Écrivez-nous et nous vous donnons celui du moment.
+
+### Comment suivre votre demande
+
+#### Gardez deux numéros
+
+Votre identifiant client (IUC) et votre numéro de demande. Ils sont sur l'accusé de réception.
+
+#### Regardez votre compte en ligne
+
+C'est là que les messages et les lettres d'IRCC arrivent en premier.
+
+#### Surveillez vos courriels
+
+Vérifiez aussi les indésirables. Une demande de document a une date limite.
+
+#### Vous avez un représentant ?
+
+Les messages lui parviennent. Demandez-lui une copie de chaque lettre.
+
+### Le délai est dépassé : que faire ?
+
+#### 1. Vérifiez le délai du jour
+
+Il change souvent. Comparez-le avec la date de votre accusé de réception.
+
+#### 2. Cherchez un message oublié
+
+Biométrie, examen médical ou document demandé : un oubli bloque tout le dossier.
+
+#### 3. Écrivez une seule fois à IRCC
+
+Utilisez le formulaire Web d'IRCC. Un deuxième envoi ne fait pas aller plus vite.
+
+#### 4. Demandez une copie de votre dossier
+
+Vous y avez droit, où que vous viviez. IRCC a en principe 30 jours pour répondre.
+
+Ces notes montrent souvent ce qui bloque. Nous pouvons les lire avec vous et préparer la réponse. Si l'attente devient déraisonnable, un avocat peut s'adresser à la Cour fédérale : c'est rare, et nous vous disons quand y penser.
+
+### Pendant l'attente, protégez votre statut
+
+#### Votre permis expire bientôt
+
+Déposez la prolongation avant la date de fin. Vous pouvez alors rester au Canada jusqu'à la décision.
+
+#### Vous pouvez souvent continuer à travailler
+
+Si vous prolongez un permis de travail, gardez le même emploi et les mêmes conditions, sans quitter le Canada.
+
+#### Votre permis est déjà expiré
+
+Vous avez 90 jours pour demander le rétablissement du statut. Vous ne pouvez pas travailler pendant ce temps.
+
+#### Votre situation change
+
+Adresse, passeport, emploi, mariage ou naissance : informez IRCC sans attendre.
+
+### Questions fréquentes
+
+### Pourquoi IRCC n'a pas encore répondu ?
+
+Le plus souvent, elle suit simplement son cours. Sinon, il peut manquer un document, une vérification de sécurité peut être en cours, ou votre programme peut avoir atteint sa cible de l'année.
+
+### Ma demande n'avance plus depuis des mois. Est-ce mauvais signe ?
+
+Non. L'état affiché en ligne peut rester le même très longtemps, puis changer d'un coup.
+
+### Peut-on payer pour aller plus vite ?
+
+Non. Aucun consultant ni avocat ne peut acheter un traitement prioritaire. Méfiez-vous de toute personne qui le propose.
+
+### Puis-je voyager pendant que ma demande est en cours ?
+
+Cela dépend de votre statut et de votre visa. Si vous attendez une prolongation au Canada, parlez-nous avant de partir : vous pourriez perdre le droit de travailler à votre retour.
+
+### Pouvez-vous suivre une demande que j'ai déposée seul ?
+
+Oui, dans la plupart des cas. Vous signez un formulaire qui nous autorise à communiquer avec IRCC pour vous.
+
+Dernière mise à jour : 28 décembre 2026.
 
 ### Nos bureaux
 
@@ -4245,7 +4336,7 @@ Non. Aucun consultant sérieux ne peut garantir une décision : elle appartient 
 
 ### Utile pour votre dossier
 
-[Frais de résidence permanenteLe montant par personne et le total pour votre famille.Lire la page →](https://www.atlcanada.com/frais-residence-permanente-canada/)[La citoyenneté canadienneLes conditions à remplir après la résidence permanente.Lire la page →](https://www.atlcanada.com/citoyennete-canadienne/)[Demande refusée : que faire ?Ce que veulent dire les motifs, vos options et leurs délais.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)
+[Frais de résidence permanenteLe montant par personne et le total pour votre famille.Lire la page →](https://www.atlcanada.com/frais-residence-permanente-canada/)[Dossiers en attente chez IRCCLes délais du moment, et quoi faire si l'attente dure.Lire la page →](https://www.atlcanada.com/dossiers-en-attente-ircc/)[Demande refusée : que faire ?Ce que veulent dire les motifs, vos options et leurs délais.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)
 
 Dernière mise à jour : 5 novembre 2026.
 
@@ -4407,7 +4498,7 @@ Non. Aucun consultant sérieux ne peut garantir une décision : elle appartient 
 
 ### Utile pour votre dossier
 
-[Renouveler votre permis de travailQuand déposer, combien payer et comment continuer à travailler.Lire la page →](https://www.atlcanada.com/renouvellement-permis-travail-canada/)[Immigration des gens d'affairesOù en sont les programmes pour entrepreneurs.Lire la page →](https://www.atlcanada.com/gens-affaires-immigration-canada/)[Demande refusée : que faire ?Ce que veulent dire les motifs, vos options et leurs délais.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)
+[Renouveler votre permis de travailQuand déposer, combien payer et comment continuer à travailler.Lire la page →](https://www.atlcanada.com/renouvellement-permis-travail-canada/)[Dossiers en attente chez IRCCLes délais du moment, et quoi faire si l'attente dure.Lire la page →](https://www.atlcanada.com/dossiers-en-attente-ircc/)[Demande refusée : que faire ?Ce que veulent dire les motifs, vos options et leurs délais.Lire la page →](https://www.atlcanada.com/demande-refusee-immigration-canada/)
 
 Dernière mise à jour : 5 novembre 2026.
 
@@ -4981,7 +5072,7 @@ Non. Aucun consultant sérieux ne peut garantir une décision : elle appartient 
 
 ### Utile pour votre dossier
 
-[Frais de résidence permanenteLe montant par personne et le total pour votre famille.Lire la page →](https://www.atlcanada.com/frais-residence-permanente-canada/)[Qu'est-ce que le CSQ ?Les étapes, le coût et la durée du certificat.Lire la page →](https://www.atlcanada.com/csq-certificat-selection-quebec/)[La citoyenneté canadienneLes conditions à remplir après la résidence permanente.Lire la page →](https://www.atlcanada.com/citoyennete-canadienne/)
+[Frais de résidence permanenteLe montant par personne et le total pour votre famille.Lire la page →](https://www.atlcanada.com/frais-residence-permanente-canada/)[Qu'est-ce que le CSQ ?Les étapes, le coût et la durée du certificat.Lire la page →](https://www.atlcanada.com/csq-certificat-selection-quebec/)[Dossiers en attente chez IRCCLes délais du moment, et quoi faire si l'attente dure.Lire la page →](https://www.atlcanada.com/dossiers-en-attente-ircc/)
 
 Dernière mise à jour : 5 novembre 2026.
 
@@ -5496,7 +5587,7 @@ Chafik Moustaid Regulated consultant (RCIC) Licence R705645
 
 My name is Chafik Moustaid. I immigrated to Canada in 2001. I know what it is like to leave everything and start again in a new country.
 
-I like helping people. That is why I have been an immigration consultant since 2019, working with students, workers and families from around the world.
+Since 2019, as an immigration consultant, I have put that experience to work for students, workers and families around the world.
 
 I am a Regulated Canadian Immigration Consultant (RCIC) and a member of the College of Immigration and Citizenship Consultants (CICC). My licence [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629) can be checked in the [public register](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629).
 
@@ -6334,7 +6425,7 @@ No. No serious consultant can guarantee a decision: it belongs solely to IRCC.
 
 ### Useful for your application
 
-[Documents to prepareWhat you can already gather before the consultation.Read the page →](https://www.atlcanada.com/en/documents-checklist/)[Applications pending at IRCCThe chart of applications in progress, program by program.Read the page →](https://www.atlcanada.com/en/pending-applications/)[What's changing in immigrationNew rules and fees to know before you apply.Read the page →](https://www.atlcanada.com/en/whats-changing/)
+[Documents to prepareWhat you can already gather before the consultation.Read the page →](https://www.atlcanada.com/en/documents-checklist/)[Applications pending at IRCCCurrent times, and what to do if the wait drags on.Read the page →](https://www.atlcanada.com/en/pending-applications/)[What's changing in immigrationNew rules and fees to know before you apply.Read the page →](https://www.atlcanada.com/en/whats-changing/)
 
 Last updated: November 24, 2026.
 
@@ -7708,7 +7799,7 @@ No. No serious consultant can guarantee a decision: it belongs solely to the Can
 
 ### Useful for your application
 
-[Permanent residence feesThe amount per person and the total for your family.Read the page →](https://www.atlcanada.com/en/permanent-residence-fees/)[Canadian citizenshipThe requirements to meet after permanent residence.Read the page →](https://www.atlcanada.com/en/citizenship/)[Refused application: what to doWhat the reasons mean, your options and their deadlines.Read the page →](https://www.atlcanada.com/en/refused-application/)
+[Permanent residence feesThe amount per person and the total for your family.Read the page →](https://www.atlcanada.com/en/permanent-residence-fees/)[Applications pending at IRCCCurrent times, and what to do if the wait drags on.Read the page →](https://www.atlcanada.com/en/pending-applications/)[Refused application: what to doWhat the reasons mean, your options and their deadlines.Read the page →](https://www.atlcanada.com/en/refused-application/)
 
 Last updated: November 24, 2026.
 
@@ -9059,77 +9150,150 @@ The information on this page is general and does not replace a personal assessme
 # Applications pending at IRCC: interactive chart | ATL Canada
 URL : https://www.atlcanada.com/en/pending-applications/
 
-[Home](https://www.atlcanada.com/en/) › Applications pending at IRCC
+[Home](https://www.atlcanada.com/en/) › Pending applications
 
-Official data · IRCC
+December 2026 figures
 
-## Applications pending at IRCC: the chart
+## Your application is pending at IRCC
 
-About 1.5 million applications were not yet finalized on September 30, 2026 (IRCC page updated November 17, 2026). Choose a group and tap a bar to see the details.
+How many applications are waiting, how long it takes and what you can do in the meantime.
 
-1,508,675 applications not yet finalized, all categories
+[Talk about my case](https://wa.me/15142956635?text=Hello%20ATL%20Canada%2C%20my%20application%20is%20pending.%20Program%3A%20.%20Date%20filed%3A%20.)[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
 
-Breakdown of the total
+### How many applications are waiting?
+
+-
+- 1,492,135 applications not yet finalized, all categories
 
 Temporary stays Permanent residence Citizenship
 
-Tap a bar The category details appear here.
+Tap a bar The details appear here.
 
-The chart needs JavaScript. The data table below contains the same figures.
+Applications not yet finalized on October 31, 2026. That is 16,540 fewer than a month earlier. This total also counts files that are within normal times.
 
-IRCC figures rounded to the nearest 5, subject to change. The totals shown (1,508,675 overall; 347,935, 707,405 and 453,335 per group) are those on IRCC's page; since each line is rounded separately, the sum of a group's bars may differ by 5.
+### See all the figures
 
-### How to read these numbers
+Category Applications
 
-#### "Not finalized" is not "late"
+Citizenship: grants 322,860
 
-These totals count every application still in progress, including those within normal processing times. They do not tell you how long a given application takes.
+Visitor visas 287,450
 
-#### A snapshot, not a trend
+PR: protection 286,025
 
-This chart shows a single date, September 30, 2026. We do not show a trend until we have the official series.
+PR: economic 236,955
 
-#### Check processing times on canada.ca
+PR: family 166,980
 
-To find the processing time for a type of application, use IRCC's official processing times tool. It varies by program and by situation.
+Citizenship: proof 139,175
 
-#### What you can control
+Study permits 26,990
 
-A complete, consistent file from the day you apply, legible documents translated where needed, and an authorized representative. No result is guaranteed.
+Work permits 25,700
 
-### Data
+Total 1,492,135
 
-Applications not yet finalized on September 30, 2026 (IRCC, rounded to the nearest 5). Category Group Applications
+### How long does it take?
 
-### A question about your case?
+Program Time shown
 
-ATL Canada is a regulated immigration consultant (CICC, licence [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629)). We can assess your situation and point you to the route that suits you, with no promise of a result.
+Canadian Experience Class 6 months
 
-Phone and WhatsApp: [+1 514 295 6635](tel:+15142956635)
+Federal Skilled Workers 9 months
 
-### Source
+Provincial nominees, Express Entry 7 months
 
-- [IRCC: Key numbers on Canadian immigration, applications not yet finalized](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/stronger-immigration-system.html) (canada.ca), updated November 17, 2026
+Provincial nominees, outside Express Entry 13 months
 
-### A regulated consultant, not an intermediary
+Quebec skilled workers 11 months
 
-ATL Canada is led by a regulated Canadian immigration consultant (RCIC), a member of the College of Immigration and Citizenship Consultants (CICC), licence [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629). The licence can be checked in the College's public register.
+Spouse abroad, outside Quebec 18 months
+
+Spouse abroad, Quebec 34 months
+
+Times shown on December 7, 2026. These are estimates: your file may move faster or slower.
+
+For a visa, a study permit or a work permit, the time depends on your country. Write to us and we will give you the current one.
+
+### How to track your application
+
+#### Keep two numbers
+
+Your client identifier (UCI) and your application number. They are on the acknowledgement of receipt.
+
+#### Check your online account
+
+Messages and letters from IRCC arrive there first.
+
+#### Watch your email
+
+Check the junk folder too. A document request has a deadline.
+
+#### Do you have a representative?
+
+The messages go to them. Ask for a copy of every letter.
+
+### The time has passed: what to do?
+
+#### 1. Check today's processing time
+
+It changes often. Compare it with the date of your acknowledgement of receipt.
+
+#### 2. Look for a missed message
+
+Biometrics, medical exam or a document request: one oversight blocks the whole file.
+
+#### 3. Write to IRCC only once
+
+Use the IRCC web form. Sending it a second time does not speed things up.
+
+#### 4. Ask for a copy of your file
+
+You have the right to it, wherever you live. IRCC normally has 30 days to answer.
+
+These notes often show what is blocking the file. We can read them with you and prepare the reply. If the wait becomes unreasonable, a lawyer can go to the Federal Court: it is rare, and we tell you when to consider it.
+
+### While you wait, protect your status
+
+#### Your permit expires soon
+
+File the extension before the end date. You can then stay in Canada until the decision.
+
+#### You can often keep working
+
+If you are extending a work permit, keep the same job and the same conditions, without leaving Canada.
+
+#### Your permit has already expired
+
+You have 90 days to apply to restore your status. You cannot work in the meantime.
+
+#### Your situation changes
+
+Address, passport, job, marriage or birth: tell IRCC without delay.
 
 ### Frequently asked questions
 
-### What does "not yet finalized" mean?
+### Why is my application still pending?
 
-It means the application has been received but IRCC has not yet made a final decision. It includes applications still within normal processing times.
+Most often, it is simply following its course. Otherwise a document may be missing, a security check may be under way, or your program may have reached its target for the year.
 
-### Does this tell me how long my application will take?
+### My application has not moved for months. Is that a bad sign?
 
-No. The total does not give a processing time. For an estimate, use IRCC's official processing times tool.
+No. The status shown online can stay the same for a very long time, then change all at once.
 
-### Can ATL Canada tell me when my application will be decided?
+### Can I pay to go faster?
 
-No. The decision and its timing belong solely to IRCC. We can check that your file is complete and answer IRCC's requests quickly.
+No. No consultant or lawyer can buy priority processing. Be wary of anyone who offers it.
 
-Last updated: November 24, 2026.
+### Can I travel while my application is in progress?
+
+It depends on your status and your visa. If you are waiting for an extension in Canada, talk to us before you leave: you could lose the right to work when you return.
+
+### Can you follow an application I filed on my own?
+
+Yes, in most cases. You sign a form that authorizes us to deal with IRCC for you.
+
+Last updated: December 28, 2026.
 
 ### Our offices
 
@@ -9384,7 +9548,7 @@ No. No serious consultant can guarantee a decision: it belongs solely to the Can
 
 ### Useful for your application
 
-[Permanent residence feesThe amount per person and the total for your family.Read the page →](https://www.atlcanada.com/en/permanent-residence-fees/)[What is a CSQ?The steps, the cost and how long it lasts.Read the page →](https://www.atlcanada.com/en/csq-quebec-selection-certificate/)[Canadian citizenshipThe requirements to meet after permanent residence.Read the page →](https://www.atlcanada.com/en/citizenship/)
+[Permanent residence feesThe amount per person and the total for your family.Read the page →](https://www.atlcanada.com/en/permanent-residence-fees/)[What is a CSQ?The steps, the cost and how long it lasts.Read the page →](https://www.atlcanada.com/en/csq-quebec-selection-certificate/)[Applications pending at IRCCCurrent times, and what to do if the wait drags on.Read the page →](https://www.atlcanada.com/en/pending-applications/)
 
 Last updated: November 24, 2026.
 
@@ -10946,7 +11110,7 @@ No. No serious consultant can guarantee a decision: it belongs solely to the Can
 
 ### Useful for your application
 
-[Renewing your work permitWhen to apply, what to pay and how to keep working.Read the page →](https://www.atlcanada.com/en/work-permit-renewal/)[Business immigrationWhere the programs for entrepreneurs stand.Read the page →](https://www.atlcanada.com/en/business-immigration/)[Refused application: what to doWhat the reasons mean, your options and their deadlines.Read the page →](https://www.atlcanada.com/en/refused-application/)
+[Renewing your work permitWhen to apply, what to pay and how to keep working.Read the page →](https://www.atlcanada.com/en/work-permit-renewal/)[Applications pending at IRCCCurrent times, and what to do if the wait drags on.Read the page →](https://www.atlcanada.com/en/pending-applications/)[Refused application: what to doWhat the reasons mean, your options and their deadlines.Read the page →](https://www.atlcanada.com/en/refused-application/)
 
 Last updated: November 24, 2026.
 
@@ -10990,7 +11154,7 @@ URL : https://www.atlcanada.com/ar/about/
 
 اسمي شفيق مستعد. هاجرت إلى كندا سنة 2001، وأعرف معنى أن تترك كل شيء لتبدأ من جديد في بلد آخر.
 
-أحب مساعدة الناس، ولهذا أعمل مستشارًا في الهجرة منذ 2019 مع طلاب وعمال وعائلات من كل أنحاء العالم.
+ومنذ 2019، أضع هذه التجربة، بصفتي مستشارًا في الهجرة، في خدمة الطلاب والعمال والعائلات من كل أنحاء العالم.
 
 أنا مستشار هجرة كندي مرخَّص (CRIC)، وعضو في الهيئة الكندية لمستشاري الهجرة والمواطنة (CICC/CCIC). يمكنك التحقق من ترخيصي رقم [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629) في [السجل العمومي](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629).
 
@@ -11657,7 +11821,7 @@ URL : https://www.atlcanada.com/ar/canadian-citizenship/
 
 ### صفحات تفيدك في ملفك
 
-[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
+[الوثائق التي تجهّزهاما يمكنك جمعه من الآن قبل الاستشارة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/documents-checklist/)[الطلبات قيد الانتظارالمدد الحالية وماذا تفعل إذا طال الانتظار.اقرأ الصفحة ←](https://www.atlcanada.com/ar/pending-applications/)[مستجدات الهجرة إلى كنداالتغييرات والرسوم التي يجب معرفتها قبل تقديم الطلب.اقرأ الصفحة ←](https://www.atlcanada.com/ar/whats-changing/)
 
 آخر تحديث: 5 نوفمبر 2026.
 
@@ -13202,7 +13366,7 @@ URL : https://www.atlcanada.com/ar/family-sponsorship/
 
 ### صفحات تفيدك في ملفك
 
-[رسوم الإقامة الدائمةالمبلغ للشخص والمجموع لعائلتك.اقرأ الصفحة ←](https://www.atlcanada.com/ar/permanent-residence-fees/)[الجنسية الكنديةالشروط المطلوبة بعد الإقامة الدائمة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/canadian-citizenship/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
+[رسوم الإقامة الدائمةالمبلغ للشخص والمجموع لعائلتك.اقرأ الصفحة ←](https://www.atlcanada.com/ar/permanent-residence-fees/)[الطلبات قيد الانتظارالمدد الحالية وماذا تفعل إذا طال الانتظار.اقرأ الصفحة ←](https://www.atlcanada.com/ar/pending-applications/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
 
 آخر تحديث: 5 نوفمبر 2026.
 
@@ -14554,6 +14718,173 @@ URL : https://www.atlcanada.com/ar/official-fees/
 
 ---
 
+# طلبك قيد الانتظار لدى IRCC: المدة وماذا تفعل | ATL Canada
+URL : https://www.atlcanada.com/ar/pending-applications/
+
+[الرئيسية](https://www.atlcanada.com/ar/) › الطلبات قيد الانتظار
+
+أرقام ديسمبر 2026
+
+## طلبك قيد الانتظار لدى IRCC
+
+كم عدد الطلبات المنتظرة، وكم تستغرق، وماذا يمكنك أن تفعل خلال الانتظار.
+
+[تحدث معنا عن ملفك](https://wa.me/15142956635?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20ATL%20Canada%D8%8C%20%D8%B7%D9%84%D8%A8%D9%8A%20%D9%82%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1.%20%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%3A%20.%20%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D8%A5%D9%8A%D8%AF%D8%A7%D8%B9%3A%20.)[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
+
+### كم عدد الطلبات المنتظرة؟
+
+-
+- 1 492 135 طلبًا لم يصدر قرار نهائي بشأنه، كل الفئات
+
+إقامة مؤقتة إقامة دائمة الجنسية
+
+المس أحد الأعمدة تظهر التفاصيل هنا.
+
+الطلبات التي لم تكتمل معالجتها في 31 أكتوبر 2026، أي أقل بـ 16 540 من الشهر السابق. يشمل المجموع أيضًا الملفات التي ما زالت ضمن الآجال العادية.
+
+### اطّلع على كل الأرقام
+
+الفئة الطلبات
+
+الجنسية: الطلبات 322 860
+
+تأشيرات الزيارة 287 450
+
+الإقامة الدائمة: حماية 286 025
+
+الإقامة الدائمة: اقتصاد 236 955
+
+الإقامة الدائمة: عائلة 166 980
+
+الجنسية: الإثبات 139 175
+
+تصاريح الدراسة 26 990
+
+تصاريح العمل 25 700
+
+المجموع 1 492 135
+
+### كم تستغرق المعالجة؟
+
+البرنامج المدة المعلنة
+
+فئة الخبرة الكندية 6 أشهر
+
+العمال المهرة (الفدرالي) 9 أشهر
+
+مرشحو المقاطعات، الدخول السريع 7 أشهر
+
+مرشحو المقاطعات، خارج الدخول السريع 13 شهرًا
+
+العمال المهرة في كيبيك 11 شهرًا
+
+الزوج في الخارج، خارج كيبيك 18 شهرًا
+
+الزوج في الخارج، كيبيك 34 شهرًا
+
+المدد المعلنة في 7 ديسمبر 2026. إنها تقديرات، وقد يسير ملفك أسرع أو أبطأ.
+
+بالنسبة للتأشيرة وتصريح الدراسة أو العمل، تختلف المدة حسب بلدك. راسلنا لنعطيك المدة الحالية.
+
+### كيف تتابع طلبك؟
+
+#### احتفظ برقمين
+
+رقم الزبون (UCI) ورقم الطلب. تجدهما في إشعار الاستلام.
+
+#### راجع حسابك على الإنترنت
+
+هناك تصل رسائل IRCC أولًا.
+
+#### راقب بريدك الإلكتروني
+
+تحقق من البريد غير المرغوب أيضًا، فلكل طلب وثيقة أجل محدد.
+
+#### هل لديك ممثل؟
+
+تصل الرسائل إليه. اطلب منه نسخة من كل رسالة.
+
+### تجاوز طلبك المدة: ماذا تفعل؟
+
+#### 1. تحقق من مدة اليوم
+
+تتغير كثيرًا. قارنها بتاريخ إشعار الاستلام.
+
+#### 2. ابحث عن رسالة فاتتك
+
+البصمات أو الفحص الطبي أو وثيقة مطلوبة: سهو واحد يوقف الملف كله.
+
+#### 3. راسل IRCC مرة واحدة فقط
+
+استعمل استمارة IRCC الإلكترونية. الإرسال مرة ثانية لا يسرّع الرد.
+
+#### 4. اطلب نسخة من ملفك
+
+هذا حقك أينما كنت. ولدى IRCC مبدئيًا 30 يومًا للرد.
+
+غالبًا ما تبيّن هذه الملاحظات سبب التأخير. يمكننا قراءتها معك وتحضير الرد. وإذا أصبح الانتظار غير معقول، يمكن لمحامٍ اللجوء إلى المحكمة الفدرالية. هذا نادر، ونخبرك متى يستحق التفكير فيه.
+
+### خلال الانتظار، احمِ وضعك القانوني
+
+#### تصريحك ينتهي قريبًا
+
+قدّم طلب التمديد قبل تاريخ الانتهاء، فيمكنك البقاء في كندا حتى صدور القرار.
+
+#### يمكنك غالبًا مواصلة العمل
+
+إذا كنت تمدد تصريح العمل، فاحتفظ بالعمل نفسه وبالشروط نفسها دون مغادرة كندا.
+
+#### انتهى تصريحك
+
+لديك 90 يومًا لطلب استعادة الوضع. ولا يمكنك العمل خلال هذه الفترة.
+
+#### تغيّر وضعك
+
+العنوان أو الجواز أو العمل أو الزواج أو الولادة: أخبر IRCC دون تأخير.
+
+### أسئلة شائعة
+
+### لماذا ما زال طلبي قيد الانتظار؟
+
+في الغالب يسير طلبك بشكل عادي. وقد تنقصه وثيقة، أو يكون التحقق الأمني جاريًا، أو يكون البرنامج قد بلغ هدفه السنوي.
+
+### لم يتحرك طلبي منذ أشهر. هل هذه علامة سيئة؟
+
+لا. قد تبقى الحالة المعروضة على الإنترنت كما هي مدة طويلة ثم تتغير دفعة واحدة.
+
+### هل يمكن الدفع لتسريع الطلب؟
+
+لا. لا يستطيع أي مستشار أو محامٍ شراء معالجة ذات أولوية. احذر من كل من يعرض ذلك.
+
+### هل يمكنني السفر خلال معالجة طلبي؟
+
+يتوقف ذلك على وضعك وتأشيرتك. إذا كنت تنتظر تمديدًا داخل كندا، فتحدث معنا قبل السفر، فقد تفقد حق العمل عند عودتك.
+
+### هل يمكنكم متابعة طلب أودعته بنفسي؟
+
+نعم في أغلب الحالات. توقّع استمارة تسمح لنا بالتواصل مع IRCC باسمك.
+
+آخر تحديث: 28 ديسمبر 2026.
+
+### مكاتبنا
+
+#### مونتريال
+
+8405, boulevard Viau, Montréal (Québec) H1R 2T6, Canada
+
+الاستشارات بالهاتف أو واتساب.
+
+#### الدار البيضاء
+
+325 Emile Zola, Casablanca, Maroc
+
+العنوان للاستئناس فقط. الاستشارات عن بُعد.
+
+المعلومات الواردة في هذه الصفحة عامة، ولا تغني عن تقييم شخصي لملفك. قوانين الهجرة تتغير كثيرًا، فتواصل معنا أو اتصل بنا لتقييم حالتك. لا نضمن أي نتيجة.
+
+
+---
+
 # رسوم الإقامة الدائمة في كندا: التكلفة للعائلة | ATL Canada
 URL : https://www.atlcanada.com/ar/permanent-residence-fees/
 
@@ -14788,7 +15119,7 @@ URL : https://www.atlcanada.com/ar/permanent-residence/
 
 ### صفحات تفيدك في ملفك
 
-[رسوم الإقامة الدائمةالمبلغ للشخص والمجموع لعائلتك.اقرأ الصفحة ←](https://www.atlcanada.com/ar/permanent-residence-fees/)[ما هي شهادة CSQ؟الخطوات والتكلفة ومدة الصلاحية.اقرأ الصفحة ←](https://www.atlcanada.com/ar/csq-quebec-selection-certificate/)[الجنسية الكنديةالشروط المطلوبة بعد الإقامة الدائمة.اقرأ الصفحة ←](https://www.atlcanada.com/ar/canadian-citizenship/)
+[رسوم الإقامة الدائمةالمبلغ للشخص والمجموع لعائلتك.اقرأ الصفحة ←](https://www.atlcanada.com/ar/permanent-residence-fees/)[ما هي شهادة CSQ؟الخطوات والتكلفة ومدة الصلاحية.اقرأ الصفحة ←](https://www.atlcanada.com/ar/csq-quebec-selection-certificate/)[الطلبات قيد الانتظارالمدد الحالية وماذا تفعل إذا طال الانتظار.اقرأ الصفحة ←](https://www.atlcanada.com/ar/pending-applications/)
 
 آخر تحديث: 5 نوفمبر 2026.
 
@@ -16342,7 +16673,7 @@ URL : https://www.atlcanada.com/ar/work-permit/
 
 ### صفحات تفيدك في ملفك
 
-[تجديد تصريح العملمتى تقدّم الطلب وكم تدفع وكيف تواصل العمل.اقرأ الصفحة ←](https://www.atlcanada.com/ar/work-permit-renewal/)[هجرة رجال الأعمالأين وصلت برامج المستثمرين ورواد الأعمال.اقرأ الصفحة ←](https://www.atlcanada.com/ar/business-immigration/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
+[تجديد تصريح العملمتى تقدّم الطلب وكم تدفع وكيف تواصل العمل.اقرأ الصفحة ←](https://www.atlcanada.com/ar/work-permit-renewal/)[الطلبات قيد الانتظارالمدد الحالية وماذا تفعل إذا طال الانتظار.اقرأ الصفحة ←](https://www.atlcanada.com/ar/pending-applications/)[رُفض طلبك: ماذا تفعل؟معنى أسباب الرفض وخياراتك ومهلها.اقرأ الصفحة ←](https://www.atlcanada.com/ar/refused-application/)
 
 آخر تحديث: 5 نوفمبر 2026.
 

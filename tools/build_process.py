@@ -29,7 +29,7 @@ X = {
    ('Que se passe-t-il si ma demande est refusée ?', 'Nous analysons la lettre avec vous et regardons les options. Déposer la même demande une seconde fois ne suffit presque jamais. Voyez notre page ' + a_('/demande-refusee-immigration-canada/', 'Demande refusée') + '.'),
    ('J\'ai déjà déposé ma demande seul. Pouvez-vous la reprendre ?', 'Souvent, oui. Nous regardons d\'abord ce qui a été envoyé, puis nous vous disons si nous pouvons vous représenter pour la suite.'),
    ('Puis-je être accompagné depuis l\'étranger ?', 'Oui. Tout se fait à distance, où que vous viviez, en français, en anglais ou en arabe.')],
-  rel=[('/documents-a-preparer-immigration-canada/', 'Documents à préparer'), ('/evaluer-mon-dossier/', 'Évaluer mon dossier'), ('/honoraires/', 'Honoraires')], upd='Dernière mise à jour : 28 décembre 2026.'),
+  rel=[('/dossiers-en-attente-ircc/', 'Demande en attente'), ('/documents-a-preparer-immigration-canada/', 'Documents à préparer'), ('/evaluer-mon-dossier/', 'Évaluer mon dossier'), ('/honoraires/', 'Honoraires')], upd='Dernière mise à jour : 28 décembre 2026.'),
 'en': dict(home=('/en/', 'Home'), crumb='How a case works', title='How a Canadian immigration case works, step by step | ATL Canada',
   desc='The 6 steps of an immigration case with ATL Canada: what we do, what you do, when you pay and what happens after your application is filed.',
   eb='Support · Clients worldwide', h1='How your immigration case works', lede='From the first consultation to the decision: what we do, what you do and when you pay.',
@@ -52,7 +52,7 @@ X = {
    ('What happens if my application is refused?', 'We analyze the letter with you and look at the options. Filing the same application a second time is almost never enough. See our ' + a_('/en/refused-application/', 'Refused application') + ' page.'),
    ('I already filed on my own. Can you take over?', 'Often, yes. We first look at what was sent, then tell you whether we can represent you from there.'),
    ('Can I be supported from abroad?', 'Yes. Everything is done remotely, wherever you live, in English, French or Arabic.')],
-  rel=[('/en/documents-checklist/', 'Documents to prepare'), ('/en/evaluate-my-case/', 'Assess my case'), ('/en/fees/', 'Our fees')], upd='Last updated: December 28, 2026.'),
+  rel=[('/en/pending-applications/', 'Pending application'), ('/en/documents-checklist/', 'Documents to prepare'), ('/en/evaluate-my-case/', 'Assess my case'), ('/en/fees/', 'Our fees')], upd='Last updated: December 28, 2026.'),
 'ar': dict(home=('/ar/', 'الرئيسية'), crumb='سير الملف', title='كيف يسير ملف الهجرة إلى كندا خطوة بخطوة | ATL Canada',
   desc='مراحل ملف الهجرة الست مع ATL Canada: ما نقوم به، وما تقوم به أنت، ومتى تدفع، وماذا يحدث بعد إيداع الطلب.',
   eb='مرافقة · زبناء من كل أنحاء العالم', h1='كيف يسير ملف هجرتك', lede='من الاستشارة الأولى إلى القرار: ما نقوم به، وما تقوم به أنت، ومتى تدفع.',
@@ -75,7 +75,7 @@ X = {
    ('ماذا لو رُفض طلبي؟', 'نحلّل الرسالة معك وننظر في الخيارات. إعادة إيداع الطلب نفسه لا تكفي في أغلب الحالات. اطّلع على صفحة ' + a_('/ar/refused-application/', 'طلب مرفوض') + '.'),
    ('أودعت طلبي بنفسي. هل يمكنكم متابعته؟', 'نعم في كثير من الحالات. نراجع أولًا ما أُرسل، ثم نخبرك إن كان بإمكاننا تمثيلك في ما تبقى.'),
    ('هل يمكن مرافقتي من خارج كندا؟', 'نعم. كل شيء يتم عن بُعد أينما كنت، بالعربية أو الفرنسية أو الإنجليزية.')],
-  rel=[('/ar/documents-checklist/', 'الوثائق المطلوبة'), ('/ar/evaluate-my-case/', 'قيّم ملفك'), ('/ar/fees/', 'الأتعاب')], upd='آخر تحديث: 28 ديسمبر 2026.')}
+  rel=[('/ar/pending-applications/', 'طلب قيد الانتظار'), ('/ar/documents-checklist/', 'الوثائق المطلوبة'), ('/ar/evaluate-my-case/', 'قيّم ملفك'), ('/ar/fees/', 'الأتعاب')], upd='آخر تحديث: 28 ديسمبر 2026.')}
 if __name__ == '__main__':
     gen(X, {'fr': 'deroulement-dossier-immigration/', 'en': 'en/case-process/', 'ar': 'ar/case-process/'}, '2026-12-28')
     print('build_process : 3 pages')
