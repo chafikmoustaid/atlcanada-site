@@ -100,10 +100,6 @@ P = {  # page FR : (EN, AR, {langue: (pour qui, l'essentiel)}) ; faits repris du
   'fr': ("Les candidats de tous les pays qui parlent bien français, même si ce n'est pas leur langue maternelle.", "Le niveau NCLC 7 dans les quatre compétences donne jusqu'à 50 points de plus et l'accès aux tirages francophones."),
   'en': ('Candidates from any country who speak French well, even as a second language.', 'NCLC 7 in all four skills gives up to 50 extra points and access to French-language draws.'),
   'ar': ('للمرشحين من جميع البلدان الذين يتقنون الفرنسية، حتى إن لم تكن لغتهم الأم.', 'مستوى NCLC 7 في المهارات الأربع يمنح حتى 50 نقطة إضافية ويفتح باب السحوبات المخصصة للناطقين بالفرنسية.')}),
- 'candidats-provinces-canada': ('provincial-nominee', 'provincial-nominee', {
-  'fr': ("Les personnes dont le métier ou le projet correspond aux besoins d'une province et qui veulent s'y établir.", 'La province vous nomme, puis IRCC décide de la résidence permanente. Avec Entrée express, la nomination ajoute 600 points.'),
-  'en': ("People whose occupation or project matches a province's needs and who want to settle there.", 'The province nominates you, then IRCC decides on permanent residence. With Express Entry, a nomination adds 600 points.'),
-  'ar': ('لمن تتوافق مهنتهم أو مشروعهم مع حاجيات مقاطعة ويريدون الاستقرار فيها.', 'ترشّحك المقاطعة، ثم تقرر IRCC بشأن الإقامة الدائمة. ومع الدخول السريع، يضيف الترشيح 600 نقطة.')}),
  'immigration-quebec-canada': ('immigrate-to-quebec', 'immigrate-to-quebec', {
   'fr': ("Les travailleurs qualifiés qui veulent s'établir au Québec.", 'Deux temps : la sélection par le Québec (CSQ), puis la résidence permanente auprès d\'IRCC.'),
   'en': ('Skilled workers who want to settle in Quebec.', 'Two stages: selection by Quebec (CSQ), then permanent residence with IRCC.'),

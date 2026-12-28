@@ -22,6 +22,7 @@ python3 tools/build_family.py
 python3 tools/build_visitor.py
 python3 tools/build_express.py
 python3 tools/build_residence.py
+python3 tools/build_provinces.py
 python3 tools/quebec_neutral.py
 python3 tools/contact_icons.py
 python3 tools/icons_v2.py

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""À CHAQUE MISE À JOUR DES DÉLAIS, reprendre aussi les mêmes chiffres dans build_residence.py (tableau des délais), build_express.py (question « Combien de temps ») et build_family.py (section « Combien de temps ? »), en FR, EN et AR.
+"""À CHAQUE MISE À JOUR DES DÉLAIS, reprendre aussi les mêmes chiffres dans build_residence.py (tableau des délais), build_provinces.py (tableau avec ou sans Entrée express), build_express.py (question « Combien de temps ») et build_family.py (section « Combien de temps ? »), en FR, EN et AR.
 « Dossiers en attente chez IRCC » (FR/EN/AR) : graphique, délais, suivi, recours. Gabarit : build_study.gen. Idempotent.
 MISE À JOUR : changer V (demandes non finalisées, page « Les rouages du système de traitement » de canada.ca, publiée vers le 15 du mois), SPACE, PREV, les dates et DEL (délais affichés par IRCC).
 Chiffres : au 31 oct. 2026, page du 15 déc. 2026. Délais : au 7 déc. 2026. Statut maintenu, rétablissement 90 jours, accès au dossier en 30 jours : vérifiés le 28 déc. 2026."""
