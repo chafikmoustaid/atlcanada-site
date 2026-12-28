@@ -149,7 +149,7 @@ def gen(X, DST, ISO):  # gabarit commun, aussi utilisé par build_lottery.py
             + ''.join(sec(k % 2, t, b) for k, (t, b) in enumerate(x['body']))
             + f'<section class="sp{" alt" if len(x["body"]) % 2 else ""}" id="faq"><div class="wrap"><h2>{x["fh"]}</h2><div class="faq-list">' + ''.join(f'<details class="faq-item"{" open" if k == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for k, (q, a) in enumerate(x['faq'])) + '</div></div></section>\n'
             + f'<section class="sp{"" if len(x["body"]) % 2 else " alt"}"><div class="wrap">\n<p class="note" style="margin-top:0">{x["upd"]}</p>\n<div class="related" style="display:flex;flex-wrap:wrap;gap:12px">' + ''.join(f'<a class="btn btn-outline" style="color:var(--ink);border-color:var(--ink)" href="{u}">{t}</a>' for u, t in x['rel']) + '</div></div></section>\n' + office + '\n')
-        new = re.sub(r'(?<=\d) (?=\d{3}(?!\d))|(?<=\d) (?=\$)|(?<=295) (?=6635)', '\u00a0', new)  # montants et téléphone jamais coupés
+        new = re.sub(r'>[^<]+<', lambda q: re.sub(r'(?<=\d) (?=\d{3}(?!\d))|(?<=\d) (?=\$)|(?<=295) (?=6635)', '\u00a0', q.group(0)), new)  # montants et téléphone jamais coupés (texte seulement, pas les attributs ni les icônes)
         os.makedirs(R + DST[l], exist_ok=True); open(R + DST[l] + 'index.html', 'w', encoding='utf-8').write(head + new + foot)
 def llms(mark, line):
     p = R + 'llms.txt'; ll = open(p, encoding='utf-8').read()
