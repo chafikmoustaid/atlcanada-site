@@ -9,6 +9,7 @@ python3 tools/build_study.py
 python3 tools/build_lottery.py
 python3 tools/build_local_fees.py
 python3 tools/build_draws.py
+python3 tools/build_csq.py
 python3 tools/contact_icons.py
 python3 tools/icons_v2.py
 python3 tools/contact_band.py
