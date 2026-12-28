@@ -497,3 +497,12 @@ main .btn-solid:hover,section .btn-solid:hover,section .btn-solid:focus-visible{
 .rf-d{color:#C2161E;font-weight:700}.rf-d i{display:none}
 .rf-n{margin:20px 0 0;padding:16px 20px;border-inline-start:4px solid #E1232B;background:#fff;color:var(--ink);max-width:none}
 @media (max-width:760px){.rf-h{display:none}.rf-r{grid-template-columns:1fr;gap:8px;padding:18px 20px}.rf-r:nth-child(2){border-top:0}.rf-d i{display:inline;font-style:normal;font-weight:600;color:var(--ink)}.rf-d i::after{content:" : "}}
+/* Portrait sur la page À propos (tools/photo_apropos.py) */
+.qui{display:grid;grid-template-columns:320px minmax(0,1fr);column-gap:56px;grid-template-rows:auto 1fr}
+.qui>.qui-ph{grid-row:1/span 2;margin:0}
+.qui-ph img{display:block;width:100%;height:auto;border-radius:14px;border-bottom:5px solid #E1232B}
+.qui-ph figcaption{margin-top:16px;line-height:1.55;color:var(--ink-soft)}
+.qui-ph figcaption strong{display:block;font-family:'Lora',serif;font-size:1.2rem;color:var(--ink)}
+.qui-ph figcaption span{display:block}
+[dir=rtl] .qui-ph figcaption strong{font-family:'Cairo',sans-serif}
+@media (max-width:760px){.qui{display:block}.qui>.qui-ph{max-width:320px;margin:0 0 34px}}
