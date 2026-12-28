@@ -37,6 +37,7 @@ python3 tools/country_links.py
 python3 tools/useful_links.py
 python3 tools/photo_apropos.py
 python3 tools/header_nav.py
+python3 tools/price_pages.py
 python3 tools/price_faq.py
 python3 tools/ar_typo.py
 python3 tools/fr_en_typo.py

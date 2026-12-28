@@ -17,8 +17,8 @@
   "t": "Citoyenneté canadienne : les conditions | ATL Canada"
  },
  "/cout-visa-visiteur-canada/": {
-  "t": "Coût d'un visa de visiteur Canada : 100 $ + 85 $ | ATL Canada",
-  "d": "Un visa de visiteur pour le Canada coûte 100 $ par personne, plus 85 $ de biométrie, soit 185 $. Maximum de 500 $ de visa par famille. Prix du super visa inclus."
+  "t": "Frais visa visiteur Canada : prix 100 $ + 85 $ | ATL Canada",
+  "d": "Prix d'un visa visiteur pour le Canada : 185 $ par personne, 370 $ pour un couple, 670 $ au maximum en famille. Visa touriste, super visa et AVE (7 $)."
  },
  "/demande-refusee-immigration-canada/": {
   "t": "Demande d'immigration refusée : délais et recours | ATL Canada",
@@ -44,8 +44,8 @@
   "d": "Cinq questions pour savoir quelle voie regarder en premier : études, travail, résidence permanente, Québec, famille. Orientation gratuite, puis consultation."
  },
  "/frais-officiels-immigration-canada/": {
-  "t": "Liste des frais IRCC : visas, permis, résidence | ATL Canada",
-  "d": "Tous les frais d'IRCC au même endroit : visa de visiteur 100 $, permis d'études 150 $, permis de travail 155 $, résidence permanente 1 590 $, biométrie 85 $."
+  "t": "Liste des frais IRCC : visa 100 $, études 150 $ | ATL Canada",
+  "d": "Frais IRCC à jour : visa de visiteur 100 $, permis d'études 150 $, permis de travail 155 $, résidence permanente 1 590 $, citoyenneté 653 $. Totaux par famille."
  },
  "/gens-affaires-immigration-canada/": {
   "t": "Immigration d'affaires au Canada et au Québec | ATL Canada",
@@ -128,8 +128,8 @@
   "d": "Study permit for Canada, from abroad or from inside Canada: attestation letter, proof of funds, extension, change of institution."
  },
  "/en/visitor-visa-cost/": {
-  "t": "Canada visitor visa cost: $100 + $85 biometrics | ATL Canada",
-  "d": "A Canadian visitor visa costs $100 per person plus $85 for biometrics: $185 in total. Family maximum of $500 for visas. Super visa cost included."
+  "t": "Canada visitor visa fee: $100 + $85 biometrics | ATL Canada",
+  "d": "Canada visitor visa cost: $185 for one person, $370 for a couple, $670 maximum for a family. Tourist visa, super visa and eTA ($7) prices included."
  },
  "/en/visitor-visa/": {
   "t": "Visitor visa and super visa for Canada | ATL Canada"
@@ -160,28 +160,28 @@
   "d": "تصريح العمل في كندا من الخارج أو من داخلها: المرتبط بصاحب عمل أو المفتوح، LMIA، التمديد، الوضع المحتفَظ به، تصريح العمل بعد التخرج."
  },
  "/ar/visitor-visa-cost/": {
-  "t": "تكلفة تأشيرة الزيارة إلى كندا: 100 $ + 85 $ | ATL Canada",
-  "d": "تكلف تأشيرة الزيارة إلى كندا 100 $ للشخص، تُضاف إليها 85 $ للبيانات البيومترية، أي 185 $. والحد الأقصى للتأشيرات 500 $ للعائلة. مع تكلفة السوبر فيزا."
+  "t": "رسوم تأشيرة الزيارة إلى كندا: 100 $ + 85 $ | ATL Canada",
+  "d": "تكلفة تأشيرة الزيارة إلى كندا: 185 $ للشخص، 370 $ للزوجين، و670 $ كحد أقصى للعائلة. مع سعر التأشيرة السياحية والسوبر فيزا وإذن eTA (7 $)."
  },
  "/en/official-fees/": {
-  "t": "IRCC fees list: visas, permits, permanent residence | ATL Canada",
-  "d": "All IRCC fees in one place: visitor visa $100, study permit $150, work permit $155, permanent residence $1,590, biometrics $85. Updated December 22, 2026."
+  "t": "IRCC fees list: visa $100, study permit $150 | ATL Canada",
+  "d": "Current IRCC fees: visitor visa $100, study permit $150, work permit $155, permanent residence $1,590, citizenship $653. Totals for couples and families."
  },
  "/ar/official-fees/": {
-  "t": "لائحة رسوم IRCC: التأشيرات والتصاريح والإقامة | ATL Canada",
-  "d": "كل رسوم IRCC في مكان واحد: تأشيرة الزيارة 100 $، تصريح الدراسة 150 $، تصريح العمل 155 $، الإقامة الدائمة 1 590 $، البيانات البيومترية 85 $."
+  "t": "لائحة رسوم IRCC: التأشيرة 100 $ والدراسة 150 $ | ATL Canada",
+  "d": "رسوم IRCC المحدّثة: تأشيرة الزيارة 100 $، تصريح الدراسة 150 $، تصريح العمل 155 $، الإقامة الدائمة 1 590 $، الجنسية 653 $. مع المجموع حسب العائلة."
  },
  "/cout-permis-etudes-canada/": {
-  "t": "Frais du permis d'études au Canada : 150 $ + 85 $ | ATL Canada",
-  "d": "Un permis d'études canadien coûte 150 $, plus 85 $ de biométrie, soit 235 $ en frais du gouvernement. Voyez aussi les frais à prévoir en plus et nos honoraires."
+  "t": "Frais permis d'études Canada : prix 150 $ + 85 $ | ATL Canada",
+  "d": "Prix d'un permis d'études au Canada : 235 $ avec la biométrie, 150 $ pour une prolongation. Voyez aussi le total avec un conjoint et l'argent à prouver."
  },
  "/en/study-permit-cost/": {
   "t": "Canada study permit fee: $150 + $85 biometrics | ATL Canada",
-  "d": "A Canadian study permit costs $150 plus $85 for biometrics: $235 in government fees. See the extra costs to plan for and our own fees."
+  "d": "Canada study permit cost: $235 with biometrics, $150 for an extension. See the total with a spouse and the money you have to prove."
  },
  "/ar/study-permit-cost/": {
   "t": "رسوم تصريح الدراسة في كندا: 150 $ + 85 $ | ATL Canada",
-  "d": "يكلف تصريح الدراسة في كندا 150 $، تُضاف إليها 85 $ للبيانات البيومترية، أي 235 $ رسومًا حكومية. واطّلع على التكاليف الإضافية وعلى أتعابنا."
+  "d": "تكلفة تصريح الدراسة في كندا: 235 $ مع البيانات البيومترية، و150 $ للتمديد. مع المجموع عند مرافقة الزوج أو الزوجة والمبلغ المطلوب إثباته."
  },
  "/en/refused-application/": {
   "t": "Canada visa or permit refused: options and deadlines | ATL Canada",

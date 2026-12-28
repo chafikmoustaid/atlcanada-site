@@ -3,6 +3,7 @@
 Les montants sont lus dans les tableaux des pages Honoraires et Frais officiels : si un tableau change, les réponses suivent. Idempotent.
 Lancé par postprocess.sh, après price_cta.py et avant les scripts de typographie."""
 import re, os, json, html
+from price_pages import extra_faq
 R = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')) + '/'
 rd = lambda p: open(R + p + 'index.html', encoding='utf-8').read()
 SL = {'fr': ('honoraires/', 'frais-officiels-immigration-canada/', 'budget-immigration-canada/', 'cout-visa-visiteur-canada/', 'cout-permis-etudes-canada/'),
@@ -77,7 +78,8 @@ for l, sl in SL.items():
     F = faq(l)
     for k, p in enumerate(sl):
         s = o = rd(p)
-        if k < 2: s = put(s, F[k])
+        qa = (F[k] if k < 2 else []) + extra_faq.get(p, [])
+        if qa: s = put(s, qa)
         s = re.sub(r'<!-- PTOOLS -->.*?<!-- /PTOOLS -->\n', '', s, flags=re.S)
         t, L = TOOLS[l]
         sec = (f'<!-- PTOOLS --><section class="ptools"><div class="wrap"><h2>{t}</h2><div class="pt-grid">'

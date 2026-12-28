@@ -522,3 +522,11 @@ main .btn-solid:hover,section .btn-solid:hover,section .btn-solid:focus-visible{
 .cal-t h3{margin:0 0 6px;font-size:1.2rem;line-height:1.35;color:var(--ink)}
 .cal-t p{margin:0;color:var(--ink-soft);line-height:1.65;text-wrap:pretty}
 @media (max-width:700px){.cal-t li{grid-template-columns:1fr;gap:4px;padding-inline-start:24px}}
+/* Repères de prix (tools/price_pages.py) */
+.px{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:0 0 34px}
+.px div{background:#fff;border:1px solid #dfe6f0;border-top:3px solid #E1232B;border-radius:10px;padding:16px 18px;box-shadow:0 6px 18px rgba(22,35,61,.07)}
+.px span{display:block;color:var(--ink-soft);font-size:.95rem;line-height:1.4}
+.px strong{display:block;margin-top:4px;color:#16233D;font-size:1.65rem;line-height:1.2;white-space:nowrap}
+.px-h{margin-top:34px}
+@media (max-width:800px){.px{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.px div{padding:13px 14px}.px strong{font-size:1.35rem}}
+@media (max-width:600px){.px-t th:nth-child(3),.px-t td:nth-child(3){display:none}}
