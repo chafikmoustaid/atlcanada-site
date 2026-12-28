@@ -16,6 +16,7 @@ python3 tools/build_process.py
 python3 tools/build_about.py
 python3 tools/build_pending.py
 python3 tools/build_choose.py
+python3 tools/build_studypermit.py
 python3 tools/quebec_neutral.py
 python3 tools/contact_icons.py
 python3 tools/icons_v2.py

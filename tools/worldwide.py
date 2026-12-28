@@ -92,10 +92,6 @@ LAB = {'fr': ('En bref', 'Pour qui', "L'essentiel", 'Nos honoraires', 'De votre 
        'en': ('At a glance', 'Who it is for', 'The essentials', 'Our fees', 'From your country', 'from', 'Exact quote after the consultation.', 'Remote consultation wherever you are, in French, English or Arabic.'),
        'ar': ('باختصار', 'لمن؟', 'الأهم', 'أتعابنا', 'من بلدك', 'ابتداءً من', 'سعر محدد بعد الاستشارة.', 'استشارة عن بُعد أينما كنت، بالعربية أو الفرنسية أو الإنجليزية.')}
 P = {  # page FR : (EN, AR, {langue: (pour qui, l'essentiel)}) ; faits repris du contenu de chaque page
- 'permis-etudes-canada-maroc': ('study-permit', 'study-permit-morocco', {
-  'fr': ("Les personnes admises dans un établissement d'enseignement désigné, à l'étranger ou déjà au Canada.", "Une lettre d'admission, une lettre d'attestation dans la plupart des cas, et des preuves de fonds."),
-  'en': ('People admitted to a designated learning institution, abroad or already in Canada.', 'A letter of acceptance, an attestation letter in most cases, and proof of funds.'),
-  'ar': ('للمقبولين في مؤسسة تعليمية معتمدة، سواء كانوا في الخارج أو داخل كندا.', 'رسالة قبول، ورسالة تصديق في معظم الحالات، وما يثبت الموارد المالية.')}),
  'permis-de-travail-canada': ('work-permit', 'work-permit', {
   'fr': ("Les travailleurs de toute nationalité, à l'étranger ou déjà au Canada.", "Deux types : le permis lié à un employeur, qui demande une offre d'emploi, et le permis ouvert, réservé à des situations précises."),
   'en': ('Workers of any nationality, abroad or already in Canada.', 'Two types: the employer-specific permit, which requires a job offer, and the open permit, for specific situations only.'),

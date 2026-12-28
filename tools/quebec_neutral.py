@@ -15,10 +15,7 @@ S = {
  'ar/immigrate-to-quebec': [
   ("خلال الاستشارة، ننظر معك فيما إذا كان ملفك يناسب مسار الاختيار من طرف كيبيك أو مسارًا فدراليًا مثل الدخول السريع، وما الوثائق التي ينبغي إعدادها وبأي ترتيب.", "بعد حصولك على CSQ، نُعدّ معك طلب الإقامة الدائمة لدى IRCC. وننظر أيضًا فيما إذا كان مسار فدرالي، مثل الدخول السريع، يناسب ملفك."),
   ("قبل أي قرار، تحقق معنا من وضعها المحدَّث.", "قبل أي قرار، تحقق من وضعها المحدَّث."),
-  ("وننظر معك خلال الاستشارة فيما ينطبق على ملفك.", "لذلك خطط مبكرًا لاختبار فرنسية معترف به.")],
- 'permis-etudes-canada-maroc': [("une étape provinciale s'ajoute (le CAQ) : nous la voyons avec vous en consultation si votre projet passe par là.", "une étape provinciale s'ajoute avant le permis d'études : le CAQ, délivré par le Québec.")],
- 'en/study-permit': [("a provincial step is added (the CAQ): we go through it with you at the consultation if your plan goes that way.", "a provincial step is added before the study permit: the CAQ, issued by Quebec.")],
- 'ar/study-permit-morocco': [("تُضاف خطوة إقليمية (شهادة قبول كيبيك، CAQ)، نشرحها معك خلال الاستشارة إذا كان مشروعك يمر عبرها.", "تُضاف خطوة إقليمية قبل تصريح الدراسة: شهادة قبول كيبيك (CAQ) التي تمنحها كيبيك.")]}
+  ("وننظر معك خلال الاستشارة فيما ينطبق على ملفك.", "لذلك خطط مبكرًا لاختبار فرنسية معترف به.")]}
 W = lambda t: r'[\s\u00a0\u202f]+'.join(re.escape(x) for x in re.split(r'\s+', re.sub(r' (?=[:;?!])', ' ', t))).replace("'", "(?:'|&\\#x27;|’)")
 n = 0
 for d, L in S.items():
