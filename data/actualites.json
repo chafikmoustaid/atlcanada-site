@@ -1,32 +1,5 @@
 [
   {
-    "id": "quebec-frais-mii-hausse-1er-janvier-2027-28-decembre-2026",
-    "date": "2026-12-28",
-    "tag_fr": "Québec",
-    "title_fr": "Québec : les frais d'immigration augmentent le 1er janvier 2027",
-    "summary_fr": "Le ministère de l'Immigration et de l'Intégration (MII) indexe tous ses tarifs de 3,15 % au 1er janvier 2027. La demande de sélection permanente d'un travailleur qualifié passe de 940 $ à 970 $, et chaque membre de la famille qui l'accompagne de 201 $ à 207 $. Le CAQ pour études passe de 135 $ à 139 $, le CAQ pour travailler et la demande d'EIMT de l'employeur de 233 $ à 240 $, et l'engagement de parrainage familial de 335 $ à 346 $. La plus forte hausse touche l'évaluation comparative des études faites hors Québec, qui passe de 141 $ à 192 $. Les montants à prouver pour la capacité financière dans les programmes augmentent eux aussi de 3,15 %.",
-    "impact_fr": "Les tarifs actuels s'appliquent jusqu'au 31 décembre. Si vous préparez une demande d'évaluation comparative, de CSQ ou de CAQ, prévoyez les nouveaux montants dans votre budget, et vérifiez aussi la capacité financière exigée pour votre famille, puisqu'elle augmente elle aussi. Nous pouvons faire le calcul avec vous.",
-    "sources": [
-      {
-        "name": "Gouvernement du Québec (quebec.ca) : avis du 21 décembre 2026 sur la majoration des tarifs du MII",
-        "url": "https://www.quebec.ca/nouvelles/actualites/details/majoration-droits-exigibles-services-ministere-immigration-integration-mii-73625"
-      },
-      {
-        "name": "Gouvernement du Québec (quebec.ca) : tableau des frais exigés en 2027",
-        "url": "https://cdn-contenu.quebec.ca/cdn-contenu/immigration/publications/fr/TAB_frais_2027.pdf"
-      }
-    ],
-    "visuels": [
-      {
-        "src": "/assets/actu/quebec-frais-mii-hausse-1er-janvier-2027-28-decembre-2026.png",
-        "width": 1600,
-        "height": 1188,
-        "alt_fr": "Frais du ministère de l'Immigration et de l'Intégration du Québec, 2026 puis 2027. Sélection permanente, travailleur qualifié : 940 $ puis 970 $. Chaque membre de la famille qui l'accompagne : 201 $ puis 207 $. Entrepreneur ou travailleur autonome : 1 272 $ puis 1 312 $. Parrainage familial, première personne : 335 $ puis 346 $ ; chaque autre personne : 135 $ puis 139 $. CAQ pour travailler : 233 $ puis 240 $. CAQ pour étudier : 135 $ puis 139 $. Employeur, EIMT ou offre d'emploi permanent : 233 $ puis 240 $. Hausse d'environ 3 % pour toutes ces demandes. Évaluation comparative des études faites hors Québec : 141 $ puis 192 $, soit 36 % de plus. Les montants à prouver pour la capacité financière augmentent aussi de 3,15 %.",
-        "caption_fr": "Les principaux frais du MII en 2026 et à partir du 1er janvier 2027."
-      }
-    ]
-  },
-  {
     "id": "saskatchewan-sinp-secteurs-plafonnes-janvier-2027-28-decembre-2026",
     "date": "2026-12-28",
     "tag_fr": "Provinces",
@@ -54,30 +27,29 @@
     ]
   },
   {
-    "id": "nouveau-brunswick-tirages-pcnb-16-18-decembre-2026-28-decembre-2026",
+    "id": "quebec-frais-mii-hausse-1er-janvier-2027-28-decembre-2026",
     "date": "2026-12-28",
-    "tag_fr": "Provinces",
-    "themes": [
-      "tirages",
-      "prov",
-      "express"
-    ],
-    "title_fr": "Nouveau-Brunswick : 627 invitations en trois tirages, du 16 au 18 décembre",
-    "summary_fr": "Le Programme des candidats du Nouveau-Brunswick a envoyé 627 invitations à présenter une demande de nomination. Le 18 décembre, 308 sont allées au volet Entrée express, voie Emploi au Nouveau-Brunswick, et 196 au volet Travailleurs qualifiés, voies Diplômés du Nouveau-Brunswick et Expérience au Nouveau-Brunswick. Le 16 décembre, l'initiative stratégique a invité 123 francophones des voies Priorités francophones et Travailleurs francophones. Les trois tirages couvrent la construction, la santé, la fabrication, l'éducation et les services sociaux et communautaires, les autres métiers, les professionnels et les TI, ainsi que la vente et les services.",
-    "impact_fr": "Ces tirages visent des personnes qui ont déjà un lien solide avec la province : un emploi, un diplôme ou plusieurs mois de résidence au Nouveau-Brunswick. Depuis le 1er décembre, par exemple, la voie Travailleurs francophones demande 12 mois de résidence. Si vous vivez au Nouveau-Brunswick avec un permis de travail ou d'études, nous pouvons vérifier avec vous si votre déclaration d'intérêt est prête pour les prochains tirages.",
+    "tag_fr": "Québec",
+    "title_fr": "Québec : les frais d'immigration augmentent le 1er janvier 2027",
+    "summary_fr": "Le ministère de l'Immigration et de l'Intégration (MII) indexe tous ses tarifs de 3,15 % au 1er janvier 2027. La demande de sélection permanente d'un travailleur qualifié passe de 940 $ à 970 $, et chaque membre de la famille qui l'accompagne de 201 $ à 207 $. Le CAQ pour études passe de 135 $ à 139 $, le CAQ pour travailler et la demande d'EIMT de l'employeur de 233 $ à 240 $, et l'engagement de parrainage familial de 335 $ à 346 $. La plus forte hausse touche l'évaluation comparative des études faites hors Québec, qui passe de 141 $ à 192 $. Les montants à prouver pour la capacité financière dans les programmes augmentent eux aussi de 3,15 %.",
+    "impact_fr": "Les tarifs actuels s'appliquent jusqu'au 31 décembre. Si vous préparez une demande d'évaluation comparative, de CSQ ou de CAQ, prévoyez les nouveaux montants dans votre budget, et vérifiez aussi la capacité financière exigée pour votre famille, puisqu'elle augmente elle aussi. Nous pouvons faire le calcul avec vous.",
     "sources": [
       {
-        "name": "Gouvernement du Nouveau-Brunswick (gnb.ca) : rondes d'invitation et de sélection",
-        "url": "https://www.gnb.ca/en/topic/family-home-community/immigration/invitation-selection-rounds.html"
+        "name": "Gouvernement du Québec (quebec.ca) : avis du 21 décembre 2026 sur la majoration des tarifs du MII",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/majoration-droits-exigibles-services-ministere-immigration-integration-mii-73625"
+      },
+      {
+        "name": "Gouvernement du Québec (quebec.ca) : tableau des frais exigés en 2027",
+        "url": "https://cdn-contenu.quebec.ca/cdn-contenu/immigration/publications/fr/TAB_frais_2027.pdf"
       }
     ],
     "visuels": [
       {
-        "src": "/assets/actu/nouveau-brunswick-tirages-pcnb-16-18-decembre-2026-28-decembre-2026.png",
+        "src": "/assets/actu/quebec-frais-mii-hausse-1er-janvier-2027-28-decembre-2026.png",
         "width": 1600,
-        "height": 1447,
-        "alt_fr": "Tirages du Programme des candidats du Nouveau-Brunswick, du 16 au 18 décembre 2026 : 627 invitations. Entrée express, voie Emploi au Nouveau-Brunswick : 308 invitations le 18 décembre, déclarations reçues jusqu'au 7 décembre. Travailleurs qualifiés, voies Diplômés et Expérience au Nouveau-Brunswick : 196 invitations le 18 décembre, déclarations reçues jusqu'au 15 décembre. Initiative stratégique, voies Priorités francophones et Travailleurs francophones : 123 invitations le 16 décembre, déclarations reçues jusqu'au 6 décembre. Secteurs : construction, santé, fabrication, éducation et services sociaux, autres métiers, professionnels et TI, vente et services.",
-        "caption_fr": "Les trois tirages du Nouveau-Brunswick de décembre 2026, volet par volet."
+        "height": 1188,
+        "alt_fr": "Frais du ministère de l'Immigration et de l'Intégration du Québec, 2026 puis 2027. Sélection permanente, travailleur qualifié : 940 $ puis 970 $. Chaque membre de la famille qui l'accompagne : 201 $ puis 207 $. Entrepreneur ou travailleur autonome : 1 272 $ puis 1 312 $. Parrainage familial, première personne : 335 $ puis 346 $ ; chaque autre personne : 135 $ puis 139 $. CAQ pour travailler : 233 $ puis 240 $. CAQ pour étudier : 135 $ puis 139 $. Employeur, EIMT ou offre d'emploi permanent : 233 $ puis 240 $. Hausse d'environ 3 % pour toutes ces demandes. Évaluation comparative des études faites hors Québec : 141 $ puis 192 $, soit 36 % de plus. Les montants à prouver pour la capacité financière augmentent aussi de 3,15 %.",
+        "caption_fr": "Les principaux frais du MII en 2026 et à partir du 1er janvier 2027."
       }
     ]
   },
