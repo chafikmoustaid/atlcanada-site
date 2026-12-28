@@ -85,6 +85,19 @@ def fdate(iso, lang):
     return f"{'1er' if d.day == 1 else d.day} {MOIS_FR[d.month-1]} {d.year}"
 
 # ---------- images allégées (WebP) et thèmes de filtre ----------
+def thumb(src):
+    """Vignette WebP de 800 px pour les listes (l'image complète reste sur la page de l'article)."""
+    big = img_src(src); p = R + big.lstrip('/')
+    if not big.startswith('/assets/actu/') or not os.path.exists(p): return big
+    os.makedirs(R + 'assets/actu/m', exist_ok=True)
+    n = 'assets/actu/m/' + os.path.splitext(os.path.basename(big))[0] + '.webp'
+    if not os.path.exists(R + n) or os.path.getmtime(R + n) < os.path.getmtime(p):
+        from PIL import Image
+        im = Image.open(p); im = im.convert('RGB')
+        if im.width > 800: im = im.resize((800, round(im.height * 800 / im.width)), Image.LANCZOS)
+        im.save(R + n, 'WEBP', quality=78, method=6)
+    return '/' + n if os.path.getsize(R + n) < os.path.getsize(p) else big
+
 def img_src(src):
     """Retourne la version WebP d'une illustration PNG (créée si besoin), si elle est plus légère."""
     if not src.lower().endswith('.png') or not src.startswith('/assets/'):
@@ -128,7 +141,7 @@ def card(it, lang):
     th = ''
     if it.get('visuels'):
         v0 = it['visuels'][0]
-        th = f'<a href="{url}" tabindex="-1" aria-hidden="true"><img class="news-thumb" src="{e(img_src(v0["src"]))}" alt="" width="{v0["width"]}" height="{v0["height"]}" loading="lazy" decoding="async"></a>'
+        th = f'<a href="{url}" tabindex="-1" aria-hidden="true"><img class="news-thumb" src="{e(thumb(v0["src"]))}" alt="" width="{v0["width"]}" height="{v0["height"]}" loading="lazy" decoding="async"></a>'
     return (f'<article class="news-card reveal">{th}<p class="news-meta"><span class="news-tag">{e(it["tag_"+lang])}</span>'
             f'<time datetime="{it["date"]}">{fdate(it["date"], lang)}</time></p>'
             f'<h3>{e(it["title_"+lang])}</h3><p>{e(it["summary_"+lang])}</p>'
@@ -281,7 +294,7 @@ def article(it, p, lang, solo=False):
     while k < len(pr) and len(short) + len(pr[k]) < 230: short += ' ' + pr[k]; k += 1
     if it['id'] in PAGES:
         v = it['visuels'][0] if it.get('visuels') else None
-        img = f'<a class="ni-img" href="{news_url(it["id"], lang)}" tabindex="-1" aria-hidden="true"><img src="{e(img_src(v["src"]))}" alt="" width="{v["width"]}" height="{v["height"]}" loading="lazy" decoding="async"></a>' if v else ''
+        img = f'<a class="ni-img" href="{news_url(it["id"], lang)}" tabindex="-1" aria-hidden="true"><img src="{e(thumb(v["src"]))}" alt="" width="{v["width"]}" height="{v["height"]}" loading="lazy" decoding="async"></a>' if v else ''
         return top.replace('class="news-item"', 'class="news-item ni-page"', 1) + f'<p>{e(short)}</p><p class="ni-more"><a href="{news_url(it["id"], lang)}">{LIST[lang][0]}</a></p>{img}</article>'
     rest = ' '.join(pr[k:]); imp = it['impact_' + lang]; imp = re.sub(r'^(?:Ce que cela signifie pour vous[ \u00a0]?: |What this means for you: |(?:ما معنى ذلك بالنسبة لك|ما يعنيه ذلك لكم|ماذا يعني ذلك لك)[ \u00a0]?: )', '', imp); imp = imp[:1].upper() + imp[1:]
     return (top + f'<p>{e(short)}</p><details class="ni-det"><summary>{LIST[lang][1]}</summary>' + (f'<p>{e(rest)}</p>' if rest else '') + figs
