@@ -12,6 +12,7 @@
     var h = a.getAttribute('href');
     if (/^https:\/\/(wa\.me|api\.whatsapp\.com)\/\d/.test(h)) compter('whatsapp');
     else if (/^tel:/.test(h)) compter('appel');
+    else if (/\.pdf$/.test(h)) compter('liste-pdf');
     else if (/^mailto:/.test(h)) compter('courriel');
   }, true);
   document.addEventListener('submit', function (ev) {

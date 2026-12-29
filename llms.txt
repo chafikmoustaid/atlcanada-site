@@ -104,6 +104,7 @@ Texte intégral du site (français, anglais, arabe) : https://www.atlcanada.com/
 - [English: news](https://www.atlcanada.com/en/news/): Canadian immigration news explained simply
 - [English: Express Entry points calculator](https://www.atlcanada.com/en/express-entry-calculator/): estimate your CRS score
 - [English: applications pending at IRCC](https://www.atlcanada.com/en/pending-applications/): interactive chart
+- [Liste à imprimer, permis d'études (PDF)](https://www.atlcanada.com/telecharger/liste-permis-etudes-canada-atl-canada.pdf) · [English](https://www.atlcanada.com/telecharger/canada-study-permit-checklist-atl-canada.pdf) · [العربية](https://www.atlcanada.com/telecharger/canada-study-permit-checklist-arabic-atl-canada.pdf)
 
 ## Pages en arabe (العربية)
 - [من نحن: ATL Canada مستشار هجرة مرخَّص](https://www.atlcanada.com/ar/about/)

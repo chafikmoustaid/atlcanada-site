@@ -66,6 +66,7 @@ python3 tools/price_cta.py
 python3 tools/seo_sections.py
 python3 tools/country_links.py
 python3 tools/useful_links.py
+python3 tools/pdf_link.py
 python3 tools/photo_apropos.py
 python3 tools/header_nav.py
 python3 tools/price_faq.py

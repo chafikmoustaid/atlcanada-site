@@ -405,3 +405,11 @@ main>section.sp>.wrap>h2{margin-bottom:20px}
 .hero-tiles .ht-t{font-size:.92rem;min-width:0;overflow-wrap:anywhere}
 }
 @media (max-width:860px){.reveal{opacity:1!important;transform:none!important;transition:none!important}}
+
+/* Liste PDF à télécharger */
+.pdf-dl{display:flex;align-items:center;justify-content:space-between;gap:18px 28px;margin-top:28px;padding:22px 26px;border-radius:14px;background:#F6EFE3;border-inline-start:4px solid #E1232B}
+.pdf-dl strong{display:block;font-size:1.12rem;color:#16233D;text-wrap:balance}.pdf-dl p{margin:4px 0 0;color:#3A465E;text-wrap:balance}
+.pdf-b{flex:none;text-align:center}.pdf-b a{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:99px;background:#16233D;color:#fff!important;font-weight:700;text-decoration:none}
+.pdf-b a:hover,.pdf-b a:focus-visible{background:#C8161F}.pdf-b small{display:block;margin-top:6px;color:#3A465E;font-size:.93rem}
+@media (max-width:700px){.pdf-dl{flex-direction:column;align-items:stretch;padding:20px}.pdf-b a{width:100%}}
+@media print{.pdf-dl{display:none}}
