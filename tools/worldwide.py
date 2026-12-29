@@ -96,10 +96,6 @@ P = {  # page FR : (EN, AR, {langue: (pour qui, l'essentiel)}) ; faits repris du
   'fr': ("Les travailleurs déjà au Canada dont le permis expire bientôt, ou a expiré depuis moins de 90 jours.", "Déposer au moins 30 jours avant l'expiration, et jamais après, pour garder votre statut."),
   'en': ('Workers already in Canada whose permit expires soon, or expired less than 90 days ago.', 'Apply at least 30 days before expiry, and never after, to keep your status.'),
   'ar': ('للعمال الموجودين في كندا الذين اقترب انتهاء تصريحهم أو انتهى منذ أقل من 90 يومًا.', 'قدّم الطلب قبل 30 يومًا على الأقل من تاريخ الانتهاء، وليس بعده أبدًا، للحفاظ على وضعك القانوني.')}),
- 'entree-express-francophone-maroc': ('express-entry-french', 'express-entry-french', {
-  'fr': ("Les candidats de tous les pays qui parlent bien français, même si ce n'est pas leur langue maternelle.", "Le niveau NCLC 7 dans les quatre compétences donne jusqu'à 50 points de plus et l'accès aux tirages francophones."),
-  'en': ('Candidates from any country who speak French well, even as a second language.', 'NCLC 7 in all four skills gives up to 50 extra points and access to French-language draws.'),
-  'ar': ('للمرشحين من جميع البلدان الذين يتقنون الفرنسية، حتى إن لم تكن لغتهم الأم.', 'مستوى NCLC 7 في المهارات الأربع يمنح حتى 50 نقطة إضافية ويفتح باب السحوبات المخصصة للناطقين بالفرنسية.')}),
 }
 BRIEF = {}
 for fr, (en, ar, t) in P.items():

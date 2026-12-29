@@ -4,7 +4,6 @@ import os, re
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..') + '/'
 # page FR : (page AR, libellé honoraires FR/AR, honoraires, frais gouvernement FR/AR)
 D = {
- 'entree-express-francophone-maroc/': ('ar/express-entry-french/', 'Profil et demande de résidence permanente', 'الملف وطلب الإقامة الدائمة', '2 150', '1 590', True),
 }
 def box(ar, lab, hon, gov, bio):
     if not ar:

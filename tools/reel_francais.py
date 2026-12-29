@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Reel « Français 7, 8 ou 9 : combien de points ? » 1080x1920, 30 i/s, fond bleu nuit (HTML filmé avec Playwright).
-Chiffres : tools/french_ee.py. Usage : python3 tools/reel_francais.py [apercu]"""
+Chiffres : data/tirages.json. Usage : python3 tools/reel_francais.py [apercu]"""
 import base64, pathlib, subprocess, sys
 from playwright.sync_api import sync_playwright
 R = pathlib.Path(__file__).resolve().parent.parent

@@ -107,10 +107,6 @@
   "t": "Express Entry Points Calculator: free CRS score | ATL Canada",
   "d": "Free Express Entry points calculator for Canada: get your CRS score in 2 minutes, compare it with sample profiles and the latest draw cut-offs. No sign-up."
  },
- "/en/express-entry-french/": {
-  "t": "Express Entry French draws 2026: scores needed | ATL Canada",
-  "d": "French Express Entry draws in 2026: 14 draws, 69,500 invitations, cut-offs from 382 to 435. See the score for your French level and the conditions to meet."
- },
  "/en/express-entry/": {
   "t": "Express Entry 2027: requirements, points, cost | ATL Canada"
  },
@@ -195,14 +191,6 @@
  "/ar/express-entry-calculator/": {
   "t": "حاسبة نقاط الدخول السريع إلى كندا مجانًا | ATL Canada",
   "d": "احسب نقاطك في الدخول السريع إلى كندا مجانًا في دقيقتين، وقارن درجتك بأمثلة وبآخر الدرجات المطلوبة في السحوبات. بدون تسجيل."
- },
- "/entree-express-francophone-maroc/": {
-  "t": "Entrée express francophone : tirages 2026 et score | ATL Canada",
-  "d": "Tirages francophones 2026 : 14 tirages, 69 500 invitations, de 382 à 435 points. Voyez le score selon votre niveau de français et les conditions à remplir."
- },
- "/ar/express-entry-french/": {
-  "t": "سحوبات الناطقين بالفرنسية 2026 والدرجة المطلوبة | ATL Canada",
-  "d": "سحوبات الدخول السريع للناطقين بالفرنسية في 2026: 14 سحبًا و69 500 دعوة بدرجات بين 382 و435. اعرف درجتك حسب مستواك في الفرنسية والشروط المطلوبة."
  },
  "/ar/fees/": {
   "t": "أتعابنا 2027: السعر حسب المشروع والمجموع | ATL Canada",
