@@ -12,6 +12,9 @@ TAG = re.compile(r'(<[^>]+>)')
 # Nombre placé AVANT des mots latins (« 325 Emile Zola ») : sans isolation, l'arabe l'affiche de l'autre côté du nom. Demandé par Chafik le 28 déc. 2026.
 LAT = r"[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ'’.\-]*"
 LEAD = re.compile(r"(?<![\w+$.,])(\d[\d\u00a0\u202f]*,?[ \u00a0]" + LAT + r"(?:,?[ \u00a0](?:[A-Z]\d[A-Z]|\d[A-Z]\d|" + LAT + r"))*)")
+# Montants et grands nombres (« 2 150 $ », « 1 095 », « +1 514 295 6635 ») : sans isolation, l'arabe peut afficher « 150 2 ». Étendu à toutes les pages le 28 déc. 2026.
+AMT = re.compile(r"(?<![\w+$.,/])((?:\+1[ \u00a0]514[ \u00a0]295[ \u00a0]6635)|\d{1,3}(?:[\u00a0\u202f]\d{3})+(?:,\d+)?(?:[ \u00a0]?\$)?|\d+(?:[.,]\d+)?[ \u00a0]?\$)(?!\d)|(?<=[\u0600-\u06FF])(\d{1,3}(?:[\u00a0\u202f]\d{3})+(?:[ \u00a0]?\$)?|\d+[ \u00a0]?\$)(?!\d)")
+def montants(t): return ''.join(x if x.startswith('<bdi') else AMT.sub(lambda m: f'<bdi dir="ltr">{m.group(0)}</bdi>', x) for x in re.split(r'(<bdi dir="ltr">.*?</bdi>)', t))
 def isole(s):  # seulement hors des blocs déjà en sens latin
     out, pile = [], []
     for part in SKIP.split(s):
@@ -23,7 +26,7 @@ def isole(s):  # seulement hors des blocs déjà en sens latin
                     if m.group(1): pile and pile.pop()
                     else: pile.append(m.group(2) == 'bdi' or 'dir="ltr"' in t)
                 out.append(t)
-            else: out.append(t if any(pile) or not re.search('[\u0600-\u06FF]', t) else LEAD.sub(r'<bdi dir="ltr">\1</bdi>', t))
+            else: out.append(t if any(pile) or not re.search('[\u0600-\u06FF]', t) else montants(LEAD.sub(r'<bdi dir="ltr">\1</bdi>', t)))
     return ''.join(out)
 def fix(s):
     out = []

@@ -54,7 +54,8 @@
   "d": "Entrepreneurs et investisseurs : programmes fermés, provinces qui acceptent encore, argent exigé, étapes, Québec et pièges à éviter."
  },
  "/honoraires/": {
-  "d": "Nos honoraires de départ : permis d'études et de travail, Entrée express, parrainage, citoyenneté et plus. Devis final après consultation, entente écrite."
+  "t": "Honoraires 2027 : prix par projet, frais compris | ATL Canada",
+  "d": "Combien coûte votre projet au Canada ? Nos prix de départ, les frais du gouvernement et le total : études, travail, visite, résidence, famille."
  },
  "/immigration-quebec-canada/": {
   "t": "Immigrer au Québec 2027 : PSTQ, CSQ, étapes | ATL Canada",
@@ -118,7 +119,8 @@
   "d": "Sponsor a child, spouse or parent to Canada: conditions, age limit, cost ($180 per child) and proof of the relationship."
  },
  "/en/fees/": {
-  "d": "Our starting fees for study and work permits, Express Entry, sponsorship, citizenship and more. Final quote after the consultation, written agreement first."
+  "t": "Our fees 2027: price per project, total cost | ATL Canada",
+  "d": "How much will your project in Canada cost? Our starting prices, the government fees and the total: study, work, visit, residence, family."
  },
  "/en/pending-applications/": {
   "t": "Applications pending at IRCC: interactive chart | ATL Canada",
@@ -201,5 +203,9 @@
  "/ar/express-entry-french/": {
   "t": "سحوبات الناطقين بالفرنسية 2026 والدرجة المطلوبة | ATL Canada",
   "d": "سحوبات الدخول السريع للناطقين بالفرنسية في 2026: 14 سحبًا و69 500 دعوة بدرجات بين 382 و435. اعرف درجتك حسب مستواك في الفرنسية والشروط المطلوبة."
+ },
+ "/ar/fees/": {
+  "t": "أتعابنا 2027: السعر حسب المشروع والمجموع | ATL Canada",
+  "d": "كم يكلّف مشروعك في كندا؟ أسعارنا الابتدائية والرسوم الحكومية والمجموع: الدراسة والعمل والزيارة والإقامة والعائلة."
  }
 }
