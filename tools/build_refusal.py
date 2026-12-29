@@ -129,13 +129,12 @@ REL = {'fr': [('/honoraires/', 'Honoraires'), ('/documents-a-preparer-immigratio
 for l, x in X.items():
     f = R + x['path'] + 'index.html'; s = o = open(f, encoding='utf-8').read(); u = '/' + x['path']
     i, j = s.index('<main>'), s.index('</main>'); main = s[i:j]
-    trust = re.search(r'<section class="sp(?: alt)?"[^>]*><div class="wrap"><div class="trustbox">.*?</section>\n?', main, re.S).group(0).replace('class="sp alt"', 'class="sp"', 1)
     office = re.search(r'<section class="sp" id="bureaux">.*?</section>', main, re.S).group(0)
     rel = '<div class="related" style="display:flex;flex-wrap:wrap;gap:12px">' + ''.join(f'<a class="btn btn-outline" style="color:var(--ink);border-color:var(--ink)" href="{u2}">{t2}</a>' for u2, t2 in REL[l]) + '</div>'; home = re.search(r'<p class="crumb">(<a.*?</a>)', main).group(1)
     svg = re.search(r'class="fab-wa"[^>]*>(<svg.*?</svg>)', s, re.S).group(1).replace('<svg ', '<svg class="wa-ico" ', 1)
     cta = f'<div class="hero-cta"><a class="btn hc-wa" href="https://wa.me/15142956635?text={quote(x["wa"][1])}" target="_blank" rel="noopener">{svg}{x["wa"][0]}</a><a class="btn hc-rdv" href="{x["rdv"][0]}">{x["rdv"][1]}</a></div>'
     new = (f'<main>\n<section class="pg-hero"><div class="wrap">\n  <p class="crumb">{home} › {x["crumb"]}</p>\n  <p class="eyebrow">{x["eb"]}</p>\n  <h1>{x["h1"]}</h1>\n  <p class="lede">{x["lede"]}</p>\n  {cta}\n</div></section>\n'
-           + ''.join(sec(k % 2, t, b) for k, (t, b) in enumerate(x['body'])) + trust
+           + ''.join(sec(k % 2, t, b) for k, (t, b) in enumerate(x['body']))
            + f'<section class="sp alt" id="faq"><div class="wrap"><h2>{x["fh"]}</h2><div class="faq-list">' + ''.join(f'<details class="faq-item"{" open" if k == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for k, (q, a) in enumerate(x['faq'])) + '</div></div></section>\n'
            + f'<section class="sp"><div class="wrap">\n<p class="note" style="margin-top:0">{x["upd"]}</p>\n{rel}</div></section>\n' + office + '\n')
     s = s[:i] + new + s[j:]

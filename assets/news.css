@@ -75,3 +75,4 @@ nav.primary a.nav-news:hover,nav.primary a.nav-news:focus-visible{background:#c9
 .ni-det[open]>summary{margin-bottom:14px}
 .list-cta{margin:34px 0 0}
 @media (max-width:760px){.ni-page{display:flex;flex-direction:column}.ni-page .ni-img{order:-1;margin:0 0 16px}}
+@media (max-width:345px){.news-card h2,.news-card h3,.news-card h2 a,.news-card h3 a{font-size:1.12rem;overflow-wrap:anywhere;word-break:break-word}}

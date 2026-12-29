@@ -10,7 +10,7 @@
 #crs-app .bd-c{gap:8px}
 #crs-app .bd-c button{text-align:center}
 #crs-app legend label{font:inherit;color:inherit;margin:0}
-.cr-t{font:inherit;font-weight:600;color:var(--ink);background:none;border:0;border-bottom:1.5px solid #DF2029;padding:8px 0 3px;margin-top:8px;cursor:pointer;text-align:start}
+.cr-t{font:inherit;font-weight:600;color:var(--ink);background:none;border:0;border-bottom:1.5px solid #DF2029;padding:11px 0 5px;margin-top:4px;min-height:44px;cursor:pointer;text-align:start}
 .cr-t:focus-visible{outline:3px solid #DF2029;outline-offset:3px}
 .cr-o{margin:0}
 .cr-4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}

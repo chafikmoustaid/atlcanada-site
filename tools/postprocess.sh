@@ -2,7 +2,6 @@
 # À lancer après build_news.py / build_pages.py / build_pages_ar.py, dans cet ordre.
 cd "$(dirname "$0")/.." || exit 1
 python3 tools/build_privacy.py
-python3 tools/build_renewal.py
 python3 tools/build_refusal.py
 python3 tools/build_study.py
 python3 tools/build_lottery.py
@@ -32,6 +31,7 @@ python3 tools/build_countries.py
 python3 tools/build_morocco_docs.py
 python3 tools/build_french.py
 python3 tools/build_costs.py
+python3 tools/build_renewal.py
 python3 tools/budget_page.py
 python3 tools/calc_examples.py
 python3 tools/eval_page.py

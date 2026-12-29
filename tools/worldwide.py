@@ -91,12 +91,7 @@ def home(s, l):
 LAB = {'fr': ('En bref', 'Pour qui', "L'essentiel", 'Nos honoraires', 'De votre pays', 'à partir de', 'Devis précis après la consultation.', 'Consultation à distance, où que vous soyez, en français, en anglais ou en arabe.'),
        'en': ('At a glance', 'Who it is for', 'The essentials', 'Our fees', 'From your country', 'from', 'Exact quote after the consultation.', 'Remote consultation wherever you are, in French, English or Arabic.'),
        'ar': ('باختصار', 'لمن؟', 'الأهم', 'أتعابنا', 'من بلدك', 'ابتداءً من', 'سعر محدد بعد الاستشارة.', 'استشارة عن بُعد أينما كنت، بالعربية أو الفرنسية أو الإنجليزية.')}
-P = {  # page FR : (EN, AR, {langue: (pour qui, l'essentiel)}) ; faits repris du contenu de chaque page
- 'renouvellement-permis-travail-canada': ('work-permit-renewal', 'work-permit-renewal', {
-  'fr': ("Les travailleurs déjà au Canada dont le permis expire bientôt, ou a expiré depuis moins de 90 jours.", "Déposer au moins 30 jours avant l'expiration, et jamais après, pour garder votre statut."),
-  'en': ('Workers already in Canada whose permit expires soon, or expired less than 90 days ago.', 'Apply at least 30 days before expiry, and never after, to keep your status.'),
-  'ar': ('للعمال الموجودين في كندا الذين اقترب انتهاء تصريحهم أو انتهى منذ أقل من 90 يومًا.', 'قدّم الطلب قبل 30 يومًا على الأقل من تاريخ الانتهاء، وليس بعده أبدًا، للحفاظ على وضعك القانوني.')}),
-}
+P = {}  # toutes les pages ont maintenant leur propre haut de page
 BRIEF = {}
 for fr, (en, ar, t) in P.items():
     BRIEF[fr + '/'] = t['fr']; BRIEF['en/' + en + '/'] = t['en']; BRIEF['ar/' + ar + '/'] = t['ar']

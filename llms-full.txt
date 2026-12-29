@@ -1899,10 +1899,6 @@ Nous lisons la lettre et votre ancien dossier, nous repérons ce qui a posé pro
 
 La consultation initiale de 30 minutes coûte 50 $, déduits du prix si vous retenez nos services. Nous ne promettons jamais un résultat : la décision appartient aux autorités.
 
-### Un consultant réglementé, pas un intermédiaire
-
-ATL Canada est dirigé par un consultant réglementé en immigration canadienne (CRIC), membre du Collège des consultants en immigration et en citoyenneté (CCIC), permis [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629). Le permis se vérifie dans le [registre public du CCIC](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629).
-
 ### Questions fréquentes
 
 ### Peut-on faire appel d'un refus de visa de visiteur, d'études ou de travail ?
@@ -7163,25 +7159,15 @@ Les informations de cette page sont générales et ne remplacent pas une évalua
 # Renouvellement permis de travail : délai et coût | ATL Canada
 URL : https://www.atlcanada.com/renouvellement-permis-travail-canada/
 
-[Accueil](https://www.atlcanada.com/) › [Permis de travail](https://www.atlcanada.com/permis-de-travail-canada/) › Renouvellement du permis de travail
+[Accueil](https://www.atlcanada.com/) › Renouvellement du permis de travail
 
 Travail · Déjà au Canada
 
 ## Renouvellement du permis de travail au Canada : délai, coût, étapes
 
-Votre permis de travail expire bientôt ? Déposez votre demande au moins 30 jours avant la date d'expiration. Si vous le faites à temps, vous pouvez rester au Canada et, en général, continuer à travailler en attendant la décision.
+Déposez au moins 30 jours avant l'expiration. Si vous êtes à temps, vous restez au Canada et vous continuez en général à travailler.
 
-### En bref
-
-[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
-
-Pour qui Les travailleurs déjà au Canada dont le permis expire bientôt, ou a expiré depuis moins de 90 jours.
-
-L'essentiel Déposer au moins 30 jours avant l'expiration, et jamais après, pour garder votre statut.
-
-Nos honoraires à partir de 650 $ (prolongation ou permis postdiplôme)
-
-De votre pays Consultation à distance, où que vous soyez, en français, en anglais ou en arabe.
+[Parler de mon permis](https://wa.me/15142956635?text=Bonjour%20ATL%20Canada%2C%20mon%20permis%20de%20travail%20expire%20le%20%3A%20.%20Type%20de%20permis%20%28li%C3%A9%20%C3%A0%20un%20employeur%20ou%20ouvert%29%20%3A%20.%20Pays%20%3A%20.)[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
 
 ### Quand déposer votre demande ?
 
@@ -7257,17 +7243,15 @@ Contactez-nous vite : chaque jour compte, et travailler sans autorisation peut n
 
 ### Combien coûte le renouvellement ?
 
-Frais du gouvernement Montant
+- Votre permis Honoraires, dès Gouvernement Total, dès
 
-Permis de travail 155 $
+Permis lié à un employeur 650 $ 155 $ 805 $
 
-Permis ouvert : frais en plus 100 $
+Permis ouvert ou postdiplôme 650 $ 255 $ 905 $
 
-Biométrie, si elle est exigée 85 $
+Taxes en sus sur nos honoraires. La biométrie, à 85 $, s'ajoute seulement si IRCC la demande.
 
-Rétablissement du statut et nouveau permis 405,50 $
-
-Nos honoraires pour une prolongation commencent à 650 $, avec un devis final après la consultation.
+Statut déjà perdu ? Le rétablissement avec un nouveau permis coûte 405,50 $ au gouvernement. [Voir tous les prix](https://www.atlcanada.com/honoraires/).
 
 ### Les erreurs qui coûtent cher
 
@@ -7282,16 +7266,6 @@ Avec un permis lié à un employeur, commencer ailleurs sans autorisation est un
 #### Oublier la famille
 
 Le statut de votre conjoint et de vos enfants a ses propres dates : il se renouvelle séparément.
-
-### Un consultant réglementé, pas un intermédiaire
-
-ATL Canada est dirigé par un consultant réglementé en immigration canadienne (CRIC), membre du Collège des consultants en immigration et en citoyenneté (CCIC), permis [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629). Le permis se vérifie dans le [registre public du CCIC](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629).
-
-### Combien ça coûte ?
-
-[Nos honorairesà partir de 650 $Prolongation ou permis postdiplôme · devis final après la consultation](https://www.atlcanada.com/honoraires/)[Frais du gouvernement155 $payés directement à IRCC · biométrie 85 $ en plus](https://www.atlcanada.com/frais-officiels-immigration-canada/)
-
-Les deux sont distincts : les frais du gouvernement ne sont pas inclus dans nos honoraires. [Voir les honoraires](https://www.atlcanada.com/honoraires/) · [Voir les frais officiels](https://www.atlcanada.com/frais-officiels-immigration-canada/) · [Envoyer à un proche (WhatsApp)](https://wa.me/?text=ATL%20Canada%20%3A%20combien%20co%C3%BBte%20ce%20dossier%20https%3A//www.atlcanada.com/renouvellement-permis-travail-canada/)
 
 ### Questions fréquentes
 
@@ -14664,10 +14638,6 @@ We read the letter and your previous file, find what caused the problem and tell
 
 The initial 30-minute consultation costs $50, deducted from the price if you retain our services. We never promise a result: the decision belongs to the authorities.
 
-### A regulated consultant, not an intermediary
-
-ATL Canada is led by a regulated Canadian immigration consultant (RCIC), a member of the College of Immigration and Citizenship Consultants (CICC), licence [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629). The licence can be checked in the College's public register.
-
 ### Frequently asked questions
 
 ### Can I appeal a refused visitor visa, study permit or work permit?
@@ -15822,25 +15792,15 @@ The information on this page is general and does not replace a personal assessme
 # Work permit renewal Canada: time and cost | ATL Canada
 URL : https://www.atlcanada.com/en/work-permit-renewal/
 
-[Home](https://www.atlcanada.com/en/) › [Work permit](https://www.atlcanada.com/en/work-permit/) › Work permit renewal
+[Home](https://www.atlcanada.com/en/) › Work permit renewal
 
 Work · Already in Canada
 
 ## Work permit renewal in Canada: timing, cost and maintained status
 
-Is your work permit about to expire? Apply at least 30 days before the expiry date. If you apply on time, you can stay in Canada and, in general, keep working while you wait for the decision.
+Apply at least 30 days before the expiry date. If you are on time, you stay in Canada and generally keep working.
 
-### At a glance
-
-[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
-
-Who it is for Workers already in Canada whose permit expires soon, or expired less than 90 days ago.
-
-The essentials Apply at least 30 days before expiry, and never after, to keep your status.
-
-Our fees from $650 (extension or post-graduation permit)
-
-From your country Remote consultation wherever you are, in French, English or Arabic.
+[Talk about my permit](https://wa.me/15142956635?text=Hello%20ATL%20Canada%2C%20my%20work%20permit%20expires%20on%3A%20.%20Type%20of%20permit%20%28employer-specific%20or%20open%29%3A%20.%20Country%3A%20.)[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
 
 ### When should you apply?
 
@@ -15916,17 +15876,15 @@ Contact us quickly: every day counts, and working without authorization can hurt
 
 ### How much does a renewal cost?
 
-Government fees Amount
+- Your permit Our fee, from Government Total, from
 
-Work permit $155
+Employer-specific permit $650 $155 $805
 
-Open work permit: additional fee $100
+Open or post-graduation permit $650 $255 $905
 
-Biometrics, if required $85
+Plus taxes on our fees. Biometrics, at $85, are added only if IRCC asks for them.
 
-Restoration of status and new permit $405.50
-
-Our fees for an extension start at $650, with a final quote after the consultation.
+Status already lost? Restoring it with a new permit costs $405.50 in government fees. [See all prices](https://www.atlcanada.com/en/fees/).
 
 ### Costly mistakes
 
@@ -15941,16 +15899,6 @@ With an employer-specific permit, starting elsewhere without authorization is un
 #### Forgetting your family
 
 The status of your spouse and children has its own dates: it is renewed separately.
-
-### A regulated consultant, not an intermediary
-
-ATL Canada is led by a regulated Canadian immigration consultant (RCIC), a member of the College of Immigration and Citizenship Consultants (CICC), licence [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629). The licence can be checked in the College's public register.
-
-### How much does it cost?
-
-[Our feesfrom $650Extension or post-graduation permit · final quote after the consultation](https://www.atlcanada.com/en/fees/)[Government fees$155paid directly to IRCC · biometrics $85 extra](https://www.atlcanada.com/en/official-fees/)
-
-The two are separate: government fees are not included in our fees. [See our fees](https://www.atlcanada.com/en/fees/) · [See the official fees](https://www.atlcanada.com/en/official-fees/) · [Envoyer à un proche (WhatsApp)](https://wa.me/?text=ATL%20Canada%20%3A%20combien%20co%C3%BBte%20ce%20dossier%20https%3A//www.atlcanada.com/en/work-permit-renewal/)
 
 ### Frequently asked questions
 
@@ -22813,10 +22761,6 @@ URL : https://www.atlcanada.com/ar/refused-application/
 
 تكلفة الاستشارة الأولى (30 دقيقة) 50 $ ، تُخصم من السعر إذا اخترت خدماتنا. ولا نعد أبدًا بنتيجة: القرار يعود إلى السلطات.
 
-### مستشار هجرة مرخَّص، وليس وسيطًا
-
-يديره مستشار هجرة كندي مرخَّص (CRIC)، عضو في الهيئة الكندية لمستشاري الهجرة والمواطنة (CICC/CCIC)، ترخيص رقم [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629). ويمكن التحقق من الترخيص في [السجل العمومي للهيئة](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629).
-
 ### أسئلة شائعة
 
 ### هل يمكن استئناف رفض تأشيرة زيارة أو تصريح دراسة أو عمل؟
@@ -23971,25 +23915,15 @@ URL : https://www.atlcanada.com/ar/whats-changing/
 # تجديد تصريح العمل في كندا: المواعيد والتكلفة | ATL Canada
 URL : https://www.atlcanada.com/ar/work-permit-renewal/
 
-[الرئيسية](https://www.atlcanada.com/ar/) › [تصريح العمل](https://www.atlcanada.com/ar/work-permit/) › تجديد تصريح العمل
+[الرئيسية](https://www.atlcanada.com/ar/) › تجديد تصريح العمل
 
 العمل · داخل كندا
 
 ## تجديد تصريح العمل في كندا: المواعيد والتكلفة ومواصلة العمل
 
-هل اقترب انتهاء تصريح عملك؟ قدّم طلبك قبل 30 يومًا على الأقل من تاريخ الانتهاء. إذا قدّمته في الوقت المناسب، يمكنك البقاء في كندا ومواصلة العمل عمومًا في انتظار القرار.
+قدّم طلبك قبل 30 يومًا على الأقل من تاريخ الانتهاء. وإذا كنت في الموعد، تبقى في كندا وتواصل العمل عمومًا.
 
-### باختصار
-
-[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
-
-لمن؟ للعمال الموجودين في كندا الذين اقترب انتهاء تصريحهم أو انتهى منذ أقل من 90 يومًا.
-
-الأهم قدّم الطلب قبل 30 يومًا على الأقل من تاريخ الانتهاء، وليس بعده أبدًا، للحفاظ على وضعك القانوني.
-
-أتعابنا ابتداءً من 650 $ (التمديد أو تصريح ما بعد التخرج)
-
-من بلدك استشارة عن بُعد أينما كنت، بالعربية أو الفرنسية أو الإنجليزية.
+[لنتحدث عن تصريحي](https://wa.me/15142956635?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20ATL%20Canada%D8%8C%20%D9%8A%D9%86%D8%AA%D9%87%D9%8A%20%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%20%D8%B9%D9%85%D9%84%D9%8A%20%D9%8A%D9%88%D9%85%3A%20.%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%20%28%D9%85%D8%B1%D8%AA%D8%A8%D8%B7%20%D8%A8%D8%B5%D8%A7%D8%AD%D8%A8%20%D8%B9%D9%85%D9%84%20%D8%A3%D9%88%20%D9%85%D9%81%D8%AA%D9%88%D8%AD%29%3A%20.%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%3A%20.)[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
 
 ### متى تقدّم طلبك؟
 
@@ -24065,17 +23999,15 @@ URL : https://www.atlcanada.com/ar/work-permit-renewal/
 
 ### كم يكلف التجديد؟
 
-الرسوم الحكومية المبلغ
+- تصريحك أتعابنا، من رسوم الحكومة المجموع، من
 
-تصريح العمل 155 $
+تصريح مرتبط بصاحب عمل 650 $ 155 $ 805 $
 
-التصريح المفتوح: رسم إضافي 100 $
+تصريح مفتوح أو بعد التخرج 650 $ 255 $ 905 $
 
-البيانات البيومترية، إذا كانت مطلوبة 85 $
+تُضاف الضرائب إلى أتعابنا. أما البيانات البيومترية، وهي 85 $ ، فتُضاف فقط إذا طلبتها IRCC.
 
-استعادة الوضع القانوني مع تصريح جديد 405,50 $
-
-تبدأ أتعابنا للتمديد من 650 $ ، مع سعر نهائي بعد الاستشارة.
+هل فقدت وضعك القانوني؟ تكلّف استعادته مع تصريح جديد 405,50 $ رسومًا حكومية. [اطّلع على كل الأسعار](https://www.atlcanada.com/ar/fees/).
 
 ### أخطاء مكلفة
 
@@ -24090,16 +24022,6 @@ URL : https://www.atlcanada.com/ar/work-permit-renewal/
 #### نسيان العائلة
 
 لوضع زوجك أو زوجتك وأبنائك تواريخه الخاصة، ويُجدَّد على حدة.
-
-### مستشار هجرة مرخَّص، وليس وسيطًا
-
-يديره مستشار هجرة كندي مرخَّص (CRIC)، عضو في الهيئة الكندية لمستشاري الهجرة والمواطنة (CICC/CCIC)، ترخيص رقم [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629). ويمكن التحقق من الترخيص في [السجل العمومي للهيئة](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629).
-
-### كم التكلفة؟
-
-[أتعابناابتداءً من 650 $التمديد أو تصريح ما بعد التخرج · السعر النهائي بعد الاستشارة](https://www.atlcanada.com/ar/fees/)[رسوم الحكومة155 $تُدفع مباشرة إلى IRCC · البيومترية 85$ إضافية](https://www.atlcanada.com/ar/official-fees/)
-
-الاثنان منفصلان: رسوم الحكومة غير مشمولة في أتعابنا. [الأتعاب](https://www.atlcanada.com/ar/fees/) · [الرسوم الرسمية](https://www.atlcanada.com/ar/official-fees/) · [أرسل إلى قريب عبر واتساب](https://wa.me/?text=ATL%20Canada%3A%20%D9%83%D9%85%20%D8%AA%D9%83%D9%84%D9%81%D8%A9%20%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%85%D9%84%D9%81%20https%3A//www.atlcanada.com/ar/work-permit-renewal/)
 
 ### أسئلة شائعة
 

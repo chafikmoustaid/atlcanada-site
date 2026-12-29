@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Page « Renouvellement du permis de travail » en FR/EN/AR, bâtie sur le gabarit de la page Permis de travail (en-tête, pied de page, bureaux,
-encadré des prix). Lancé en premier par postprocess.sh ; idempotent. Règles et frais vérifiés sur le site d'IRCC le 22 déc. 2026."""
-import re, os, json, html
-R = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')) + '/'
-SITE = 'https://www.atlcanada.com'; ISO = '2026-12-28'; e = lambda t: html.escape(t, quote=True)
-SRC = {'fr': 'permis-de-travail-canada/', 'en': 'en/work-permit/', 'ar': 'ar/work-permit/'}
-DST = {'fr': 'renouvellement-permis-travail-canada/', 'en': 'en/work-permit-renewal/', 'ar': 'ar/work-permit-renewal/'}
-info = lambda items: '<div class="info-grid">' + ''.join(f'<div class="info"><h3>{a}</h3><p>{b}</p></div>' for a, b in items) + '</div>'
+"""« Renouvellement du permis de travail » (FR/EN/AR), aux adresses existantes. Gabarit : build_study.gen. Idempotent. Prix : build_fees.py et build_official.py.
+Règles vérifiées sur le site d'IRCC le 22 déc. 2026 ; délais d'oct.-nov. 2026 (108 à 119 jours), lettre WP-EXT de 365 jours depuis avril 2026."""
+from build_study import info, a_, gen
+from build_french import grid, n_
+from build_costs import mk
+from build_fees import H
+from build_official import F
+WP, OWP, BI, RES = F[6], F[7], F[10], 405.5
+if RES != 250.5 + WP: raise SystemExit("build_renewal.py : revoir le rétablissement du statut de travailleur")
+def cost(l, L): m = mk(l); return [(L[0], m(H[2]), m(WP), m(H[2] + WP)), (L[1], m(H[2]), m(WP + OWP), m(H[2] + WP + OWP))]
 steps = lambda items: '<ol class="steps">\n' + ''.join(f'<li><span>{x}</span></li>\n' for x in items) + '</ol>'
 def cmp(c): return '<div class="cmp">' + ''.join(f'<div class="cmp-card{" b" if k else ""}"><h3>{t}</h3>' + ''.join(f'<div class="cmp-row"><b>{a}</b><span>{b}</span></div>' for a, b in rows) + '</div>' for k, (t, rows) in enumerate(c)) + '</div>'
-def table(h, rows): return f'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>{h[0]}</th><th class="num">{h[1]}</th></tr></thead><tbody>' + ''.join(f'<tr><td>{a}</td><td class="num">{b}</td></tr>' for a, b in rows) + '</tbody></table></div>'
-sec = lambda alt, t, b: f'<section class="sp{" alt" if alt else ""}"><div class="wrap"><h2>{t}</h2>\n{b}\n</div></section>\n'
 ld = lambda x: '<bdi dir="ltr">' + x.replace(' ', '\u00a0') + '</bdi>'
 C = {
 'fr': dict(title='Renouvellement de permis de travail au Canada | ATL Canada', desc="Quand renouveler votre permis de travail, combien ça coûte (155 $), si vous pouvez travailler pendant le traitement et quoi faire s'il est déjà expiré.",
@@ -31,8 +31,8 @@ C = {
      ('Moins de 90 jours', "Vous pouvez demander le rétablissement de votre statut en même temps qu'un nouveau permis. Vous devez arrêter de travailler jusqu'à la décision."),
      ('Plus de 90 jours', "En règle générale, il faut quitter le Canada et présenter une nouvelle demande de l'étranger."),
      ('Dans les deux cas', "Contactez-nous vite : chaque jour compte, et travailler sans autorisation peut nuire à vos demandes futures.")])),
-   ('Combien coûte le renouvellement ?', table(('Frais du gouvernement', 'Montant'), [('Permis de travail', '155 $'), ('Permis ouvert : frais en plus', '100 $'), ('Biométrie, si elle est exigée', '85 $'), ('Rétablissement du statut et nouveau permis', '405,50 $')]) +
-     '<p class="note" style="margin-top:18px">Nos honoraires pour une prolongation commencent à 650 $, avec un devis final après la consultation.</p>'),
+   ('Combien coûte le renouvellement ?', grid(('Votre permis', 'Honoraires, dès', 'Gouvernement', 'Total, dès'), cost('fr', ('Permis lié à un employeur', 'Permis ouvert ou postdiplôme')))
+     + n_(f"Taxes en sus sur nos honoraires. La biométrie, à {mk('fr')(BI)}, s'ajoute seulement si IRCC la demande.", f"Statut déjà perdu ? Le rétablissement avec un nouveau permis coûte {mk('fr')(RES)} au gouvernement. " + a_('/honoraires/', 'Voir tous les prix') + '.')),
    ('Les erreurs qui coûtent cher', info([
      ('Attendre la dernière semaine', "Un document manquant peut faire refuser la demande et vous faire perdre le statut maintenu."),
      ("Changer d'emploi trop tôt", "Avec un permis lié à un employeur, commencer ailleurs sans autorisation est un travail non autorisé."),
@@ -61,8 +61,8 @@ C = {
      ('Less than 90 days ago', 'You can apply to restore your status together with a new permit. You must stop working until the decision.'),
      ('More than 90 days ago', 'As a general rule, you must leave Canada and apply again from abroad.'),
      ('In both cases', 'Contact us quickly: every day counts, and working without authorization can hurt your future applications.')])),
-   ('How much does a renewal cost?', table(('Government fees', 'Amount'), [('Work permit', '$155'), ('Open work permit: additional fee', '$100'), ('Biometrics, if required', '$85'), ('Restoration of status and new permit', '$405.50')]) +
-     '<p class="note" style="margin-top:18px">Our fees for an extension start at $650, with a final quote after the consultation.</p>'),
+   ('How much does a renewal cost?', grid(('Your permit', 'Our fee, from', 'Government', 'Total, from'), cost('en', ('Employer-specific permit', 'Open or post-graduation permit')))
+     + n_(f"Plus taxes on our fees. Biometrics, at {mk('en')(BI)}, are added only if IRCC asks for them.", f"Status already lost? Restoring it with a new permit costs {mk('en')(RES)} in government fees. " + a_('/en/fees/', 'See all prices') + '.')),
    ('Costly mistakes', info([
      ('Waiting until the last week', 'A missing document can lead to a refusal and cost you your maintained status.'),
      ('Changing jobs too early', 'With an employer-specific permit, starting elsewhere without authorization is unauthorized work.'),
@@ -91,8 +91,8 @@ C = {
      ('منذ أقل من 90 يومًا', 'يمكنك طلب استعادة وضعك القانوني مع تصريح جديد. ويجب أن تتوقف عن العمل إلى حين صدور القرار.'),
      ('منذ أكثر من 90 يومًا', 'القاعدة العامة هي مغادرة كندا وتقديم طلب جديد من الخارج.'),
      ('في الحالتين', 'اتصل بنا بسرعة: كل يوم مهم، والعمل بدون تصريح قد يضر بطلباتك المقبلة.')])),
-   ('كم يكلف التجديد؟', table(('الرسوم الحكومية', 'المبلغ'), [('تصريح العمل', ld('155 $')), ('التصريح المفتوح: رسم إضافي', ld('100 $')), ('البيانات البيومترية، إذا كانت مطلوبة', ld('85 $')), ('استعادة الوضع القانوني مع تصريح جديد', ld('405,50 $'))]) +
-     '<p class="note" style="margin-top:18px">تبدأ أتعابنا للتمديد من ' + ld('650 $') + '، مع سعر نهائي بعد الاستشارة.</p>'),
+   ('كم يكلف التجديد؟', grid(('تصريحك', 'أتعابنا، من', 'رسوم الحكومة', 'المجموع، من'), cost('ar', ('تصريح مرتبط بصاحب عمل', 'تصريح مفتوح أو بعد التخرج')))
+     + n_(f"تُضاف الضرائب إلى أتعابنا. أما البيانات البيومترية، وهي {mk('ar')(BI)}، فتُضاف فقط إذا طلبتها IRCC.", f"هل فقدت وضعك القانوني؟ تكلّف استعادته مع تصريح جديد {mk('ar')(RES)} رسومًا حكومية. " + a_('/ar/fees/', 'اطّلع على كل الأسعار') + '.')),
    ('أخطاء مكلفة', info([
      ('انتظار الأسبوع الأخير', 'قد تؤدي وثيقة ناقصة إلى رفض الطلب وفقدان وضعك القانوني.'),
      ('تغيير العمل قبل الأوان', 'مع تصريح مرتبط بصاحب عمل، يُعد بدء العمل في مكان آخر بدون إذن عملًا غير مصرح به.'),
@@ -129,28 +129,13 @@ A = {
 for l, (t, b, q) in A.items(): C[l]['body'].insert(1, (t, b)); C[l]['faq'] = q + C[l]['faq']
 C['fr'].update(title='Renouvellement permis de travail : délai et coût | ATL Canada', desc="Renouveler son permis de travail en ligne : délai de 108 à 119 jours, coût de 155 $, quand déposer et comment continuer à travailler pendant le traitement.", h1='Renouvellement du permis de travail au Canada : délai, coût, étapes')
 C['en'].update(title='Work permit renewal Canada: time and cost | ATL Canada', desc='Renew a Canadian work permit online: 108 to 119 days, $155, when to apply and how to keep working while IRCC processes your application.')
-TB = '<style>.tbl .num{text-align:end;white-space:nowrap}</style>'
-for l, c in C.items():
-    s = open(R + SRC[l] + 'index.html', encoding='utf-8').read(); src, dst = '/' + SRC[l], '/' + DST[l]; url = SITE + dst
-    ot = re.search(r'<title>(.*?)</title>', s).group(1); od = re.search(r'<meta name="description" content="(.*?)"', s).group(1)
-    i, j = s.index('<main>'), s.index('</main>'); head, main, foot = s[:i], s[i:j], s[j:]
-    BL = json.load(open(R + 'tools/blocs_modele.json', encoding='utf-8'))[l]; pick = lambda k: BL[k]  # blocs repris de l'ancienne page Permis de travail
-    office = re.search(r'<section class="sp" id="bureaux">.*?</section>', main, re.S).group(0)
-    fees = pick('fee-box').replace(html.escape(SITE + src), url).replace(('https%3A//www.atlcanada.com' + src), 'https%3A//www.atlcanada.com' + dst)
-    head = head.replace(f'content="{ot}"', f'content="{e(c["title"])}"').replace(f'<title>{ot}</title>', f'<title>{e(c["title"])}</title>').replace(f'content="{od}"', f'content="{e(c["desc"])}"')
-    for k in SRC:  # canonique, hreflang, liens de langue
-        head = head.replace(f'href="{SITE}/{SRC[k]}"', f'href="{SITE}/{DST[k]}"').replace(f'content="{SITE}/{SRC[k]}"', f'content="{SITE}/{DST[k]}"')
-        head = re.sub(r'(<a (?=[^>]*lang=")[^>]*href=")/' + re.escape(SRC[k]) + '"', lambda m: m.group(1) + '/' + DST[k] + '"', head)
-    home = {'fr': ('/', 'Accueil'), 'en': ('/en/', 'Home'), 'ar': ('/ar/', 'الرئيسية')}[l]
-    g = json.loads(re.search(r'ld\+json">(.*?)</script>', head, re.S).group(1))
-    g['@graph'] = [n for n in g['@graph'] if n['@type'] in ('ProfessionalService', 'WebSite')] + [
-        {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': c['title'], 'description': c['desc'], 'inLanguage': l, 'dateModified': ISO, 'isPartOf': {'@id': SITE + '/#website'}, 'about': {'@id': SITE + '/#organization'}},
-        {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': n + 1, 'name': a, 'item': SITE + b} for n, (a, b) in enumerate([(home[1], home[0]), ({'fr': 'Permis de travail', 'en': 'Work permit', 'ar': 'تصريح العمل'}[l], src), (c['crumb'], dst)])]},
-        {'@type': 'FAQPage', '@id': url + '#faq', 'inLanguage': l, 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in c['faq']]}]
-    head = re.sub(r'(ld\+json">).*?(</script>)', lambda m: m.group(1) + json.dumps(g, ensure_ascii=False) + m.group(2), head, count=1, flags=re.S)
-    m2 = (f'<main>\n<section class="pg-hero"><div class="wrap">\n  <p class="crumb"><a href="{home[0]}">{home[1]}</a> › <a href="{src}">{g["@graph"][-2]["itemListElement"][1]["name"]}</a> › {c["crumb"]}</p>\n  <p class="eyebrow">{c["eb"]}</p>\n  <h1>{c["h1"]}</h1>\n  <p class="lede">{c["lede"]}</p>\n</div></section>\n'
-          + TB + ''.join(sec(k % 2 == 0, t, b) for k, (t, b) in enumerate(c['body'])) + pick('trustbox') + fees
-          + f'<section class="sp alt" id="faq"><div class="wrap"><h2>{ {"fr": "Questions fréquentes", "en": "Frequently asked questions", "ar": "أسئلة شائعة"}[l]}</h2><div class="faq-list">' + ''.join(f'<details class="faq-item"{" open" if k == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for k, (q, a) in enumerate(c['faq']))
-          + f'</div></div></section>\n<section class="sp"><div class="wrap">\n<p class="note" style="margin-top:18px">{c["upd"]}</p>\n<div class="related"><a class="btn btn-outline" style="color:var(--ink);border-color:var(--ink)" href="{src}">{c["back"]}</a></div></div></section>\n' + office + '\n')
-    os.makedirs(R + DST[l], exist_ok=True); open(R + DST[l] + 'index.html', 'w', encoding='utf-8').write(head + m2 + foot)
-print('build_renewal : 3 pages')
+E = {'fr': dict(home=('/', 'Accueil'), wa=('Parler de mon permis', "Bonjour ATL Canada, mon permis de travail expire le : . Type de permis (lié à un employeur ou ouvert) : . Pays : ."), rdv=('/rendez-vous/', 'Prendre rendez-vous'), fh='Questions fréquentes', rel=[('/permis-de-travail-canada/', 'Permis de travail'), ('/residence-permanente-canada/', 'Résidence permanente'), ('/honoraires/', 'Nos honoraires')]),
+     'en': dict(home=('/en/', 'Home'), wa=('Talk about my permit', 'Hello ATL Canada, my work permit expires on: . Type of permit (employer-specific or open): . Country: .'), rdv=('/en/book-consultation/', 'Book a consultation'), fh='Frequently asked questions', rel=[('/en/work-permit/', 'Work permits'), ('/en/permanent-residence/', 'Permanent residence'), ('/en/fees/', 'Our fees')]),
+     'ar': dict(home=('/ar/', 'الرئيسية'), wa=('لنتحدث عن تصريحي', 'مرحبا ATL Canada، ينتهي تصريح عملي يوم: . نوع التصريح (مرتبط بصاحب عمل أو مفتوح): . البلد: .'), rdv=('/ar/book-consultation/', 'احجز موعدًا'), fh='أسئلة شائعة', rel=[('/ar/work-permit/', 'تصريح العمل'), ('/ar/permanent-residence/', 'الإقامة الدائمة'), ('/ar/fees/', 'أتعابنا')])}
+for l in C: C[l].update(E[l])
+C['fr']['lede'] = "Déposez au moins 30 jours avant l'expiration. Si vous êtes à temps, vous restez au Canada et vous continuez en général à travailler."
+C['en']['lede'] = 'Apply at least 30 days before the expiry date. If you are on time, you stay in Canada and generally keep working.'
+C['ar']['lede'] = 'قدّم طلبك قبل 30 يومًا على الأقل من تاريخ الانتهاء. وإذا كنت في الموعد، تبقى في كندا وتواصل العمل عمومًا.'
+if __name__ == '__main__':
+    gen(C, {'fr': 'renouvellement-permis-travail-canada/', 'en': 'en/work-permit-renewal/', 'ar': 'ar/work-permit-renewal/'}, '2026-12-28')
+    print('build_renewal : 3 pages')

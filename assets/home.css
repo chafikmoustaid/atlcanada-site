@@ -195,3 +195,7 @@ main .trust .tr-main .tr-lic a.tr-num{display:inline-block;margin:0 0 0 4px;padd
 [dir=rtl] main .trust .tr-main .tr-lic a.tr-num{margin:0 4px 0 0}
 main .trust .tr-main .tr-lic a.tr-num:hover,main .trust .tr-main .tr-lic a.tr-num:focus-visible{background:#fff;color:#B5161E}
 @media (max-width:620px){main .trust .tr-main .tr-lic a.tr-num,[dir=rtl] main .trust .tr-main .tr-lic a.tr-num{display:table;margin:5px 0 0}}
+/* Téléphone (relecture du 28 déc. 2026) */
+.menu-toggle{min-width:44px;min-height:44px;align-items:center;justify-content:center}
+@media (max-width:640px){.live-strip .ls-item{padding-block:11px}.service-row a.more,.news-section .news-card .more{padding-block:11px}.fee-k{font-size:.87rem}.hero-tiles .ht-t{font-size:.92rem;min-width:0}.hero-tiles a{padding-inline:8px;gap:8px}}
+@media (max-width:860px){.reveal{opacity:1!important;transform:none!important;transition:none!important}}
