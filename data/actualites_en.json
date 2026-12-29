@@ -1,4 +1,24 @@
 {
+  "bilan-2026-federal-entree-express-ircc-29-decembre-2026": {
+    "tag": "2026 review",
+    "title": "2026 immigration review (1/3): Express Entry and Ottawa's big decisions",
+    "summary": "In 2026, IRCC held 73 Express Entry draws and sent 168,227 invitations to apply for permanent residence. French became the main way in: 69,500 invitations in 14 draws, or 41% of the total, ahead of the Canadian Experience Class (63,750 invitations in 19 draws) and provincial nominees (13,530 in 23 draws). Occupation draws mostly targeted health and social services (11,500 invitations) and trades (6,500), and new categories appeared for physicians, researchers, senior managers, transport and military recruits. On November 3, the points rules changed: a job offer in a high-wage occupation is now worth 50, 70 or 100 points, with no LMIA. At the first Canadian Experience Class draw that followed, on December 9, the minimum score rose to 550, up from 519 in October. On November 5, the 2027-2029 levels plan kept the target at 380,000 permanent residents a year and announced a one-time measure for up to 200,000 people already in Canada. On November 9, the Rural Community Immigration Program became permanent, and on December 1, IRCC kept the 2027 cap on study permit applications at 309,670.",
+    "impact": "if your profile is in the Express Entry pool, French is still your strongest lever: a good TEF Canada or TCF Canada result can change your score. If you are already in Canada on a permit, keep a close eye on the 2027 measure and on your province's draws. If you plan to study, apply early, because spots remain limited. We can review your chances for 2027 with you. Tomorrow, part 2 of this review covers Quebec.",
+    "vis": [
+      {
+        "heading": "Draws month by month",
+        "text": "March was the busiest month, with 20,982 invitations, and May the quietest, with 8,214. From the summer on, French-language draws were the most regular, often with 5,000 invitations each.",
+        "alt": "Express Entry invitations by month in 2026, by draw type. Total: 168,227 invitations in 73 draws. French-language proficiency: 69,500 (41%, 14 draws). Canadian Experience Class: 63,750 (38%, 19 draws). Provincial Nominee Program: 13,530 (8%, 23 draws). Targeted occupations (health, trades, STEM, transport): 19,050 (11%). Other categories (senior managers, physicians, researchers, military): 2,397 (1%). By month: January 15,255, February 19,593, March 20,982, April 15,797, May 8,214, June 9,226, July 15,549, August 15,811, September 11,288, October 17,694, November 8,599, December 10,219.",
+        "caption": "The 73 Express Entry draws of 2026, grouped by month."
+      },
+      {
+        "heading": "Our analysis: trends and challenges",
+        "text": "Three trends stand out this year. First, Canada is mostly choosing people who are already here: from January to October, 61% of new permanent residents had first held temporary status, and the 2027 measure goes the same way. Second, French has become a real advantage: French-language draws invited candidates from 382 to 435 points, compared with 507 to 550 for the Canadian Experience Class. Third, temporary arrivals dropped sharply: 85,320 students and 157,975 workers from January to October, far below the targets of 155,000 and 230,000. In 2027, the challenge will be competition: temporary arrival targets drop again (150,000 students and 220,000 workers), and the new points mostly reward well-paid occupations.",
+        "alt": "Minimum CRS score of each draw in 2026. Canadian Experience Class: between 507 and 523 points from January to October, then 550 on December 9, the first draw after the new points of November 3 (519 at the previous draw). French-language proficiency: between 382 points (August 19) and 435 points (October 16), 424 points at the last draw, on December 16.",
+        "caption": "The minimum score of Canadian Experience Class and French-language draws in 2026."
+      }
+    ]
+  },
   "quebec-frais-mii-hausse-1er-janvier-2027-28-decembre-2026": {
     "tag": "Quebec",
     "title": "Quebec: immigration fees go up on January 1, 2027",

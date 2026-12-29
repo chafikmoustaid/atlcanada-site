@@ -1,5 +1,61 @@
 [
   {
+    "id": "bilan-2026-federal-entree-express-ircc-29-decembre-2026",
+    "date": "2026-12-29",
+    "tag_fr": "Bilan 2026",
+    "tirage": false,
+    "themes": [
+      "express",
+      "rp",
+      "chiffres"
+    ],
+    "title_fr": "Bilan 2026 de l'immigration (1/3) : Entrée express et grandes décisions d'Ottawa",
+    "summary_fr": "En 2026, IRCC a tenu 73 tirages Entrée express et envoyé 168 227 invitations à présenter une demande de résidence permanente. Le français est devenu la première porte d'entrée : 69 500 invitations en 14 tirages, soit 41 % du total, devant l'Expérience canadienne (63 750 invitations en 19 tirages) et les candidats des provinces (13 530 en 23 tirages). Les tirages par profession ont surtout visé la santé et les services sociaux (11 500 invitations) et les métiers (6 500), et de nouvelles catégories sont apparues pour les médecins, les chercheurs, les cadres supérieurs, le transport et les recrues militaires. Le 3 novembre, les règles de points ont changé : une offre d'emploi dans une profession à salaire élevé vaut maintenant 50, 70 ou 100 points, sans EIMT. Au premier tirage de l'Expérience canadienne qui a suivi, le 9 décembre, le score minimum est monté à 550, contre 519 en octobre. Le 5 novembre, le plan des niveaux 2027-2029 a maintenu la cible à 380 000 résidents permanents par an et annoncé une mesure ponctuelle pour jusqu'à 200 000 personnes déjà au Canada. Le 9 novembre, le Programme des communautés rurales est devenu permanent, et le 1er décembre, IRCC a gardé à 309 670 le plafond de demandes de permis d'études pour 2027.",
+    "impact_fr": "si votre profil est dans Entrée express, le français reste votre meilleur levier : un bon résultat au TEF Canada ou au TCF Canada peut changer votre score. Si vous êtes déjà au Canada avec un permis, suivez de près la mesure de 2027 et les tirages de votre province. Si vous visez des études, déposez tôt, car les places restent limitées. Nous pouvons faire le point avec vous sur vos chances pour 2027. Demain, la partie 2 de ce bilan portera sur le Québec.",
+    "sources": [
+      {
+        "name": "IRCC (canada.ca) : rondes d'invitations Entrée express",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html"
+      },
+      {
+        "name": "IRCC (canada.ca) : changements d'Entrée express pour les professions à salaire élevé",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/changes-to-express-entry-for-high-wage-occupations.html"
+      },
+      {
+        "name": "IRCC (canada.ca) : plan des niveaux d'immigration 2027-2029",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/building-a-stronger-canada-through-a-well-managed-predictable-immigration-system.html"
+      },
+      {
+        "name": "IRCC (canada.ca) : Programme d'immigration des communautés rurales",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/canada-creates-a-permanent-immigration-pathway-to-help-rural-communities-attract-and-retain-talent0.html"
+      },
+      {
+        "name": "IRCC (canada.ca) : plafond 2027 des demandes de permis d'études",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html"
+      },
+      {
+        "name": "IRCC (canada.ca) : statistiques sur les étudiants et les travailleurs, données au 31 octobre 2026",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/reports-statistics/statistics-open-data/immigration-stats/students-workers.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/bilan-2026-federal-entree-express-ircc-29-decembre-2026.png",
+        "heading_fr": "Les tirages mois par mois",
+        "text_fr": "Mars a été le mois le plus actif, avec 20 982 invitations, et mai le plus calme, avec 8 214. À partir de l'été, les tirages francophones ont été les plus réguliers, souvent avec 5 000 invitations chacun.",
+        "alt_fr": "Invitations Entrée express par mois en 2026, par type de tirage. Total : 168 227 invitations en 73 tirages. Français : 69 500 (41 %, 14 tirages). Expérience canadienne : 63 750 (38 %, 19 tirages). Candidats des provinces : 13 530 (8 %, 23 tirages). Professions ciblées (santé, métiers, STIM, transport) : 19 050 (11 %). Autres catégories (cadres, médecins, chercheurs, militaires) : 2 397 (1 %). Par mois : janvier 15 255, février 19 593, mars 20 982, avril 15 797, mai 8 214, juin 9 226, juillet 15 549, août 15 811, septembre 11 288, octobre 17 694, novembre 8 599, décembre 10 219.",
+        "caption_fr": "Les 73 tirages Entrée express de 2026, regroupés par mois."
+      },
+      {
+        "src": "/assets/actu/bilan-2026-federal-score-crs-29-decembre-2026.png",
+        "heading_fr": "Notre analyse : tendances et défis",
+        "text_fr": "Trois tendances marquent l'année. D'abord, le Canada choisit surtout des gens déjà sur place : de janvier à octobre, 61 % des nouveaux résidents permanents avaient d'abord un statut temporaire, et la mesure de 2027 va dans le même sens. Ensuite, le français est devenu un vrai avantage : les tirages francophones ont invité des candidats entre 382 et 435 points, contre 507 à 550 pour l'Expérience canadienne. Enfin, les arrivées temporaires ont nettement baissé : 85 320 étudiants et 157 975 travailleurs de janvier à octobre, loin des cibles de 155 000 et 230 000. Pour 2027, le défi sera la concurrence : les cibles d'arrivées temporaires baissent encore (150 000 étudiants et 220 000 travailleurs), et les nouveaux points récompensent surtout les professions bien payées.",
+        "alt_fr": "Score CRS minimum de chaque tirage en 2026. Expérience canadienne : entre 507 et 523 points de janvier à octobre, puis 550 le 9 décembre, premier tirage après les nouveaux points du 3 novembre (519 au tirage précédent). Français : entre 382 points (19 août) et 435 points (16 octobre), 424 points au dernier tirage, le 16 décembre.",
+        "caption_fr": "Le score minimum des tirages Expérience canadienne et Français en 2026."
+      }
+    ]
+  },
+  {
     "id": "saskatchewan-sinp-secteurs-plafonnes-janvier-2027-28-decembre-2026",
     "date": "2026-12-28",
     "tag_fr": "Provinces",
