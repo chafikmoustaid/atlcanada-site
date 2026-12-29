@@ -12,14 +12,14 @@ BAND_FR = ('<section class="calc-promo" aria-label="Calculateur de points Entré
            '<div class="cp-copy"><p class="cp-eyebrow">Outil gratuit · 2 minutes</p>'
            '<h2>Quel est votre score Entrée express ?</h2>'
            '<p>Estimez-le avec la grille d\'IRCC en vigueur depuis le 3 novembre 2026. Vos réponses restent dans votre navigateur.</p>'
-           '<a class="cp-btn2" href="/evaluer-mon-dossier/">Évaluer mon dossier en 5 questions</a> '
+           '<a class="cp-btn2" href="/evaluer-mon-dossier/">Évaluer mon dossier en 1 minute</a> '
            f'<a class="cp-btn" href="{FR_URL}">Calculer mon score <span aria-hidden="true">→</span></a></div>'
            f'<div class="cp-art">{GAUGE}</div></div></section>')
 BAND_AR = ('<section class="calc-promo" aria-label="حاسبة نقاط الدخول السريع"><div class="wrap cp-in">'
            '<div class="cp-copy"><p class="cp-eyebrow">أداة مجانية · دقيقتان</p>'
            '<h2>كم درجتك في الدخول السريع؟</h2>'
            '<p>قدّرها وفق جدول IRCC المعمول به منذ 3 نوفمبر 2026. تبقى إجاباتك داخل متصفحك.</p>'
-           '<a class="cp-btn2" href="/ar/evaluate-my-case/">قيّم ملفك في 5 أسئلة</a> '
+           '<a class="cp-btn2" href="/ar/evaluate-my-case/">قيّم ملفك في دقيقة</a> '
            f'<a class="cp-btn" href="{AR_URL}">احسب درجتي <span aria-hidden="true">←</span></a></div>'
            f'<div class="cp-art">{GAUGE}</div></div></section>')
 
@@ -27,7 +27,7 @@ BAND_EN = ('<section class="calc-promo" aria-label="Express Entry points calcula
            '<div class="cp-copy"><p class="cp-eyebrow">Free tool · 2 minutes</p>'
            '<h2>What is your Express Entry score?</h2>'
            '<p>Estimate it with the IRCC grid in force since November 3, 2026. Your answers stay in your browser.</p>'
-           '<a class="cp-btn2" href="/en/evaluate-my-case/">Assess my case in 5 questions</a> '
+           '<a class="cp-btn2" href="/en/evaluate-my-case/">Assess my case in 1 minute</a> '
            '<a class="cp-btn" href="/en/express-entry-calculator/">Calculate my score <span aria-hidden="true">→</span></a></div>'
            f'<div class="cp-art">{GAUGE}</div></div></section>')
 EN_PAGES = ('en/express-entry/index.html', 'en/express-entry-french/index.html', 'en/permanent-residence/index.html', 'en/provincial-nominee/index.html')

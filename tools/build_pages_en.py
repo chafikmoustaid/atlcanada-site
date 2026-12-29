@@ -88,7 +88,7 @@ P(path='en/', fr='/', ar='ar/', title="Immigration consultant in Canada, based i
 <section class="sp"><div class="wrap"><h2>What we help with</h2>
 <div class="prose"><ul><li>Study permits: applications, extensions and changes of school.</li><li>Work permits: extensions, post-graduation and employer-supported permits.</li><li>Permanent residence: Express Entry, provincial nominee programs and Quebec.</li><li>Family sponsorship of a spouse, partner, parents or grandparents.</li><li>Visitor visas, super visas and Canadian citizenship.</li></ul>
 <p>Read more: <a href="/en/study-permit/">study permit</a>, <a href="/en/work-permit/">work permit</a>, <a href="/en/permanent-residence/">permanent residence</a>, <a href="/en/express-entry/">Express Entry</a>, <a href="/en/provincial-nominee/">provincial nominees</a>, <a href="/en/immigrate-to-quebec/">Quebec</a>, <a href="/en/family-sponsorship/">family sponsorship</a>, <a href="/en/visitor-visa/">visitor visa and super visa</a>, <a href="/en/citizenship/">citizenship</a>, <a href="/en/business-immigration/">business immigration</a>, <a href="/en/express-entry-french/">Express Entry for French speakers</a> and <a href="/en/moroccan-documents/">Moroccan documents</a>.</p>
-<p><a class="btn btn-solid" href="/en/book-consultation/">Book a consultation</a> <a class="btn" href="/en/case-process/">How a case works</a> <a class="btn" href="/en/about/">About us</a></p></div><p><a class="btn" href="/en/evaluate-my-case/">Assess my case in 5 questions</a></p></div></section>''',
+<p><a class="btn btn-solid" href="/en/book-consultation/">Book a consultation</a> <a class="btn" href="/en/case-process/">How a case works</a> <a class="btn" href="/en/about/">About us</a></p></div><p><a class="btn" href="/en/evaluate-my-case/">Assess my case in 1 minute</a></p></div></section>''',
   faq=[("Who is behind ATL Canada?", "ATL Canada is led by a regulated Canadian immigration consultant (RCIC), licence R705645 with the College of Immigration and Citizenship Consultants. The licence can be checked in the College's public register."),
        ("Can I get a consultation in English?", "Yes. Consultations are offered in English, French and Arabic."),
        ("Do you serve only people in Morocco?", "No. We help people from other countries and people already in Canada, for example to extend a work permit. We have offices in Montréal and Casablanca."),
@@ -701,9 +701,9 @@ P(path='en/whats-changing/', fr='ce-qui-change-immigration-canada/', ar='ar/what
   faq=[("Can fees change without notice?", "IRCC generally announces fee changes in advance on its website. We update our page at every check."),
        ("Where can I find the latest Express Entry draws?", "In our news section (in French), updated every day.")])
 
-P(path='en/evaluate-my-case/', fr='evaluer-mon-dossier/', ar='ar/evaluate-my-case/', title="Assess my case in 5 questions | ATL Canada",
+P(path='en/evaluate-my-case/', fr='evaluer-mon-dossier/', ar='ar/evaluate-my-case/', title="Assess my case in 1 minute | ATL Canada",
   desc="Answer five simple questions to find out which immigration route to look at first. Free, takes one minute, nothing is sent or saved.",
-  crumb="Assess my case", eyebrow="Free tool · 1 minute", h1="Assess my case in 5 questions",
+  crumb="Assess my case", eyebrow="Free tool · 1 minute", h1="Assess my case in 1 minute",
   lede="Answer five simple questions to find out which immigration route to look at first. The result is general guidance: your answers are neither sent nor saved.",
   body=f'''{TRUST}
 <section class="sp"><div class="wrap">

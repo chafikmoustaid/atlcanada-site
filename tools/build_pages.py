@@ -681,7 +681,7 @@ PAGES.append(dict(
     desc="Cinq questions pour savoir quelle voie d'immigration regarder en premier : études, travail, résidence permanente, Québec, famille. Orientation générale gratuite, puis consultation avec un consultant réglementé.",
     crumb="Évaluer mon dossier",
     eyebrow="Outil gratuit · 1 minute",
-    h1="Évaluer mon dossier en 5 questions",
+    h1="Évaluer mon dossier en 1 minute",
     lede="Répondez à cinq questions simples pour savoir quelle voie d'immigration regarder en premier. Le résultat est une orientation générale : vos réponses ne sont ni envoyées ni enregistrées.",
     body=f'''{TRUST}
 <section class="sp"><div class="wrap">

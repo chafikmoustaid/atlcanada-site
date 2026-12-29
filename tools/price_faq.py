@@ -9,13 +9,13 @@ rd = lambda p: open(R + p + 'index.html', encoding='utf-8').read()
 SL = {'fr': ('honoraires/', 'frais-officiels-immigration-canada/'),
       'en': ('en/fees/', 'en/official-fees/'),
       'ar': ('ar/fees/', 'ar/official-fees/')}
-TOOLS = {'fr': ('Et votre dossier ?', [('/evaluer-mon-dossier/', 'Évaluer mon dossier', '5 questions pour savoir quelle voie regarder en premier.'),
+TOOLS = {'fr': ('Et votre dossier ?', [('/evaluer-mon-dossier/', 'Évaluer mon dossier', 'Quelques questions pour savoir quelle voie regarder en premier.'),
                                       ('/calculateur-entree-express/', 'Calculer mon score Entrée express', "Une estimation gratuite, avec la grille d'IRCC en vigueur."),
                                       ('/budget-immigration-canada/', 'Calculer mon budget', 'Honoraires et frais du gouvernement réunis.')]),
-         'en': ('What about your case?', [('/en/evaluate-my-case/', 'Assess my case', '5 questions to see which route to look at first.'),
+         'en': ('What about your case?', [('/en/evaluate-my-case/', 'Assess my case', 'A few questions to see which route to look at first.'),
                                          ('/en/express-entry-calculator/', 'Calculate my Express Entry score', 'A free estimate with the current IRCC grid.'),
                                          ('/en/budget-calculator/', 'Calculate my budget', 'Our fees and government fees together.')]),
-         'ar': ('ماذا عن ملفك؟', [('/ar/evaluate-my-case/', 'قيّم ملفك', '5 أسئلة لمعرفة المسار الأنسب للبدء به.'),
+         'ar': ('ماذا عن ملفك؟', [('/ar/evaluate-my-case/', 'قيّم ملفك', 'أسئلة قليلة لمعرفة المسار الأنسب للبدء به.'),
                                   ('/ar/express-entry-calculator/', 'احسب درجتك في الدخول السريع', 'تقدير مجاني وفق جدول IRCC المعمول به.'),
                                   ('/ar/budget-calculator/', 'احسب ميزانيتك', 'أتعابنا والرسوم الحكومية معًا.')])}
 def table(p): return [html.unescape(re.sub('<.*?>', '', x)) for x in re.findall(r'<tr><td>.*?</td><td class="num">(.*?)</td>', rd(p), re.S)]

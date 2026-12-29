@@ -113,7 +113,7 @@ R_ = [
  ('aria-label="Calculateur de points Entrée express"', 'aria-label="Express Entry points calculator"'),
  ('Outil gratuit · 2 minutes', 'Free tool · 2 minutes'), ('Quel est votre score Entrée express ?', 'What is your Express Entry score?'),
  ("Estimez-le avec la grille d'IRCC en vigueur depuis le 3 novembre 2026. Vos réponses restent dans votre navigateur.", 'Estimate it with the IRCC grid in force since November 3, 2026. Your answers stay in your browser.'),
- ('Évaluer mon dossier en 5 questions', 'Assess my case in 5 questions'), ('Calculer mon score', 'Calculate my score'),
+ ('Évaluer mon dossier en 1 minute', 'Assess my case in 1 minute'), ('Calculer mon score', 'Calculate my score'),
  ('<p class="eyebrow">Nos services</p>', '<p class="eyebrow">Our services</p>'),
  ('Un accompagnement pour chaque étape de votre parcours', 'Support for every step of your journey'),
  ('Que votre projet concerne des études, un emploi, une famille à réunir ou un séjour au Canada, nous adaptons notre accompagnement à votre situation.', 'Whether your project involves studies, a job, a family to reunite or a stay in Canada, we adapt our support to your situation.'),
