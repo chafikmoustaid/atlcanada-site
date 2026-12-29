@@ -8,9 +8,7 @@ WAI = re.search(r'class="fab-wa"[^>]*>(<svg.*?</svg>)', open(R + 'index.html', e
 L = {'fr': ('Poser ma question sur WhatsApp', 'Prendre rendez-vous', '/rendez-vous/'),
      'en': ('Ask my question on WhatsApp', 'Book a consultation', '/en/book-consultation/'),
      'ar': ('اطرح سؤالك عبر واتساب', 'احجز موعدًا', '/ar/book-consultation/')}
-P = {'budget-immigration-canada/': "Bonjour ATL Canada, j'ai une question sur le budget à prévoir. Mon projet : ",
-     'en/budget-calculator/': 'Hello ATL Canada, I have a question about the budget I need. My plans: ',
-     'ar/budget-calculator/': 'مرحبا ATL Canada، لدي سؤال حول الميزانية اللازمة. مشروعي: '}
+P = {}  # toutes ces pages ont maintenant leurs boutons dans le gabarit ; ce script ne pose plus que clics.js
 v = hashlib.sha1(open(R + 'assets/clics.js', 'rb').read()).hexdigest()[:8]
 JS = f'<script defer src="/assets/clics.js?v={v}"></script>\n'
 n = 0; seen = set()

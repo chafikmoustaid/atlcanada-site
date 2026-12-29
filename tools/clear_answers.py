@@ -44,8 +44,6 @@ Q = {
  [("Peut-on payer en plusieurs fois ?", "Peut-on payer la résidence permanente en plusieurs fois ?", None), ("Can I pay in instalments?", "Can I pay permanent residence fees in instalments?", None), ("هل يمكن الدفع على دفعات؟", "هل يمكن دفع رسوم الإقامة الدائمة على دفعات؟", None)]],
 'frais-officiels-immigration-canada': [
  [("Quand ces frais changent-ils ?", "Quand les frais d'IRCC changent-ils ?", None), ("When do these fees change?", "When do IRCC fees change?", None), ("متى تتغير هذه الرسوم؟", "متى تتغير رسوم IRCC؟", None)]],
-'budget-immigration-canada': [
- [("Peut-on emprunter l'argent à prouver ?", "Peut-on emprunter l'argent à prouver pour Entrée express ?", None), ("Can I borrow the money for proof of funds?", "Can I borrow the money for Express Entry proof of funds?", None), ("هل يمكن اقتراض المال المطلوب إثباته؟", "هل يمكن اقتراض المال المطلوب إثباته للدخول السريع؟", None)]],
 'dossiers-en-attente-ircc': [
  [("Pourquoi IRCC n'a pas encore répondu ?", None, "Le plus souvent, votre demande suit simplement son cours. Sinon, il peut manquer un document, une vérification de sécurité peut être en cours, ou votre programme peut avoir atteint sa cible de l'année."), None, None]],
 'citoyennete-canadienne': [

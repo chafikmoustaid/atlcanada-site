@@ -32,6 +32,7 @@ python3 tools/build_countries.py
 python3 tools/build_morocco_docs.py
 python3 tools/build_french.py
 python3 tools/build_costs.py
+python3 tools/budget_page.py
 python3 tools/quebec_neutral.py
 python3 tools/contact_icons.py
 python3 tools/icons_v2.py
@@ -67,7 +68,6 @@ python3 tools/useful_links.py
 python3 tools/photo_apropos.py
 python3 tools/header_nav.py
 python3 tools/price_faq.py
-python3 tools/budget_page.py
 python3 tools/eval_page.py
 python3 tools/rdv_page.py
 python3 tools/pgp_pause.py
