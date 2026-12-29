@@ -3,10 +3,6 @@
   "t": "À propos : consultant réglementé en immigration | ATL Canada",
   "d": "Immigré au Canada en 2001, Chafik Moustaid est consultant réglementé (CCIC R705645). Il dirige ATL Canada et accompagne des clients du monde entier."
  },
- "/calculateur-entree-express/": {
-  "t": "Calculateur de points Entrée express Canada | ATL Canada",
-  "d": "Calculez gratuitement vos points Entrée express (score SCG ou CRS), puis comparez avec des exemples de profils et les derniers scores demandés. Sans inscription."
- },
  "/candidats-provinces-canada/": {
   "t": "Candidats des provinces 2027 : laquelle viser ? | ATL Canada",
   "d": "Candidats des provinces : ce que cherchent l'Ontario, l'Alberta, le Manitoba, le Nouveau-Brunswick et les autres, avec ou sans offre d'emploi."
@@ -96,10 +92,6 @@
  "/en/documents-checklist/": {
   "t": "Documents to prepare to immigrate to Canada | ATL Canada"
  },
- "/en/express-entry-calculator/": {
-  "t": "Express Entry Points Calculator: free CRS score | ATL Canada",
-  "d": "Free Express Entry points calculator for Canada: get your CRS score in 2 minutes, compare it with sample profiles and the latest draw cut-offs. No sign-up."
- },
  "/en/express-entry/": {
   "t": "Express Entry 2027: requirements, points, cost | ATL Canada"
  },
@@ -160,10 +152,6 @@
  "/ar/refused-application/": {
   "t": "رُفض طلب الهجرة إلى كندا: الخيارات والمهل | ATL Canada",
   "d": "رُفضت تأشيرتك أو تصريحك أو كفالتك؟ ماذا تعني الأسباب، وما خياراتك ومهلها: 15 أو 30 أو 60 أو 90 يومًا. مستشار مرخَّص يقرأ رسالتك."
- },
- "/ar/express-entry-calculator/": {
-  "t": "حاسبة نقاط الدخول السريع إلى كندا مجانًا | ATL Canada",
-  "d": "احسب نقاطك في الدخول السريع إلى كندا مجانًا في دقيقتين، وقارن درجتك بأمثلة وبآخر الدرجات المطلوبة في السحوبات. بدون تسجيل."
  },
  "/ar/fees/": {
   "t": "أتعابنا 2027: السعر حسب المشروع والمجموع | ATL Canada",

@@ -1,67 +1,127 @@
 #!/usr/bin/env python3
-"""Calculateur Entrée express (FR/EN/AR) : exemples de scores, derniers scores demandés, gains de points. Lancé après seo_sections.py ; idempotent.
-Scores calculés avec assets/crs.js le 28 déc. 2026 (grille du 3 nov. 2026) : à refaire si la grille change. Tirages de décembre 2026 : à mettre à jour avec les nouveaux tirages (D et DATE)."""
-import re, os
-R = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')) + '/'
-b = lambda x: f'<bdi dir="ltr">{x}</bdi>'
-def tb(th, rows): return '<div class="tbl-wrap"><table class="tbl cx-t"><thead><tr>' + ''.join(f'<th{" class=num" if k else ""}>{x}</th>' for k, x in enumerate(th)) + '</tr></thead><tbody>' + ''.join('<tr><td>' + r[0] + '</td>' + ''.join(f'<td class="num">{b(x)}</td>' for x in r[1:]) + '</tr>' for r in rows) + '</tbody></table></div>'
+"""« Calculateur Entrée express » (FR/EN/AR), aux adresses existantes : l'outil (assets/crs.js lit data-p écrit ici), exemples, derniers scores, gains, méthode, FAQ. Gabarit : build_study.gen. Idempotent.
+Tirages : data/tirages.json, rien à changer ici pour un nouveau tirage. Grille du score vérifiée le 28 déc. 2026 sur canada.ca (en vigueur depuis le 3 nov. 2026) ; grille des 67 points aussi (langue, expérience, âge, adaptabilité). Si une grille change : corriger crs.js puis refaire A et G (scores calculés avec crs.js)."""
+import json, html
+from build_study import info, a_, gen
+from build_docs import tb
+from build_french import grid, n_, W, N_, lo, hi
+from build_draws import lat, frY, TY, LI, dt, b, nb
+K = ('fr', 'cec', 'san', 'met', 'pnp'); CEC = lat['cec'][4]; L4 = lat['fr'][4]
+st = lambda x: '<link rel="stylesheet" href="/assets/steps.css"><div class="st-t">' + x + '</div>'
+def app(l, t, rdv, no):
+    d = dict(t=t, d=[dict(k=k, n=TY[k][LI[l]], d=dt(lat[k][1], l), s=lat[k][4]) for k in K], f=[x[4] for x in frY], rdv=rdv)
+    return f'<link rel="stylesheet" href="/assets/budget.css"><link rel="stylesheet" href="/assets/crs.css"><div id="crs-app" data-lang="{l}" data-p="{html.escape(json.dumps(d, ensure_ascii=False, separators=(",", ":")), quote=True)}"></div><noscript><p class="note">{no}</p></noscript><script src="/assets/crs.js" defer></script>'
+A = [(518, 1), (501, 1), (487, 0), (429, 0), (381, 1)]  # score, tirage francophone ouvert
+G = [(600, 955), (78, 433), (69, 424), (62, 417), (27, 382), (-28, 327)]
+def exs(l, L):
+    of = {'fr': lambda s: f'{W(s)} sur {N_}', 'en': lambda s: f'{W(s)} of {N_}', 'ar': lambda s: b(f'{W(s)} / {N_}')}[l]
+    return [(t, b(s), of(s) if f else '–', '–' if k != 2 else {'fr': ('Non', 'Oui'), 'en': ('No', 'Yes'), 'ar': ('لا', 'نعم')}[l][s >= CEC]) for k, (t, (s, f)) in enumerate(zip(L, A))]
+def draws(l): return [(TY[k][LI[l]], dt(lat[k][1], l), b(nb(lat[k][3], l)), b(lat[k][4])) for k in K]
+gn = lambda L: [(t, b(f'+{g}' if g > 0 else f'\u2212{-g}'), b(s)) for t, (g, s) in zip(L, G)]
+mx = (570, 530, 40, 100, 600)
 X = {
-'calculateur-entree-express/': dict(
-  h1='Calculateur de points Entrée express pour le Canada',
-  a=('Exemples de scores Entrée express', "Ces profils ont été calculés avec l'outil de cette page. Les niveaux de langue sont ceux d'un test officiel.", ('Profil', 'Score'), [
-    ('30 ans, maîtrise, français niveau 9, anglais niveau 6, 3 ans d\'expérience à l\'étranger', '518'), ('32 ans, maîtrise, en couple, français niveau 9, anglais niveau 7, 3 ans à l\'étranger, conjoint avec baccalauréat et niveau 5', '501'),
-    ('29 ans, baccalauréat canadien, anglais niveau 9, 2 ans d\'expérience au Canada', '487'), ('29 ans, baccalauréat, anglais niveau 9, 3 ans à l\'étranger, sans français', '429'), ('35 ans, baccalauréat, français niveau 8, anglais niveau 5, 3 ans à l\'étranger', '381')]),
-  d=('Quel score faut-il pour être invité ?', "Voici le score le plus bas invité au dernier tirage de chaque type. Il change à chaque fois et dépend du type de tirage.", ('Type de tirage', 'Score minimal', 'Invitations'), [
-    ('Francophones, 16 décembre', '424', '3 000'), ('Expérience canadienne, 9 décembre', '550', '6 000'), ('Chercheurs avec expérience au Canada, 17 décembre', '518', '500'), ('Candidats des provinces, 7 décembre', '688', '717')],
-    "Le tirage francophone demande au moins le niveau 7 en français dans les quatre compétences. Le score des candidats des provinces comprend déjà les 600 points de la désignation."),
-  g=('Comment gagner des points ?', "Prenons une personne de 30 ans, avec un baccalauréat, un anglais de niveau 8 et 3 ans d'expérience à l'étranger. Son score de départ est de 355.", ('Ce qui change', 'Gain', 'Nouveau score'), [
-    ('Désignation d\'une province', '+600', '955'), ('Un an d\'expérience qualifiée au Canada', '+78', '433'), ('Anglais de niveau 9 au lieu de 8', '+69', '424'), ('Français de niveau 7 en plus', '+62', '417'), ('Une maîtrise au lieu du baccalauréat', '+27', '382'), ('Attendre d\'avoir 35 ans', '−28', '327')],
-    "Avec l'anglais de niveau 9 et le français de niveau 7, le score passe de 355 à 486.")),
-'en/express-entry-calculator/': dict(
-  h1='Express Entry points calculator for Canada',
-  a=('Examples of Express Entry scores', 'These profiles were calculated with the tool on this page. Language levels are those of an official test.', ('Profile', 'CRS score'), [
-    ("Age 30, master's degree, French level 9, English level 6, 3 years of foreign experience", '518'), ("Age 32, master's degree, with a spouse, French level 9, English level 7, 3 years abroad, spouse with a bachelor's degree and level 5", '501'),
-    ("Age 29, Canadian bachelor's degree, English level 9, 2 years of Canadian experience", '487'), ("Age 29, bachelor's degree, English level 9, 3 years abroad, no French", '429'), ("Age 35, bachelor's degree, French level 8, English level 5, 3 years abroad", '381')]),
-  d=('What CRS score do you need to be invited?', 'Here is the lowest score invited in the latest draw of each type. It changes every time and depends on the type of draw.', ('Type of draw', 'Minimum CRS', 'Invitations'), [
-    ('French speakers, December 16', '424', '3,000'), ('Canadian Experience Class, December 9', '550', '6,000'), ('Researchers with Canadian experience, December 17', '518', '500'), ('Provincial nominees, December 7', '688', '717')],
-    'The French-language draw requires at least level 7 in French in all four skills. The score of provincial nominees already includes the 600 nomination points.'),
-  g=('How can you raise your CRS score?', "Take a 30-year-old with a bachelor's degree, level 8 English and 3 years of foreign experience. The starting score is 355.", ('What changes', 'Gain', 'New score'), [
-    ('Nomination by a province', '+600', '955'), ('One year of skilled work in Canada', '+78', '433'), ('English at level 9 instead of 8', '+69', '424'), ('French at level 7 as well', '+62', '417'), ("A master's degree instead of a bachelor's", '+27', '382'), ('Waiting until age 35', '−28', '327')],
-    'With level 9 English and level 7 French, the score goes from 355 to 486.')),
-'ar/express-entry-calculator/': dict(
-  h1='حاسبة نقاط الدخول السريع إلى كندا',
-  a=('أمثلة على درجات الدخول السريع', 'حُسبت هذه الحالات بالأداة الموجودة في هذه الصفحة. ومستويات اللغة هي مستويات اختبار رسمي.', ('الحالة', 'الدرجة'), [
-    ('30 سنة، ماجستير، الفرنسية مستوى 9، الإنجليزية مستوى 6، خبرة 3 سنوات خارج كندا', '518'), ('32 سنة، ماجستير، مع زوج، الفرنسية مستوى 9، الإنجليزية مستوى 7، خبرة 3 سنوات خارج كندا، والزوج حاصل على بكالوريوس ومستوى 5', '501'),
-    ('29 سنة، بكالوريوس كندي، الإنجليزية مستوى 9، خبرة سنتين في كندا', '487'), ('29 سنة، بكالوريوس، الإنجليزية مستوى 9، خبرة 3 سنوات خارج كندا، بدون فرنسية', '429'), ('35 سنة، بكالوريوس، الفرنسية مستوى 8، الإنجليزية مستوى 5، خبرة 3 سنوات خارج كندا', '381')]),
-  d=('ما الدرجة المطلوبة لتلقي دعوة؟', 'إليك أدنى درجة تلقّت دعوة في آخر سحب من كل نوع. وهي تتغير كل مرة وتتوقف على نوع السحب.', ('نوع السحب', 'أدنى درجة', 'الدعوات'), [
-    ('الناطقون بالفرنسية، 16 ديسمبر', '424', '3 000'), ('الخبرة الكندية، 9 ديسمبر', '550', '6 000'), ('الباحثون ذوو الخبرة الكندية، 17 ديسمبر', '518', '500'), ('مرشحو المقاطعات، 7 ديسمبر', '688', '717')],
-    'يشترط سحب الناطقين بالفرنسية المستوى 7 على الأقل في الفرنسية في المهارات الأربع. ودرجة مرشحي المقاطعات تشمل نقاط الترشيح وعددها 600.'),
-  g=('كيف ترفع درجتك؟', 'لنأخذ شخصًا عمره 30 سنة، حاصلًا على بكالوريوس، ومستواه في الإنجليزية 8، وله خبرة 3 سنوات خارج كندا. درجته الأولى 355.', ('ما الذي يتغير', 'الفرق', 'الدرجة'), [
-    ('ترشيح من مقاطعة', '+600', '955'), ('سنة من العمل المؤهل في كندا', '+78', '433'), ('الإنجليزية بمستوى 9 بدل 8', '+69', '424'), ('إضافة الفرنسية بمستوى 7', '+62', '417'), ('ماجستير بدل البكالوريوس', '+27', '382'), ('الانتظار حتى سن 35', '−28', '327')],
-    'مع الإنجليزية بمستوى 9 والفرنسية بمستوى 7، ترتفع الدرجة من 355 إلى 486.'))}
-from build_draws import lat, TY, LI, dt, nb  # data/tirages.json
-for p_, l_ in (('calculateur-entree-express/', 'fr'), ('en/express-entry-calculator/', 'en'), ('ar/express-entry-calculator/', 'ar')):
-    d_ = X[p_]['d']; u_ = {'fr': ('/tirages-entree-express/', 'Voir tous les tirages'), 'en': ('/en/express-entry-draws/', 'See all draws'), 'ar': ('/ar/express-entry-draws/', 'جميع السحوبات')}[l_]
-    X[p_]['d'] = (d_[0], d_[1], d_[2], [(TY[k][LI[l_]] + {'fr': ', ', 'en': ', ', 'ar': '، '}[l_] + dt(lat[k][1], l_), str(lat[k][4]), nb(lat[k][3], l_)) for k in ('fr', 'cec', 'san', 'met', 'pnp')], d_[4] + f' <a href="{u_[0]}" style="text-decoration:underline">{u_[1]}</a>')
-QA = {  # repris par seo_sections.py (questions et données structurées)
-'calculateur-entree-express/': [("Quel est un bon score Entrée express ?", "Cela dépend du tirage. En décembre 2026, il fallait 424 points au tirage francophone et 550 au tirage de l'Expérience canadienne. Le score change à chaque tirage."),
-  ("Le français augmente-t-il le score Entrée express ?", "Oui. À partir du niveau 7 dans les quatre compétences, le français donne 25 ou 50 points de plus, selon votre anglais, et ouvre les tirages francophones.")],
-'en/express-entry-calculator/': [('What is a good CRS score for Express Entry?', 'It depends on the draw. In December 2026, the French-language draw went down to 424 points and the Canadian Experience Class draw to 550. The score changes with every draw.'),
-  ('Does French increase my CRS score?', 'Yes. From level 7 in all four skills, French gives 25 or 50 additional points, depending on your English, and opens the French-language draws.')],
-'ar/express-entry-calculator/': [('ما الدرجة الجيدة في الدخول السريع؟', 'يتوقف ذلك على السحب. في ديسمبر 2026، كانت أدنى درجة 424 في سحب الناطقين بالفرنسية و550 في سحب الخبرة الكندية. وتتغير الدرجة في كل سحب.'),
-  ('هل ترفع الفرنسية الدرجة؟', 'نعم. ابتداءً من المستوى 7 في المهارات الأربع، تمنح الفرنسية 25 أو 50 نقطة إضافية حسب مستواك في الإنجليزية، وتفتح لك سحوبات الناطقين بالفرنسية.')]}
-def main():
-    n = 0
-    for p, x in X.items():
-        f = R + p + 'index.html'; s = o = open(f, encoding='utf-8').read()
-        s = re.sub(r'<!-- CX -->.*?<!-- /CX -->\n?', '', s, flags=re.S)
-        s = re.sub(r'<h1>.*?</h1>', lambda _: '<h1>' + x['h1'] + '</h1>', s, count=1, flags=re.S)
-        sec = lambda c, k: f'<section class="sp{c}"><div class="wrap"><h2>{k[0]}</h2><div class="prose"><p>{k[1]}</p></div>{tb(k[2], k[3])}' + (f'<p class="note">{k[4]}</p>' if len(k) > 4 else '') + '</div></section>\n'
-        i = s.index('<section', s.index('id="crs-app"'))
-        s = s[:i] + '<!-- CX -->' + sec(' alt', x['a']) + sec('', x['d']) + sec(' alt', x['g']) + '<!-- /CX -->\n' + re.sub(r'^<section class="sp alt">', '<section class="sp">', s[i:])
-        for a, d in ((r'(Dernière[\s\u00a0]mise[\s\u00a0]à[\s\u00a0]jour[\s\u00a0]:[\s\u00a0])\d+[\s\u00a0]\w+[\s\u00a0]\d{4}', '28 décembre 2026'), (r'(Last[\s\u00a0]updated:[\s\u00a0])\w+[\s\u00a0]\d+,[\s\u00a0]\d{4}', 'December 28, 2026'), (r'(آخر[\s\u00a0]تحديث:[\s\u00a0])\d+[\s\u00a0]\w+[\s\u00a0]\d{4}', '28 ديسمبر 2026')):
-            s = re.sub(a, lambda m: m.group(1) + d, s)
-        s = re.sub(r'("dateModified": ?")[\d-]+"', r'\g<1>2026-12-28"', s)
-        if s != o: open(f, 'w', encoding='utf-8').write(s); n += 1
-    print('calc_examples :', n, 'pages')
-if __name__ == '__main__': main()
+'fr': dict(home=('/', 'Accueil'), crumb='Calculateur Entrée express', title='Calculateur de points Entrée express Canada | ATL Canada',
+  desc='Calculez gratuitement vos points Entrée express (score SCG ou CRS), puis comparez avec les derniers tirages et voyez comment gagner des points. Sans inscription.',
+  eb='Outil gratuit · 2 minutes', h1='Calculateur de points Entrée express pour le Canada', lede='Votre score, les tirages où il aurait suffi et vos meilleurs moyens de gagner des points. Vos réponses restent dans votre navigateur.',
+  wa=('Poser ma question sur WhatsApp', "Bonjour ATL Canada, j'ai une question sur mon score Entrée express. Mon score : . Mon métier : ."), rdv=('/rendez-vous/', 'Prendre rendez-vous'),
+  body=[('Calculez votre score', app('fr', dict(age='Votre âge', less='Un an de moins', more1='Un an de plus', edu="Votre plus haut niveau d'études", edus=['Aucun diplôme', 'Secondaire ou bac', 'Un an après le bac', 'Deux ans après le bac', 'Licence, bac + 3 ou plus', 'Deux diplômes, dont un de 3 ans', 'Maîtrise ou master', 'Doctorat'],
+        fr='Votre niveau en français', en='Votre niveau en anglais', none='Aucun test', skills='Mes quatre notes sont différentes', four=['Compréhension orale', 'Expression orale', 'Compréhension écrite', 'Expression écrite'],
+        fo='Expérience qualifiée hors du Canada', fos=['Aucune', '1 an', '2 ans', '3 ans', '4 ou 5 ans', '6 ans ou plus'], can='Expérience qualifiée au Canada', cans=['Aucune', '1 an', '2 ans', '3 ans', '4 ans', '5 ans ou plus'], hw='Douze mois à un salaire élevé au Canada', tiers=['Non', '1,3 fois la médiane', '1,5 fois la médiane', '2 fois la médiane'],
+        sp="Un conjoint immigre avec vous", no='Non', yes='Oui', spedu='Études du conjoint', splang='Langue du conjoint', spcan='Expérience du conjoint au Canada', other='Autres points : études au Canada, famille, province, offre',
+        study='Diplôme obtenu au Canada', studies=['Non', '1 ou 2 ans', '3 ans ou plus'], sib='Frère ou sœur au Canada, citoyen ou résident permanent', pnp="Désignation d'une province", offer="Offre d'emploi à un salaire élevé", cert='Certificat de métier canadien',
+        yours='Votre score', example='Exemple : changez les réponses', pts='points', core='Âge, études, langues, travail', spouse='Conjoint', tr='Combinaisons de compétences', add='Points additionnels',
+        adcan="Votre expérience au Canada peut ouvrir un programme sans la grille des 67 points.", adexp="Il faut au moins un an d'expérience qualifiée pour entrer dans le bassin.", adedu='Sans expérience au Canada, il faut au moins un diplôme du secondaire évalué.', adlang="Sans expérience au Canada, il faut d'abord le niveau 7 partout dans une langue.", adok='Admissibilité : {n} points sur 100. Il en faut 67.', adno='Admissibilité : {n} points sur 100. Il en faut 67, ce profil ne passe pas encore.',
+        note="Estimation selon la grille du 3 novembre 2026. Une invitation n'est jamais garantie.", cta='Envoyer mon score', rdv='Prendre rendez-vous',
+        msg="Bonjour ATL Canada, mon score Entrée express est de {t} points. Âge : {a}. Études : {d}. Français : {f}. Anglais : {e}. Expérience hors Canada : {x}. Au Canada : {c}. J'aimerais faire vérifier mon profil.",
+        dt='Votre score face aux derniers tirages', job=', si votre métier est visé', enough='Votre score suffisait', miss='Il manque {n} points', nfr='Il faut le niveau 7 en français dans les quatre compétences.', ncec="Il faut un an d'expérience au Canada.", npnp="Il faut la désignation d'une province.", frn='Votre score aurait suffi à {k} des {n} derniers tirages francophones.',
+        gt='Vos meilleurs gains', g=dict(fr='Français au niveau {n} partout', en='Anglais au niveau {n} partout', ba='Une licence', ma='Une maîtrise', can1="Un an d'expérience au Canada", can2="Un an de plus au Canada", fo="Trois ans d'expérience hors du Canada"), gp="La désignation d'une province ajoute 600 points.", gage='Dans un an, votre âge vous fera perdre {n} points.'),
+      '/rendez-vous/', "Le calculateur demande JavaScript. Vous pouvez aussi nous écrire sur WhatsApp.") ),
+   ('Exemples de scores Entrée express', grid(('Profil', 'Score', 'Tirages francophones', 'Expérience canadienne'), exs('fr', ("30 ans, maîtrise, français 9, anglais 6, 3 ans d'expérience à l'étranger", "32 ans, maîtrise, français 9, anglais 7, 3 ans à l'étranger, conjoint diplômé de niveau 5", "29 ans, baccalauréat canadien, anglais 9, 2 ans d'expérience au Canada", "29 ans, baccalauréat, anglais 9, 3 ans à l'étranger, sans français", "35 ans, baccalauréat, français 8, anglais 5, 3 ans à l'étranger")))
+      + n_(f"Calculés avec l'outil de cette page. « Tirages francophones » compte les {N_} derniers où le score suffisait. La dernière colonne compare au dernier tirage de l'Expérience canadienne, à {CEC} points.")),
+   ('Quel score pour être invité ?', grid(('Dernier tirage de chaque type', 'Date', 'Invitations', 'Score minimal'), draws('fr'))
+      + n_(f"Le tirage francophone demande le niveau 7 en français dans les quatre compétences. Le score des candidats des provinces comprend déjà les 600 points de la désignation. " + a_('/tirages-entree-express/', 'Voir tous les tirages') + '.')),
+   ('Comment gagner des points ?', st(tb(('Ce qui change', 'Gain', 'Nouveau score'), gn(("Désignation d'une province", "Un an d'expérience qualifiée au Canada", 'Anglais de niveau 9 au lieu de 8', 'Français de niveau 7 en plus', 'Une maîtrise au lieu du baccalauréat', "Attendre d'avoir 35 ans"))))
+      + n_("L'exemple : 30 ans, baccalauréat, anglais de niveau 8 et 3 ans d'expérience à l'étranger, soit 355 points au départ.", "Avec l'anglais au niveau 9 et le français au niveau 7, le score passe de 355 à 486. " + a_('/entree-express-francophone-maroc/', 'Quel niveau de français viser') + '.')),
+   ('Comment le score est calculé', st(tb(('Bloc', 'Maximum'), [(t, b(m)) for t, m in zip(('Âge, études, langues et travail, sans conjoint', 'Les mêmes, avec un conjoint', 'Études, langue et expérience du conjoint', 'Combinaisons de compétences', 'Points additionnels, dont 600 pour une province'), mx)]))
+      + n_("Depuis le 3 novembre 2026, une offre d'emploi donne des points seulement si le salaire est élevé, et l'EIMT n'en donne plus. On retient l'expérience au Canada ou l'offre, jamais les deux.")),
+   ('Deux grilles à ne pas confondre', info([('La grille des 67 points', "Elle dit si vous pouvez entrer dans le bassin avec une expérience hors du Canada."), ('Le score', "Il vous classe parmi les candidats. IRCC invite les mieux placés."), ('Le bon niveau de langue', "Celui d'un test officiel, compétence par compétence. Sans test, mettez le niveau que vous visez."), ('Un score trop bas ?', a_('/candidats-provinces-canada/', 'Les provinces') + ', ' + a_('/permis-de-travail-canada/', 'le travail') + ' et ' + a_('/permis-etudes-canada-maroc/', 'les études') + ' sont aussi des voies.')]))],
+  fh='Questions fréquentes', faq=[('Quel est un bon score Entrée express ?', f"Cela dépend du tirage. Le dernier tirage francophone demandait {L4} points et le dernier de l'Expérience canadienne {CEC}. Le score change chaque fois."),
+   ('Quel est le score maximum dans Entrée express ?', "1 270 points selon la grille en vigueur depuis le 3 novembre 2026 : 670 pour votre profil et 600 pour les points additionnels."),
+   ('Comment augmenter son score Entrée express ?', "Les gains les plus fréquents viennent d'un meilleur test de langue, du français, d'une année d'expérience au Canada ou d'une désignation provinciale. Le calculateur les classe pour votre profil."),
+   ('Le français fait-il monter le score Entrée express ?', "Oui. À partir du niveau 7 dans les quatre compétences, le français donne 25 ou 50 points de plus, selon votre anglais, et ouvre les tirages francophones."),
+   ('À quoi servent les 67 points ?', "Ils décident si un travailleur qualifié sans expérience au Canada peut entrer dans le bassin. Ils ne servent pas à vous classer : c'est le rôle du score."),
+   ('Ce calculateur Entrée express est-il officiel ?', "Non. Il applique la grille publiée par IRCC et donne une estimation. Seul votre profil réel fait foi."),
+   ('Mes réponses au calculateur sont-elles enregistrées ?', "Non. Le calcul se fait dans votre navigateur. Rien ne part tant que vous n'appuyez pas sur le bouton WhatsApp."),
+   ('Une invitation est-elle garantie avec un score élevé ?', "Non. IRCC invite les mieux classés à chaque tirage, et le score minimal varie. Personne ne peut garantir une invitation.")],
+  rel=[('/tirages-entree-express/', 'Tous les tirages'), ('/entree-express-canada/', "Les étapes d'Entrée express"), ('/entree-express-francophone-maroc/', 'Entrée express francophone')], upd='Dernière mise à jour : 28 décembre 2026.'),
+'en': dict(home=('/en/', 'Home'), crumb='Express Entry calculator', title='Express Entry Points Calculator: free CRS score | ATL Canada',
+  desc='Free Express Entry points calculator for Canada: get your CRS score in 2 minutes, compare it with the latest draws and see how to gain points. No sign-up.',
+  eb='Free tool · 2 minutes', h1='Express Entry points calculator for Canada', lede='Your score, the draws where it would have been enough and your best ways to gain points. Your answers stay in your browser.',
+  wa=('Ask my question on WhatsApp', 'Hello ATL Canada, I have a question about my Express Entry score. My score: . My occupation: .'), rdv=('/en/book-consultation/', 'Book a consultation'),
+  body=[('Calculate your score', app('en', dict(age='Your age', less='One year less', more1='One year more', edu='Your highest level of education', edus=['No diploma', 'Secondary school', 'One-year program', 'Two-year program', "Bachelor's or 3 years or more", 'Two credentials, one of 3 years', "Master's degree", 'Doctorate'],
+        fr='Your level of French', en='Your level of English', none='No test', skills='My four results are different', four=['Listening', 'Speaking', 'Reading', 'Writing'],
+        fo='Skilled experience outside Canada', fos=['None', '1 year', '2 years', '3 years', '4 or 5 years', '6 years or more'], can='Skilled experience in Canada', cans=['None', '1 year', '2 years', '3 years', '4 years', '5 years or more'], hw='Twelve months at a high wage in Canada', tiers=['No', '1.3 times the median', '1.5 times the median', '2 times the median'],
+        sp='A spouse is immigrating with you', no='No', yes='Yes', spedu="Spouse's education", splang="Spouse's language level", spcan="Spouse's experience in Canada", other='Other points: Canadian studies, family, province, offer',
+        study='Diploma earned in Canada', studies=['No', '1 or 2 years', '3 years or more'], sib='Brother or sister in Canada, citizen or permanent resident', pnp='Nomination by a province', offer='Job offer at a high wage', cert='Canadian trade certificate',
+        yours='Your score', example='Example: change the answers', pts='points', core='Age, education, languages, work', spouse='Spouse', tr='Skill combinations', add='Additional points',
+        adcan='Your Canadian experience can open a program without the 67-point grid.', adexp='You need at least one year of skilled experience to enter the pool.', adedu='With no Canadian experience, you need at least an assessed secondary school diploma.', adlang='With no Canadian experience, you first need level 7 in all skills in one language.', adok='Eligibility: {n} points out of 100. You need 67.', adno='Eligibility: {n} points out of 100. You need 67, so this profile does not pass yet.',
+        note='Estimate based on the grid of November 3, 2026. An invitation is never guaranteed.', cta='Send my score', rdv='Book a consultation',
+        msg='Hello ATL Canada, my Express Entry score is {t} points. Age: {a}. Education: {d}. French: {f}. English: {e}. Experience outside Canada: {x}. In Canada: {c}. I would like to have my profile checked.',
+        dt='Your score against the latest draws', job=', if your occupation is listed', enough='Your score was enough', miss='{n} points short', nfr='You need level 7 in French in all four skills.', ncec='You need one year of experience in Canada.', npnp='You need a nomination by a province.', frn='Your score would have been enough in {k} of the last {n} French-language draws.',
+        gt='Your best gains', g=dict(fr='French at level {n} in all skills', en='English at level {n} in all skills', ba="A bachelor's degree", ma="A master's degree", can1='One year of experience in Canada', can2='One more year in Canada', fo='Three years of experience outside Canada'), gp='A nomination by a province adds 600 points.', gage='In one year, your age will cost you {n} points.'),
+      '/en/book-consultation/', 'The calculator needs JavaScript. You can also message us on WhatsApp.')),
+   ('Examples of Express Entry scores', grid(('Profile', 'CRS score', 'French draws', 'Canadian Experience'), exs('en', ("Age 30, master's degree, French 9, English 6, 3 years of foreign experience", "Age 32, master's degree, French 9, English 7, 3 years abroad, graduate spouse with level 5", "Age 29, Canadian bachelor's degree, English 9, 2 years of Canadian experience", "Age 29, bachelor's degree, English 9, 3 years abroad, no French", "Age 35, bachelor's degree, French 8, English 5, 3 years abroad")))
+      + n_(f'Calculated with the tool on this page. “French draws” counts the last {N_} in which the score was enough. The last column compares with the latest Canadian Experience Class draw, at {CEC} points.')),
+   ('What CRS score do you need to be invited?', grid(('Latest draw of each type', 'Date', 'Invitations', 'Minimum score'), draws('en'))
+      + n_('The French-language draw requires level 7 in French in all four skills. The score of provincial nominees already includes the 600 nomination points. ' + a_('/en/express-entry-draws/', 'See all draws') + '.')),
+   ('How can you raise your CRS score?', st(tb(('What changes', 'Gain', 'New score'), gn(('Nomination by a province', 'One year of skilled work in Canada', 'English at level 9 instead of 8', 'French at level 7 as well', "A master's degree instead of a bachelor's", 'Waiting until age 35'))))
+      + n_("The example: age 30, a bachelor's degree, level 8 English and 3 years of foreign experience, or 355 points to start.", 'With level 9 English and level 7 French, the score goes from 355 to 486. ' + a_('/en/express-entry-french/', 'What level of French to aim for') + '.')),
+   ('How the score is calculated', st(tb(('Block', 'Maximum'), [(t, b(m)) for t, m in zip(('Age, education, languages and work, without a spouse', 'The same, with a spouse', "Spouse's education, language and experience", 'Skill combinations', 'Additional points, including 600 for a province'), mx)]))
+      + n_('Since November 3, 2026, a job offer gives points only if the wage is high, and the LMIA no longer gives any. Canadian experience or the offer counts, never both.')),
+   ('Two grids you should not confuse', info([('The 67-point grid', 'It tells you whether you can enter the pool with experience outside Canada.'), ('The CRS score', 'It ranks you among the candidates. IRCC invites those at the top.'), ('The right language level', 'The one from an official test, skill by skill. With no test, enter the level you are aiming for.'), ('Score too low?', a_('/en/provincial-nominee/', 'Provinces') + ', ' + a_('/en/work-permit/', 'work') + ' and ' + a_('/en/study-permit/', 'studies') + ' are also routes.')]))],
+  fh='Frequently asked questions', faq=[('What is a good CRS score for Express Entry?', f'It depends on the draw. The latest French-language draw required {L4} points and the latest Canadian Experience Class draw {CEC}. The score changes every time.'),
+   ('What is the maximum CRS score in Express Entry?', '1,270 points under the grid in force since November 3, 2026: 670 for your profile and 600 in additional points.'),
+   ('How can I increase my Express Entry score?', 'The most common gains come from a better language test, French, a year of experience in Canada or a provincial nomination. The calculator ranks them for your profile.'),
+   ('Does French increase my CRS score?', 'Yes. From level 7 in all four skills, French gives 25 or 50 additional points, depending on your English, and opens the French-language draws.'),
+   ('What are the 67 points for in Express Entry?', 'They decide whether a skilled worker with no Canadian experience can enter the pool. They do not rank you: that is the role of the CRS score.'),
+   ('Is this Express Entry calculator official?', 'No. It applies the grid published by IRCC and gives an estimate. Only your actual profile counts.'),
+   ('Is this Express Entry calculator free and private?', 'Yes. It is free, needs no sign-up and runs in your browser. Nothing is sent until you press the WhatsApp button.'),
+   ('Does a high CRS score guarantee an invitation?', 'No. IRCC invites the best-ranked candidates in each draw, and the minimum score varies. Nobody can guarantee an invitation.')],
+  rel=[('/en/express-entry-draws/', 'All draws'), ('/en/express-entry/', 'Express Entry steps'), ('/en/express-entry-french/', 'Express Entry for French speakers')], upd='Last updated: December 28, 2026.'),
+'ar': dict(home=('/ar/', 'الرئيسية'), crumb='حاسبة الدخول السريع', title='حاسبة نقاط الدخول السريع إلى كندا مجانًا | ATL Canada',
+  desc='احسب نقاطك في الدخول السريع إلى كندا مجانًا في دقيقتين، وقارن درجتك بآخر السحوبات، واعرف كيف تكسب نقاطًا. بدون تسجيل.',
+  eb='أداة مجانية · دقيقتان', h1='حاسبة نقاط الدخول السريع إلى كندا', lede='درجتك، والسحوبات التي كانت ستكفي فيها، وأفضل الطرق لكسب النقاط. تبقى إجاباتك داخل متصفحك.',
+  wa=('اطرح سؤالك عبر واتساب', 'مرحبا ATL Canada، لدي سؤال حول درجتي في الدخول السريع. درجتي: . مهنتي: .'), rdv=('/ar/book-consultation/', 'احجز موعدًا'),
+  body=[('احسب درجتك', app('ar', dict(age='عمرك', less='سنة أقل', more1='سنة أكثر', edu='أعلى مستوى دراسي', edus=['بدون شهادة', 'ثانوية أو بكالوريا', 'سنة بعد البكالوريا', 'سنتان بعد البكالوريا', 'إجازة، 3 سنوات فأكثر', 'شهادتان إحداهما 3 سنوات', 'ماجستير', 'دكتوراه'],
+        fr='مستواك في الفرنسية', en='مستواك في الإنجليزية', none='بلا اختبار', skills='نتائجي الأربع مختلفة', four=['الاستماع', 'التحدث', 'القراءة', 'الكتابة'],
+        fo='الخبرة المؤهلة خارج كندا', fos=['لا شيء', 'سنة', 'سنتان', '3 سنوات', '4 أو 5 سنوات', '6 سنوات فأكثر'], can='الخبرة المؤهلة في كندا', cans=['لا شيء', 'سنة', 'سنتان', '3 سنوات', '4 سنوات', '5 سنوات فأكثر'], hw='12 شهرًا بأجر مرتفع في كندا', tiers=['لا', '1.3 مرة المتوسط', '1.5 مرة المتوسط', 'ضعف المتوسط'],
+        sp='هل يهاجر معك زوج أو زوجة؟', no='لا', yes='نعم', spedu='دراسة الزوج', splang='مستوى لغة الزوج', spcan='خبرة الزوج في كندا', other='نقاط أخرى: دراسة في كندا، عائلة، مقاطعة، عرض عمل',
+        study='شهادة من كندا', studies=['لا', 'سنة أو سنتان', '3 سنوات فأكثر'], sib='أخ أو أخت في كندا بجنسية أو إقامة دائمة', pnp='ترشيح من مقاطعة', offer='عرض عمل بأجر مرتفع', cert='شهادة مهنية كندية',
+        yours='درجتك', example='مثال: غيّر الإجابات', pts='نقطة', core='السن والدراسة واللغات والعمل', spouse='الزوج', tr='الجمع بين المهارات', add='نقاط إضافية',
+        adcan='خبرتك في كندا قد تفتح لك برنامجًا دون جدول 67 نقطة.', adexp='تلزم سنة واحدة على الأقل من الخبرة المؤهلة لدخول قائمة المرشحين.', adedu='من دون خبرة في كندا، تلزم على الأقل شهادة ثانوية مُقيَّمة.', adlang='من دون خبرة في كندا، يلزم أولًا المستوى 7 في كل المهارات في إحدى اللغتين.', adok='الأهلية: {n} نقطة من 100، والمطلوب 67.', adno='الأهلية: {n} نقطة من 100، والمطلوب 67. هذا الملف لا يكفي بعد.',
+        note='تقدير وفق جدول 3 نوفمبر 2026. والدعوة ليست مضمونة أبدًا.', cta='أرسل درجتي', rdv='احجز موعدًا',
+        msg='مرحبا ATL Canada، درجتي في الدخول السريع {t} نقطة. السن: {a}. الدراسة: {d}. الفرنسية: {f}. الإنجليزية: {e}. الخبرة خارج كندا: {x}. في كندا: {c}. أود مراجعة ملفي معكم.',
+        dt='درجتك أمام آخر السحوبات', job='، إذا كانت مهنتك مشمولة', enough='درجتك كانت كافية', miss='تنقصك {n} نقطة', nfr='يلزم المستوى 7 في الفرنسية في المهارات الأربع.', ncec='تلزم سنة خبرة في كندا.', npnp='يلزم ترشيح من مقاطعة.', frn='كانت درجتك ستكفي في {k} من آخر {n} سحبًا للناطقين بالفرنسية.',
+        gt='أفضل طرق كسب النقاط', g=dict(fr='الفرنسية بالمستوى {n} في كل المهارات', en='الإنجليزية بالمستوى {n} في كل المهارات', ba='إجازة', ma='ماجستير', can1='سنة خبرة في كندا', can2='سنة إضافية في كندا', fo='ثلاث سنوات خبرة خارج كندا'), gp='الترشيح من مقاطعة يضيف 600 نقطة.', gage='بعد سنة، ستخسر {n} نقطة بسبب السن.'),
+      '/ar/book-consultation/', 'تحتاج الحاسبة إلى JavaScript. ويمكنك أيضًا مراسلتنا عبر واتساب.')),
+   ('أمثلة على درجات الدخول السريع', grid(('الحالة', 'الدرجة', 'سحوبات الفرنسية', 'الخبرة الكندية'), exs('ar', ('30 سنة، ماجستير، الفرنسية 9، الإنجليزية 6، خبرة 3 سنوات خارج كندا', '32 سنة، ماجستير، الفرنسية 9، الإنجليزية 7، خبرة 3 سنوات خارج كندا، وزوج جامعي بمستوى 5', '29 سنة، بكالوريوس كندي، الإنجليزية 9، خبرة سنتين في كندا', '29 سنة، بكالوريوس، الإنجليزية 9، خبرة 3 سنوات خارج كندا، بدون فرنسية', '35 سنة، بكالوريوس، الفرنسية 8، الإنجليزية 5، خبرة 3 سنوات خارج كندا')))
+      + n_(f'حُسبت بالأداة الموجودة في هذه الصفحة. ويبيّن عمود «سحوبات الفرنسية» عدد السحوبات التي كانت فيها الدرجة كافية من بين آخر {N_}. ويقارن العمود الأخير بآخر سحب للخبرة الكندية، وهو {CEC} نقطة.')),
+   ('ما الدرجة المطلوبة لتلقي دعوة؟', grid(('آخر سحب من كل نوع', 'التاريخ', 'الدعوات', 'أدنى درجة'), draws('ar'))
+      + n_('يشترط سحب الناطقين بالفرنسية المستوى 7 في الفرنسية في المهارات الأربع. ودرجة مرشحي المقاطعات تشمل نقاط الترشيح وعددها 600. ' + a_('/ar/express-entry-draws/', 'اطّلع على كل السحوبات') + '.')),
+   ('كيف ترفع درجتك؟', st(tb(('ما الذي يتغير', 'الفرق', 'الدرجة'), gn(('ترشيح من مقاطعة', 'سنة من العمل المؤهل في كندا', 'الإنجليزية بمستوى 9 بدل 8', 'إضافة الفرنسية بمستوى 7', 'ماجستير بدل البكالوريوس', 'الانتظار حتى سن 35'))))
+      + n_('المثال: 30 سنة، بكالوريوس، الإنجليزية بمستوى 8، وخبرة 3 سنوات خارج كندا، أي 355 نقطة في البداية.', 'مع الإنجليزية بمستوى 9 والفرنسية بمستوى 7، ترتفع الدرجة من 355 إلى 486. ' + a_('/ar/express-entry-french/', 'أي مستوى فرنسية تستهدف؟'))),
+   ('كيف تُحسب الدرجة', st(tb(('المجموعة', 'الحد الأقصى'), [(t, b(m)) for t, m in zip(('السن والدراسة واللغات والعمل، بدون زوج', 'العوامل نفسها مع زوج', 'دراسة الزوج ولغته وخبرته', 'الجمع بين المهارات', 'النقاط الإضافية، منها 600 للترشيح'), mx)]))
+      + n_('منذ 3 نوفمبر 2026، لا يمنح عرض العمل نقاطًا إلا إذا كان الأجر مرتفعًا، ولم تعد LMIA تمنح أي نقطة. وتُحتسب الخبرة في كندا أو عرض العمل، لا الاثنان معًا.')),
+   ('جدولان لا تخلط بينهما', info([('جدول 67 نقطة', 'يحدد هل يمكنك دخول قائمة المرشحين بخبرة خارج كندا.'), ('الدرجة', 'ترتّبك بين المرشحين. وتدعو IRCC أصحاب المراتب الأولى.'), ('مستوى اللغة الصحيح', 'هو مستوى اختبار رسمي لكل مهارة. ومن دون اختبار، ضع المستوى الذي تستهدفه.'), ('درجتك منخفضة؟', a_('/ar/provincial-nominee/', 'المقاطعات') + ' و' + a_('/ar/work-permit/', 'العمل') + ' و' + a_('/ar/study-permit-morocco/', 'الدراسة') + ' مسارات أخرى.')]))],
+  fh='أسئلة شائعة', faq=[('ما الدرجة الجيدة في الدخول السريع؟', f'يتوقف ذلك على السحب. تطلّب آخر سحب للناطقين بالفرنسية {L4} نقطة، وآخر سحب للخبرة الكندية {CEC}. وتتغير الدرجة كل مرة.'),
+   ('ما أعلى درجة ممكنة في الدخول السريع؟', '1\u00a0270 نقطة وفق الجدول المعمول به منذ 3 نوفمبر 2026: 670 لملفك و600 للنقاط الإضافية.'),
+   ('كيف أرفع درجتي في الدخول السريع؟', 'تأتي أكثر الزيادات شيوعًا من اختبار لغة أفضل، أو الفرنسية، أو سنة خبرة في كندا، أو ترشيح من مقاطعة. وترتّبها الحاسبة حسب ملفك.'),
+   ('هل ترفع الفرنسية درجة الدخول السريع؟', 'نعم. ابتداءً من المستوى 7 في المهارات الأربع، تمنح الفرنسية 25 أو 50 نقطة إضافية حسب مستواك في الإنجليزية، وتفتح لك سحوبات الناطقين بالفرنسية.'),
+   ('ما فائدة 67 نقطة في الدخول السريع؟', 'تحدد هل يمكن للعامل المؤهل دون خبرة في كندا أن يدخل قائمة المرشحين. وهي لا ترتّبك، فهذا دور الدرجة.'),
+   ('هل حاسبة الدخول السريع هذه رسمية؟', 'لا. تطبق الجدول الذي نشرته IRCC وتعطي تقديرًا. والمرجع هو ملفك الفعلي.'),
+   ('هل تُحفظ إجاباتي في الحاسبة؟', 'لا. يتم الحساب داخل متصفحك، ولا يُرسل أي شيء قبل أن تضغط على زر واتساب.'),
+   ('هل تضمن الدرجة المرتفعة دعوة؟', 'لا. تدعو IRCC أصحاب المراتب الأولى في كل سحب، وتتغير الدرجة الدنيا. ولا أحد يستطيع ضمان دعوة.')],
+  rel=[('/ar/express-entry-draws/', 'كل السحوبات'), ('/ar/express-entry/', 'مراحل الدخول السريع'), ('/ar/express-entry-french/', 'الدخول السريع بالفرنسية')], upd='آخر تحديث: 28 ديسمبر 2026.')}
+if __name__ == '__main__':
+    gen(X, {'fr': 'calculateur-entree-express/', 'en': 'en/express-entry-calculator/', 'ar': 'ar/express-entry-calculator/'}, '2026-12-28')
+    print('calc_examples : 3 pages')

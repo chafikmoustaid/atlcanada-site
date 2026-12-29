@@ -8,22 +8,7 @@ info = lambda items: '<div class="info-grid">' + ''.join(f'<div class="info"><h3
 ld = lambda x: '<bdi dir="ltr">' + x.replace(' ', '\u00a0') + '</bdi>'
 def table(h, rows): return f'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>{h[0]}</th><th class="num">{h[1]}</th></tr></thead><tbody>' + ''.join(f'<tr><td>{a}</td><td class="num">{b}</td></tr>' for a, b in rows) + '</tbody></table></div>'
 CHILD = {}  # repris dans build_family.py
-CALC = {
- 'calculateur-entree-express/': ('Comment les points Entrée express sont calculés', '<div class="prose"><p>Le score SCG (CRS en anglais) additionne quatre blocs. Voici le maximum de chacun selon la grille en vigueur depuis le 3 novembre 2026.</p></div>'
-   + table(('Bloc', 'Maximum'), [('Âge, études, langues et expérience canadienne, sans conjoint', '570'), ('Les mêmes facteurs, avec un conjoint', '530'), ('Études, langue et expérience du conjoint', '40'), ('Combinaisons de compétences', '100'), ('Points additionnels, dont 600 pour une désignation provinciale', '600')]),
-   [('Quel est le score maximum dans Entrée express ?', "1 270 points selon la grille en vigueur depuis le 3 novembre 2026 : 670 pour votre profil et 600 pour les points additionnels."),
-    ('Comment augmenter son score Entrée express ?', "Les gains les plus fréquents viennent d'un meilleur résultat au test de langue, du français, d'une année d'expérience de plus ou d'une désignation provinciale. En consultation, nous repérons ce qui est réaliste pour vous.")]),
- 'en/express-entry-calculator/': ('How Express Entry points are calculated', '<div class="prose"><p>Your Comprehensive Ranking System (CRS) score adds up four blocks. Here is the maximum for each one under the grid in force since November\u00a03,\u00a02026.</p></div>'
-   + table(('Block', 'Maximum'), [('Age, education, languages and Canadian experience, without a spouse', '570'), ('The same factors, with a spouse', '530'), ("Spouse's education, language and experience", '40'), ('Skill combinations', '100'), ('Additional points, including 600 for a provincial nomination', '600')]),
-   [('What is the maximum CRS score in Express Entry?', '1,270 points under the grid in force since November 3, 2026: 670 for your profile and 600 in additional points.'),
-    ('How can I increase my Express Entry score?', 'The most common gains come from a better language test result, French, one more year of experience or a provincial nomination. In a consultation, we identify what is realistic for you.'),
-    ('Is this Express Entry calculator free?', 'Yes. It is free, requires no sign-up and your answers stay in your browser.')]),
- 'ar/express-entry-calculator/': ('كيف تُحسب نقاط الدخول السريع', '<div class="prose"><p>تجمع درجة CRS أربع مجموعات من النقاط. إليك الحد الأقصى لكل مجموعة وفق الجدول المعمول به منذ 3 نوفمبر 2026.</p></div>'
-   + table(('المجموعة', 'الحد الأقصى'), [('العمر والدراسة واللغات والخبرة الكندية، بدون شريك', '570'), ('العوامل نفسها، مع شريك', '530'), ('دراسة الشريك ولغته وخبرته', '40'), ('الجمع بين المهارات', '100'), ('النقاط الإضافية، منها 600 للترشيح من مقاطعة', '600')]),
-   [('ما أعلى درجة ممكنة في الدخول السريع؟', '1\u00a0270 نقطة وفق الجدول المعمول به منذ 3 نوفمبر 2026: 670 لملفك و600 للنقاط الإضافية.'),
-    ('كيف أرفع درجتي في الدخول السريع؟', 'تأتي أكثر الزيادات شيوعًا من تحسين نتيجة اختبار اللغة، أو إتقان الفرنسية، أو سنة خبرة إضافية، أو ترشيح من مقاطعة. وفي الاستشارة نحدد ما هو واقعي بالنسبة لك.')])}
-from calc_examples import QA
-CALC = {k: (*v[:2], v[2] + QA[k], *v[3:]) for k, v in CALC.items()}
+CALC = {}  # repris dans calc_examples.py
 norm = lambda t: re.sub(r'[\s\u00a0\u202f\u2066-\u2069]+', ' ', t).strip()
 def faq(s, qa):
     s = re.sub(r'<!-- PFAQ -->.*?<!-- /PFAQ -->', '', s, flags=re.S); i = s.index('<div class="faq-list">') + 22

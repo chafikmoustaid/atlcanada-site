@@ -276,55 +276,56 @@ URL : https://www.atlcanada.com/calculateur-entree-express/
 
 [Accueil](https://www.atlcanada.com/) › Calculateur Entrée express
 
-Outil gratuit · Entrée express
+Outil gratuit · 2 minutes
 
 ## Calculateur de points Entrée express pour le Canada
 
-Estimez votre score au Système de classement global (SCG) avec la grille d'IRCC en vigueur depuis le 3 novembre 2026. Le calcul se fait dans votre navigateur : vos réponses ne sont ni envoyées ni enregistrées.
+Votre score, les tirages où il aurait suffi et vos meilleurs moyens de gagner des points. Vos réponses restent dans votre navigateur.
+
+[Poser ma question sur WhatsApp](https://wa.me/15142956635?text=Bonjour%20ATL%20Canada%2C%20j%27ai%20une%20question%20sur%20mon%20score%20Entr%C3%A9e%20express.%20Mon%20score%20%3A%20.%20Mon%20m%C3%A9tier%20%3A%20.)[Prendre rendez-vous](https://www.atlcanada.com/rendez-vous/)
+
+### Calculez votre score
 
 -
+-
 
-Le calculateur demande JavaScript. Vous pouvez aussi utiliser l'outil officiel d'IRCC ou nous écrire.
+Le calculateur demande JavaScript. Vous pouvez aussi nous écrire sur WhatsApp.
 
 ### Exemples de scores Entrée express
 
-Ces profils ont été calculés avec l'outil de cette page. Les niveaux de langue sont ceux d'un test officiel.
+- Profil Score Tirages francophones Expérience canadienne
 
-Profil Score
+30 ans, maîtrise, français 9, anglais 6, 3 ans d'expérience à l'étranger 518 14 sur 14 –
 
-30 ans, maîtrise, français niveau 9, anglais niveau 6, 3 ans d'expérience à l'étranger 518
+32 ans, maîtrise, français 9, anglais 7, 3 ans à l'étranger, conjoint diplômé de niveau 5 501 14 sur 14 –
 
-32 ans, maîtrise, en couple, français niveau 9, anglais niveau 7, 3 ans à l'étranger, conjoint avec baccalauréat et niveau 5 501
+29 ans, baccalauréat canadien, anglais 9, 2 ans d'expérience au Canada 487 – Non
 
-29 ans, baccalauréat canadien, anglais niveau 9, 2 ans d'expérience au Canada 487
+29 ans, baccalauréat, anglais 9, 3 ans à l'étranger, sans français 429 – –
 
-29 ans, baccalauréat, anglais niveau 9, 3 ans à l'étranger, sans français 429
+35 ans, baccalauréat, français 8, anglais 5, 3 ans à l'étranger 381 0 sur 14 –
 
-35 ans, baccalauréat, français niveau 8, anglais niveau 5, 3 ans à l'étranger 381
+Calculés avec l'outil de cette page. « Tirages francophones » compte les 14 derniers où le score suffisait. La dernière colonne compare au dernier tirage de l'Expérience canadienne, à 550 points.
 
-### Quel score faut-il pour être invité ?
+### Quel score pour être invité ?
 
-Voici le score le plus bas invité au dernier tirage de chaque type. Il change à chaque fois et dépend du type de tirage.
+- Dernier tirage de chaque type Date Invitations Score minimal
 
-Type de tirage Score minimal Invitations
+Francophones 16 décembre 2026 3 000 424
 
-Francophones, 16 décembre 2026 424 3 000
+Expérience canadienne 9 décembre 2026 6 000 550
 
-Expérience canadienne, 9 décembre 2026 550 6 000
+Santé et services sociaux 4 septembre 2026 3 500 475
 
-Santé et services sociaux, 4 septembre 2026 475 3 500
+Métiers spécialisés 1er octobre 2026 3 500 476
 
-Métiers spécialisés, 1er octobre 2026 476 3 500
+Candidats des provinces 7 décembre 2026 717 688
 
-Candidats des provinces, 7 décembre 2026 688 717
-
-Le tirage francophone demande au moins le niveau 7 en français dans les quatre compétences. Le score des candidats des provinces comprend déjà les 600 points de la désignation. [Voir tous les tirages](https://www.atlcanada.com/tirages-entree-express/)
+Le tirage francophone demande le niveau 7 en français dans les quatre compétences. Le score des candidats des provinces comprend déjà les 600 points de la désignation. [Voir tous les tirages](https://www.atlcanada.com/tirages-entree-express/).
 
 ### Comment gagner des points ?
 
-Prenons une personne de 30 ans, avec un baccalauréat, un anglais de niveau 8 et 3 ans d'expérience à l'étranger. Son score de départ est de 355.
-
-Ce qui change Gain Nouveau score
+- Ce qui change Gain Nouveau score
 
 Désignation d'une province +600 955
 
@@ -338,39 +339,49 @@ Une maîtrise au lieu du baccalauréat +27 382
 
 Attendre d'avoir 35 ans −28 327
 
-Avec l'anglais de niveau 9 et le français de niveau 7, le score passe de 355 à 486.
+L'exemple : 30 ans, baccalauréat, anglais de niveau 8 et 3 ans d'expérience à l'étranger, soit 355 points au départ.
 
-### Comment lire votre score
+Avec l'anglais au niveau 9 et le français au niveau 7, le score passe de 355 à 486. [Quel niveau de français viser](https://www.atlcanada.com/entree-express-francophone-maroc/).
 
-Le score sert à vous classer parmi les candidats du bassin Entrée express. IRCC invite lors des rondes les candidats les mieux classés, et le score minimal change d'une ronde à l'autre : un bon score n'est donc jamais une garantie d'invitation.
+### Comment le score est calculé
 
-Depuis le 3 novembre 2026, les points d'expérience canadienne et d'offre d'emploi suivent de nouvelles règles : l'offre d'emploi doit viser une profession à salaire élevé, et l'EIMT ne donne plus de points. Vous pouvez en savoir plus sur notre page [Entrée express](https://www.atlcanada.com/entree-express-canada/).
+- Bloc Maximum
 
-En consultation, nous vérifions chaque réponse (niveaux de langue, équivalence des diplômes, expérience admissible), nous repérons les points faciles à gagner et nous choisissons avec vous la meilleure voie, qui n'est pas toujours Entrée express.
+Âge, études, langues et travail, sans conjoint 570
 
-La décision appartient uniquement à IRCC : nous ne pouvons ni garantir un résultat ni promettre un délai.
-
-### Un consultant réglementé, pas un intermédiaire
-
-ATL Canada est dirigé par un consultant réglementé en immigration canadienne (CRIC), membre du Collège des consultants en immigration et en citoyenneté (CCIC), permis [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629). Le permis se vérifie dans le [registre public du CCIC](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629).
-
-### Comment les points Entrée express sont calculés
-
-Le score SCG (CRS en anglais) additionne quatre blocs. Voici le maximum de chacun selon la grille en vigueur depuis le 3 novembre 2026.
-
-Bloc Maximum
-
-Âge, études, langues et expérience canadienne, sans conjoint 570
-
-Les mêmes facteurs, avec un conjoint 530
+Les mêmes, avec un conjoint 530
 
 Études, langue et expérience du conjoint 40
 
 Combinaisons de compétences 100
 
-Points additionnels, dont 600 pour une désignation provinciale 600
+Points additionnels, dont 600 pour une province 600
+
+Depuis le 3 novembre 2026, une offre d'emploi donne des points seulement si le salaire est élevé, et l'EIMT n'en donne plus. On retient l'expérience au Canada ou l'offre, jamais les deux.
+
+### Deux grilles à ne pas confondre
+
+#### La grille des 67 points
+
+Elle dit si vous pouvez entrer dans le bassin avec une expérience hors du Canada.
+
+#### Le score
+
+Il vous classe parmi les candidats. IRCC invite les mieux placés.
+
+#### Le bon niveau de langue
+
+Celui d'un test officiel, compétence par compétence. Sans test, mettez le niveau que vous visez.
+
+#### Un score trop bas ?
+
+[Les provinces](https://www.atlcanada.com/candidats-provinces-canada/), [le travail](https://www.atlcanada.com/permis-de-travail-canada/) et [les études](https://www.atlcanada.com/permis-etudes-canada-maroc/) sont aussi des voies.
 
 ### Questions fréquentes
+
+### Quel est un bon score Entrée express ?
+
+Cela dépend du tirage. Le dernier tirage francophone demandait 424 points et le dernier de l'Expérience canadienne 550. Le score change chaque fois.
 
 ### Quel est le score maximum dans Entrée express ?
 
@@ -378,35 +389,27 @@ Points additionnels, dont 600 pour une désignation provinciale 600
 
 ### Comment augmenter son score Entrée express ?
 
-Les gains les plus fréquents viennent d'un meilleur résultat au test de langue, du français, d'une année d'expérience de plus ou d'une désignation provinciale. En consultation, nous repérons ce qui est réaliste pour vous.
+Les gains les plus fréquents viennent d'un meilleur test de langue, du français, d'une année d'expérience au Canada ou d'une désignation provinciale. Le calculateur les classe pour votre profil.
 
-### Quel est un bon score Entrée express ?
-
-Cela dépend du tirage. En décembre 2026, il fallait 424 points au tirage francophone et 550 au tirage de l'Expérience canadienne. Le score change à chaque tirage.
-
-### Le français augmente-t-il le score Entrée express ?
+### Le français fait-il monter le score Entrée express ?
 
 Oui. À partir du niveau 7 dans les quatre compétences, le français donne 25 ou 50 points de plus, selon votre anglais, et ouvre les tirages francophones.
 
-### Ce calculateur est-il officiel ?
+### À quoi servent les 67 points ?
 
-Non. Il applique la grille publiée par IRCC pour fournir une estimation indicative. Seule la grille officielle et votre profil réel font foi.
+Ils décident si un travailleur qualifié sans expérience au Canada peut entrer dans le bassin. Ils ne servent pas à vous classer : c'est le rôle du score.
 
-### Mes réponses sont-elles enregistrées ?
+### Ce calculateur Entrée express est-il officiel ?
 
-Non. Le calcul se fait dans votre navigateur et aucune information n'est envoyée à ATL Canada.
+Non. Il applique la grille publiée par IRCC et donne une estimation. Seul votre profil réel fait foi.
 
-### Quel niveau de langue dois-je indiquer ?
+### Mes réponses au calculateur sont-elles enregistrées ?
 
-Le niveau CLB (anglais) ou NCLC (français) obtenu à un test approuvé par IRCC, dans chacune des quatre compétences. Si vous n'avez pas encore de test, indiquez le niveau que vous visez, en sachant que le résultat réel peut différer.
+Non. Le calcul se fait dans votre navigateur. Rien ne part tant que vous n'appuyez pas sur le bouton WhatsApp.
 
-### Un score élevé garantit-il une invitation ?
+### Une invitation est-elle garantie avec un score élevé ?
 
-Non. IRCC invite les candidats les mieux classés lors des rondes, et le score minimal varie. Personne ne peut garantir une invitation.
-
-### Et si mon score est trop bas ?
-
-D'autres voies existent : programmes des candidats des provinces, immigration au Québec, permis de travail, études. Une consultation permet de choisir la plus réaliste pour votre profil.
+Non. IRCC invite les mieux classés à chaque tirage, et le score minimal varie. Personne ne peut garantir une invitation.
 
 Dernière mise à jour : 28 décembre 2026.
 
@@ -6281,25 +6284,29 @@ Cela dépend du tirage : 424 points au dernier tirage francophone et 550 au dern
 
 #### Calculateur Entrée express
 
+### Quel est un bon score Entrée express ?
+
+Cela dépend du tirage. Le dernier tirage francophone demandait 424 points et le dernier de l'Expérience canadienne 550. Le score change chaque fois. [En savoir plus](https://www.atlcanada.com/calculateur-entree-express/)
+
 ### Quel est le score maximum dans Entrée express ?
 
 1 270 points selon la grille en vigueur depuis le 3 novembre 2026 : 670 pour votre profil et 600 pour les points additionnels. [En savoir plus](https://www.atlcanada.com/calculateur-entree-express/)
 
 ### Comment augmenter son score Entrée express ?
 
-Les gains les plus fréquents viennent d'un meilleur résultat au test de langue, du français, d'une année d'expérience de plus ou d'une désignation provinciale. En consultation, nous repérons ce qui est réaliste pour vous. [En savoir plus](https://www.atlcanada.com/calculateur-entree-express/)
+Les gains les plus fréquents viennent d'un meilleur test de langue, du français, d'une année d'expérience au Canada ou d'une désignation provinciale. Le calculateur les classe pour votre profil. [En savoir plus](https://www.atlcanada.com/calculateur-entree-express/)
 
-### Quel est un bon score Entrée express ?
-
-Cela dépend du tirage. En décembre 2026, il fallait 424 points au tirage francophone et 550 au tirage de l'Expérience canadienne. Le score change à chaque tirage. [En savoir plus](https://www.atlcanada.com/calculateur-entree-express/)
-
-### Le français augmente-t-il le score Entrée express ?
+### Le français fait-il monter le score Entrée express ?
 
 Oui. À partir du niveau 7 dans les quatre compétences, le français donne 25 ou 50 points de plus, selon votre anglais, et ouvre les tirages francophones. [En savoir plus](https://www.atlcanada.com/calculateur-entree-express/)
 
-### Quel niveau de langue dois-je indiquer ?
+### À quoi servent les 67 points ?
 
-Le niveau CLB (anglais) ou NCLC (français) obtenu à un test approuvé par IRCC, dans chacune des quatre compétences. Si vous n'avez pas encore de test, indiquez le niveau que vous visez, en sachant que le résultat réel peut différer. [En savoir plus](https://www.atlcanada.com/calculateur-entree-express/)
+Ils décident si un travailleur qualifié sans expérience au Canada peut entrer dans le bassin. Ils ne servent pas à vous classer : c'est le rôle du score. [En savoir plus](https://www.atlcanada.com/calculateur-entree-express/)
+
+### Ce calculateur Entrée express est-il officiel ?
+
+Non. Il applique la grille publiée par IRCC et donne une estimation. Seul votre profil réel fait foi. [En savoir plus](https://www.atlcanada.com/calculateur-entree-express/)
 
 #### Entrée express
 
@@ -8880,29 +8887,29 @@ It depends on the draw: 424 points in the latest French-language draw and 550 in
 
 #### Express Entry calculator
 
+### What is a good CRS score for Express Entry?
+
+It depends on the draw. The latest French-language draw required 424 points and the latest Canadian Experience Class draw 550. The score changes every time. [Learn more](https://www.atlcanada.com/en/express-entry-calculator/)
+
 ### What is the maximum CRS score in Express Entry?
 
 1,270 points under the grid in force since November 3, 2026: 670 for your profile and 600 in additional points. [Learn more](https://www.atlcanada.com/en/express-entry-calculator/)
 
 ### How can I increase my Express Entry score?
 
-The most common gains come from a better language test result, French, one more year of experience or a provincial nomination. In a consultation, we identify what is realistic for you. [Learn more](https://www.atlcanada.com/en/express-entry-calculator/)
-
-### Is this Express Entry calculator free?
-
-Yes. It is free, requires no sign-up and your answers stay in your browser. [Learn more](https://www.atlcanada.com/en/express-entry-calculator/)
-
-### What is a good CRS score for Express Entry?
-
-It depends on the draw. In December 2026, the French-language draw went down to 424 points and the Canadian Experience Class draw to 550. The score changes with every draw. [Learn more](https://www.atlcanada.com/en/express-entry-calculator/)
+The most common gains come from a better language test, French, a year of experience in Canada or a provincial nomination. The calculator ranks them for your profile. [Learn more](https://www.atlcanada.com/en/express-entry-calculator/)
 
 ### Does French increase my CRS score?
 
 Yes. From level 7 in all four skills, French gives 25 or 50 additional points, depending on your English, and opens the French-language draws. [Learn more](https://www.atlcanada.com/en/express-entry-calculator/)
 
-### Which language level should I enter?
+### What are the 67 points for in Express Entry?
 
-The CLB (English) or NCLC (French) level obtained on an IRCC-approved test, in each of the four skills. If you do not have a test yet, enter the level you are aiming for, knowing that the real result may differ. [Learn more](https://www.atlcanada.com/en/express-entry-calculator/)
+They decide whether a skilled worker with no Canadian experience can enter the pool. They do not rank you: that is the role of the CRS score. [Learn more](https://www.atlcanada.com/en/express-entry-calculator/)
+
+### Is this Express Entry calculator free and private?
+
+Yes. It is free, needs no sign-up and runs in your browser. Nothing is sent until you press the WhatsApp button. [Learn more](https://www.atlcanada.com/en/express-entry-calculator/)
 
 #### Express Entry
 
@@ -10770,55 +10777,56 @@ URL : https://www.atlcanada.com/en/express-entry-calculator/
 
 [Home](https://www.atlcanada.com/en/) › Express Entry calculator
 
-Free tool · Express Entry
+Free tool · 2 minutes
 
 ## Express Entry points calculator for Canada
 
-Estimate your Comprehensive Ranking System (CRS) score with the IRCC grid in force since November 3, 2026. The calculation runs in your browser: your answers are neither sent nor saved.
+Your score, the draws where it would have been enough and your best ways to gain points. Your answers stay in your browser.
+
+[Ask my question on WhatsApp](https://wa.me/15142956635?text=Hello%20ATL%20Canada%2C%20I%20have%20a%20question%20about%20my%20Express%20Entry%20score.%20My%20score%3A%20.%20My%20occupation%3A%20.)[Book a consultation](https://www.atlcanada.com/en/book-consultation/)
+
+### Calculate your score
 
 -
+-
 
-The calculator needs JavaScript. You can also use IRCC's official tool or write to us.
+The calculator needs JavaScript. You can also message us on WhatsApp.
 
 ### Examples of Express Entry scores
 
-These profiles were calculated with the tool on this page. Language levels are those of an official test.
+- Profile CRS score French draws Canadian Experience
 
-Profile CRS score
+Age 30, master's degree, French 9, English 6, 3 years of foreign experience 518 14 of 14 –
 
-Age 30, master's degree, French level 9, English level 6, 3 years of foreign experience 518
+Age 32, master's degree, French 9, English 7, 3 years abroad, graduate spouse with level 5 501 14 of 14 –
 
-Age 32, master's degree, with a spouse, French level 9, English level 7, 3 years abroad, spouse with a bachelor's degree and level 5 501
+Age 29, Canadian bachelor's degree, English 9, 2 years of Canadian experience 487 – No
 
-Age 29, Canadian bachelor's degree, English level 9, 2 years of Canadian experience 487
+Age 29, bachelor's degree, English 9, 3 years abroad, no French 429 – –
 
-Age 29, bachelor's degree, English level 9, 3 years abroad, no French 429
+Age 35, bachelor's degree, French 8, English 5, 3 years abroad 381 0 of 14 –
 
-Age 35, bachelor's degree, French level 8, English level 5, 3 years abroad 381
+Calculated with the tool on this page. “French draws” counts the last 14 in which the score was enough. The last column compares with the latest Canadian Experience Class draw, at 550 points.
 
 ### What CRS score do you need to be invited?
 
-Here is the lowest score invited in the latest draw of each type. It changes every time and depends on the type of draw.
+- Latest draw of each type Date Invitations Minimum score
 
-Type of draw Minimum CRS Invitations
+French speakers December 16, 2026 3,000 424
 
-French speakers, December 16, 2026 424 3,000
+Canadian Experience Class December 9, 2026 6,000 550
 
-Canadian Experience Class, December 9, 2026 550 6,000
+Healthcare and social services September 4, 2026 3,500 475
 
-Healthcare and social services, September 4, 2026 475 3,500
+Trades October 1, 2026 3,500 476
 
-Trades, October 1, 2026 476 3,500
+Provincial nominees December 7, 2026 717 688
 
-Provincial nominees, December 7, 2026 688 717
-
-The French-language draw requires at least level 7 in French in all four skills. The score of provincial nominees already includes the 600 nomination points. [See all draws](https://www.atlcanada.com/en/express-entry-draws/)
+The French-language draw requires level 7 in French in all four skills. The score of provincial nominees already includes the 600 nomination points. [See all draws](https://www.atlcanada.com/en/express-entry-draws/).
 
 ### How can you raise your CRS score?
 
-Take a 30-year-old with a bachelor's degree, level 8 English and 3 years of foreign experience. The starting score is 355.
-
-What changes Gain New score
+- What changes Gain New score
 
 Nomination by a province +600 955
 
@@ -10832,39 +10840,49 @@ A master's degree instead of a bachelor's +27 382
 
 Waiting until age 35 −28 327
 
-With level 9 English and level 7 French, the score goes from 355 to 486.
+The example: age 30, a bachelor's degree, level 8 English and 3 years of foreign experience, or 355 points to start.
 
-### How to read your score
+With level 9 English and level 7 French, the score goes from 355 to 486. [What level of French to aim for](https://www.atlcanada.com/en/express-entry-french/).
 
-The score ranks you among the candidates in the Express Entry pool. At each draw, IRCC invites the best-ranked candidates, and the minimum score changes from one draw to the next: a good score is therefore never a guarantee of an invitation.
+### How the score is calculated
 
-Since November 3, 2026, Canadian experience and job offer points follow new rules: the job offer must be in a high-wage occupation, and an LMIA no longer earns points. You can read more on our [Express Entry](https://www.atlcanada.com/en/express-entry/) page.
+- Block Maximum
 
-At the consultation, we check every answer (language levels, equivalence of your diplomas, eligible experience), we spot the easy points to gain and we choose the best route with you, which is not always Express Entry.
+Age, education, languages and work, without a spouse 570
 
-The decision belongs solely to IRCC: we cannot guarantee a result or promise a timeline.
-
-### A regulated consultant, not an intermediary
-
-ATL Canada is led by a regulated Canadian immigration consultant (RCIC), a member of the College of Immigration and Citizenship Consultants (CICC), licence [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629). The licence can be checked in the College's public register.
-
-### How Express Entry points are calculated
-
-Your Comprehensive Ranking System (CRS) score adds up four blocks. Here is the maximum for each one under the grid in force since November 3, 2026.
-
-Block Maximum
-
-Age, education, languages and Canadian experience, without a spouse 570
-
-The same factors, with a spouse 530
+The same, with a spouse 530
 
 Spouse's education, language and experience 40
 
 Skill combinations 100
 
-Additional points, including 600 for a provincial nomination 600
+Additional points, including 600 for a province 600
+
+Since November 3, 2026, a job offer gives points only if the wage is high, and the LMIA no longer gives any. Canadian experience or the offer counts, never both.
+
+### Two grids you should not confuse
+
+#### The 67-point grid
+
+It tells you whether you can enter the pool with experience outside Canada.
+
+#### The CRS score
+
+It ranks you among the candidates. IRCC invites those at the top.
+
+#### The right language level
+
+The one from an official test, skill by skill. With no test, enter the level you are aiming for.
+
+#### Score too low?
+
+[Provinces](https://www.atlcanada.com/en/provincial-nominee/), [work](https://www.atlcanada.com/en/work-permit/) and [studies](https://www.atlcanada.com/en/study-permit/) are also routes.
 
 ### Frequently asked questions
+
+### What is a good CRS score for Express Entry?
+
+It depends on the draw. The latest French-language draw required 424 points and the latest Canadian Experience Class draw 550. The score changes every time.
 
 ### What is the maximum CRS score in Express Entry?
 
@@ -10872,39 +10890,27 @@ Additional points, including 600 for a provincial nomination 600
 
 ### How can I increase my Express Entry score?
 
-The most common gains come from a better language test result, French, one more year of experience or a provincial nomination. In a consultation, we identify what is realistic for you.
-
-### Is this Express Entry calculator free?
-
-Yes. It is free, requires no sign-up and your answers stay in your browser.
-
-### What is a good CRS score for Express Entry?
-
-It depends on the draw. In December 2026, the French-language draw went down to 424 points and the Canadian Experience Class draw to 550. The score changes with every draw.
+The most common gains come from a better language test, French, a year of experience in Canada or a provincial nomination. The calculator ranks them for your profile.
 
 ### Does French increase my CRS score?
 
 Yes. From level 7 in all four skills, French gives 25 or 50 additional points, depending on your English, and opens the French-language draws.
 
-### Is this calculator official?
+### What are the 67 points for in Express Entry?
 
-No. It applies the grid published by IRCC to give an indicative estimate. Only the official grid and your actual profile count.
+They decide whether a skilled worker with no Canadian experience can enter the pool. They do not rank you: that is the role of the CRS score.
 
-### Are my answers saved?
+### Is this Express Entry calculator official?
 
-No. The calculation runs in your browser and no information is sent to ATL Canada.
+No. It applies the grid published by IRCC and gives an estimate. Only your actual profile counts.
 
-### Which language level should I enter?
+### Is this Express Entry calculator free and private?
 
-The CLB (English) or NCLC (French) level obtained on an IRCC-approved test, in each of the four skills. If you do not have a test yet, enter the level you are aiming for, knowing that the real result may differ.
+Yes. It is free, needs no sign-up and runs in your browser. Nothing is sent until you press the WhatsApp button.
 
-### Does a high score guarantee an invitation?
+### Does a high CRS score guarantee an invitation?
 
-No. IRCC invites the best-ranked candidates at each draw, and the minimum score varies. Nobody can guarantee an invitation.
-
-### What if my score is too low?
-
-Other routes exist: provincial nominee programs, immigration to Quebec, work permits, studies. A consultation lets us choose the most realistic one for your profile.
+No. IRCC invites the best-ranked candidates in each draw, and the minimum score varies. Nobody can guarantee an invitation.
 
 Last updated: December 28, 2026.
 
@@ -17029,15 +17035,19 @@ URL : https://www.atlcanada.com/ar/canada-immigration-questions/
 
 ### كيف أرفع درجتي في الدخول السريع؟
 
-تأتي أكثر الزيادات شيوعًا من تحسين نتيجة اختبار اللغة، أو إتقان الفرنسية، أو سنة خبرة إضافية، أو ترشيح من مقاطعة. وفي الاستشارة نحدد ما هو واقعي بالنسبة لك. [اقرأ المزيد](https://www.atlcanada.com/ar/express-entry-calculator/)
+تأتي أكثر الزيادات شيوعًا من اختبار لغة أفضل، أو الفرنسية، أو سنة خبرة في كندا، أو ترشيح من مقاطعة. وترتّبها الحاسبة حسب ملفك. [اقرأ المزيد](https://www.atlcanada.com/ar/express-entry-calculator/)
 
-### هل ترفع الفرنسية الدرجة؟
+### هل ترفع الفرنسية درجة الدخول السريع؟
 
 نعم. ابتداءً من المستوى 7 في المهارات الأربع، تمنح الفرنسية 25 أو 50 نقطة إضافية حسب مستواك في الإنجليزية، وتفتح لك سحوبات الناطقين بالفرنسية. [اقرأ المزيد](https://www.atlcanada.com/ar/express-entry-calculator/)
 
-### أي مستوى لغة أُدخل؟
+### ما فائدة 67 نقطة في الدخول السريع؟
 
-مستوى CLB (الإنجليزية) أو NCLC (الفرنسية) الذي حصلت عليه في اختبار معتمد من IRCC، في كل مهارة من المهارات الأربع. إذا لم تجرِ اختبارًا بعد، أدخل المستوى الذي تستهدفه مع العلم أن النتيجة الفعلية قد تختلف. [اقرأ المزيد](https://www.atlcanada.com/ar/express-entry-calculator/)
+تحدد هل يمكن للعامل المؤهل دون خبرة في كندا أن يدخل قائمة المرشحين. وهي لا ترتّبك، فهذا دور الدرجة. [اقرأ المزيد](https://www.atlcanada.com/ar/express-entry-calculator/)
+
+### هل حاسبة الدخول السريع هذه رسمية؟
+
+لا. تطبق الجدول الذي نشرته IRCC وتعطي تقديرًا. والمرجع هو ملفك الفعلي. [اقرأ المزيد](https://www.atlcanada.com/ar/express-entry-calculator/)
 
 #### الدخول السريع
 
@@ -18765,55 +18775,56 @@ URL : https://www.atlcanada.com/ar/express-entry-calculator/
 
 [الرئيسية](https://www.atlcanada.com/ar/) › حاسبة الدخول السريع
 
-أداة مجانية · الدخول السريع
+أداة مجانية · دقيقتان
 
 ## حاسبة نقاط الدخول السريع إلى كندا
 
-قدّر درجتك في نظام الترتيب الشامل (CRS) وفق جدول IRCC المعمول به منذ 3 نوفمبر 2026. يتم الحساب داخل متصفحك: لا تُرسل إجاباتك ولا تُحفظ.
+درجتك، والسحوبات التي كانت ستكفي فيها، وأفضل الطرق لكسب النقاط. تبقى إجاباتك داخل متصفحك.
+
+[اطرح سؤالك عبر واتساب](https://wa.me/15142956635?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20ATL%20Canada%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%AD%D9%88%D9%84%20%D8%AF%D8%B1%D8%AC%D8%AA%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AF%D8%AE%D9%88%D9%84%20%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9.%20%D8%AF%D8%B1%D8%AC%D8%AA%D9%8A%3A%20.%20%D9%85%D9%87%D9%86%D8%AA%D9%8A%3A%20.)[احجز موعدًا](https://www.atlcanada.com/ar/book-consultation/)
+
+### احسب درجتك
 
 -
+-
 
-تحتاج الحاسبة إلى JavaScript. يمكنك أيضًا استخدام أداة IRCC الرسمية أو مراسلتنا.
+تحتاج الحاسبة إلى JavaScript. ويمكنك أيضًا مراسلتنا عبر واتساب.
 
 ### أمثلة على درجات الدخول السريع
 
-حُسبت هذه الحالات بالأداة الموجودة في هذه الصفحة. ومستويات اللغة هي مستويات اختبار رسمي.
+- الحالة الدرجة سحوبات الفرنسية الخبرة الكندية
 
-الحالة الدرجة
+30 سنة، ماجستير، الفرنسية 9، الإنجليزية 6، خبرة 3 سنوات خارج كندا 518 14 / 14 –
 
-30 سنة، ماجستير، الفرنسية مستوى 9، الإنجليزية مستوى 6، خبرة 3 سنوات خارج كندا 518
+32 سنة، ماجستير، الفرنسية 9، الإنجليزية 7، خبرة 3 سنوات خارج كندا، وزوج جامعي بمستوى 5 501 14 / 14 –
 
-32 سنة، ماجستير، مع زوج، الفرنسية مستوى 9، الإنجليزية مستوى 7، خبرة 3 سنوات خارج كندا، والزوج حاصل على بكالوريوس ومستوى 5 501
+29 سنة، بكالوريوس كندي، الإنجليزية 9، خبرة سنتين في كندا 487 – لا
 
-29 سنة، بكالوريوس كندي، الإنجليزية مستوى 9، خبرة سنتين في كندا 487
+29 سنة، بكالوريوس، الإنجليزية 9، خبرة 3 سنوات خارج كندا، بدون فرنسية 429 – –
 
-29 سنة، بكالوريوس، الإنجليزية مستوى 9، خبرة 3 سنوات خارج كندا، بدون فرنسية 429
+35 سنة، بكالوريوس، الفرنسية 8، الإنجليزية 5، خبرة 3 سنوات خارج كندا 381 0 / 14 –
 
-35 سنة، بكالوريوس، الفرنسية مستوى 8، الإنجليزية مستوى 5، خبرة 3 سنوات خارج كندا 381
+حُسبت بالأداة الموجودة في هذه الصفحة. ويبيّن عمود «سحوبات الفرنسية» عدد السحوبات التي كانت فيها الدرجة كافية من بين آخر 14. ويقارن العمود الأخير بآخر سحب للخبرة الكندية، وهو 550 نقطة.
 
 ### ما الدرجة المطلوبة لتلقي دعوة؟
 
-إليك أدنى درجة تلقّت دعوة في آخر سحب من كل نوع. وهي تتغير كل مرة وتتوقف على نوع السحب.
+- آخر سحب من كل نوع التاريخ الدعوات أدنى درجة
 
-نوع السحب أدنى درجة الدعوات
+الناطقون بالفرنسية 16 ديسمبر 2026 3 000 424
 
-الناطقون بالفرنسية، 16 ديسمبر 2026 424 3 000
+الخبرة الكندية 9 ديسمبر 2026 6 000 550
 
-الخبرة الكندية، 9 ديسمبر 2026 550 6 000
+الصحة والخدمات الاجتماعية 4 سبتمبر 2026 3 500 475
 
-الصحة والخدمات الاجتماعية، 4 سبتمبر 2026 475 3 500
+الحرف والمهن المتخصصة 1 أكتوبر 2026 3 500 476
 
-الحرف والمهن المتخصصة، 1 أكتوبر 2026 476 3 500
+مرشحو المقاطعات 7 ديسمبر 2026 717 688
 
-مرشحو المقاطعات، 7 ديسمبر 2026 688 717
-
-يشترط سحب الناطقين بالفرنسية المستوى 7 على الأقل في الفرنسية في المهارات الأربع. ودرجة مرشحي المقاطعات تشمل نقاط الترشيح وعددها 600. [جميع السحوبات](https://www.atlcanada.com/ar/express-entry-draws/)
+يشترط سحب الناطقين بالفرنسية المستوى 7 في الفرنسية في المهارات الأربع. ودرجة مرشحي المقاطعات تشمل نقاط الترشيح وعددها 600. [اطّلع على كل السحوبات](https://www.atlcanada.com/ar/express-entry-draws/).
 
 ### كيف ترفع درجتك؟
 
-لنأخذ شخصًا عمره 30 سنة، حاصلًا على بكالوريوس، ومستواه في الإنجليزية 8، وله خبرة 3 سنوات خارج كندا. درجته الأولى 355.
-
-ما الذي يتغير الفرق الدرجة
+- ما الذي يتغير الفرق الدرجة
 
 ترشيح من مقاطعة +600 955
 
@@ -18827,39 +18838,49 @@ URL : https://www.atlcanada.com/ar/express-entry-calculator/
 
 الانتظار حتى سن 35 −28 327
 
-مع الإنجليزية بمستوى 9 والفرنسية بمستوى 7، ترتفع الدرجة من 355 إلى 486.
+المثال: 30 سنة، بكالوريوس، الإنجليزية بمستوى 8، وخبرة 3 سنوات خارج كندا، أي 355 نقطة في البداية.
 
-### كيف تقرأ درجتك؟
+مع الإنجليزية بمستوى 9 والفرنسية بمستوى 7، ترتفع الدرجة من 355 إلى 486. [أي مستوى فرنسية تستهدف؟](https://www.atlcanada.com/ar/express-entry-french/)
 
-تُستخدم الدرجة لترتيبك بين مرشحي الدخول السريع. تدعو IRCC في كل جولة المرشحين الأعلى ترتيبًا، وتتغير الدرجة الدنيا من جولة إلى أخرى؛ لذلك لا تضمن الدرجة المرتفعة أي دعوة.
+### كيف تُحسب الدرجة
 
-منذ 3 نوفمبر 2026 تخضع نقاط الخبرة الكندية وعرض العمل لقواعد جديدة: يجب أن يكون عرض العمل في مهنة ذات أجر مرتفع، ولم تعد دراسة تأثير سوق العمل (LMIA) تمنح نقاطًا. للمزيد، راجع صفحة [الدخول السريع](https://www.atlcanada.com/ar/express-entry/).
+- المجموعة الحد الأقصى
 
-في الاستشارة نراجع كل إجابة (مستويات اللغة، معادلة الشهادات، الخبرة المؤهلة)، ونحدد النقاط التي يسهل كسبها، ونختار معك أنسب مسار، وهو ليس دائمًا الدخول السريع.
+السن والدراسة واللغات والعمل، بدون زوج 570
 
-القرار يعود حصريًا لـ IRCC: لا يمكننا أن نضمن نتيجة ولا أن نَعِد بأي أجل.
+العوامل نفسها مع زوج 530
 
-### مستشار هجرة مرخَّص، وليس وسيطًا
-
-يديره مستشار هجرة كندي مرخَّص (CRIC)، عضو في الهيئة الكندية لمستشاري الهجرة والمواطنة (CICC/CCIC)، ترخيص رقم [R705645](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629). ويمكن التحقق من الترخيص في [السجل العمومي للهيئة](https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?ID=10629).
-
-### كيف تُحسب نقاط الدخول السريع
-
-تجمع درجة CRS أربع مجموعات من النقاط. إليك الحد الأقصى لكل مجموعة وفق الجدول المعمول به منذ 3 نوفمبر 2026.
-
-المجموعة الحد الأقصى
-
-العمر والدراسة واللغات والخبرة الكندية، بدون شريك 570
-
-العوامل نفسها، مع شريك 530
-
-دراسة الشريك ولغته وخبرته 40
+دراسة الزوج ولغته وخبرته 40
 
 الجمع بين المهارات 100
 
-النقاط الإضافية، منها 600 للترشيح من مقاطعة 600
+النقاط الإضافية، منها 600 للترشيح 600
+
+منذ 3 نوفمبر 2026، لا يمنح عرض العمل نقاطًا إلا إذا كان الأجر مرتفعًا، ولم تعد LMIA تمنح أي نقطة. وتُحتسب الخبرة في كندا أو عرض العمل، لا الاثنان معًا.
+
+### جدولان لا تخلط بينهما
+
+#### جدول 67 نقطة
+
+يحدد هل يمكنك دخول قائمة المرشحين بخبرة خارج كندا.
+
+#### الدرجة
+
+ترتّبك بين المرشحين. وتدعو IRCC أصحاب المراتب الأولى.
+
+#### مستوى اللغة الصحيح
+
+هو مستوى اختبار رسمي لكل مهارة. ومن دون اختبار، ضع المستوى الذي تستهدفه.
+
+#### درجتك منخفضة؟
+
+[المقاطعات](https://www.atlcanada.com/ar/provincial-nominee/) و[العمل](https://www.atlcanada.com/ar/work-permit/) و[الدراسة](https://www.atlcanada.com/ar/study-permit-morocco/) مسارات أخرى.
 
 ### أسئلة شائعة
+
+### ما الدرجة الجيدة في الدخول السريع؟
+
+يتوقف ذلك على السحب. تطلّب آخر سحب للناطقين بالفرنسية 424 نقطة، وآخر سحب للخبرة الكندية 550. وتتغير الدرجة كل مرة.
 
 ### ما أعلى درجة ممكنة في الدخول السريع؟
 
@@ -18867,35 +18888,27 @@ URL : https://www.atlcanada.com/ar/express-entry-calculator/
 
 ### كيف أرفع درجتي في الدخول السريع؟
 
-تأتي أكثر الزيادات شيوعًا من تحسين نتيجة اختبار اللغة، أو إتقان الفرنسية، أو سنة خبرة إضافية، أو ترشيح من مقاطعة. وفي الاستشارة نحدد ما هو واقعي بالنسبة لك.
+تأتي أكثر الزيادات شيوعًا من اختبار لغة أفضل، أو الفرنسية، أو سنة خبرة في كندا، أو ترشيح من مقاطعة. وترتّبها الحاسبة حسب ملفك.
 
-### ما الدرجة الجيدة في الدخول السريع؟
-
-يتوقف ذلك على السحب. في ديسمبر 2026، كانت أدنى درجة 424 في سحب الناطقين بالفرنسية و550 في سحب الخبرة الكندية. وتتغير الدرجة في كل سحب.
-
-### هل ترفع الفرنسية الدرجة؟
+### هل ترفع الفرنسية درجة الدخول السريع؟
 
 نعم. ابتداءً من المستوى 7 في المهارات الأربع، تمنح الفرنسية 25 أو 50 نقطة إضافية حسب مستواك في الإنجليزية، وتفتح لك سحوبات الناطقين بالفرنسية.
 
-### هل هذه الحاسبة رسمية؟
+### ما فائدة 67 نقطة في الدخول السريع؟
 
-لا. تطبق الجدول الذي نشرته IRCC لتعطي تقديرًا إرشاديًا. المرجع الوحيد هو الجدول الرسمي وملفك الفعلي.
+تحدد هل يمكن للعامل المؤهل دون خبرة في كندا أن يدخل قائمة المرشحين. وهي لا ترتّبك، فهذا دور الدرجة.
 
-### هل تُحفظ إجاباتي؟
+### هل حاسبة الدخول السريع هذه رسمية؟
 
-لا. يتم الحساب داخل متصفحك ولا تُرسل أي معلومة إلى ATL Canada.
+لا. تطبق الجدول الذي نشرته IRCC وتعطي تقديرًا. والمرجع هو ملفك الفعلي.
 
-### أي مستوى لغة أُدخل؟
+### هل تُحفظ إجاباتي في الحاسبة؟
 
-مستوى CLB (الإنجليزية) أو NCLC (الفرنسية) الذي حصلت عليه في اختبار معتمد من IRCC، في كل مهارة من المهارات الأربع. إذا لم تجرِ اختبارًا بعد، أدخل المستوى الذي تستهدفه مع العلم أن النتيجة الفعلية قد تختلف.
+لا. يتم الحساب داخل متصفحك، ولا يُرسل أي شيء قبل أن تضغط على زر واتساب.
 
 ### هل تضمن الدرجة المرتفعة دعوة؟
 
-لا. تدعو IRCC المرشحين الأعلى ترتيبًا في كل جولة، وتتغير الدرجة الدنيا. لا أحد يستطيع ضمان دعوة.
-
-### وإذا كانت درجتي منخفضة؟
-
-توجد مسارات أخرى: برامج المرشحين الإقليميين، الهجرة إلى كيبيك، تصريح العمل، الدراسة. تتيح الاستشارة اختيار أنسبها لملفك.
+لا. تدعو IRCC أصحاب المراتب الأولى في كل سحب، وتتغير الدرجة الدنيا. ولا أحد يستطيع ضمان دعوة.
 
 آخر تحديث: 28 ديسمبر 2026.
 
