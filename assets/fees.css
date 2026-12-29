@@ -20,3 +20,4 @@
 .fl .g th{background:#EAF0F9;color:var(--ink);font-size:1.06rem;text-align:start;padding-block:14px;border-block:0!important}
 @media (max-width:640px){.fl td{padding:12px 14px;font-size:.95rem}}
 .fg.fd td.tt{font-weight:400}
+.dl{margin:0;padding-inline-start:20px}.dl li{margin:0 0 6px}.dl li::marker{color:#DF2029}

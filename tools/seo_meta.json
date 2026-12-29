@@ -219,5 +219,17 @@
  "/ar/immigrate-from-morocco/": {
   "t": "الهجرة إلى كندا من المغرب في 2027 | ATL Canada",
   "d": "الهجرة إلى كندا من المغرب في 2027: الدراسة والعمل والإقامة والعائلة والزيارة. الأسعار والوثائق المطلوبة في الرباط والتأشيرة أو eTA والدفع في المغرب."
+ },
+ "/documents-maroc-immigration-canada/": {
+  "t": "Documents marocains pour le Canada en 2027 | ATL Canada",
+  "d": "Fiche anthropométrique, bulletin n° 3, CNSS, relevés, actes : les documents demandés aux Marocains pour le Canada, où les obtenir et leur validité."
+ },
+ "/en/moroccan-documents/": {
+  "t": "Moroccan documents for Canada in 2027 | ATL Canada",
+  "d": "Fiche anthropométrique, Bulletin No. 3, CNSS, bank statements, certificates: the documents Moroccans need for Canada, where to get them and how long they last."
+ },
+ "/ar/moroccan-documents/": {
+  "t": "الوثائق المغربية المطلوبة لكندا في 2027 | ATL Canada",
+  "d": "البطاقة الأنتروبومترية والسجل العدلي رقم 3 وCNSS والكشوف البنكية والعقود: الوثائق المطلوبة من المغاربة لكندا، وأين تحصل عليها ومدة صلاحيتها."
  }
 }
