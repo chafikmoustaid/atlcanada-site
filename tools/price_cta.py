@@ -9,14 +9,8 @@ L = {'fr': ('Poser ma question sur WhatsApp', 'Prendre rendez-vous', '/rendez-vo
      'en': ('Ask my question on WhatsApp', 'Book a consultation', '/en/book-consultation/'),
      'ar': ('اطرح سؤالك عبر واتساب', 'احجز موعدًا', '/ar/book-consultation/')}
 P = {'budget-immigration-canada/': "Bonjour ATL Canada, j'ai une question sur le budget à prévoir. Mon projet : ",
-     'cout-visa-visiteur-canada/': "Bonjour ATL Canada, j'ai une question sur le coût d'un visa de visiteur. Ma situation : ",
-     'cout-permis-etudes-canada/': "Bonjour ATL Canada, j'ai une question sur le coût d'un permis d'études. Ma situation : ",
      'en/budget-calculator/': 'Hello ATL Canada, I have a question about the budget I need. My plans: ',
-     'en/visitor-visa-cost/': 'Hello ATL Canada, I have a question about the cost of a visitor visa. My situation: ',
-     'en/study-permit-cost/': 'Hello ATL Canada, I have a question about the cost of a study permit. My situation: ',
-     'ar/budget-calculator/': 'مرحبا ATL Canada، لدي سؤال حول الميزانية اللازمة. مشروعي: ',
-     'ar/visitor-visa-cost/': 'مرحبا ATL Canada، لدي سؤال حول تكلفة تأشيرة الزيارة. وضعي: ',
-     'ar/study-permit-cost/': 'مرحبا ATL Canada، لدي سؤال حول تكلفة تصريح الدراسة. وضعي: '}
+     'ar/budget-calculator/': 'مرحبا ATL Canada، لدي سؤال حول الميزانية اللازمة. مشروعي: '}
 v = hashlib.sha1(open(R + 'assets/clics.js', 'rb').read()).hexdigest()[:8]
 JS = f'<script defer src="/assets/clics.js?v={v}"></script>\n'
 n = 0; seen = set()

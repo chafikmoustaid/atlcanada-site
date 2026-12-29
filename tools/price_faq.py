@@ -6,9 +6,9 @@ import re, os, json, html
 from price_pages import extra_faq
 R = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')) + '/'
 rd = lambda p: open(R + p + 'index.html', encoding='utf-8').read()
-SL = {'fr': ('honoraires/', 'frais-officiels-immigration-canada/', 'budget-immigration-canada/', 'cout-visa-visiteur-canada/', 'cout-permis-etudes-canada/'),
-      'en': ('en/fees/', 'en/official-fees/', 'en/budget-calculator/', 'en/visitor-visa-cost/', 'en/study-permit-cost/'),
-      'ar': ('ar/fees/', 'ar/official-fees/', 'ar/budget-calculator/', 'ar/visitor-visa-cost/', 'ar/study-permit-cost/')}
+SL = {'fr': ('honoraires/', 'frais-officiels-immigration-canada/', 'budget-immigration-canada/'),
+      'en': ('en/fees/', 'en/official-fees/', 'en/budget-calculator/'),
+      'ar': ('ar/fees/', 'ar/official-fees/', 'ar/budget-calculator/')}
 TOOLS = {'fr': ('Et votre dossier ?', [('/evaluer-mon-dossier/', 'Évaluer mon dossier', '5 questions pour savoir quelle voie regarder en premier.'),
                                       ('/calculateur-entree-express/', 'Calculer mon score Entrée express', "Une estimation gratuite, avec la grille d'IRCC en vigueur."),
                                       ('/budget-immigration-canada/', 'Calculer mon budget', 'Honoraires et frais du gouvernement réunis.')]),

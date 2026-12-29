@@ -27,11 +27,6 @@ Q = {
  [("Combien de temps faut-il ?", "Combien de temps prend Entrée express ?", None), ("How long does it take?", "How long does Express Entry take?", None), ("كم المدة؟", "كم يستغرق الدخول السريع؟", None)],
  [("Y a-t-il un âge limite ?", "Y a-t-il un âge limite pour Entrée express ?", None), ("Is there an age limit?", "Is there an age limit for Express Entry?", None), ("هل يوجد حد أقصى للسن؟", "هل يوجد حد أقصى للسن في الدخول السريع؟", None)],
  [("Que faire si mon score est trop bas ?", "Que faire si mon score Entrée express est trop bas ?", None), ("What if my score is too low?", "What if my Express Entry score is too low?", None), ("ماذا أفعل إذا كانت درجتي منخفضة؟", "ماذا أفعل إذا كانت درجتي في الدخول السريع منخفضة؟", None)]],
-'cout-permis-etudes-canada': [
- [("Faut-il aussi prouver qu'on a de l'argent ?", "Faut-il prouver qu'on a de l'argent pour un permis d'études ?", None), ("Do I also have to prove I have money?", "Do I have to prove I have money for a study permit?", None), ("هل يجب أيضًا إثبات توفر المال؟", "هل يجب إثبات توفر المال لتصريح الدراسة؟", None)],
- [("Les frais sont-ils remboursés en cas de refus ?", "Le permis d'études est-il remboursé en cas de refus ?", "En général, non : les frais de 150 $ ne sont plus remboursés une fois le traitement commencé."),
-  ("Are the fees refunded if the application is refused?", "Is the study permit fee refunded after a refusal?", "Usually not: the $150 fee is no longer refunded once processing has started."),
-  ("هل تُسترد الرسوم عند الرفض؟", "هل تُسترد رسوم تصريح الدراسة عند الرفض؟", f"عمومًا لا: لا تُسترد رسوم {m(150)} بعد بدء معالجة الطلب.")]],
 'etudier-au-canada-depuis-le-maroc': [
  [("Faut-il un test de langue ?", "Faut-il un test de langue pour étudier au Canada ?", None), ("Do I need a language test?", "Do I need a language test to study in Canada?", None), ("هل يلزم اختبار لغة؟", "هل يلزم اختبار لغة للدراسة في كندا؟", None)],
  [("Mon conjoint et mes enfants peuvent-ils venir avec moi ?", "Un étudiant peut-il venir au Canada avec son conjoint et ses enfants ?", None), ("Can my spouse and children come with me?", "Can a student bring a spouse and children to Canada?", None), ("هل يمكن أن يرافقني زوجي أو زوجتي وأطفالي؟", "هل يمكن للطالب إحضار زوجه وأطفاله إلى كندا؟", None)]],
@@ -42,10 +37,6 @@ Q = {
 'visa-visiteur-super-visa-canada': [
  [("L'assurance médicale est-elle obligatoire ?", "L'assurance médicale est-elle obligatoire pour visiter le Canada ?", None), ("Is medical insurance mandatory?", "Is medical insurance mandatory to visit Canada?", None), ("هل التأمين الصحي إلزامي؟", "هل التأمين الصحي إلزامي لزيارة كندا؟", None)],
  [("Que faire après un refus ?", "Que faire après un refus de visa de visiteur ?", None), ("What should I do after a refusal?", "What should I do if my visitor visa is refused?", None), ("ماذا أفعل بعد الرفض؟", "ماذا أفعل إذا رُفضت تأشيرة الزيارة؟", None)]],
-'cout-visa-visiteur-canada': [
- [("Combien coûte la prolongation du séjour ?", "Combien coûte la prolongation d'un séjour de visiteur au Canada ?", None), ("How much does it cost to extend a stay?", "How much does it cost to extend a visitor stay in Canada?", None), ("كم تكلفة تمديد الإقامة؟", "كم تكلفة تمديد إقامة الزائر في كندا؟", None)],
- [("Une famille paie-t-elle moins cher ?", "Une famille paie-t-elle moins cher pour un visa de visiteur ?", None), ("Does a family pay less?", "Does a family pay less for visitor visas?", None), ("هل تدفع العائلة أقل؟", "هل تدفع العائلة أقل لتأشيرة الزيارة؟", None)],
- [("Les frais sont-ils remboursés en cas de refus ?", "Le visa de visiteur est-il remboursé en cas de refus ?", None), ("Are the fees refunded if the application is refused?", "Is the visitor visa fee refunded after a refusal?", None), ("هل تُسترد الرسوم عند الرفض؟", "هل تُسترد رسوم تأشيرة الزيارة عند الرفض؟", None)]],
 'immigration-quebec-canada': [
  [("Combien de temps faut-il ?", "Combien de temps faut-il pour immigrer au Québec ?", None), ("How long does it take?", "How long does it take to immigrate to Quebec?", None), ("كم المدة؟", "كم تستغرق الهجرة إلى كيبيك؟", None)],
  [("Faut-il une offre d'emploi ?", "Faut-il une offre d'emploi pour immigrer au Québec ?", None), ("Do I need a job offer?", "Do I need a job offer to immigrate to Quebec?", None), ("هل يلزم عرض عمل؟", "هل يلزم عرض عمل للهجرة إلى كيبيك؟", None)]],
