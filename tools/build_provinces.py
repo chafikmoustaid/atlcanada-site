@@ -8,7 +8,7 @@ from build_docs import tb
 from build_process import steps, prose
 from build_choose import price, fr, en
 from build_draws import lat, dt
-PR, KID, BIO = 1590, 270, 85; H = price('Candidats des provinces'); S = lat['pnp']
+PR, KID, BIO = 1590, 270, 85; H = price('Candidats des provinces, hors'); HX = price('Candidats des provinces, avec'); S = lat['pnp']
 ar = lambda n: f'<bdi dir="ltr">{fr(n)}</bdi>'
 st = lambda x: '<link rel="stylesheet" href="/assets/steps.css"><div class="st-t">' + x + '</div>'
 n_ = lambda *p: '<div class="ch-n">' + prose(*p) + '</div>'
@@ -28,7 +28,7 @@ X = {
      ('La demande fédérale', 'Vous payez les frais et donnez vos empreintes.', 'Nous préparons la demande de résidence permanente.', f'Au gouvernement fédéral : {fr(PR + BIO)}'),
      ('La décision', 'Vous gardez votre emploi et signalez tout changement.', 'Nous répondons à IRCC et à la province.', '')])),
    ('Ce qu\'il faut savoir avant', info([('Les places sont comptées', 'Chaque province reçoit un quota par année. L\'Alberta avait rempli le sien avant la fin de 2026. De nouveaux quotas s\'appliquent en janvier.'), ('Vous devez y vivre', 'La province vous choisit pour vous garder. Viser une province en pensant aller ailleurs peut vous coûter le dossier.'), ('Ne perdez pas l\'emploi', 'Si la désignation repose sur votre poste, un départ ou un congédiement peut l\'annuler.'), ('Une offre ne s\'achète pas', 'Payer pour un emploi est interdit et mène souvent à une arnaque. ' + a_('/permis-de-travail-canada/', 'Voir les signes') + '.')])),
-   ('Combien ça coûte ?', st(tb(('Dépense', 'Montant'), [('Frais fédéraux, chaque adulte', fr(PR)), ('Frais fédéraux, chaque enfant', fr(KID)), ('Biométrie, par personne', fr(BIO)), ('Frais de la province', 'Selon la province'), ('Nos honoraires, sans Entrée express', 'dès ' + fr(H))])) + prose('Avec Entrée express, nous vous donnons un prix écrit après la consultation. Taxes en sus sur nos honoraires. Voir ' + a_('/honoraires/', 'tous les honoraires') + '.'))],
+   ('Combien ça coûte ?', st(tb(('Dépense', 'Montant'), [('Frais fédéraux, chaque adulte', fr(PR)), ('Frais fédéraux, chaque enfant', fr(KID)), ('Biométrie, par personne', fr(BIO)), ('Frais de la province', 'Selon la province'), ('Nos honoraires, avec Entrée express', 'dès ' + fr(HX)), ('Nos honoraires, sans Entrée express', 'dès ' + fr(H))])) + prose('Votre prix final est écrit après la consultation. Taxes en sus sur nos honoraires. Voir ' + a_('/honoraires/', 'tous les honoraires') + '.'))],
   fh='Questions fréquentes', faq=[('Quelle province est la plus facile pour immigrer ?', 'Celle qui a besoin de votre métier et où vous avez un emploi, des études ou de la famille. Il n\'y a pas de province facile pour tout le monde, et les priorités changent chaque année.'),
    ('Peut-on avoir une désignation sans offre d\'emploi ?', 'C\'est possible dans quelques volets, par exemple en Saskatchewan, ou en Alberta à partir d\'Entrée express. Mais les places sont rares. Avec une offre, vos chances sont bien meilleures.'),
    ('L\'Ontario accepte-t-il encore des candidats sans offre ?', 'Non, sauf certains médecins à leur compte. L\'Ontario a fermé ses anciens volets en 2026 et les a remplacés par un seul, qui exige une offre d\'emploi.'),
@@ -36,7 +36,7 @@ X = {
    ('Peut-on viser plusieurs provinces ?', 'Oui au début, si votre projet reste crédible. Une fois désigné, vous devez vous installer dans la province qui vous a choisi.'),
    ('Peut-on travailler en attendant la résidence permanente ?', 'Souvent, oui. Plusieurs provinces appuient un permis de travail sans EIMT pour les personnes désignées qui ont une offre d\'emploi.'),
    ('Une désignation garantit-elle la résidence permanente ?', 'Non. IRCC vérifie encore la santé, les antécédents et vos documents avant de décider.')],
-  rel=[('/residence-permanente-canada/', 'Comparer toutes les voies'), ('/calculateur-entree-express/', 'Calculer mon score'), ('/evaluer-mon-dossier/', 'Évaluer mon dossier')], upd='Dernière mise à jour : 28 décembre 2026.'),
+  rel=[('/residence-permanente-canada/', 'Comparer toutes les voies'), ('/calculateur-entree-express/', 'Calculer mon score'), ('/evaluer-mon-dossier/', 'Évaluer mon dossier')], upd='Dernière mise à jour : 29 décembre 2026.'),
 'en': dict(home=('/en/', 'Home'), crumb='Provincial nominees', title='Provincial Nominee Program 2027: which one? | ATL Canada',
   desc='Provincial nominees: what Ontario, Alberta, Manitoba, New Brunswick and the others are looking for, with or without a job offer.',
   eb='Provinces · Clients worldwide', h1='Provincial nominees: which province should you aim for?', lede='A province can select you for permanent residence if it needs your occupation. Each has its own rules, and most want a job in the province.',
@@ -52,7 +52,7 @@ X = {
      ('The federal application', 'You pay the fees and give your fingerprints.', 'We prepare the permanent residence application.', f'To the federal government: {en(PR + BIO)}'),
      ('The decision', 'You keep your job and report any change.', 'We reply to IRCC and to the province.', '')])),
    ('What to know beforehand', info([('Spaces are limited', 'Each province receives a yearly quota. Alberta had filled its own before the end of 2026. New quotas apply in January.'), ('You must live there', 'The province chooses you in order to keep you. Aiming for one province while planning to go elsewhere can cost you the file.'), ('Do not lose the job', 'If the nomination rests on your position, leaving or being dismissed can cancel it.'), ('An offer is not for sale', 'Paying for a job is prohibited and often leads to a scam. ' + a_('/en/work-permit/', 'See the signs') + '.')])),
-   ('How much does it cost?', st(tb(('Expense', 'Amount'), [('Federal fees, each adult', en(PR)), ('Federal fees, each child', en(KID)), ('Biometrics, per person', en(BIO)), ('Provincial fees', 'Depends on the province'), ('Our fees, without Express Entry', 'from ' + en(H))])) + prose('With Express Entry, we give you a written price after the consultation. Taxes on our fees are extra. See ' + a_('/en/fees/', 'all our fees') + '.'))],
+   ('How much does it cost?', st(tb(('Expense', 'Amount'), [('Federal fees, each adult', en(PR)), ('Federal fees, each child', en(KID)), ('Biometrics, per person', en(BIO)), ('Provincial fees', 'Depends on the province'), ('Our fees, with Express Entry', 'from ' + en(HX)), ('Our fees, without Express Entry', 'from ' + en(H))])) + prose('You get your final price in writing after the consultation. Taxes on our fees are extra. See ' + a_('/en/fees/', 'all our fees') + '.'))],
   fh='Frequently asked questions', faq=[('Which province is the easiest to immigrate to?', 'The one that needs your occupation and where you have a job, studies or family. No province is easy for everyone, and priorities change every year.'),
    ('Can I get a nomination without a job offer?', 'It is possible in a few streams, for example in Saskatchewan, or in Alberta through Express Entry. But spaces are rare. With an offer, your chances are much better.'),
    ('Does Ontario still accept candidates without an offer?', 'No, except some self-employed physicians. Ontario closed its former streams in 2026 and replaced them with a single one that requires a job offer.'),
@@ -60,7 +60,7 @@ X = {
    ('Can I aim for several provinces?', 'Yes at the start, if your plans remain credible. Once nominated, you must settle in the province that chose you.'),
    ('Can I work while I wait for permanent residence?', 'Often, yes. Several provinces support a work permit with no LMIA for nominees who have a job offer.'),
    ('Does a nomination guarantee permanent residence?', 'No. IRCC still checks your health, background and documents before deciding.')],
-  rel=[('/en/permanent-residence/', 'Compare all routes'), ('/en/express-entry-calculator/', 'Calculate my score'), ('/en/evaluate-my-case/', 'Evaluate my case')], upd='Last updated: December 28, 2026.'),
+  rel=[('/en/permanent-residence/', 'Compare all routes'), ('/en/express-entry-calculator/', 'Calculate my score'), ('/en/evaluate-my-case/', 'Evaluate my case')], upd='Last updated: December 29, 2026.'),
 'ar': dict(home=('/ar/', 'الرئيسية'), crumb='مرشحو المقاطعات', title='مرشحو المقاطعات 2027: أي مقاطعة تختار؟ | ATL Canada',
   desc='مرشحو المقاطعات: ما الذي تبحث عنه أونتاريو وألبرتا ومانيتوبا ونيو برونزويك وغيرها، مع عرض عمل أو دونه.',
   eb='المقاطعات · زبناء من كل أنحاء العالم', h1='مرشحو المقاطعات: أي مقاطعة تختار؟', lede='يمكن لمقاطعة أن تختارك للإقامة الدائمة إذا كانت تحتاج إلى مهنتك. لكل واحدة قواعدها، وأغلبها يريد أن يكون لديك عمل فيها.',
@@ -76,7 +76,7 @@ X = {
      ('الطلب الفيدرالي', 'تدفع الرسوم وتقدّم بصماتك.', 'نُعدّ طلب الإقامة الدائمة.', f'للحكومة الفيدرالية: {ar(PR + BIO)}'),
      ('القرار', 'تحافظ على عملك وتخبرنا بأي تغيير.', 'نرد على IRCC وعلى المقاطعة.', '')])),
    ('ما يجب معرفته مسبقًا', info([('الأماكن محدودة', 'لكل مقاطعة حصة سنوية. وقد استنفدت ألبرتا حصتها قبل نهاية 2026. وتُطبَّق حصص جديدة في يناير.'), ('يجب أن تعيش فيها', 'تختارك المقاطعة لتبقى فيها. واستهداف مقاطعة بنيّة الذهاب إلى غيرها قد يكلّفك الملف.'), ('لا تفقد عملك', 'إذا كان الترشيح مبنيًا على منصبك، فقد تلغيه الاستقالة أو الفصل.'), ('العرض لا يُشترى', 'الدفع مقابل عمل ممنوع ويؤدي غالبًا إلى الاحتيال. ' + a_('/ar/work-permit/', 'اطّلع على العلامات') + '.')])),
-   ('كم التكلفة؟', st(tb(('المصروف', 'المبلغ'), [('الرسوم الفيدرالية، كل بالغ', ar(PR)), ('الرسوم الفيدرالية، كل طفل', ar(KID)), ('البصمات، للشخص', ar(BIO)), ('رسوم المقاطعة', 'حسب المقاطعة'), ('أتعابنا دون الدخول السريع', 'من ' + ar(H))])) + prose('مع الدخول السريع، نعطيك سعرًا مكتوبًا بعد الاستشارة. ودون احتساب الضرائب على أتعابنا. اطّلع على ' + a_('/ar/fees/', 'كل الأتعاب') + '.'))],
+   ('كم التكلفة؟', st(tb(('المصروف', 'المبلغ'), [('الرسوم الفيدرالية، كل بالغ', ar(PR)), ('الرسوم الفيدرالية، كل طفل', ar(KID)), ('البصمات، للشخص', ar(BIO)), ('رسوم المقاطعة', 'حسب المقاطعة'), ('أتعابنا مع الدخول السريع', 'من ' + ar(HX)), ('أتعابنا دون الدخول السريع', 'من ' + ar(H))])) + prose('نكتب لك السعر النهائي بعد الاستشارة، دون احتساب الضرائب على أتعابنا. اطّلع على ' + a_('/ar/fees/', 'كل الأتعاب') + '.'))],
   fh='أسئلة شائعة', faq=[('ما أسهل مقاطعة للهجرة؟', 'المقاطعة التي تحتاج إلى مهنتك ولديك فيها عمل أو دراسة أو عائلة. لا توجد مقاطعة سهلة للجميع، والأولويات تتغير كل سنة.'),
    ('هل يمكن الحصول على ترشيح دون عرض عمل؟', 'ممكن في بعض البرامج، مثل ساسكاتشوان، أو ألبرتا عبر الدخول السريع. لكن الأماكن نادرة. ومع عرض عمل تكون فرصك أفضل بكثير.'),
    ('هل ما زالت أونتاريو تقبل مرشحين دون عرض عمل؟', 'لا، ما عدا بعض الأطباء العاملين لحسابهم. أغلقت أونتاريو برامجها القديمة في 2026 وعوّضتها ببرنامج واحد يشترط عرض عمل.'),
@@ -84,7 +84,7 @@ X = {
    ('هل يمكن استهداف عدة مقاطعات؟', 'نعم في البداية إذا بقي مشروعك مقنعًا. وبعد الترشيح يجب أن تستقر في المقاطعة التي اختارتك.'),
    ('هل يمكن العمل خلال انتظار الإقامة الدائمة؟', 'غالبًا نعم. تدعم عدة مقاطعات تصريح عمل دون LMIA للمرشحين الذين لديهم عرض عمل.'),
    ('هل يضمن الترشيح الإقامة الدائمة؟', 'لا. تتحقق IRCC من الصحة والسوابق والوثائق قبل اتخاذ القرار.')],
-  rel=[('/ar/permanent-residence/', 'قارن كل المسارات'), ('/ar/express-entry-calculator/', 'احسب درجتي'), ('/ar/evaluate-my-case/', 'قيّم ملفي')], upd='آخر تحديث: 28 ديسمبر 2026.')}
+  rel=[('/ar/permanent-residence/', 'قارن كل المسارات'), ('/ar/express-entry-calculator/', 'احسب درجتي'), ('/ar/evaluate-my-case/', 'قيّم ملفي')], upd='آخر تحديث: 29 ديسمبر 2026.')}
 if __name__ == '__main__':
-    gen(X, {'fr': 'candidats-provinces-canada/', 'en': 'en/provincial-nominee/', 'ar': 'ar/provincial-nominee/'}, '2026-12-28')
+    gen(X, {'fr': 'candidats-provinces-canada/', 'en': 'en/provincial-nominee/', 'ar': 'ar/provincial-nominee/'}, '2026-12-29')
     print('build_provinces : 3 pages')

@@ -23,14 +23,14 @@ X = {
      ('En cas de refus', "Les 600 $ du droit de résidence permanente sont remboursés. Les frais de traitement ne le sont pas une fois l'étude commencée."),
      ('Les frais changent', "IRCC révise ses montants régulièrement. C'est le tarif en vigueur le jour du paiement qui compte.")])),
    ('Les autres dépenses à prévoir', ul(['Le test de langue, en français, en anglais ou les deux.', "L'évaluation de vos diplômes étrangers, pour la plupart des dossiers économiques.", "L'examen médical et les certificats de police.", 'Les traductions, si vos documents ne sont ni en français ni en anglais.', "Les frais de la province ou du Québec, s'il y a lieu : le Certificat de sélection du Québec (CSQ) se paie à part.", "La preuve de fonds : ce n'est pas une dépense, mais cet argent doit être disponible."])),
-   ('Et nos honoraires ?', '<div class="prose"><p>' + f"Ils sont séparés des frais du gouvernement et commencent à {D('2_150')} pour Entrée express, {D('3_000')} pour un candidat des provinces hors Entrée express et {D('2_200')} pour le parrainage d'un conjoint. Chaque membre de la famille en plus : {D('400')}. Le devis final est écrit, après la consultation." + '</p><p>' + a_('/honoraires/', 'Voir tous les honoraires') + ' · ' + a_('/frais-officiels-immigration-canada/', 'Liste complète des frais IRCC') + '</p></div>')],
+   ('Et nos honoraires ?', '<div class="prose"><p>' + f"Ils sont séparés des frais du gouvernement et commencent à {D('2_150')} pour Entrée express, {D('2_100')} ou {D('3_000')} pour un candidat des provinces, avec ou sans Entrée express, et {D('2_200')} pour le parrainage d'un conjoint. Chaque membre de la famille en plus : {D('400')}. Le devis final est écrit, après la consultation." + '</p><p>' + a_('/honoraires/', 'Voir tous les honoraires') + ' · ' + a_('/frais-officiels-immigration-canada/', 'Liste complète des frais IRCC') + '</p></div>')],
   fh='Questions fréquentes', faq=[
    ('Combien coûte la résidence permanente au Canada ?', "1 675 $ en frais du gouvernement pour une personne seule avec Entrée express : 1 590 $ de frais et 85 $ de biométrie. Pour un couple, le total est de 3 350 $."),
    ('Quels sont les frais pour Entrée express ?', "Créer un profil est gratuit. Vous payez seulement après l'invitation, au dépôt de la demande : 1 590 $ par adulte et 270 $ par enfant, plus la biométrie."),
    ("Qu'est-ce que le droit de résidence permanente ?", "Ce sont 600 $ par adulte, à payer avant de devenir résident permanent. Ils sont déjà compris dans les 1 590 $ et sont remboursés si la demande est refusée."),
    ('Combien coûte le parrainage de mon conjoint ?', "1 260 $ en frais du gouvernement, plus 85 $ de biométrie. Un enfant à charge ajoute 180 $."),
    ('Peut-on payer en plusieurs fois ?', "En partie : les 600 $ du droit de résidence permanente peuvent être payés plus tard. Les frais de traitement se paient en une seule fois, au dépôt.")],
-  rel=[('/residence-permanente-canada/', 'Résidence permanente'), ('/entree-express-canada/', 'Entrée express'), ('/parrainage-familial-canada/', 'Parrainage familial')], upd='Dernière mise à jour : 28 décembre 2026.'),
+  rel=[('/residence-permanente-canada/', 'Résidence permanente'), ('/entree-express-canada/', 'Entrée express'), ('/parrainage-familial-canada/', 'Parrainage familial')], upd='Dernière mise à jour : 29 décembre 2026.'),
 'en': dict(home=('/en/', 'Home'), crumb='Permanent residence fees', title='Canada PR application fees: $1,590 per adult | ATL Canada',
   desc='Canada permanent residence fees: $1,590 per adult with Express Entry, $1,260 for sponsorship, $270 per child. Family totals, when to pay and refunds.',
   eb='Budget · up to date as of December 22, 2026', h1='Canada permanent residence fees: how much should you plan?',
@@ -46,14 +46,14 @@ X = {
      ('If you are refused', 'The $600 right of permanent residence fee is refunded. Processing fees are not, once processing has started.'),
      ('Fees change', 'IRCC reviews its fees regularly. The amount in force on the day you pay is the one that counts.')])),
    ('Other costs to plan for', ul(['The language test, in French, in English or both.', 'The assessment of your foreign diplomas, for most economic applications.', 'The medical exam and police certificates.', 'Translations, if your documents are not in English or French.', 'Provincial or Quebec fees, if any: the Quebec Selection Certificate (CSQ) is paid separately.', 'Proof of funds: it is not an expense, but the money must be available.'])),
-   ('What about our fees?', '<div class="prose"><p>They are separate from government fees and start at $2,150 for Express Entry, $3,000 for a provincial nominee outside Express Entry and $2,200 to sponsor a spouse. Each additional family member: $400. The final quote is in writing, after the consultation.</p><p>' + a_('/en/fees/', 'See all our fees') + ' · ' + a_('/en/official-fees/', 'Full IRCC fees list') + '</p></div>')],
+   ('What about our fees?', '<div class="prose"><p>They are separate from government fees and start at $2,150 for Express Entry, $2,100 or $3,000 for a provincial nominee, with or without Express Entry, and $2,200 to sponsor a spouse. Each additional family member: $400. The final quote is in writing, after the consultation.</p><p>' + a_('/en/fees/', 'See all our fees') + ' · ' + a_('/en/official-fees/', 'Full IRCC fees list') + '</p></div>')],
   fh='Frequently asked questions', faq=[
    ('How much does permanent residence in Canada cost?', '$1,675 in government fees for one person with Express Entry: $1,590 in fees and $85 for biometrics. For a couple, the total is $3,350.'),
    ('What are the Express Entry fees?', 'Creating a profile is free. You pay only after the invitation, when you submit the application: $1,590 per adult and $270 per child, plus biometrics.'),
    ('What is the right of permanent residence fee?', 'It is $600 per adult, to be paid before becoming a permanent resident. It is already included in the $1,590 and is refunded if the application is refused.'),
    ('How much does it cost to sponsor my spouse?', '$1,260 in government fees, plus $85 for biometrics. A dependent child adds $180.'),
    ('Can I pay in instalments?', 'Partly: the $600 right of permanent residence fee can be paid later. Processing fees are paid all at once, when you apply.')],
-  rel=[('/en/permanent-residence/', 'Permanent residence'), ('/en/express-entry/', 'Express Entry'), ('/en/family-sponsorship/', 'Family sponsorship')], upd='Last updated: December 28, 2026.'),
+  rel=[('/en/permanent-residence/', 'Permanent residence'), ('/en/express-entry/', 'Express Entry'), ('/en/family-sponsorship/', 'Family sponsorship')], upd='Last updated: December 29, 2026.'),
 'ar': dict(home=('/ar/', 'الرئيسية'), crumb='رسوم الإقامة الدائمة', title='رسوم الإقامة الدائمة في كندا: التكلفة للعائلة | ATL Canada',
   desc='رسوم الإقامة الدائمة في كندا للبالغ وللطفل، عبر الدخول السريع أو الكفالة، مع المجموع حسب العائلة، ومتى تدفع، وما الذي يُسترد في حالة الرفض.',
   eb='الميزانية · محدّثة في 22 ديسمبر 2026', h1='رسوم الإقامة الدائمة في كندا: كم يجب أن تجهّز؟',
@@ -69,15 +69,15 @@ X = {
      ('في حالة الرفض', f"يُسترد رسم حق الإقامة الدائمة وقدره {ar('600')}. أما رسوم المعالجة فلا تُسترد بعد بدء دراسة الملف."),
      ('الرسوم تتغير', 'تراجع IRCC رسومها بانتظام. والمبلغ المعتمد هو المعمول به يوم الدفع.')])),
    ('مصاريف أخرى يجب توقعها', ul(['اختبار اللغة، بالفرنسية أو الإنجليزية أو كلتيهما.', 'تقييم شهاداتك الأجنبية في معظم الملفات الاقتصادية.', 'الفحص الطبي وشهادات الشرطة.', 'الترجمة إذا لم تكن وثائقك بالفرنسية أو الإنجليزية.', 'رسوم المقاطعة أو كيبيك عند الاقتضاء: تُدفع شهادة اختيار كيبيك (CSQ) على حدة.', 'إثبات الموارد المالية: ليس مصروفًا، لكن يجب أن يكون هذا المال متوفرًا.'])),
-   ('وماذا عن أتعابنا؟', '<div class="prose"><p>' + f"هي منفصلة عن الرسوم الحكومية، وتبدأ من {ar('2_150')} للدخول السريع، و{ar('3_000')} لمرشح مقاطعة خارج الدخول السريع، و{ar('2_200')} لكفالة الزوج أو الزوجة. ولكل فرد إضافي من العائلة {ar('400')}. ويكون السعر النهائي مكتوبًا بعد الاستشارة." + '</p><p>' + a_('/ar/fees/', 'كل الأتعاب') + ' · ' + a_('/ar/official-fees/', 'لائحة رسوم IRCC الكاملة') + '</p></div>')],
+   ('وماذا عن أتعابنا؟', '<div class="prose"><p>' + f"هي منفصلة عن الرسوم الحكومية، وتبدأ من {ar('2_150')} للدخول السريع، و{ar('2_100')} أو {ar('3_000')} لمرشح مقاطعة، مع الدخول السريع أو دونه، و{ar('2_200')} لكفالة الزوج أو الزوجة. ولكل فرد إضافي من العائلة {ar('400')}. ويكون السعر النهائي مكتوبًا بعد الاستشارة." + '</p><p>' + a_('/ar/fees/', 'كل الأتعاب') + ' · ' + a_('/ar/official-fees/', 'لائحة رسوم IRCC الكاملة') + '</p></div>')],
   fh='أسئلة شائعة', faq=[
    ('كم تكلفة الإقامة الدائمة في كندا؟', f"{D('1_675')} رسومًا حكومية لشخص واحد عبر الدخول السريع، مع البيانات البيومترية. وللزوجين يبلغ المجموع {D('3_350')}."),
    ('ما رسوم الدخول السريع؟', f"إنشاء الملف الشخصي مجاني. ولا تدفع إلا بعد الدعوة عند تقديم الطلب: {D('1_590')} لكل بالغ و{D('270')} لكل طفل، إضافة إلى البيانات البيومترية."),
    ('ما هو رسم حق الإقامة الدائمة؟', f"هو {D('600')} لكل بالغ، يُدفع قبل الحصول على الإقامة الدائمة. وهو مشمول في مبلغ {D('1_590')} ويُسترد إذا رُفض الطلب."),
    ('كم تكلفة كفالة زوجي أو زوجتي؟', f"{D('1_260')} رسومًا حكومية، إضافة إلى {D('85')} للبيانات البيومترية. ويضيف الطفل المعال {D('180')}."),
    ('هل يمكن الدفع على دفعات؟', f"جزئيًا: يمكن دفع رسم حق الإقامة وقدره {D('600')} لاحقًا. أما رسوم المعالجة فتُدفع مرة واحدة عند تقديم الطلب.")],
-  rel=[('/ar/permanent-residence/', 'الإقامة الدائمة'), ('/ar/express-entry/', 'الدخول السريع'), ('/ar/family-sponsorship/', 'كفالة العائلة')], upd='آخر تحديث: 28 ديسمبر 2026.')}
-gen(X, RP, '2026-12-28')
+  rel=[('/ar/permanent-residence/', 'الإقامة الدائمة'), ('/ar/express-entry/', 'الدخول السريع'), ('/ar/family-sponsorship/', 'كفالة العائلة')], upd='آخر تحديث: 29 ديسمبر 2026.')}
+gen(X, RP, '2026-12-29')
 llms(RP['fr'], f"- [Frais de résidence permanente au Canada]({SITE}/{RP['fr']}): montants par personne, totaux par famille, remboursement · [English]({SITE}/{RP['en']}) · [العربية]({SITE}/{RP['ar']})\n")
 
 CA = {'fr': 'consultant-immigration-casablanca/', 'en': 'en/immigration-consultant-casablanca/', 'ar': 'ar/immigration-consultant-casablanca/'}
@@ -114,7 +114,7 @@ Y = {
    ('Comment savoir si un bureau est sérieux ?', "Demandez le nom et le numéro de permis du consultant, puis cherchez-les dans le registre public du CCIC. Demandez aussi une entente écrite avant de payer."),
    ('Êtes-vous le bureau des visas du Canada ?', "Non. Nous sommes un cabinet privé. Les décisions sont prises par IRCC, et les empreintes se donnent au centre VFS Global."),
    ('Garantissez-vous le visa ?', "Non, et personne ne peut le faire. Nous vérifions votre admissibilité et préparons un dossier complet et honnête.")],
-  rel=[('/maroc/', 'Immigrer depuis le Maroc'), ('/documents-maroc-immigration-canada/', 'Documents marocains'), ('/a-propos/', 'Qui sommes-nous ?')], upd='Dernière mise à jour : 28 décembre 2026.'),
+  rel=[('/maroc/', 'Immigrer depuis le Maroc'), ('/documents-maroc-immigration-canada/', 'Documents marocains'), ('/a-propos/', 'Qui sommes-nous ?')], upd='Dernière mise à jour : 29 décembre 2026.'),
 'en': dict(home=('/en/', 'Home'), crumb='Immigration consultant in Casablanca', title='Canada immigration consultant in Casablanca | ATL Canada',
   desc='Regulated consultant (CICC R705645) for Casablanca and all of Morocco. Remote consultation by phone, WhatsApp or video, from $50. Payment in Morocco.',
   eb='Casablanca and all of Morocco · remote', h1='Canada immigration consultant for Casablanca and all of Morocco',
@@ -145,7 +145,7 @@ Y = {
    ('How do I know if an office is serious?', "Ask for the consultant's name and licence number, then look them up in the CICC public register. Also ask for a written agreement before paying."),
    ('Are you the Canadian visa office?', 'No. We are a private firm. Decisions are made by IRCC, and fingerprints are given at the VFS Global centre.'),
    ('Do you guarantee the visa?', 'No, and no one can. We check your eligibility and prepare a complete and honest application.')],
-  rel=[('/en/immigrate-from-morocco/', 'Immigrate from Morocco'), ('/en/moroccan-documents/', 'Moroccan documents'), ('/en/about/', 'About us')], upd='Last updated: December 28, 2026.'),
+  rel=[('/en/immigrate-from-morocco/', 'Immigrate from Morocco'), ('/en/moroccan-documents/', 'Moroccan documents'), ('/en/about/', 'About us')], upd='Last updated: December 29, 2026.'),
 'ar': dict(home=('/ar/', 'الرئيسية'), crumb='مستشار الهجرة للمغرب', title='مستشار الهجرة إلى كندا في الدار البيضاء | ATL Canada',
   desc='مستشار مرخَّص (CCIC R705645) للدار البيضاء وكل المغرب. استشارة عن بُعد بالهاتف أو واتساب أو الفيديو من أي مدينة، مع الدفع في المغرب.',
   eb='الدار البيضاء وكل المغرب · عن بُعد', h1='مستشار الهجرة إلى كندا للدار البيضاء وكل المغرب',
@@ -176,7 +176,7 @@ Y = {
    ('ما أفضل مكتب للهجرة إلى كندا في المغرب؟', 'هو المكتب الذي يمكنك التحقق منه: مستشار مرخَّص يظهر اسمه ورقمه في السجل العمومي للهيئة CCIC، وسعر مكتوب، ولا وعود بنتيجة مضمونة.'),
    ('هل أنتم مكتب التأشيرات الكندي؟', 'لا. نحن مكتب خاص. تتخذ IRCC القرارات، وتُؤخذ البصمات في مركز VFS Global.'),
    ('هل تضمنون التأشيرة؟', 'لا، ولا يمكن لأحد ذلك. نتحقق من أهليتك ونُعدّ ملفًا كاملًا وصادقًا.')],
-  rel=[('/ar/immigrate-from-morocco/', 'الهجرة من المغرب'), ('/ar/moroccan-documents/', 'الوثائق المغربية'), ('/ar/about/', 'من نحن')], upd='آخر تحديث: 28 ديسمبر 2026.')}
+  rel=[('/ar/immigrate-from-morocco/', 'الهجرة من المغرب'), ('/ar/moroccan-documents/', 'الوثائق المغربية'), ('/ar/about/', 'من نحن')], upd='آخر تحديث: 29 ديسمبر 2026.')}
 gen(Y, CA, '2026-12-28')
 llms(CA['fr'], f"- [Consultant en immigration à Casablanca]({SITE}/{CA['fr']}): consultation à distance partout au Maroc, paiement au Maroc · [English]({SITE}/{CA['en']}) · [العربية]({SITE}/{CA['ar']})\n")
 print('build_local_fees : 6 pages')

@@ -17,7 +17,7 @@ function draw(){
  if(o.two) h+=chips('two',T.two,[T.one,T.both],st.two);
  inp.innerHTML=h;
  var sp=o.fam?st.sp:0,ch=o.fam?st.ch:0,x=sp+ch,k=o.two?1+st.two:1,n=x+k;
- var hon=o.h*k+x*D.f.h,gov=o.g*k+sp*D.f.sp+ch*D.f.ch,bio=o.b?(n>1?D.b[1]:D.b[0]):0,tot=hon+gov+bio;
+ var hon=o.h*k-(k>1&&o.duo||0)+x*D.f.h,gov=o.g*k+sp*D.f.sp+ch*D.f.ch,bio=o.b?(n>1?D.b[1]:D.b[0]):0,tot=hon+gov+bio;
  var row=function(c,a,b){return '<li><i class="'+c+'"></i><span>'+a+'</span><strong>'+fm(b)+'</strong></li>';};
  var show=o.show==='ee'?(n<8?D.fe[n-1]:D.fe[6]+(n-7)*D.fx):o.show;
  var who=x?' ('+n+' '+T.pers+')':'';

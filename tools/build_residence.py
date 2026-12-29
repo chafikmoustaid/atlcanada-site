@@ -6,7 +6,7 @@ from build_study import info, a_, gen
 from build_docs import tb
 from build_process import steps, prose
 from build_choose import P, price, fr, en
-PR, SP, KID, BIO = 1590, 1260, 270, 85; HE, HF = P['ee'], P['par']; HP = price('Candidats des provinces')
+PR, SP, KID, BIO = 1590, 1260, 270, 85; HE, HF = P['ee'], P['par']; HP = price('Candidats des provinces, avec')
 ar = lambda n: f'<bdi dir="ltr">{fr(n)}</bdi>'
 st = lambda x: '<link rel="stylesheet" href="/assets/steps.css"><div class="st-t">' + x + '</div>'
 n_ = lambda *p: '<div class="ch-n">' + prose(*p) + '</div>'
@@ -35,7 +35,7 @@ X = {
    ('Ma famille peut-elle venir avec moi ?', 'Oui, votre conjoint et vos enfants à charge peuvent être inclus dans la demande. Déclarez-les tous, même ceux qui restent au pays.'),
    ('Peut-on perdre la résidence permanente ?', 'Oui, par exemple si vous passez trop de temps hors du Canada ou après une fausse déclaration. Une carte expirée, elle, ne vous fait pas perdre le statut.'),
    ('Garantissez-vous la résidence permanente ?', 'Non, personne ne le peut. Nous vous disons franchement si votre projet est réaliste avant que vous dépensiez pour un dossier.')],
-  rel=[('/evaluer-mon-dossier/', 'Évaluer mon dossier'), ('/calculateur-entree-express/', 'Calculer mon score'), ('/frais-residence-permanente-canada/', 'Frais pour ma famille')], upd='Dernière mise à jour : 28 décembre 2026.'),
+  rel=[('/evaluer-mon-dossier/', 'Évaluer mon dossier'), ('/calculateur-entree-express/', 'Calculer mon score'), ('/frais-residence-permanente-canada/', 'Frais pour ma famille')], upd='Dernière mise à jour : 29 décembre 2026.'),
 'en': dict(home=('/en/', 'Home'), crumb='Permanent residence', title='Canada permanent residence: which route? | ATL Canada',
   desc='Which route to Canadian permanent residence fits you? Express Entry, provinces, Quebec, family: conditions, processing times and cost.',
   eb='Permanent residence · Clients worldwide', h1='Permanent residence: which route is yours?', lede='Canada has several ways in. The right one depends on your occupation, your languages, your family and where you want to live.',
@@ -60,7 +60,7 @@ X = {
    ('Can my family come with me?', 'Yes, your spouse and dependent children can be included in the application. Declare them all, even those who stay behind.'),
    ('Can I lose permanent residence?', 'Yes, for example if you spend too much time outside Canada or after a false statement. An expired card does not make you lose the status.'),
    ('Do you guarantee permanent residence?', 'No, nobody can. We tell you frankly whether your project is realistic before you spend money on a file.')],
-  rel=[('/en/evaluate-my-case/', 'Evaluate my case'), ('/en/express-entry-calculator/', 'Calculate my score'), ('/en/permanent-residence-fees/', 'Fees for my family')], upd='Last updated: December 28, 2026.'),
+  rel=[('/en/evaluate-my-case/', 'Evaluate my case'), ('/en/express-entry-calculator/', 'Calculate my score'), ('/en/permanent-residence-fees/', 'Fees for my family')], upd='Last updated: December 29, 2026.'),
 'ar': dict(home=('/ar/', 'الرئيسية'), crumb='الإقامة الدائمة', title='الإقامة الدائمة في كندا: أي مسار يناسبك؟ | ATL Canada',
   desc='أي مسار إلى الإقامة الدائمة في كندا يناسبك؟ الدخول السريع والمقاطعات وكيبيك والعائلة: الشروط والمدد والأسعار.',
   eb='الإقامة الدائمة · زبناء من كل أنحاء العالم', h1='الإقامة الدائمة في كندا: أي مسار يناسبك؟', lede='لكندا أبواب عدة. ويتوقف الباب المناسب على مهنتك ولغاتك وعائلتك والمكان الذي تريد العيش فيه.',
@@ -85,7 +85,7 @@ X = {
    ('هل يمكن لعائلتي أن تأتي معي؟', 'نعم، يمكن إدراج زوجك وأبنائك المعالين في الطلب. صرّح بهم جميعًا حتى من سيبقى في البلد.'),
    ('هل يمكن فقدان الإقامة الدائمة؟', 'نعم، مثلًا إذا قضيت وقتًا طويلًا خارج كندا أو بعد تصريح كاذب. أما انتهاء صلاحية البطاقة فلا يفقدك وضعك.'),
    ('هل تضمنون الإقامة الدائمة؟', 'لا، ولا أحد يستطيع ذلك. لكننا نقول لك بصراحة هل مشروعك واقعي قبل أن تنفق على الملف.')],
-  rel=[('/ar/evaluate-my-case/', 'قيّم ملفي'), ('/ar/express-entry-calculator/', 'احسب درجتي'), ('/ar/permanent-residence-fees/', 'رسوم عائلتي')], upd='آخر تحديث: 28 ديسمبر 2026.')}
+  rel=[('/ar/evaluate-my-case/', 'قيّم ملفي'), ('/ar/express-entry-calculator/', 'احسب درجتي'), ('/ar/permanent-residence-fees/', 'رسوم عائلتي')], upd='آخر تحديث: 29 ديسمبر 2026.')}
 if __name__ == '__main__':
-    gen(X, {'fr': 'residence-permanente-canada/', 'en': 'en/permanent-residence/', 'ar': 'ar/permanent-residence/'}, '2026-12-28')
+    gen(X, {'fr': 'residence-permanente-canada/', 'en': 'en/permanent-residence/', 'ar': 'ar/permanent-residence/'}, '2026-12-29')
     print('build_residence : 3 pages')

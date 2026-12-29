@@ -5,7 +5,7 @@ Vérifié le 28 déc. 2026 : liste des frais d'IRCC ; argent à montrer pour ét
 from build_study import info, a_, gen
 from build_process import prose
 from build_french import grid, n_
-from build_fees import H
+from build_fees import H, GV
 from build_official import F
 VI, VF, EXT, REV, AVE, ST, WP, OWP = F[:8]; B1, B2, RES = F[10], F[11], 400.5  # 400,50 $ : rétablissement d'étudiant, permis compris
 if RES != 250.5 + ST: raise SystemExit("build_costs.py : revoir le rétablissement du statut d'étudiant sur la liste d'IRCC")
@@ -21,7 +21,7 @@ f, g, r = mk('fr'), mk('en'), mk('ar')
 def sit(m, L): return [(L[0], m(ST), m(B1), m(ST + B1)), (L[1], m(ST), '–', m(ST)), (L[2], m(ST + WP + OWP), m(B2), m(ST + WP + OWP + B2)), (L[3], m(RES), '–', m(RES))]
 def money(m, L): return [(t, m(v), m(EX), m(v + EX)) for t, v in zip(L, FD)]
 def fam(m, L): return [(L[0], m(VI), m(B1), m(VI + B1)), (L[1], m(2 * VI), m(B2), m(2 * VI + B2)), (L[2], m(4 * VI), m(B2), m(4 * VI + B2)), (L[3], m(VF), m(B2), m(VF + B2))]
-def full(m, L): return [(L[0], m(H[4]), m(VI + B1), m(H[4] + VI + B1)), (L[1], m(H[5]), m(VI + B1), m(H[5] + VI + B1)), (L[2], m(2 * H[5]), m(2 * VI + B2), m(2 * H[5] + 2 * VI + B2))]
+def full(m, L): return [(L[0], m(H[4]), m(VI + B1), m(H[4] + VI + B1)), (L[1], m(H[5]), m(VI + B1), m(H[5] + VI + B1)), (L[2], m(H[14]), m(GV[14]), m(H[14] + GV[14]))]
 S1, V1, T1 = ST + B1, VI + B1, H[1] + ST + B1
 ETU = {
 'fr': dict(home=('/', 'Accueil'), crumb="Coût d'un permis d'études", title=f"Frais permis d'études Canada : prix {ST} $ + {B1} $ | ATL Canada",
@@ -42,7 +42,7 @@ ETU = {
    ("Combien coûte un permis d'études avec un consultant ?", f"Chez ATL Canada, à partir de {f(H[1])}, plus {f(S1)} de frais du gouvernement, soit {f(T1)} avant taxes. Les {f(H[0])} de la consultation sont déduits si vous nous confiez le dossier."),
    ("Le permis d'études est-il remboursé en cas de refus ?", f"En général, non : les {f(ST)} ne sont plus remboursés une fois le traitement commencé."),
    ("Peut-on payer un permis d'études en plusieurs fois ?", "Non, les frais du gouvernement se paient en une fois, au dépôt. Pour nos honoraires, parlez-en avec nous pendant la consultation.")],
-  rel=[('/permis-etudes-canada-maroc/', "Obtenir un permis d'études"), ('/budget-immigration-canada/', 'Calculer mon budget'), ('/honoraires/', 'Nos honoraires')], upd='Dernière mise à jour : 28 décembre 2026.'),
+  rel=[('/permis-etudes-canada-maroc/', "Obtenir un permis d'études"), ('/budget-immigration-canada/', 'Calculer mon budget'), ('/honoraires/', 'Nos honoraires')], upd='Dernière mise à jour : 29 décembre 2026.'),
 'en': dict(home=('/en/', 'Home'), crumb='Study permit cost', title=f'Canada study permit fee: ${ST} + ${B1} biometrics | ATL Canada',
   desc=f'Canada study permit cost: ${S1} with biometrics, ${ST} for an extension. See also how much money you must show, alone or with family.',
   eb='Study · Clients worldwide', h1='How much does a Canadian study permit cost?', lede=f'The application costs {g(S1)} in government fees: {g(ST)} for the permit and {g(B1)} for biometrics. The real budget is the money you must show to live and study.',
@@ -61,7 +61,7 @@ ETU = {
    ('How much does a study permit cost with a consultant?', f'At ATL Canada, from {g(H[1])}, plus {g(S1)} in government fees, or {g(T1)} before taxes. The {g(H[0])} consultation fee is deducted if you hire us.'),
    ('Is the study permit fee refunded after a refusal?', f'Generally, no: the {g(ST)} is not refunded once processing has started.'),
    ('Can I pay for a study permit in instalments?', 'No, government fees are paid at once, when you apply. For our fees, talk to us during the consultation.')],
-  rel=[('/en/study-permit/', 'Getting a study permit'), ('/en/budget-calculator/', 'Calculate my budget'), ('/en/fees/', 'Our fees')], upd='Last updated: December 28, 2026.'),
+  rel=[('/en/study-permit/', 'Getting a study permit'), ('/en/budget-calculator/', 'Calculate my budget'), ('/en/fees/', 'Our fees')], upd='Last updated: December 29, 2026.'),
 'ar': dict(home=('/ar/', 'الرئيسية'), crumb='تكلفة تصريح الدراسة', title=f'رسوم تصريح الدراسة في كندا: {ST} $ + {B1} $ | ATL Canada',
   desc=f'تكلفة تصريح الدراسة في كندا: {S1} $ مع البيانات البيومترية، و{ST} $ للتمديد. مع المبلغ الذي يجب إثباته، لشخص واحد أو لعائلة.',
   eb='الدراسة · زبناء من كل أنحاء العالم', h1='كم تكلفة تصريح الدراسة في كندا؟', lede=f'يكلّف الطلب {r(S1)} رسومًا حكومية: {r(ST)} للتصريح و{r(B1)} للبيانات البيومترية. أما الميزانية الحقيقية فهي المال الذي يجب إثباته للعيش والدراسة.',
@@ -80,7 +80,7 @@ ETU = {
    ('كم تكلفة تصريح الدراسة مع مستشار؟', f'لدى ATL Canada، ابتداءً من {r(H[1])}، إضافة إلى {r(S1)} رسومًا حكومية، أي {r(T1)} قبل الضرائب. وتُخصم تكلفة الاستشارة، وهي {r(H[0])}، إذا كلّفتنا بملفك.'),
    ('هل تُسترد رسوم تصريح الدراسة عند الرفض؟', f'عمومًا لا، فمبلغ {r(ST)} لا يُسترد بعد بدء معالجة الطلب.'),
    ('هل يمكن دفع رسوم تصريح الدراسة على دفعات؟', 'لا، تُدفع رسوم الحكومة مرة واحدة عند الإيداع. أما أتعابنا فتحدّث معنا بشأنها أثناء الاستشارة.')],
-  rel=[('/ar/study-permit-morocco/', 'الحصول على تصريح الدراسة'), ('/ar/budget-calculator/', 'احسب ميزانيتي'), ('/ar/fees/', 'أتعابنا')], upd='آخر تحديث: 28 ديسمبر 2026.')}
+  rel=[('/ar/study-permit-morocco/', 'الحصول على تصريح الدراسة'), ('/ar/budget-calculator/', 'احسب ميزانيتي'), ('/ar/fees/', 'أتعابنا')], upd='آخر تحديث: 29 ديسمبر 2026.')}
 VIS = {
 'fr': dict(home=('/', 'Accueil'), crumb="Coût d'un visa de visiteur", title=f'Frais visa visiteur Canada : prix {VI} $ + {B1} $ | ATL Canada',
   desc=f"Prix d'un visa visiteur pour le Canada : {V1} $ par personne, {2*VI+B2} $ pour un couple, {VF+B2} $ au maximum en famille. Visa touriste, super visa et AVE ({AVE} $).",
@@ -100,7 +100,7 @@ VIS = {
    ('Une famille paie-t-elle moins cher pour un visa de visiteur ?', f"Oui, à partir de cinq personnes qui déposent ensemble : {f(VF)} au maximum pour les visas. La biométrie est plafonnée à {f(B2)} dès deux personnes."),
    ('Le visa à entrées multiples est-il plus cher ?', f"Non. Le prix est de {f(VI)} pour une ou plusieurs entrées, et c'est IRCC qui choisit."),
    ('Le visa de visiteur est-il remboursé en cas de refus ?', "En général, non. Les frais ne sont plus remboursés une fois le traitement commencé.")],
-  rel=[('/visa-visiteur-super-visa-canada/', 'Visa, super visa ou AVE'), ('/demande-refusee-immigration-canada/', 'Demande refusée'), ('/honoraires/', 'Nos honoraires')], upd='Dernière mise à jour : 28 décembre 2026.'),
+  rel=[('/visa-visiteur-super-visa-canada/', 'Visa, super visa ou AVE'), ('/demande-refusee-immigration-canada/', 'Demande refusée'), ('/honoraires/', 'Nos honoraires')], upd='Dernière mise à jour : 29 décembre 2026.'),
 'en': dict(home=('/en/', 'Home'), crumb='Visitor visa cost', title=f'Canada visitor visa fee: ${VI} + ${B1} biometrics | ATL Canada',
   desc=f'Canada visitor visa cost: ${V1} for one person, ${2*VI+B2} for a couple, ${VF+B2} maximum for a family. Tourist visa, super visa and eTA (${AVE}) prices included.',
   eb='Visitors · Clients worldwide', h1='How much does a Canadian visitor visa cost?', lede=f'One person pays {g(V1)} in government fees: {g(VI)} for the visa and {g(B1)} for biometrics. A super visa costs the same, and some travellers pay only {g(AVE)}.',
@@ -119,7 +119,7 @@ VIS = {
    ('Does a family pay less for visitor visas?', f'Yes, from five people applying together: {g(VF)} maximum for the visas. Biometrics are capped at {g(B2)} from two people.'),
    ('Does a multiple-entry visa cost more?', f'No. The price is {g(VI)} for one or several entries, and IRCC decides which one you get.'),
    ('Is the visitor visa fee refunded after a refusal?', 'Generally, no. Fees are not refunded once processing has started.')],
-  rel=[('/en/visitor-visa/', 'Visa, super visa or eTA'), ('/en/refused-application/', 'Refused application'), ('/en/fees/', 'Our fees')], upd='Last updated: December 28, 2026.'),
+  rel=[('/en/visitor-visa/', 'Visa, super visa or eTA'), ('/en/refused-application/', 'Refused application'), ('/en/fees/', 'Our fees')], upd='Last updated: December 29, 2026.'),
 'ar': dict(home=('/ar/', 'الرئيسية'), crumb='تكلفة تأشيرة الزيارة', title=f'رسوم تأشيرة الزيارة إلى كندا: {VI} $ + {B1} $ | ATL Canada',
   desc=f'تكلفة تأشيرة الزيارة إلى كندا: {V1} $ للشخص، {2*VI+B2} $ للزوجين، و{VF+B2} $ كحد أقصى للعائلة. مع سعر التأشيرة السياحية والتأشيرة الفائقة وإذن eTA ({AVE} $).',
   eb='الزيارة · زبناء من كل أنحاء العالم', h1='كم تكلفة تأشيرة الزيارة إلى كندا؟', lede=f'يدفع الشخص الواحد {r(V1)} رسومًا حكومية: {r(VI)} للتأشيرة و{r(B1)} للبيانات البيومترية. وللتأشيرة الفائقة السعر نفسه، وبعض المسافرين لا يدفعون سوى {r(AVE)}.',
@@ -138,7 +138,7 @@ VIS = {
    ('هل تدفع العائلة أقل لتأشيرة الزيارة؟', f'نعم، ابتداءً من خمسة أشخاص يقدّمون معًا: {r(VF)} كحد أقصى للتأشيرات. وللبيانات البيومترية حد أقصى قدره {r(B2)} ابتداءً من شخصين.'),
    ('هل تكلّف التأشيرة متعددة الدخول أكثر؟', f'لا. السعر {r(VI)} لدخول واحد أو عدة مرات، وIRCC هي التي تحدد النوع.'),
    ('هل تُسترد رسوم تأشيرة الزيارة عند الرفض؟', 'عمومًا لا. لا تُسترد الرسوم بعد بدء معالجة الطلب.')],
-  rel=[('/ar/visitor-visa-super-visa/', 'أي تأشيرة تناسبك؟'), ('/ar/refused-application/', 'طلب مرفوض'), ('/ar/fees/', 'أتعابنا')], upd='آخر تحديث: 28 ديسمبر 2026.')}
+  rel=[('/ar/visitor-visa-super-visa/', 'أي تأشيرة تناسبك؟'), ('/ar/refused-application/', 'طلب مرفوض'), ('/ar/fees/', 'أتعابنا')], upd='آخر تحديث: 29 ديسمبر 2026.')}
 if __name__ == '__main__':
     gen(ETU, {'fr': 'cout-permis-etudes-canada/', 'en': 'en/study-permit-cost/', 'ar': 'ar/study-permit-cost/'}, '2026-12-28')
     gen(VIS, {'fr': 'cout-visa-visiteur-canada/', 'en': 'en/visitor-visa-cost/', 'ar': 'ar/visitor-visa-cost/'}, '2026-12-28')
