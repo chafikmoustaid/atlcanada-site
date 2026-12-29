@@ -386,3 +386,7 @@
     html{scroll-behavior:auto;}
     .reveal{opacity:1;transform:none;transition:none;}
   }
+/* Téléphone : aucun tableau ne doit dépasser de l'écran (28 déc. 2026). Vérifier avec 360 et 320 px. */
+@media (max-width:560px){.tbl-wrap .tbl:not(.fg,.fl){min-width:0}.tbl-wrap .tbl:not(.fg,.fl) th,.tbl-wrap .tbl:not(.fg,.fl) td{padding:11px 7px;font-size:.88rem;letter-spacing:0;white-space:normal;overflow-wrap:break-word}.tbl-wrap .tbl:not(.fg,.fl) td.num,.tbl-wrap .tbl:not(.fg,.fl) td.tt,.tbl-wrap .tbl:not(.fg,.fl) td.gv{white-space:nowrap}}
+@media (max-width:345px){.tbl-wrap .tbl:not(.fg,.fl) th,.tbl-wrap .tbl:not(.fg,.fl) td{padding-inline:4px!important;font-size:.8rem!important;hyphens:auto;overflow-wrap:anywhere}}
+@media (max-width:345px){.pg-hero h1{font-size:1.62rem!important;overflow-wrap:break-word}}

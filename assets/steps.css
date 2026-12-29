@@ -23,3 +23,4 @@
 .qui:has(>.ab-f){grid-template-rows:auto auto 1fr}.qui:has(>.ab-f)>.qui-ph{grid-row:1/span 3}.qui>.ab-f{align-self:start}
 main h2,main summary{text-wrap:balance}
 .ch-n{margin-top:24px}
+@media (max-width:400px){.st-t .tbl-wrap .tbl:not(.fg,.fl) th,.st-t .tbl-wrap .tbl:not(.fg,.fl) td{padding-inline:5px;font-size:.86rem}}
