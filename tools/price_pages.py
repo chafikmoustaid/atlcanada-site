@@ -98,7 +98,7 @@ def tb(th, rows):
 def main():
     n = 0
     for l in S:
-        for p, x in zip(S[l], P[l]):
+        for p, x in list(zip(S[l], P[l]))[1:]:  # la page Frais officiels vient de build_official.py
             s = o = rd(p); s = re.sub(r'<!-- PX\d -->.*?<!-- /PX\d -->\n?', '', s, flags=re.S)
             lede = re.sub(r'([\d\u00a0,]+\u00a0\$)', r'<bdi dir="ltr">\1</bdi>', x['lede']) if l == 'ar' else x['lede']
             s = re.sub(r'<h1>.*?</h1>', lambda _: '<h1>' + x['h1'] + '</h1>', s, count=1, flags=re.S)

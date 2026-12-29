@@ -15,3 +15,7 @@
 .fg td.num::before,.fg td.gv::before,.fg td.tt::before{display:block;font-size:.78rem;font-weight:400;color:var(--ink-soft);white-space:normal}
 .fg td.num::before{content:var(--a)}.fg td.gv::before{content:var(--b)}.fg td.tt::before{content:var(--c)}
 }
+/* Page Frais officiels : liste complète en deux colonnes, groupée. */
+.fl{width:100%;min-width:0!important}.fl td.num,.fl thead th+th{text-align:end;white-space:nowrap}.fl tbody td{background:#fff!important}.fl td.num{font-weight:700;color:var(--ink)}.fl td:first-child{font-weight:400}
+.fl .g th{background:#EAF0F9;color:var(--ink);font-size:1.06rem;text-align:start;padding-block:14px;border-block:0!important}
+@media (max-width:640px){.fl td{padding:12px 14px;font-size:.95rem}}

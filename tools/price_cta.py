@@ -8,15 +8,12 @@ WAI = re.search(r'class="fab-wa"[^>]*>(<svg.*?</svg>)', open(R + 'index.html', e
 L = {'fr': ('Poser ma question sur WhatsApp', 'Prendre rendez-vous', '/rendez-vous/'),
      'en': ('Ask my question on WhatsApp', 'Book a consultation', '/en/book-consultation/'),
      'ar': ('اطرح سؤالك عبر واتساب', 'احجز موعدًا', '/ar/book-consultation/')}
-P = {'frais-officiels-immigration-canada/': "Bonjour ATL Canada, j'ai une question sur les frais officiels. Mon projet : ",
-     'budget-immigration-canada/': "Bonjour ATL Canada, j'ai une question sur le budget à prévoir. Mon projet : ",
+P = {'budget-immigration-canada/': "Bonjour ATL Canada, j'ai une question sur le budget à prévoir. Mon projet : ",
      'cout-visa-visiteur-canada/': "Bonjour ATL Canada, j'ai une question sur le coût d'un visa de visiteur. Ma situation : ",
      'cout-permis-etudes-canada/': "Bonjour ATL Canada, j'ai une question sur le coût d'un permis d'études. Ma situation : ",
-     'en/official-fees/': 'Hello ATL Canada, I have a question about the official fees. My plans: ',
      'en/budget-calculator/': 'Hello ATL Canada, I have a question about the budget I need. My plans: ',
      'en/visitor-visa-cost/': 'Hello ATL Canada, I have a question about the cost of a visitor visa. My situation: ',
      'en/study-permit-cost/': 'Hello ATL Canada, I have a question about the cost of a study permit. My situation: ',
-     'ar/official-fees/': 'مرحبا ATL Canada، لدي سؤال حول الرسوم الرسمية. مشروعي: ',
      'ar/budget-calculator/': 'مرحبا ATL Canada، لدي سؤال حول الميزانية اللازمة. مشروعي: ',
      'ar/visitor-visa-cost/': 'مرحبا ATL Canada، لدي سؤال حول تكلفة تأشيرة الزيارة. وضعي: ',
      'ar/study-permit-cost/': 'مرحبا ATL Canada، لدي سؤال حول تكلفة تصريح الدراسة. وضعي: '}
