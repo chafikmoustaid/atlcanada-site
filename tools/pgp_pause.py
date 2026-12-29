@@ -8,7 +8,6 @@ T = {
  'index.html': [('Conjoint, conjoint de fait, parents ou grands-parents : nous vérifions', 'Conjoint, conjoint de fait ou enfants : nous vérifions')],
  'en/index.html': [('Spouse, common-law partner, parents or grandparents: we check', 'Spouse, common-law partner or children: we check')],
  'ar/index.html': [('الزوج أو الزوجة، الشريك، الوالدان أو الأجداد: نتحقق', 'الزوج أو الزوجة أو الشريك أو الأبناء: نتحقق')],
- 'maroc/index.html': [('Conjoint, enfants, parents et grands-parents : dépôt', 'Conjoint et enfants à charge : dépôt')],
 }
 for l, a, b in (('', "Conjoint, conjoint de fait, enfants à charge, parents ou grands-parents.", 'Conjoint, conjoint de fait et enfants à charge.'),
                 ('en/', 'Spouse, common-law partner, dependent children, parents or grandparents.', 'Spouse, common-law partner and dependent children.'),

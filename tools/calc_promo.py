@@ -59,7 +59,7 @@ for f in glob.glob(R + '**/*.html', recursive=True):
     if 'class="calc-promo"' not in t:
         if rel == 'index.html':
             t = t.replace('<section class="services"', band + '\n<section class="services"', 1)
-        elif rel in ('maroc/index.html', 'ar/index.html') or rel in (
+        elif rel in ('ar/index.html',) or rel in (
                 'entree-express-canada/index.html', 'entree-express-francophone-maroc/index.html',
                 'residence-permanente-canada/index.html', 'candidats-provinces-canada/index.html',
                 'ar/express-entry/index.html', 'ar/express-entry-french/index.html',

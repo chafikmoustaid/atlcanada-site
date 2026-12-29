@@ -207,5 +207,17 @@
  "/ar/fees/": {
   "t": "أتعابنا 2027: السعر حسب المشروع والمجموع | ATL Canada",
   "d": "كم يكلّف مشروعك في كندا؟ أسعارنا الابتدائية والرسوم الحكومية والمجموع: الدراسة والعمل والزيارة والإقامة والعائلة."
+ },
+ "/maroc/": {
+  "t": "Immigrer au Canada depuis le Maroc en 2027 | ATL Canada",
+  "d": "Immigrer au Canada depuis le Maroc en 2027 : études, travail, résidence, famille, visite. Prix, documents demandés à Rabat, visa ou AVE, paiement au Maroc."
+ },
+ "/en/immigrate-from-morocco/": {
+  "t": "Immigrate to Canada from Morocco in 2027 | ATL Canada",
+  "d": "Immigrate to Canada from Morocco in 2027: study, work, residence, family, visit. Prices, documents required in Rabat, visa or eTA, payment in Morocco."
+ },
+ "/ar/immigrate-from-morocco/": {
+  "t": "الهجرة إلى كندا من المغرب في 2027 | ATL Canada",
+  "d": "الهجرة إلى كندا من المغرب في 2027: الدراسة والعمل والإقامة والعائلة والزيارة. الأسعار والوثائق المطلوبة في الرباط والتأشيرة أو eTA والدفع في المغرب."
  }
 }

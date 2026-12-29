@@ -69,10 +69,6 @@ G = [  # (pages FR, EN, AR), blocs
  (('immigrer-canada-tunisie', 'en/immigrate-from-tunisia', 'ar/immigrate-from-tunisia'), 'etu vis lot'),
  (('immigrer-canada-senegal', 'en/immigrate-from-senegal', 'ar/immigrate-from-senegal'), 'etu vis lot')]
 U = 'style="text-decoration:underline"'
-MA = '''<!-- MA --><section class="sp alt"><div class="wrap"><h2>Ce qui est propre aux candidats marocains</h2>
-<div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))"><div class="card"><h3>Visa ou AVE, selon votre parcours</h3><p>Il faut en général un visa pour visiter le Canada. Si vous avez eu un visa de visiteur canadien dans les 10 dernières années, ou si vous avez un visa américain de non-immigrant valide, une AVE peut suffire pour une visite en avion.</p></div><div class="card"><h3>La biométrie sur rendez-vous</h3><p>Le centre VFS Global prend vos empreintes et votre photo au Maroc. Le rendez-vous se réserve en ligne.</p></div><div class="card"><h3>La fiche anthropométrique</h3><p>C'est le certificat de police demandé pour la résidence permanente. Le bulletin n° 3 du tribunal est refusé. <a href="/documents-maroc-immigration-canada/" ''' + U + '''>Voir le guide des documents marocains</a>.</p></div><div class="card"><h3>Les études en français</h3><p>Le Maroc fait partie des 33 pays du projet pilote pour étudiants francophones : études d'au moins deux ans, hors Québec, dans un établissement participant, avec un niveau 5 en français (NCLC).</p></div></div>
-</div></section><!-- /MA -->
-'''
 n = 0
 for pages, keys in G:
     for l, d in zip(('fr', 'en', 'ar'), pages):
@@ -83,6 +79,5 @@ for pages, keys in G:
         b = f'<!-- UTILE --><section class="sp utile"><div class="wrap"><h2>{T[l][0]}</h2><div class="utile-g">' + ''.join(f'<a class="utile-c" href="{P[k][l][0]}"><strong>{P[k][l][1]}</strong><span>{P[k][l][2]}</span><em>{T[l][1]}</em></a>' for k in ks) + '</div></div></section><!-- /UTILE -->\n'
         j = s.index('</section>', s.index('id="faq"')) + len('</section>'); j += s[j:j + 1] == '\n'
         s = s[:j] + b + s[j:]
-        if d == 'maroc': j = re.search(r'<section class="sp(?: alt)?"><div class="wrap"><h2>Comment[ \u00a0]ça', s).start(); s = s[:j] + MA.replace('sp alt', 'sp') + re.sub(r'<section class="sp(?: alt)?">', '<section class="sp alt">', s[j:], count=1)
         if s != o: open(f, 'w', encoding='utf-8').write(s); n += 1
 print('useful_links :', n, 'fichiers')

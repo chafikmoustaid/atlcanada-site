@@ -203,7 +203,7 @@ def cta(l, c, s):
 HOME = {'fr': ('/', 'Accueil'), 'en': ('/en/', 'Home'), 'ar': ('/ar/', 'الرئيسية')}
 for c in SLUG:
     for l in SRC:
-        if c == 'ma' and l == 'fr': continue
+        if c == 'ma': continue  # les trois pages Maroc viennent de build_morocco.py
         x = content(c, l); s = open(R + SRC[l] + 'index.html', encoding='utf-8').read(); dst = '/' + path(c, l); url = SITE + dst
         ot = re.search(r'<title>(.*?)</title>', s).group(1); od = re.search(r'<meta name="description" content="(.*?)"', s).group(1)
         i, j = s.index('<main>'), s.index('</main>'); head, main, foot = s[:i], s[i:j], s[j:]
@@ -225,11 +225,7 @@ for c in SLUG:
               + f'<section class="sp" id="faq"><div class="wrap"><h2>{ {"fr": "Questions fréquentes", "en": "Frequently asked questions", "ar": "أسئلة شائعة"}[l]}</h2><div class="faq-list">' + ''.join(f'<details class="faq-item"{" open" if k == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for k, (q, a) in enumerate(x['faq']))
               + f'</div></div></section>\n<section class="sp alt"><div class="wrap">\n<p class="note" style="margin-top:0">{x["upd"]}</p>\n<div class="related" style="display:flex;flex-wrap:wrap;gap:12px">' + ''.join(f'<a class="btn btn-outline" style="color:var(--ink);border-color:var(--ink)" href="{u}">{t}</a>' for t, u in others) + '</div></div></section>\n' + office + '\n')
         os.makedirs(R + path(c, l), exist_ok=True); open(R + path(c, l) + 'index.html', 'w', encoding='utf-8').write(head + m2 + foot)
-p = R + 'maroc/index.html'; s = o = open(p, encoding='utf-8').read()  # la page française déclare ses deux traductions
-s = re.sub(r'(?:<link rel="alternate" hreflang="[^"]+" href="[^"]+">\n)+', ''.join(f'<link rel="alternate" hreflang="{k}" href="{SITE}/{path("ma", v)}">\n' for k, v in (('fr', 'fr'), ('en', 'en'), ('ar', 'ar'), ('x-default', 'fr'))), s, count=1)
-if 'class="hero-cta"' not in s: s = re.sub(r'(<p class="lede">.*?</p>\n)', lambda m: m.group(1) + '  ' + cta('fr', 'ma', s) + '\n', s, count=1, flags=re.S)
-if s != o: open(p, 'w', encoding='utf-8').write(s)
-print('build_countries :', 3 * len(SLUG) - 1, 'pages')
+print('build_countries :', 3 * len(SLUG) - 3, 'pages')
 
 # Liens vers ces pages : page Maroc et réponse « clients de tous les pays » de l'accueil (pieds de page : country_links.py)
 L = lambda l: [(NAME[l][c], '/' + path(c, l)) for c in SLUG]
