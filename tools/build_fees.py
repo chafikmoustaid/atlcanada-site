@@ -8,7 +8,7 @@ from build_study import R, SITE, info, a_, gen
 from build_process import prose
 H = [50, 900, 650, 2500, 450, 800, 2150, 3000, 2200, 2500, 500, 600, 400]
 DUO = 300  # super visa : rabais pour le 2e parent
-H += [3500, 2 * H[5] - DUO, 2100]  # lignes 13 à 15, ajoutées le 29 déc. 2026 : permis avec EIMT, super visa pour deux parents, province avec Entrée express
+H += [3500, 2 * H[5] - DUO, 2950]  # lignes 13 à 15, ajoutées le 29 déc. 2026 : permis avec EIMT, super visa pour deux parents, province avec Entrée express
 ORD = [0, 1, 2, 3, 13, 4, 5, 14, 6, 7, 15, 8, 9, 10, 11, 12]  # ordre d'affichage ; les lignes 13 et plus portent class="num x" et ne sont pas relues par numéro
 G = [float(re.sub(r'[^\d.]', '', html.unescape(x).replace(',', '.'))) for x in re.findall(r'<tr><td>[^<]*</td><td class="num">([^<]*)</td>', open(R + 'frais-officiels-immigration-canada/index.html', encoding='utf-8').read())]
 if len(G) != 28: raise SystemExit(f'build_fees.py : tableau des frais officiels changé ({len(G)} lignes)')

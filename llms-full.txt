@@ -598,7 +598,7 @@ Biométrie, par personne 85 $
 
 Frais de la province Selon la province
 
-Nos honoraires, avec Entrée express dès 2 100 $
+Nos honoraires, avec Entrée express dès 2 950 $
 
 Nos honoraires, sans Entrée express dès 3 000 $
 
@@ -3785,7 +3785,7 @@ IRCC révise ses montants régulièrement. C'est le tarif en vigueur le jour du 
 
 ### Et nos honoraires ?
 
-Ils sont séparés des frais du gouvernement et commencent à 2 150 $ pour Entrée express, 2 100 $ ou 3 000 $ pour un candidat des provinces, avec ou sans Entrée express, et 2 200 $ pour le parrainage d'un conjoint. Chaque membre de la famille en plus : 400 $. Le devis final est écrit, après la consultation.
+Ils sont séparés des frais du gouvernement et commencent à 2 150 $ pour Entrée express, 2 950 $ ou 3 000 $ pour un candidat des provinces, avec ou sans Entrée express, et 2 200 $ pour le parrainage d'un conjoint. Chaque membre de la famille en plus : 400 $. Le devis final est écrit, après la consultation.
 
 [Voir tous les honoraires](https://www.atlcanada.com/honoraires/) · [Liste complète des frais IRCC](https://www.atlcanada.com/frais-officiels-immigration-canada/)
 
@@ -4102,7 +4102,7 @@ Entrée express : profil et demande de résidence permanente 2 150 $ 1 675 $ 3 8
 
 Candidats des provinces, hors Entrée express 3 000 $ 1 675 $ 4 675 $
 
-Candidats des provinces, avec Entrée express 2 100 $ 1 675 $ 3 775 $
+Candidats des provinces, avec Entrée express 2 950 $ 1 675 $ 4 625 $
 
 Réunir sa famille
 
@@ -7540,7 +7540,7 @@ Nos honoraires : Entrée express dès 2 150 $
 
 Nos honoraires : conjoint dès 2 200 $
 
-Nos honoraires : provinces dès 2 100 $
+Nos honoraires : provinces dès 2 950 $
 
 Les provinces et le Québec ont aussi leurs propres frais. Taxes en sus sur nos honoraires. Voir [le total pour votre famille](https://www.atlcanada.com/frais-residence-permanente-canada/).
 
@@ -11976,7 +11976,7 @@ Express Entry: profile and permanent residence application $2,150 $1,675 $3,825
 
 Provincial nominee, outside Express Entry $3,000 $1,675 $4,675
 
-Provincial nominee, with Express Entry $2,100 $1,675 $3,775
+Provincial nominee, with Express Entry $2,950 $1,675 $4,625
 
 Reunite your family
 
@@ -14034,7 +14034,7 @@ IRCC reviews its fees regularly. The amount in force on the day you pay is the o
 
 ### What about our fees?
 
-They are separate from government fees and start at $2,150 for Express Entry, $2,100 or $3,000 for a provincial nominee, with or without Express Entry, and $2,200 to sponsor a spouse. Each additional family member: $400. The final quote is in writing, after the consultation.
+They are separate from government fees and start at $2,150 for Express Entry, $2,950 or $3,000 for a provincial nominee, with or without Express Entry, and $2,200 to sponsor a spouse. Each additional family member: $400. The final quote is in writing, after the consultation.
 
 [See all our fees](https://www.atlcanada.com/en/fees/) · [Full IRCC fees list](https://www.atlcanada.com/en/official-fees/)
 
@@ -14263,7 +14263,7 @@ Our fees: Express Entry from $2,150
 
 Our fees: spouse from $2,200
 
-Our fees: provinces from $2,100
+Our fees: provinces from $2,950
 
 The provinces and Quebec also have their own fees. Taxes on our fees are extra. See [the total for your family](https://www.atlcanada.com/en/permanent-residence-fees/).
 
@@ -14538,7 +14538,7 @@ Biometrics, per person $85
 
 Provincial fees Depends on the province
 
-Our fees, with Express Entry from $2,100
+Our fees, with Express Entry from $2,950
 
 Our fees, without Express Entry from $3,000
 
@@ -19979,7 +19979,7 @@ URL : https://www.atlcanada.com/ar/fees/
 
 برامج المقاطعات خارج الدخول السريع 3 000 $ 1 675 $ 4 675 $
 
-برامج المقاطعات مع الدخول السريع 2 100 $ 1 675 $ 3 775 $
+برامج المقاطعات مع الدخول السريع 2 950 $ 1 675 $ 4 625 $
 
 لمّ شمل العائلة
 
@@ -22187,7 +22187,7 @@ URL : https://www.atlcanada.com/ar/permanent-residence-fees/
 
 ### وماذا عن أتعابنا؟
 
-هي منفصلة عن الرسوم الحكومية، وتبدأ من 2 150 $ للدخول السريع، و 2 100 $ أو 3 000 $ لمرشح مقاطعة، مع الدخول السريع أو دونه، و 2 200 $ لكفالة الزوج أو الزوجة. ولكل فرد إضافي من العائلة 400 $ . ويكون السعر النهائي مكتوبًا بعد الاستشارة.
+هي منفصلة عن الرسوم الحكومية، وتبدأ من 2 150 $ للدخول السريع، و 2 950 $ أو 3 000 $ لمرشح مقاطعة، مع الدخول السريع أو دونه، و 2 200 $ لكفالة الزوج أو الزوجة. ولكل فرد إضافي من العائلة 400 $ . ويكون السعر النهائي مكتوبًا بعد الاستشارة.
 
 [كل الأتعاب](https://www.atlcanada.com/ar/fees/) · [لائحة رسوم IRCC الكاملة](https://www.atlcanada.com/ar/official-fees/)
 
@@ -22416,7 +22416,7 @@ URL : https://www.atlcanada.com/ar/permanent-residence/
 
 أتعابنا: كفالة الزوج من 2 200 $
 
-أتعابنا: المقاطعات من 2 100 $
+أتعابنا: المقاطعات من 2 950 $
 
 للمقاطعات وكيبيك رسومها الخاصة أيضًا. ودون احتساب الضرائب على أتعابنا. اطّلع على [المجموع لعائلتك](https://www.atlcanada.com/ar/permanent-residence-fees/).
 
@@ -22691,7 +22691,7 @@ URL : https://www.atlcanada.com/ar/provincial-nominee/
 
 رسوم المقاطعة حسب المقاطعة
 
-أتعابنا مع الدخول السريع من 2 100 $
+أتعابنا مع الدخول السريع من 2 950 $
 
 أتعابنا دون الدخول السريع من 3 000 $
 
