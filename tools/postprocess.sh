@@ -3,7 +3,6 @@
 cd "$(dirname "$0")/.." || exit 1
 python3 tools/build_privacy.py
 python3 tools/build_renewal.py
-python3 tools/build_countries.py
 python3 tools/build_refusal.py
 python3 tools/build_study.py
 python3 tools/build_lottery.py
@@ -29,6 +28,7 @@ python3 tools/build_quebec.py
 python3 tools/build_official.py
 python3 tools/build_fees.py
 python3 tools/build_morocco.py
+python3 tools/build_countries.py
 python3 tools/build_morocco_docs.py
 python3 tools/build_french.py
 python3 tools/build_costs.py
