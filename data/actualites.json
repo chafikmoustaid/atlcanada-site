@@ -1,5 +1,60 @@
 [
   {
+    "id": "bilan-2026-quebec-pstq-peq-30-decembre-2026",
+    "date": "2026-12-30",
+    "tag_fr": "Bilan 2026",
+    "themes": [
+      "prov",
+      "rp",
+      "chiffres"
+    ],
+    "title_fr": "Bilan 2026 de l'immigration (2/3) : le Québec, des invitations en baisse et un PEQ refermé",
+    "summary_fr": "En 2026, le Québec a envoyé 14 796 invitations dans Arrima pour le Programme de sélection des travailleurs qualifiés (PSTQ), en 9 rondes de janvier à septembre. Jusqu'en juin, chaque ronde comptait environ 2 550 invitations ; à partir de juillet, elles sont tombées autour de 500, et aucune ronde n'a eu lieu depuis le 24 septembre. Les invitations se répartissent ainsi : 5 323 pour les compétences élevées et spécialisées, 4 164 pour les compétences intermédiaires et manuelles, 5 204 pour les professions réglementées et 105 pour les talents d'exception. Le PEQ a rouvert du 2 juillet au 31 octobre, et Québec a confirmé le 10 décembre qu'il n'y aurait pas de deuxième période. Depuis le 23 décembre, les travailleurs temporaires qui vivent hors de Montréal et de Laval passent en priorité dans le traitement des demandes du PEQ. Le plan 2026 prévoyait de 43 000 à 47 000 admissions permanentes ; le gouvernement vise maintenant 35 000 par an et deux fois moins de résidents temporaires d'ici 2030, et déposera son Plan d'immigration 2027 le 2 février. À Montréal et à Laval, la suspension des EIMT pour les postes payés moins de 36 $ de l'heure est prolongée jusqu'au 31 décembre 2027.",
+    "impact_fr": "si vous êtes déjà au Québec avec un permis de travail, gardez votre statut valide et votre profil Arrima à jour : c'est le profil que le Québec privilégie. Si vous avez déposé une demande au PEQ, prévoyez une attente plus longue, surtout à Montréal et à Laval. Si vous êtes à l'étranger, le français et une expérience dans un métier recherché restent vos meilleurs atouts, en attendant les règles du Plan 2027. Nous pouvons évaluer votre dossier avec vous. Demain, la partie 3 de ce bilan portera sur les provinces.",
+    "sources": [
+      {
+        "name": "Gouvernement du Québec (quebec.ca) : invitations dans Arrima du PSTQ en 2026",
+        "url": "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-selection-travailleurs-qualifies/invitation/2026"
+      },
+      {
+        "name": "Gouvernement du Québec (quebec.ca) : Plan d'immigration du Québec 2026",
+        "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/immigration/publications-adm/plan-immigration/PL_immigration_2026_MIFI.pdf"
+      },
+      {
+        "name": "Gouvernement du Québec (quebec.ca) : annonce du 10 décembre 2026 sur le Plan d'immigration 2027 et le PEQ",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/depot-du-plan-dimmigration-du-quebec-2027-reduire-les-volumes-pour-alleger-la-pression-sur-les-services-publics-73464"
+      },
+      {
+        "name": "Gouvernement du Québec (quebec.ca) : PEQ et PTET, précisions du 23 décembre 2026",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/peq-ptet-precisions-traitement-demandes-mesures-en-vigueur-73645"
+      },
+      {
+        "name": "Gouvernement du Québec (quebec.ca) : Programme de l'expérience québécoise",
+        "url": "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-experience-quebecoise"
+      },
+      {
+        "name": "IRCC (canada.ca) : prolongation de la mesure pour les travailleurs du Québec, 23 décembre 2026",
+        "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/nouvelles/avis/canada-prolonge-mesure-temporaire-soutenir-travailleurs-employeurs-quebec.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/bilan-2026-quebec-pstq-invitations-30-decembre-2026.png",
+        "heading_fr": "Les invitations PSTQ, ronde par ronde",
+        "text_fr": "Les cinq premières rondes, de janvier à juin, ont envoyé à elles seules 12 722 invitations. Les quatre suivantes, de juillet à septembre, en ont envoyé 2 074, pendant que le PEQ recevait des demandes.",
+        "alt_fr": "Invitations du PSTQ dans Arrima en 2026, par ronde et par volet. Total : 14 796 en 9 rondes. Volet 1, compétences élevées : 5 323. Volet 2, compétences intermédiaires et manuelles : 4 164. Volet 3, professions réglementées : 5 204. Volet 4, talents d'exception : 105. Par ronde : 29 janvier 2 547, 26 février 2 549, 19 et 20 mars 2 522, 30 avril 2 555, 4 juin 2 549, 3 juillet 501, 30 juillet 523, 27 août 531, 24 septembre 519. Aucune ronde depuis le 24 septembre 2026.",
+        "caption_fr": "Les 9 rondes d'invitations du PSTQ en 2026, par volet."
+      },
+      {
+        "src": "/assets/actu/bilan-2026-quebec-plan-admissions-30-decembre-2026.png",
+        "heading_fr": "Notre analyse : tendances et défis",
+        "text_fr": "Trois tendances marquent l'année au Québec. D'abord, les volumes baissent : les invitations ont été divisées par cinq à partir de juillet, et la cible annoncée passe à 35 000 admissions par an. Ensuite, la priorité va aux personnes déjà installées, surtout en région : le PEQ a servi les travailleurs et les diplômés sur place, et les dossiers hors de Montréal et de Laval passent en premier. Enfin, les besoins du marché du travail guident la sélection, avec des rondes ciblées sur des professions précises. Pour 2027, le défi sera l'attente : moins de places, des dossiers PEQ traités sur plusieurs années, et un nouveau plan qui fixera le cadre le 2 février. Pour les travailleurs temporaires, Ottawa a prolongé jusqu'à fin 2027 la mesure qui permet d'obtenir un nouveau permis pendant l'examen d'une demande au PSTQ.",
+        "alt_fr": "Admissions permanentes au Québec. Plan 2026 : 43 000 à 47 000. Cible annoncée par le gouvernement le 10 décembre 2026 : 35 000 par an. Plan 2026 par catégorie : immigration économique 27 500 à 30 100, regroupement familial 9 600 à 10 400, réfugiés 5 500 à 6 000, autres 400 à 500. Objectif annoncé : deux fois moins de résidents temporaires au Québec d'ici 2030. Plan 2027 déposé le 2 février.",
+        "caption_fr": "Le plan 2026 du Québec et la cible annoncée pour la suite."
+      }
+    ]
+  },
+  {
     "id": "bilan-2026-federal-entree-express-ircc-29-decembre-2026",
     "date": "2026-12-29",
     "tag_fr": "Bilan 2026",
