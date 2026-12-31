@@ -126,7 +126,7 @@ X = {
    ('هل يلزم اختبار لغة؟', 'يتوقف ذلك على المؤسسة والبرنامج. ويشترط المشروع التجريبي للناطقين بالفرنسية المستوى 5 في الفرنسية (NCLC). ويفيد الاختبار لاحقًا لتصريح العمل بعد التخرج.'),
    ('هل يمكن أن يرافقني زوجي أو زوجتي وأطفالي؟', 'أحيانًا. يتوقف تصريح عمل الزوج أو الزوجة على برنامجك، ويرتفع المبلغ المطلوب مع كل فرد. نتحقق من ذلك معك قبل التقديم.'),
    ('رُفض طلبي في السنة الماضية. هل يمكنني المحاولة من جديد؟', 'نعم، إذا أجاب الطلب الجديد عن سبب الرفض. أما تقديم الملف نفسه فيعطي عادةً النتيجة نفسها.')],
-  rel=[('/ar/immigration-consultant-casablanca/', 'مستشار للمغرب'), ('/ar/immigrate-from-morocco/', 'الهجرة من المغرب'), ('/ar/study-permit-morocco/', 'تصريح الدراسة'), ('/ar/refused-application/', 'طلب مرفوض')], upd='آخر تحديث: 28 ديسمبر 2026.')}
+  rel=[('/ar/immigration-consultant-casablanca/', 'مكتب هجرة للمغرب'), ('/ar/immigrate-from-morocco/', 'الهجرة من المغرب'), ('/ar/study-permit-morocco/', 'تصريح الدراسة'), ('/ar/refused-application/', 'طلب مرفوض')], upd='آخر تحديث: 28 ديسمبر 2026.')}
 def gen(X, DST, ISO):  # gabarit commun, aussi utilisé par build_lottery.py
     for l, x in X.items():
         s = open(R + SRC[l] + 'index.html', encoding='utf-8').read(); dst = '/' + DST[l]; url = SITE + dst

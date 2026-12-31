@@ -34,7 +34,7 @@ P = {  # clé : {langue: (adresse, titre, texte)}
          'ar': ('/ar/permanent-residence-fees/', 'رسوم الإقامة الدائمة', 'المبلغ للشخص والمجموع لعائلتك.')},
  'cas': {'fr': ('/consultant-immigration-casablanca/', 'Un consultant pour le Maroc', 'Consultation à distance, paiement au Maroc et prix.'),
          'en': ('/en/immigration-consultant-casablanca/', 'A consultant for Morocco', 'Remote consultation, payment in Morocco and prices.'),
-         'ar': ('/ar/immigration-consultant-casablanca/', 'مستشار للمغرب', 'استشارة عن بُعد والدفع في المغرب والأسعار.')},
+         'ar': ('/ar/immigration-consultant-casablanca/', 'مكتب هجرة إلى كندا للمغرب', 'استشارة عن بُعد والدفع في المغرب والأسعار.')},
  'vis': {'fr': ('/cout-visa-visiteur-canada/', "Le coût d'un visa de visiteur", 'Visa de visiteur ou super visa : ce que vous payez, et à qui.'),
          'en': ('/en/visitor-visa-cost/', 'The cost of a visitor visa', 'Visitor visa or super visa: what you pay, and to whom.'),
          'ar': ('/ar/visitor-visa-cost/', 'تكلفة تأشيرة الزيارة', 'تأشيرة الزيارة أو التأشيرة الفائقة: ما الذي تدفعه، ولمن.')},

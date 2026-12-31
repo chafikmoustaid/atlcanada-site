@@ -85,7 +85,7 @@ reg = 'https://registre.college-ic.ca/Public-Register-FR/Licensee/Profile.aspx?I
 ext = lambda u, t: f'<a href="{u}" target="_blank" rel="noopener" style="text-decoration:underline">{t}</a>'
 Y = {
 'fr': dict(home=('/', 'Accueil'), crumb='Consultant en immigration à Casablanca', title='Consultant immigration Canada à Casablanca | ATL Canada',
-  desc="Consultant réglementé (CCIC R705645) pour Casablanca et tout le Maroc. Consultation à distance par téléphone, WhatsApp ou vidéo, dès 50 $. Paiement au Maroc.",
+  desc="Consultant réglementé (CRIC R705645) pour Casablanca et tout le Maroc. Consultation à distance par téléphone, WhatsApp ou vidéo, dès 50 $. Paiement au Maroc.",
   eb='Casablanca et tout le Maroc · à distance', h1="Consultant en immigration au Canada, pour Casablanca et tout le Maroc",
   lede="Vous parlez directement avec un consultant réglementé, sans vous déplacer. Tout se fait par téléphone, en vidéo et sur WhatsApp, de Casablanca ou d'ailleurs.",
   wa=('Écrire sur WhatsApp', 'Bonjour ATL Canada, je suis au Maroc et je voudrais un rendez-vous. Mon projet : . Ma ville : .'), rdv=('/rendez-vous/', 'Prendre rendez-vous'),
@@ -94,11 +94,18 @@ Y = {
      ('Paiement au Maroc', 'Vous payez par virement instantané, depuis votre banque marocaine.'),
      ('Trois langues', 'Nous travaillons en français, en arabe et en anglais. Vous choisissez.'),
      ('Un seul numéro', 'Appel ou WhatsApp : <bdi dir="ltr">+1 514 295 6635</bdi>. Écrivez sur WhatsApp : c\'est gratuit depuis le Maroc avec une connexion Internet.')])),
+   ('Les étapes, du premier message à la décision', info([
+     ('1. Vous nous écrivez', 'Sur WhatsApp, vous nous donnez votre projet et votre ville, et nous fixons un rendez-vous.'),
+     ('2. Consultation de 30 minutes', 'Nous regardons votre situation et vous disons franchement ce qui est possible et ce qui ne l\'est pas.'),
+     ('3. Entente écrite', 'Vous connaissez le prix et les services avant le début du travail. Rien ne commence sans votre accord.'),
+     ('4. Préparation du dossier', 'Vous recevez la liste des documents. Le travail commence dans les 3 jours ouvrables après leur réception complète.'),
+     ('5. Dépôt et suivi', 'Nous déposons la demande auprès d\'IRCC et la suivons avec vous jusqu\'à la décision.')])),
    ('Comment choisir un bureau d\'immigration au Maroc ?', info([
      ('Demandez le numéro de permis', "Pour vous conseiller contre paiement, il faut être consultant réglementé (CCIC), avocat, ou notaire au Québec. Le nôtre est R705645."),
      ('Vérifiez-le vous-même', 'La vérification est gratuite et prend une minute, dans le ' + ext(reg, 'registre public du CCIC') + '.'),
      ('Exigez une entente écrite', "Les services, le prix et les frais du gouvernement doivent être écrits avant tout paiement."),
      ('Fuyez les garanties', "Personne ne peut garantir un visa. Un bureau qui promet un résultat ne vous dit pas la vérité.")])),
+   ('Les signes d\'un bureau peu sérieux', ul(["Il vous vend une offre d'emploi ou demande de l'argent pour un poste au Canada.", "Il vous propose un faux document ou une fausse information : vous risquez 5 ans d'interdiction de présenter une demande au Canada.", 'Il refuse de donner le nom du consultant et son numéro de permis.', 'Il vous presse de payer aujourd\'hui, ou parle d\'une « loterie » pour immigrer : ' + a_('/loterie-immigration-canada/', 'elle n\'existe pas') + '.'])),
    ('Ce que nous faisons pour vous', info([
      ('Études', 'Permis d\'études, attestation, lettre d\'explication. ' + a_('/etudier-au-canada-depuis-le-maroc/', 'Calendrier 2027')),
      ('Travail', 'Permis de travail avec une vraie offre d\'emploi. ' + a_('/permis-de-travail-canada/', 'En savoir plus')),
@@ -112,11 +119,12 @@ Y = {
    ('Comment payer depuis le Maroc ?', "Par virement instantané, depuis votre banque marocaine. Nous vous donnons les coordonnées après avoir confirmé le rendez-vous."),
    ("Je n'habite pas à Casablanca. Pouvez-vous m'aider ?", "Oui. Rabat, Marrakech, Fès, Tanger, Agadir ou ailleurs : la consultation se fait par téléphone ou en vidéo, et les documents s'envoient en ligne."),
    ('Comment savoir si un bureau est sérieux ?', "Demandez le nom et le numéro de permis du consultant, puis cherchez-les dans le registre public du CCIC. Demandez aussi une entente écrite avant de payer."),
+   ("Faut-il passer par un bureau d'immigration ?", "Non. Vous pouvez déposer votre demande vous-même sur le site d'IRCC, et un bureau ne donne pas de priorité. Nous vous aidons à choisir le bon programme et à éviter les erreurs qui mènent à un refus."),
    ('Êtes-vous le bureau des visas du Canada ?', "Non. Nous sommes un cabinet privé. Les décisions sont prises par IRCC, et les empreintes se donnent au centre VFS Global."),
    ('Garantissez-vous le visa ?', "Non, et personne ne peut le faire. Nous vérifions votre admissibilité et préparons un dossier complet et honnête.")],
-  rel=[('/maroc/', 'Immigrer depuis le Maroc'), ('/documents-maroc-immigration-canada/', 'Documents marocains'), ('/a-propos/', 'Qui sommes-nous ?')], upd='Dernière mise à jour : 29 décembre 2026.'),
+  rel=[('/maroc/', 'Immigrer depuis le Maroc'), ('/documents-maroc-immigration-canada/', 'Documents marocains'), ('/a-propos/', 'Qui sommes-nous ?')], upd='Dernière mise à jour : 30 décembre 2026.'),
 'en': dict(home=('/en/', 'Home'), crumb='Immigration consultant in Casablanca', title='Canada immigration consultant in Casablanca | ATL Canada',
-  desc='Regulated consultant (CICC R705645) for Casablanca and all of Morocco. Remote consultation by phone, WhatsApp or video, from $50. Payment in Morocco.',
+  desc='Regulated consultant (RCIC R705645) for Casablanca and all of Morocco. Remote consultation by phone, WhatsApp or video, from $50. Payment in Morocco.',
   eb='Casablanca and all of Morocco · remote', h1='Canada immigration consultant for Casablanca and all of Morocco',
   lede='You speak directly with a regulated consultant, without travelling. Everything is done by phone, video and WhatsApp, from Casablanca or anywhere else.',
   wa=('Write on WhatsApp', 'Hello ATL Canada, I am in Morocco and would like an appointment. My project: . My city: .'), rdv=('/en/book-consultation/', 'Book a consultation'),
@@ -125,11 +133,18 @@ Y = {
      ('Payment in Morocco', 'You pay by instant bank transfer, from your Moroccan bank.'),
      ('Three languages', 'We work in French, Arabic and English. You choose.'),
      ('One number', 'Call or WhatsApp: <bdi dir="ltr">+1 514 295 6635</bdi>. WhatsApp messages are free from Morocco with an Internet connection.')])),
+   ('The steps, from first message to decision', info([
+     ('1. You write to us', 'On WhatsApp, you tell us your project and your city, and we set an appointment.'),
+     ('2. A 30-minute consultation', 'We review your situation and tell you frankly what is possible and what is not.'),
+     ('3. Written agreement', 'You know the price and the services before work begins. Nothing starts without your approval.'),
+     ('4. Preparing the file', 'You receive the document list. Work starts within 3 business days of receiving everything.'),
+     ('5. Submission and follow-up', 'We submit the application to IRCC and follow it with you until the decision.')])),
    ('How do you choose an immigration office in Morocco?', info([
      ('Ask for the licence number', 'To advise you for a fee, a person must be a regulated consultant (CICC), a lawyer, or a notary in Quebec. Ours is R705645.'),
      ('Check it yourself', 'It is free and takes a minute, in the ' + ext(reg, 'CICC public register') + '.'),
      ('Require a written agreement', 'The services, the price and the government fees must be written down before any payment.'),
      ('Avoid guarantees', 'No one can guarantee a visa. An office that promises a result is not telling you the truth.')])),
+   ('Signs of an office to avoid', ul(['It sells you a job offer or asks for money in exchange for a job in Canada.', 'It suggests a false document or false information: you risk a 5-year ban on applying to Canada.', "It refuses to give the consultant's name and licence number.", 'It pressures you to pay today, or talks about an immigration "lottery": ' + a_('/en/canada-visa-lottery/', 'there is none') + '.'])),
    ('What we do for you', info([
      ('Study', 'Study permit, attestation, explanation letter. ' + a_('/en/study-in-canada-from-morocco/', '2027 calendar')),
      ('Work', 'Work permits with a real job offer. ' + a_('/en/work-permit/', 'Learn more')),
@@ -143,12 +158,13 @@ Y = {
    ('How do I pay from Morocco?', 'By instant transfer, from your Moroccan bank. We give you the details after confirming the appointment.'),
    ('I do not live in Casablanca. Can you help me?', 'Yes. Rabat, Marrakech, Fez, Tangier, Agadir or elsewhere: the consultation takes place by phone or video, and documents are sent online.'),
    ('How do I know if an office is serious?', "Ask for the consultant's name and licence number, then look them up in the CICC public register. Also ask for a written agreement before paying."),
+   ('Do I have to use an immigration office?', 'No. You can apply yourself on the IRCC website, and an office does not give you priority. We help you choose the right program and avoid the mistakes that lead to a refusal.'),
    ('Are you the Canadian visa office?', 'No. We are a private firm. Decisions are made by IRCC, and fingerprints are given at the VFS Global centre.'),
    ('Do you guarantee the visa?', 'No, and no one can. We check your eligibility and prepare a complete and honest application.')],
-  rel=[('/en/immigrate-from-morocco/', 'Immigrate from Morocco'), ('/en/moroccan-documents/', 'Moroccan documents'), ('/en/about/', 'About us')], upd='Last updated: December 29, 2026.'),
-'ar': dict(home=('/ar/', 'الرئيسية'), crumb='مستشار الهجرة للمغرب', title='مستشار الهجرة إلى كندا في الدار البيضاء | ATL Canada',
-  desc='مستشار مرخَّص (CCIC R705645) للدار البيضاء وكل المغرب. استشارة عن بُعد بالهاتف أو واتساب أو الفيديو من أي مدينة، مع الدفع في المغرب.',
-  eb='الدار البيضاء وكل المغرب · عن بُعد', h1='مستشار الهجرة إلى كندا للدار البيضاء وكل المغرب',
+  rel=[('/en/immigrate-from-morocco/', 'Immigrate from Morocco'), ('/en/moroccan-documents/', 'Moroccan documents'), ('/en/about/', 'About us')], upd='Last updated: December 30, 2026.'),
+'ar': dict(home=('/ar/', 'الرئيسية'), crumb='مكتب الهجرة للمغرب', title='مكتب هجرة إلى كندا: الدار البيضاء والمغرب | ATL Canada',
+  desc='مكتب هجرة إلى كندا يديره مستشار مرخَّص (CRIC R705645). استشارة عن بُعد من الدار البيضاء ومن كل مدن المغرب، بأسعار معلنة، والدفع في المغرب.',
+  eb='الدار البيضاء وكل المغرب · عن بُعد', h1='مكتب هجرة إلى كندا لسكان الدار البيضاء وكل المغرب',
   lede='تتحدث مباشرة مع مستشار مرخَّص دون أن تتنقل. يتم كل شيء بالهاتف أو الفيديو أو واتساب، من الدار البيضاء أو من أي مدينة أخرى.',
   wa=('راسلنا عبر واتساب', 'مرحبا ATL Canada، أنا في المغرب وأريد موعدًا. مشروعي: . مدينتي: .'), rdv=('/ar/book-consultation/', 'احجز موعدًا'),
   body=[('كيف نعمل معك من المغرب', info([
@@ -156,11 +172,18 @@ Y = {
      ('الدفع في المغرب', 'تدفع بتحويل فوري من بنكك المغربي.'),
      ('ثلاث لغات', 'نعمل بالعربية والفرنسية والإنجليزية، والاختيار لك.'),
      ('رقم واحد', 'اتصال أو واتساب: <bdi dir="ltr">+1 514 295 6635</bdi>. رسائل واتساب مجانية من المغرب مع اتصال بالإنترنت.')])),
+   ('خطوات العمل معنا، من أول رسالة إلى القرار', info([
+     ('1. ترسل لنا رسالة', 'تكتب لنا على واتساب مشروعك ومدينتك، فنحدد معك موعدًا.'),
+     ('2. استشارة لمدة 30 دقيقة', 'نراجع وضعك ونقول لك بصراحة ما هو ممكن وما هو غير ممكن.'),
+     ('3. اتفاق مكتوب', 'تعرف السعر والخدمات قبل أن نبدأ، ولا نعمل على ملفك دون موافقتك.'),
+     ('4. تحضير الملف', 'نرسل لك لائحة الوثائق، ونبدأ العمل خلال 3 أيام عمل من وصولها كاملة.'),
+     ('5. التقديم والمتابعة', 'نقدّم الطلب إلى IRCC، ونتابعه معك إلى أن يصدر القرار.')])),
    ('كيف تختار مكتب هجرة في المغرب؟', info([
      ('اطلب رقم الترخيص', 'لا يحق تقديم المشورة مقابل أجر إلا لمستشار مرخَّص (CCIC) أو محامٍ أو موثّق في كيبيك. ورقم ترخيصنا هو R705645.'),
      ('تحقق بنفسك', 'التحقق مجاني ويستغرق دقيقة واحدة في ' + ext(reg, 'السجل العمومي للهيئة') + '.'),
      ('اطلب اتفاقًا مكتوبًا', 'يجب كتابة الخدمات والسعر والرسوم الحكومية قبل أي دفع.'),
      ('ابتعد عن الضمانات', 'لا يمكن لأحد ضمان التأشيرة. والمكتب الذي يعدك بنتيجة لا يقول لك الحقيقة.')])),
+   ('علامات تكشف مكتبًا غير جدّي', ul(['يبيعك عرض عمل أو يطلب منك مالًا مقابل وظيفة في كندا.', 'يقترح عليك وثيقة غير صحيحة أو معلومة كاذبة: قد تُمنع بسببها من تقديم أي طلب إلى كندا لمدة 5 سنوات.', 'يرفض أن يعطيك اسم المستشار ورقم ترخيصه.', 'يضغط عليك لتدفع اليوم، أو يتحدث عن «قرعة» للهجرة إلى كندا: ' + a_('/ar/canada-visa-lottery/', 'هذه القرعة غير موجودة') + '.'])),
    ('ماذا نقدم لك؟', info([
      ('الدراسة', 'تصريح الدراسة ورسالة التصديق ورسالة التوضيح. ' + a_('/ar/study-in-canada-from-morocco/', 'جدول 2027')),
      ('العمل', 'تصريح العمل مع عرض عمل حقيقي. ' + a_('/ar/work-permit/', 'اعرف المزيد')),
@@ -174,9 +197,11 @@ Y = {
    ('كيف أدفع من المغرب؟', 'بتحويل فوري من بنكك المغربي. نرسل لك المعلومات بعد تأكيد الموعد.'),
    ('لا أسكن في الدار البيضاء. هل يمكنكم مساعدتي؟', 'نعم. الرباط أو مراكش أو فاس أو طنجة أو أكادير أو غيرها: تتم الاستشارة بالهاتف أو الفيديو، وتُرسل الوثائق عبر الإنترنت.'),
    ('ما أفضل مكتب للهجرة إلى كندا في المغرب؟', 'هو المكتب الذي يمكنك التحقق منه: مستشار مرخَّص يظهر اسمه ورقمه في السجل العمومي للهيئة CCIC، وسعر مكتوب، ولا وعود بنتيجة مضمونة.'),
+   ('هل يجب أن أمر عبر مكتب للهجرة إلى كندا؟', 'لا. يمكنك تقديم طلبك بنفسك على موقع IRCC، والمكتب لا يعطيك أولوية. نساعدك على اختيار البرنامج المناسب وعلى تفادي الأخطاء التي تؤدي إلى الرفض.'),
+   ('كم تكلف خدمات مكتب الهجرة إلى كندا؟', f"عندنا، تبدأ الأتعاب من {D('450')} لتأشيرة الزيارة ومن {D('900')} لتصريح الدراسة، بالدولار الكندي. والاستشارة بـ {D('50')} تُخصم من السعر. والرسوم الحكومية منفصلة."),
    ('هل أنتم مكتب التأشيرات الكندي؟', 'لا. نحن مكتب خاص. تتخذ IRCC القرارات، وتُؤخذ البصمات في مركز VFS Global.'),
    ('هل تضمنون التأشيرة؟', 'لا، ولا يمكن لأحد ذلك. نتحقق من أهليتك ونُعدّ ملفًا كاملًا وصادقًا.')],
-  rel=[('/ar/immigrate-from-morocco/', 'الهجرة من المغرب'), ('/ar/moroccan-documents/', 'الوثائق المغربية'), ('/ar/about/', 'من نحن')], upd='آخر تحديث: 29 ديسمبر 2026.')}
+  rel=[('/ar/immigrate-from-morocco/', 'الهجرة من المغرب'), ('/ar/moroccan-documents/', 'الوثائق المغربية'), ('/ar/about/', 'من نحن')], upd='آخر تحديث: 30 ديسمبر 2026.')}
 gen(Y, CA, '2026-12-28')
 llms(CA['fr'], f"- [Consultant en immigration à Casablanca]({SITE}/{CA['fr']}): consultation à distance partout au Maroc, paiement au Maroc · [English]({SITE}/{CA['en']}) · [العربية]({SITE}/{CA['ar']})\n")
 print('build_local_fees : 6 pages')
