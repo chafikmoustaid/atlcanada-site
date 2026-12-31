@@ -1,5 +1,52 @@
 [
   {
+    "id": "bilan-2026-provinces-alberta-ipe-bc-31-decembre-2026",
+    "date": "2026-12-31",
+    "tag_fr": "Bilan 2026",
+    "themes": [
+      "prov",
+      "rp",
+      "chiffres"
+    ],
+    "title_fr": "Bilan 2026 de l'immigration (3/3) : les provinces, l'Alberta atteint son allocation",
+    "summary_fr": "Les provinces ont choisi une part des candidats à la résidence permanente en 2026, et le plan fédéral prévoit 91 500 admissions par les candidats des provinces cette année, puis 92 500 en 2027. En Alberta, 104 tirages ont eu lieu du 26 janvier au 17 décembre, avec au moins 16 646 invitations, dont 9 656 pour l'Alberta Opportunity Stream. Une invitation n'est pas une nomination : l'allocation 2026 de l'Alberta, de 6 603 nominations, est atteinte (6 612 émises), et la province mettra à jour son allocation au début de 2027. À l'Île-du-Prince-Édouard, 14 tirages ont envoyé 1 894 invitations, avec un sommet en novembre (308). En Colombie-Britannique, la catégorie Skills Immigration a tenu trois rondes en décembre : 358 invitations le 3, 727 le 10 et 273 le 17.",
+    "impact_fr": "Si vous visez une province, ciblez le volet qui correspond à votre profession et à votre expérience, car les tirages sont ciblés et sans calendrier fixe. Gardez votre profil à jour (Entrée express ou déclaration d'intérêt) et vos documents prêts : une invitation arrive sans préavis et les délais pour déposer sont courts. Vérifiez toujours le programme sur le site officiel de la province. Nous pouvons évaluer avec vous le volet qui vous convient. Aucun résultat n'est garanti.",
+    "sources": [
+      {
+        "name": "Alberta (alberta.ca) : Alberta Advantage Immigration Program, traitement et tirages (mise à jour du 16 décembre 2026)",
+        "url": "https://www.alberta.ca/aaip-processing-information"
+      },
+      {
+        "name": "Île-du-Prince-Édouard (princeedwardisland.ca) : tirages par déclaration d'intérêt",
+        "url": "https://www.princeedwardisland.ca/en/information/office-of-immigration/expression-of-interest-draws"
+      },
+      {
+        "name": "WelcomeBC : invitations du BC PNP",
+        "url": "https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/invitations-to-apply"
+      },
+      {
+        "name": "IRCC (canada.ca) : renseignements supplémentaires sur le Plan des niveaux d'immigration 2026-2028",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2026-2028.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/bilan-2026-provinces-alberta-invitations-31-decembre-2026.png",
+        "heading_fr": "Alberta : les invitations de 2026, volet par volet",
+        "text_fr": "Le volet Alberta Opportunity Stream reçoit à lui seul plus de la moitié des invitations (9 656), devant l'Alberta Express Entry Stream (environ 4 122). Le total de 16 646 est calculé à partir du tableau officiel et ne compte pas sept tirages de moins de 10 invitations.",
+        "alt_fr": "Invitations de l'Alberta en 2026 par volet : Alberta Opportunity Stream 9 656 (18 tirages), Alberta Express Entry Stream 4 122 (47 tirages), Rural Renewal Stream 1 565 (15 tirages), filière santé 1 031 (19 tirages), Tourism and Hospitality Stream 272 (5 tirages). Allocation 2026 de 6 603 nominations atteinte, 6 612 émises.",
+        "caption_fr": "L'Alberta en 2026 : 104 tirages, par volet."
+      },
+      {
+        "src": "/assets/actu/bilan-2026-provinces-ipe-invitations-31-decembre-2026.png",
+        "heading_fr": "Île-du-Prince-Édouard : 14 tirages, mois par mois",
+        "text_fr": "L'île a invité entre 100 et 200 candidats par mois en moyenne, avec un pic en novembre (deux tirages, 308 invitations). Le dernier tirage de l'année date du 16 décembre (103 invitations).",
+        "alt_fr": "Invitations de l'Île-du-Prince-Édouard en 2026 par mois : janvier 26, février 109, mars 101, avril 127, mai 113, juin 182, juillet 195, août 181, septembre 195, octobre 254, novembre 308, décembre 103. Total : 1 894.",
+        "caption_fr": "L'Île-du-Prince-Édouard en 2026 : 1 894 invitations."
+      }
+    ]
+  },
+  {
     "id": "bilan-2026-quebec-pstq-peq-30-decembre-2026",
     "date": "2026-12-30",
     "tag_fr": "Bilan 2026",

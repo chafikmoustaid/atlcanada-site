@@ -1,4 +1,24 @@
 {
+  "bilan-2026-provinces-alberta-ipe-bc-31-decembre-2026": {
+    "tag": "2026 review",
+    "title": "2026 immigration review (3/3): the provinces, and Alberta reaches its allocation",
+    "summary": "Provinces selected a share of permanent residence candidates in 2026, and the federal plan sets the provincial nominee target at 91,500 admissions this year and 92,500 in 2027. In Alberta, 104 draws took place from January 26 to December 17, with at least 16,646 invitations, including 9,656 for the Alberta Opportunity Stream. An invitation is not a nomination: Alberta's 2026 allocation of 6,603 nominations has been met (6,612 issued), and the province will update its allocation in early 2027. In Prince Edward Island, 14 draws sent 1,894 invitations, peaking in November (308). In British Columbia, the Skills Immigration category held three rounds in December: 358 invitations on the 3rd, 727 on the 10th and 273 on the 17th.",
+    "impact": "If you are aiming for a province, target the stream that matches your occupation and experience, because draws are targeted and not on a fixed calendar. Keep your profile up to date (Express Entry or expression of interest) and your documents ready: an invitation comes without notice and the deadlines to apply are short. Always check the program on the province's official website. We can assess with you which stream suits you. No result is guaranteed.",
+    "vis": [
+      {
+        "heading": "Alberta: 2026 invitations, stream by stream",
+        "text": "The Alberta Opportunity Stream alone receives more than half of the invitations (9,656), ahead of the Alberta Express Entry Stream (about 4,122). The total of 16,646 is calculated from the official table and does not count seven draws of fewer than 10 invitations.",
+        "alt": "Alberta invitations in 2026 by stream: Alberta Opportunity Stream 9,656 (18 draws), Alberta Express Entry Stream 4,122 (47 draws), Rural Renewal Stream 1,565 (15 draws), Dedicated Health Care Pathway 1,031 (19 draws), Tourism and Hospitality Stream 272 (5 draws). 2026 allocation of 6,603 nominations met, 6,612 issued.",
+        "caption": "Alberta in 2026: 104 draws, by stream."
+      },
+      {
+        "heading": "Prince Edward Island: 14 draws, month by month",
+        "text": "The island invited between 100 and 200 candidates a month on average, with a peak in November (two draws, 308 invitations). The last draw of the year was on December 16 (103 invitations).",
+        "alt": "Prince Edward Island invitations in 2026 by month: January 26, February 109, March 101, April 127, May 113, June 182, July 195, August 181, September 195, October 254, November 308, December 103. Total: 1,894.",
+        "caption": "Prince Edward Island in 2026: 1,894 invitations."
+      }
+    ]
+  },
   "bilan-2026-quebec-pstq-peq-30-decembre-2026": {
     "tag": "2026 review",
     "title": "2026 immigration review (2/3): Quebec, fewer invitations and the PEQ closed again",
