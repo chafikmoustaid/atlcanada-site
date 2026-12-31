@@ -1,5 +1,68 @@
 [
   {
+    "id": "bilan-2026-provinces-candidats-31-decembre-2026",
+    "date": "2026-12-31",
+    "tag_fr": "Bilan 2026",
+    "themes": [
+      "prov",
+      "rp",
+      "chiffres"
+    ],
+    "title_fr": "Bilan 2026 de l'immigration (3/3) : les provinces, des quotas remplis et un rôle qui grandit",
+    "summary_fr": "En 2026, les provinces ont nommé des milliers de candidats à la résidence permanente, et plusieurs ont utilisé toutes leurs places. L'Ontario a atteint son allocation le 22 décembre avec 14 119 nominations, et l'Alberta a rempli la sienne avec 6 612 nominations pour 6 603 places. Le Manitoba a émis 7 181 nominations de janvier à novembre, avec une forte hausse à l'automne : 1 340 en novembre seulement. La Colombie-Britannique a reçu 1 000 places de plus d'Ottawa en août, pour une allocation de 6 254, et prévoyait de toutes les utiliser d'ici le 31 décembre. Dans Entrée express, IRCC a tenu 23 tirages réservés aux candidats des provinces, avec 13 530 invitations. Pour 2027, la cible fédérale du Programme des candidats des provinces passe de 91 500 à 95 000 admissions, et la Saskatchewan dispose déjà de 5 500 places.",
+    "impact_fr": "si vous travaillez déjà dans une province avec un permis, renseignez-vous tôt sur son programme : c'est souvent la voie la plus directe vers la résidence permanente. Si vous êtes à l'étranger, une offre d'emploi dans un secteur recherché et le français peuvent faire la différence. Suivez l'ouverture des places de 2027 dans la province qui vous intéresse. Nous pouvons vous aider à choisir la province et le volet qui vous conviennent. Merci d'avoir suivi notre bilan 2026, et bonne année 2027 !",
+    "sources": [
+      {
+        "name": "Gouvernement de l'Ontario (ontario.ca) : mises à jour 2026 du Programme ontarien des candidats à l'immigration",
+        "url": "https://www.ontario.ca/page/2026-ontario-immigrant-nominee-program-updates"
+      },
+      {
+        "name": "Gouvernement de l'Alberta (alberta.ca) : AAIP, processing information",
+        "url": "https://www.alberta.ca/aaip-processing-information"
+      },
+      {
+        "name": "Gouvernement du Manitoba (immigratemanitoba.com) : données mensuelles 2026 du MPNP",
+        "url": "https://immigratemanitoba.com/resources/data/monthly-data-2026/"
+      },
+      {
+        "name": "Gouvernement de la Colombie-Britannique (welcomebc.ca) : nouvelles du BC PNP",
+        "url": "https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/news"
+      },
+      {
+        "name": "Gouvernement de la Saskatchewan (saskatchewan.ca) : statistiques du SINP",
+        "url": "https://www.saskatchewan.ca/Residents/Moving-to-Saskatchewan/Live-in-Saskatchewan/By-Immigrating/Saskatchewan-Immigrant-Nominee-Program/sinp-processing-statistics"
+      },
+      {
+        "name": "IRCC (canada.ca) : plan des niveaux 2026-2028",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2026-2028.html"
+      },
+      {
+        "name": "IRCC (canada.ca) : plan des niveaux 2027-2029",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html"
+      },
+      {
+        "name": "IRCC (canada.ca) : rondes d'invitations Entrée express",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/bilan-2026-provinces-nominations-31-decembre-2026.png",
+        "heading_fr": "Les nominations, province par province",
+        "text_fr": "L'Ontario arrive loin en tête avec 14 119 nominations. Le Manitoba, l'Alberta et l'allocation de la Colombie-Britannique se situent chacun entre 6 000 et 7 200 places.",
+        "alt_fr": "Nominations des provinces en 2026, selon les chiffres publiés par chaque province. Ontario : 14 119 nominations, allocation atteinte le 22 décembre. Manitoba : 7 181 nominations de janvier à novembre. Alberta : 6 612 nominations, quota de 6 603 atteint. Colombie-Britannique : allocation 2026 de 6 254 places, dont 1 000 ajoutées en août. Entrée express : 23 tirages réservés aux candidats des provinces, 13 530 invitations en 2026.",
+        "caption_fr": "Les nominations publiées par l'Ontario, le Manitoba et l'Alberta, et l'allocation de la Colombie-Britannique."
+      },
+      {
+        "src": "/assets/actu/bilan-2026-provinces-cible-pcp-31-decembre-2026.png",
+        "heading_fr": "Notre analyse : tendances et défis",
+        "text_fr": "Trois tendances ressortent. D'abord, les provinces ont utilisé leurs places jusqu'au bout : l'Alberta et l'Ontario ont atteint leur allocation, et les demandes restantes passent sur les places de 2027. Ensuite, elles choisissent surtout des personnes déjà sur place : l'Ontario a invité en décembre des candidats qui vivent au Canada avec un permis, et la Saskatchewan ouvre ses places de janvier aux employés déjà en poste. Enfin, les tirages ciblent des secteurs précis, comme la santé, la petite enfance, la construction et les francophones. Pour 2027, le rôle des provinces grandit : la cible fédérale passe à 95 000, et le volet travailleurs de la mesure pour jusqu'à 200 000 personnes déjà au Canada passera par elles. Le défi sera de décrocher une offre d'emploi et de remplir les règles de résidence de chaque province, car la concurrence reste forte.",
+        "alt_fr": "Cible fédérale du Programme des candidats des provinces. 2026 : 91 500 admissions, fourchette de 82 000 à 105 000. 2027 : 95 000 admissions, fourchette de 83 000 à 106 000. En 2027, le volet travailleurs de la mesure pour jusqu'à 200 000 personnes déjà au Canada passera par les provinces. La Saskatchewan dispose de 5 500 places pour 2027.",
+        "caption_fr": "La cible fédérale du Programme des candidats des provinces en 2026 et en 2027."
+      }
+    ]
+  },
+  {
     "id": "bilan-2026-quebec-pstq-peq-30-decembre-2026",
     "date": "2026-12-30",
     "tag_fr": "Bilan 2026",
