@@ -17,12 +17,12 @@
   </url>
   <url>
     <loc>https://www.atlcanada.com/actualites/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.atlcanada.com/en/news/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -252,7 +252,7 @@
   </url>
   <url>
     <loc>https://www.atlcanada.com/ar/actualites/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -1168,6 +1168,21 @@
   <url>
     <loc>https://www.atlcanada.com/ar/actualites/2026-immigration-review-3-3-the-provinces/</loc>
     <lastmod>2026-12-31</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.atlcanada.com/actualites/ile-du-prince-edouard-les-employeurs-de-travailleurs-etrangers-devront-s-inscrire/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.atlcanada.com/en/news/prince-edward-island-employers-of-foreign-workers-must-register/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.atlcanada.com/ar/actualites/prince-edward-island-employers-of-foreign-workers-must-register/</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>

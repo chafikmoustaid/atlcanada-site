@@ -1,5 +1,36 @@
 [
   {
+    "id": "ile-du-prince-edouard-inscription-employeurs-travailleurs-etrangers-1er-janvier-2027",
+    "date": "2027-01-01",
+    "tag_fr": "Provinces",
+    "themes": [
+      "prov",
+      "work"
+    ],
+    "title_fr": "Île-du-Prince-Édouard : les employeurs de travailleurs étrangers devront s'inscrire dès le 31 janvier",
+    "summary_fr": "L'Île-du-Prince-Édouard passe à la 2e étape de sa loi sur la protection des travailleurs étrangers temporaires, annoncée le 23 décembre. À partir du 31 janvier 2027, tout employeur de la province qui recrute ou emploie une personne qui n'est ni citoyenne canadienne ni résidente permanente doit obtenir un certificat d'inscription. Le formulaire en ligne ouvre ce jour-là, et l'inscription doit être faite au plus tard le 1er avril 2027. Le certificat se renouvelle tous les 3 ans. Les employeurs doivent aussi conserver leurs contrats de travail et de recrutement, les approbations fédérales et leurs frais de recrutement, et des sanctions administratives sont prévues. Les établissements postsecondaires, les gouvernements, les municipalités et les Premières Nations de l'île sont exemptés. Depuis le 1er avril 2025, les recruteurs doivent déjà détenir un permis de la province.",
+    "impact_fr": "si vous visez un emploi à l'Île-du-Prince-Édouard, votre employeur devra être inscrit, et le recruteur qu'il utilise doit avoir un permis de la province. La loi interdit aussi de vous faire payer des frais de recrutement ou de garder votre passeport. Pour les employeurs de l'île, il vaut mieux réunir dès maintenant les informations demandées : entreprise, postes, recruteurs et nombre de travailleurs étrangers. Nous pouvons vous accompagner dans ces démarches.",
+    "sources": [
+      {
+        "name": "Gouvernement de l'Île-du-Prince-Édouard (princeedwardisland.ca) : annonce du 23 décembre 2026 sur les nouvelles mesures de protection des travailleurs étrangers",
+        "url": "https://www.princeedwardisland.ca/en/news/new-measures-strengthen-protections-for-foreign-workers-in-prince-edward-island"
+      },
+      {
+        "name": "Gouvernement de l'Île-du-Prince-Édouard (princeedwardisland.ca) : information pour les employeurs de travailleurs étrangers",
+        "url": "https://www.princeedwardisland.ca/en/information/workforce-and-advanced-learning/information-for-employers-of-foreign-workers"
+      }
+    ],
+    "visuels": [
+      {
+        "src": "/assets/actu/ile-du-prince-edouard-inscription-employeurs-travailleurs-etrangers-1er-janvier-2027.png",
+        "width": 1600,
+        "height": 1122,
+        "alt_fr": "Frise de la loi de l'Île-du-Prince-Édouard sur la protection des travailleurs étrangers : 1er avril 2025, permis obligatoire pour les recruteurs ; 23 décembre 2026, 2e étape annoncée ; 31 janvier 2027, inscription obligatoire des employeurs ; 1er avril 2027, date limite pour s'inscrire, deux mois plus tard. Trois points : l'inscription vise tout employeur qui recrute ou emploie une personne qui n'est ni citoyenne ni résidente permanente ; le certificat dure 3 ans ; les contrats de travail et de recrutement, les approbations fédérales et les frais de recrutement doivent être conservés. Sans inscription après le 1er avril 2027, l'employeur est en infraction et s'expose à des sanctions.",
+        "caption_fr": "Les employeurs de l'Île-du-Prince-Édouard ont du 31 janvier au 1er avril 2027 pour s'inscrire."
+      }
+    ]
+  },
+  {
     "id": "bilan-2026-provinces-candidats-31-decembre-2026",
     "date": "2026-12-31",
     "tag_fr": "Bilan 2026",
