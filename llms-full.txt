@@ -1091,7 +1091,7 @@ Uniquement pour répondre à votre demande, vous proposer un rendez-vous et, si 
 
 ### Services tiers
 
-- Le formulaire prépare votre message : vous nous l'envoyez ensuite vous-même, par WhatsApp ou par courriel.
+- Brevo (brevo.com), un service d'envoi de courriels, transmet les messages du formulaire à notre boîte courriel. Si l'envoi ne fonctionne pas, le formulaire prépare votre message et vous nous l'envoyez vous-même, par WhatsApp ou par courriel.
 
 - Google Fonts et Pexels fournissent les polices et certaines photos du site : votre navigateur contacte leurs serveurs, qui peuvent voir votre adresse IP.
 
@@ -14425,7 +14425,7 @@ Only to answer your request, offer you an appointment and, if you become a clien
 
 ### Third-party services
 
-- The form prepares your message: you then send it to us yourself, by WhatsApp or by email.
+- Brevo (brevo.com), an email delivery service, forwards the form messages to our mailbox. If sending does not work, the form prepares your message and you send it to us yourself, by WhatsApp or by email.
 
 - Google Fonts and Pexels provide the fonts and some photos of the site: your browser contacts their servers, which can see your IP address.
 
@@ -22623,7 +22623,7 @@ ATL Canada مكتب استشارات في الهجرة الكندية، ومست
 
 ### الخدمات التابعة لأطراف ثالثة
 
-- النموذج يجهّز رسالتك، ثم ترسلها إلينا بنفسك عبر واتساب أو البريد الإلكتروني.
+- Brevo (brevo.com)، وهي خدمة لإرسال البريد الإلكتروني، تنقل رسائل النموذج إلى صندوق بريدنا. وإذا تعذّر الإرسال، يجهّز النموذج رسالتك وترسلها إلينا بنفسك عبر واتساب أو البريد الإلكتروني.
 
 - Google Fonts و Pexels يوفّران الخطوط وبعض صور الموقع: يتصل متصفحك بخوادمهما، وقد ترى عنوان IP الخاص بك.
 

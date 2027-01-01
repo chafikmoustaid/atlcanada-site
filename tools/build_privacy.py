@@ -38,7 +38,7 @@ body = '''<main>
 <p>Uniquement pour répondre à votre demande, vous proposer un rendez-vous et, si vous devenez client, ouvrir et gérer votre dossier. Nous ne vendons pas vos renseignements et nous ne les utilisons pas pour de la publicité.</p>
 <h2>Services tiers</h2>
 <ul>
-<li><strong>Le formulaire</strong> prépare votre message : vous nous l'envoyez ensuite vous-même, par WhatsApp ou par courriel.</li>
+<li><strong>Brevo</strong> (brevo.com), un service d'envoi de courriels, transmet les messages du formulaire à notre boîte courriel. Si l'envoi ne fonctionne pas, le formulaire prépare votre message et vous nous l'envoyez vous-même, par WhatsApp ou par courriel.</li>
 <li><strong>Google Fonts</strong> et <strong>Pexels</strong> fournissent les polices et certaines photos du site : votre navigateur contacte leurs serveurs, qui peuvent voir votre adresse IP.</li>
 <li><strong>WhatsApp, Facebook et Instagram</strong> : si vous cliquez sur ces liens, vous quittez notre site et leurs propres politiques s'appliquent.</li>
 </ul>
@@ -79,7 +79,7 @@ BODIES = {
 <p>Only to answer your request, offer you an appointment and, if you become a client, open and manage your file. We do not sell your information and we do not use it for advertising.</p>
 <h2>Third-party services</h2>
 <ul>
-<li><strong>The form</strong> prepares your message: you then send it to us yourself, by WhatsApp or by email.</li>
+<li><strong>Brevo</strong> (brevo.com), an email delivery service, forwards the form messages to our mailbox. If sending does not work, the form prepares your message and you send it to us yourself, by WhatsApp or by email.</li>
 <li><strong>Google Fonts</strong> and <strong>Pexels</strong> provide the fonts and some photos of the site: your browser contacts their servers, which can see your IP address.</li>
 <li><strong>WhatsApp, Facebook and Instagram</strong>: if you click these links, you leave our site and their own policies apply.</li>
 </ul>
@@ -111,7 +111,7 @@ BODIES = {
 <p>فقط للرد على طلبك واقتراح موعد عليك، وإذا أصبحت زبونًا، لفتح ملفك وتدبيره. لا نبيع معلوماتك ولا نستخدمها للإعلان.</p>
 <h2>الخدمات التابعة لأطراف ثالثة</h2>
 <ul>
-<li><strong>النموذج</strong> يجهّز رسالتك، ثم ترسلها إلينا بنفسك عبر واتساب أو البريد الإلكتروني.</li>
+<li><strong>Brevo</strong> (brevo.com)، وهي خدمة لإرسال البريد الإلكتروني، تنقل رسائل النموذج إلى صندوق بريدنا. وإذا تعذّر الإرسال، يجهّز النموذج رسالتك وترسلها إلينا بنفسك عبر واتساب أو البريد الإلكتروني.</li>
 <li><strong>Google Fonts</strong> و<strong>Pexels</strong> يوفّران الخطوط وبعض صور الموقع: يتصل متصفحك بخوادمهما، وقد ترى عنوان IP الخاص بك.</li>
 <li><strong>واتساب وفيسبوك وإنستغرام</strong>: إذا نقرت على هذه الروابط فإنك تغادر موقعنا وتسري سياساتها الخاصة.</li>
 </ul>
