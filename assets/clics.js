@@ -16,6 +16,6 @@
     else if (/^mailto:/.test(h)) compter('courriel');
   }, true);
   document.addEventListener('submit', function (ev) {
-    if (/formsubmit\.co/.test(ev.target.getAttribute('action') || '')) compter('formulaire');
+    if (/^\/api\/contact/.test(ev.target.getAttribute('action') || '')) compter('formulaire');
   }, true);
 })();

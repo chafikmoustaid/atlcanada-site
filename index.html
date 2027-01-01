@@ -704,10 +704,7 @@
         </div>
       </div>
 
-      <form class="contact-form" id="contactForm" action="https://formsubmit.co/contact@atlcanada.com" method="POST">
-        <input type="hidden" name="_subject" value="Nouveau message depuis atlcanada.com">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_next" value="https://www.atlcanada.com/?envoye=1#contact">
+      <form class="contact-form" id="contactForm" action="/api/contact" method="POST">
         <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
         <div class="field-row">
           <div>
@@ -864,7 +861,7 @@
   });
   window.addEventListener('hashchange', highlightTarget);
 
-  // Contact form: direct sending (FormSubmit), with inline confirmation
+  // Formulaire de contact : envoi par window.ATLenvoi (assets/nav.js)
   (function(){
     var form=document.getElementById('contactForm');
     if(!form) return;
@@ -873,18 +870,14 @@
     function say(msg,ok){ status.textContent=msg; status.style.color=ok?'#2F6B3A':'#C2161E'; }
     if(/[?&]envoye=1/.test(window.location.search)){ say('Merci ! Votre message a bien été envoyé. Nous vous répondrons rapidement.',true); }
     form.addEventListener('submit',function(e){
-      if(!window.fetch||!window.FormData) return; // normal POST fallback
-      e.preventDefault();
-      btn.disabled=true; say('Envoi en cours…',true);
-      fetch('https://formsubmit.co/ajax/contact@atlcanada.com',{
-        method:'POST',headers:{'Accept':'application/json'},body:new FormData(form)
-      }).then(function(r){return r.json();}).then(function(d){
-        if(d && (d.success===true||d.success==='true')){ form.reset(); say('Merci ! Votre message a bien été envoyé. Nous vous répondrons rapidement.',true); }
-        else { throw new Error('fail'); }
-      }).catch(function(x){
-        if(!x||x.message!=='fail'){ HTMLFormElement.prototype.submit.call(form); return; } // envoi direct bloqué : envoi classique
-        say('Envoi impossible pour le moment. Écrivez-nous directement à contact@atlcanada.com ou appelez le +1 514 295 6635.',false);
-      }).then(function(){ btn.disabled=false; });
+      if(!window.fetch||!window.ATLenvoi) return;
+      e.preventDefault(); btn.disabled=true; say('Envoi en cours…',true);
+      var v=function(n){ return form.elements[n].value.trim(); };
+      var champs=['prenom','nom','courriel','message'].map(function(n){ return [form.querySelector('label[for="'+form.elements[n].id+'"]').textContent.trim(),v(n)]; });
+      window.ATLenvoi({type:'contact',langue:'fr',champs:champs,courriel:v('courriel'),piege:v('_honey'),intro:'Bonjour ATL Canada, voici mon message.',sujet:'Message depuis atlcanada.com',zone:form}).then(function(ok){
+        btn.disabled=false; if(!ok){ status.textContent=''; return; }
+        form.reset(); say('Merci ! Votre message a bien été envoyé. Nous vous répondrons rapidement.',true);
+      });
     });
   })();
 </script>
@@ -894,7 +887,7 @@
 <script defer src="/_vercel/insights/script.js"></script>
 <script>window.si=window.si||function(){(window.siq=window.siq||[]).push(arguments)}</script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
-<script src="/assets/nav.js?v=d9443dd7" defer></script>
-<script defer src="/assets/clics.js?v=16db24e0"></script>
+<script src="/assets/nav.js?v=21553ed8" defer></script>
+<script defer src="/assets/clics.js?v=024601ef"></script>
 </body>
 </html>

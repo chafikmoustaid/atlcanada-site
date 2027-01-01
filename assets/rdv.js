@@ -1,4 +1,4 @@
-/* Prise de rendez-vous (ATL Canada) : envoi par FormSubmit, comme le formulaire de contact. */
+/* Prise de rendez-vous (ATL Canada) : envoi par window.ATLenvoi (assets/nav.js), comme le formulaire de contact. */
 (function(){
 var root=document.getElementById('rdv-app'); if(!root) return;
 var AR=root.getAttribute('data-lang')==='ar', EN=root.getAttribute('data-lang')==='en';
@@ -42,8 +42,8 @@ function days(){var o='<option value="">'+S.day_h+'</option>',d=new Date(),n=0;d
 function pays(){try{var L=AR?'ar':EN?'en':'fr',n=new Intl.DisplayNames([L],{type:'region'}),c='AF ZA AL DZ DE AD AO AG SA AR AM AU AT AZ BS BH BD BB BE BZ BJ BT BY MM BO BA BW BR BN BG BF BI KH CM CA CV CF CL CN CY CO KM CG CD KR KP CR CI HR CU DK DJ DM EG AE EC ER ES EE SZ US ET FJ FI FR GA GM GE GH GR GD GT GN GQ GW GY HT HN HK HU IN ID IQ IR IE IS IL IT JM JP JO KZ KE KG KI XK KW LA LS LV LB LR LY LI LT LU MK MG MY MW MV ML MT MA MH MU MR MX FM MD MC MN ME MZ NA NR NP NI NE NG NO NZ OM UG UZ PK PW PS PA PG PY NL PE PH PL PT QA RO GB RU RW KN LC SM VC SB SV WS ST SN RS SC SL SG SK SI SO SD SS LK SE CH SR SY TJ TW TZ TD CZ TH TL TG TO TT TN TM TR TV UA UY VU VA VE VN YE ZM ZW'.split(' '),t=['CA','MA'];
 return t.map(function(x){return n.of(x)}).concat(c.filter(function(x){return t.indexOf(x)<0}).map(function(x){return n.of(x)}).sort(function(a,b){return a.localeCompare(b,L)}))}catch(e){return S.co_o}}
 function opt(a){return a.map(function(x){return '<option>'+x+'</option>'}).join('')}
-root.innerHTML='<form id="rdv-form" class="rdv-form" action="https://formsubmit.co/contact@atlcanada.com" method="POST">'
-+'<input type="hidden" name="_subject" value="'+S.subj+'"><input type="hidden" name="_template" value="table"><input type="hidden" name="_autoresponse" value="'+S.auto+'"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">'
+root.innerHTML='<form id="rdv-form" class="rdv-form" action="/api/contact" method="POST">'
++'<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">'
 +'<div class="rdv-row"><div><label for="r-fn">'+S.fn+'</label><input id="r-fn" name="prenom" required autocomplete="given-name"></div><div><label for="r-ln">'+S.ln+'</label><input id="r-ln" name="nom" required autocomplete="family-name"></div></div>'
 +'<div class="rdv-row"><div><label for="r-ph">'+S.ph+'</label><input id="r-ph" name="telephone" type="tel" required autocomplete="tel" dir="ltr"></div><div><label for="r-em">'+S.em+'</label><input id="r-em" name="email" type="email" autocomplete="email" dir="ltr"></div></div>'
 +'<div class="rdv-row"><div><label for="r-co">'+S.co+'</label><input id="r-co" name="pays" list="r-cl" required autocomplete="country-name" placeholder="'+(AR?'اكتب اسم بلدك':EN?'Type your country':'Tapez votre pays')+'"><datalist id="r-cl">'+opt(pays())+'</datalist></div><div><label for="r-tp">'+S.top+'</label><select id="r-tp" name="sujet">'+opt(S.top_o)+'</select></div></div>'
@@ -62,15 +62,13 @@ function waUrl(){var v=function(n){var e=f.elements[n];return e&&e.value?e.value
  return 'https://wa.me/15142956635?text='+encodeURIComponent(o)}
 f.querySelector('#rdv-wa').addEventListener('click',function(){if(window.va)window.va('pageview',{path:'/clic/whatsapp/'+location.pathname.replace(/^\/|\/$/g,'')});window.open(waUrl(),'_blank','noopener')});
 f.addEventListener('submit',function(e){
- if(!window.fetch||!window.FormData) return;
+ if(!window.fetch||!window.ATLenvoi) return;
  e.preventDefault(); bt.disabled=true; say(S.sending,true);
- fetch('https://formsubmit.co/ajax/contact@atlcanada.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
- .then(function(r){return r.json()}).then(function(d){
-  if(d&&(d.success===true||d.success==='true')){var u=waUrl();root.innerHTML='<div class="rdv-form rdv-done" role="status"><h2 tabindex="-1">'+S.done+'</h2><p>'+S.again+'</p><a class="btn rdv-wa" target="_blank" rel="noopener" href="'+u+'">'+WA+'WhatsApp</a></div>';root.querySelector('h2').focus({preventScroll:true});window.scrollTo({top:root.getBoundingClientRect().top+window.pageYOffset-120,behavior:'smooth'})}else throw 0;
- }).catch(function(x){
-  /* réponse négative du service : message d'erreur. Envoi direct impossible (réseau, bloqueur) : envoi classique du formulaire, pour ne jamais perdre une demande. */
-  if(x===0){say(S.ko,false);return}
-  var n=document.createElement('input');n.type='hidden';n.name='_next';n.value=location.origin+(AR?'/ar/':EN?'/en/':'/')+'?envoye=1#contact';f.appendChild(n);HTMLFormElement.prototype.submit.call(f);
- }).then(function(){bt.disabled=false});
+ var v=function(n){var x=f.elements[n];return x&&x.value?x.value.trim():''},L=function(id){return f.querySelector('label[for='+id+']').textContent.replace(/ \(.*\)/,'')};
+ var C=[['prenom','r-fn'],['nom','r-ln'],['telephone','r-ph'],['email','r-em'],['pays','r-co'],['sujet','r-tp'],['mode','r-md'],['jour','r-dy'],['message','r-ms']].map(function(x){return [L(x[1]),v(x[0])]}).filter(function(x){return x[1]});
+ window.ATLenvoi({type:'rdv',langue:AR?'ar':EN?'en':'fr',champs:C,courriel:v('email'),piege:v('_honey'),intro:S.wam,sujet:S.subj,zone:f}).then(function(ok){
+  bt.disabled=false; if(!ok){st.textContent='';return}
+  root.innerHTML='<div class="rdv-form rdv-done" role="status"><h2 tabindex="-1">'+S.done+'</h2><p>'+S.again+'</p><a class="btn rdv-wa" target="_blank" rel="noopener" href="'+waU+'">'+WA+'WhatsApp</a></div>';root.querySelector('h2').focus({preventScroll:true});window.scrollTo({top:root.getBoundingClientRect().top+window.pageYOffset-120,behavior:'smooth'})});
+ var waU=waUrl();
 });
 })();
