@@ -881,7 +881,8 @@
       }).then(function(r){return r.json();}).then(function(d){
         if(d && (d.success===true||d.success==='true')){ form.reset(); say('Merci ! Votre message a bien été envoyé. Nous vous répondrons rapidement.',true); }
         else { throw new Error('fail'); }
-      }).catch(function(){
+      }).catch(function(x){
+        if(!x||x.message!=='fail'){ HTMLFormElement.prototype.submit.call(form); return; } // envoi direct bloqué : envoi classique
         say('Envoi impossible pour le moment. Écrivez-nous directement à contact@atlcanada.com ou appelez le +1 514 295 6635.',false);
       }).then(function(){ btn.disabled=false; });
     });

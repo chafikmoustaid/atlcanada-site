@@ -85,3 +85,4 @@ python3 tools/fonts_local.py
 python3 tools/css_version.py
 python3 tools/og_lang.py
 python3 tools/fr_punct.py
+python3 tools/csp.py

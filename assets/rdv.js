@@ -67,6 +67,10 @@ f.addEventListener('submit',function(e){
  fetch('https://formsubmit.co/ajax/contact@atlcanada.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
  .then(function(r){return r.json()}).then(function(d){
   if(d&&(d.success===true||d.success==='true')){var u=waUrl();root.innerHTML='<div class="rdv-form rdv-done" role="status"><h2 tabindex="-1">'+S.done+'</h2><p>'+S.again+'</p><a class="btn rdv-wa" target="_blank" rel="noopener" href="'+u+'">'+WA+'WhatsApp</a></div>';root.querySelector('h2').focus({preventScroll:true});window.scrollTo({top:root.getBoundingClientRect().top+window.pageYOffset-120,behavior:'smooth'})}else throw 0;
- }).catch(function(){say(S.ko,false)}).then(function(){bt.disabled=false});
+ }).catch(function(x){
+  /* réponse négative du service : message d'erreur. Envoi direct impossible (réseau, bloqueur) : envoi classique du formulaire, pour ne jamais perdre une demande. */
+  if(x===0){say(S.ko,false);return}
+  var n=document.createElement('input');n.type='hidden';n.name='_next';n.value=location.origin+(AR?'/ar/':EN?'/en/':'/')+'?envoye=1#contact';f.appendChild(n);HTMLFormElement.prototype.submit.call(f);
+ }).then(function(){bt.disabled=false});
 });
 })();

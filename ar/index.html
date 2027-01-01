@@ -892,7 +892,8 @@ html[dir=rtl] .quote-panel p,html[dir=rtl] em,html[dir=rtl] i{font-style:normal}
       }).then(function(r){return r.json();}).then(function(d){
         if(d && (d.success===true||d.success==='true')){ form.reset(); say('شكرًا! تم إرسال رسالتك. سنرد عليك قريبًا.',true); }
         else { throw new Error('fail'); }
-      }).catch(function(){
+      }).catch(function(x){
+        if(!x||x.message!=='fail'){ HTMLFormElement.prototype.submit.call(form); return; } // envoi direct bloqué : envoi classique
         say('تعذّر الإرسال حاليًا. راسلنا مباشرة على contact@atlcanada.com أو اتصل بـ +1 514 295 6635.',false);
       }).then(function(){ btn.disabled=false; });
     });

@@ -65,7 +65,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://images.pexels.com; connect-src 'self'; form-action 'self' https://formsubmit.co; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+          "value": "default-src 'self'; script-src 'self' 'sha256-Ez1B8ohDef7wION0UOFoIB1SUQO8k8oXWM92scTKtF4=' 'sha256-PnKsgZ5beRWOElwZ90AlzPlIZTk7r+XFevAzmSE8Dmo=' 'sha256-c8jFACcp7aC/kl5F73u8SoW30LTdH+lrpBp0IpSz97I=' 'sha256-mohy6ZLYI0nLmJ6VWOWxvP1LKx4wQ78xjFI1bFJE8pM=' 'sha256-pMxHt9o/W2/yXouoziZrwHImhW13S+aP4GfzfLuwurI='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://images.pexels.com; connect-src 'self' https://formsubmit.co; form-action 'self' https://formsubmit.co; frame-src 'none'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
         }
       ]
     },

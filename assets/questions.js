@@ -1,6 +1,7 @@
 /* Questions et réponses : filtre instantané, sans envoi de données. */
 (function(){
 var i=document.getElementById('q-in');if(!i)return;
+if(i.form)i.form.addEventListener('submit',function(e){e.preventDefault()});
 var N=function(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u064b-\u065f]/g,'').replace(/[أإآ]/g,'ا').replace(/[’']/g,' ')};
 var L=[].map.call(document.querySelectorAll('.q-l .faq-item'),function(d){return{d:d,t:N(d.textContent)}}),no=document.querySelector('.q-none'),ch=document.querySelector('.q-chips');
 i.addEventListener('input',function(){

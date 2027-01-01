@@ -59,7 +59,7 @@ for i, l in enumerate(('fr', 'en', 'ar')):
     x = {k: sub(v) for k, v in t.items()}; x['fh'] = 'FAQ'; x['faq'] = []
     chips = ''.join(f'<a href="#{key}">{tt[i]}</a>' for key, tt, _ in C)
     body[0] = (body[0][0], body[0][1]); x['body'] = body
-    x['_top'] = (f'<section class="q-top"><link rel="stylesheet" href="/assets/questions.css"><div class="wrap"><form role="search" onsubmit="return false"><label for="q-in">{t["lab"]}</label><input id="q-in" type="search" autocomplete="off" placeholder="{t["ph"]}"></form>'
+    x['_top'] = (f'<section class="q-top"><link rel="stylesheet" href="/assets/questions.css"><div class="wrap"><form role="search"><label for="q-in">{t["lab"]}</label><input id="q-in" type="search" autocomplete="off" placeholder="{t["ph"]}"></form>'
                  f'<nav class="q-chips" aria-label="{t["crumb"]}">{chips}</nav><p class="q-none" hidden aria-live="polite">{t["none"]}</p></div></section><script src="/assets/questions.js" defer></script>\n')
     X[l] = x
 gen(X, SRC_, '2026-12-28')
