@@ -1,5 +1,5 @@
 {"note": "Un tirage par ligne : [numéro, date, type, invitations, score minimal]. Types : fr cec pnp san med met tra sti cad mil che edu gen. Après un ajout, mettre verifie à la date du jour et lancer python3 tools/build_news.py.",
- "verifie": "2026-12-28",
+ "verifie": "2027-01-01",
  "tirages": [
   [389, "2026-01-05", "pnp", 574, 711],
   [390, "2026-01-07", "cec", 8000, 511],
